@@ -1,5 +1,138 @@
 {
-  "lastUpdated": "Initialer Start (Noch kein Live-Scan ausgeführt)",
-  "changesSummary": "Initiale Basis-Datei geladen. Starte den Scheduled Task, um die ersten Live-Loipenberichte und Wachs-Wetterdaten einzuspielen.",
-  "loipen": []
+  "lastUpdated": "10.12.2026, 10:35 Uhr",
+  "changesSummary": "Zwölf aktuelle Saisonmeldungen: elf Resorts melden geschlossene bzw. noch nicht betriebsbereite Loipen; für Oberhof liegt eine ältere Saisonmeldung zu einem 1,5-km-Trainingsabschnitt vor. Übrige Resorts ohne belastbare aktuelle Saisonmeldung sind ausgelassen.",
+  "loipen": [
+    {
+      "id": "rotbuehl",
+      "ampel": "red",
+      "status": "Kein Loipenbetrieb",
+      "details": "SC Monte Kaolino meldete am 04.12.2026 um 11:44 Uhr 0 cm Schnee und keinen Loipenbetrieb am Langlaufzentrum Rotbühl. Keine Angabe zu gespurten Kilometern, Technik oder Schneeart.",
+      "weather": "11.–12.12.: −0,8 bis +5,5 °C; Niederschlag 6,4 mm + 2,2 mm, Niederschlagswahrscheinlichkeit 100 % / 70 %; aktuelle relative Feuchte 99 %. Nass/wechselhaft zu erwarten, Niederschlagsart nicht aufgeschlüsselt.",
+      "updated": "04.12.2026, 11:44 Uhr",
+      "sourceName": "SC Monte Kaolino – Loipeninformation",
+      "sourceUrl": "https://sc-montekaolino.com/loipeninformation",
+      "webcamUrl": ""
+    },
+    {
+      "id": "englmar",
+      "ampel": "red",
+      "status": "Geschlossen",
+      "details": "Offizieller Live-Loipenbericht: Langlaufgebiet St. Englmar geschlossen. Keine befahrbaren Kilometer ausgewiesen; Schneehöhe, Schneeart und Loipenfeuchte nicht angegeben.",
+      "weather": "11.–12.12.: −2,2 bis +2,7 °C; Niederschlag 8,2 mm + 4,0 mm, Niederschlagswahrscheinlichkeit 100 % / 82 %; aktuelle relative Feuchte 100 %. Nass/wechselhaft zu erwarten, Niederschlagsart nicht aufgeschlüsselt.",
+      "updated": "10.12.2026, 10:35 Uhr",
+      "sourceName": "Der Bayerische Wald – Live-Loipenbericht",
+      "sourceUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+      "webcamUrl": ""
+    },
+    {
+      "id": "rusel",
+      "ampel": "red",
+      "status": "Geschlossen",
+      "details": "Offizieller Live-Loipenbericht: DSV nordic aktiv Zentrum Rusel-Oberbreitenau geschlossen. Keine befahrbaren Kilometer ausgewiesen; Schneehöhe, Schneeart und Loipenfeuchte nicht angegeben.",
+      "weather": "11.–12.12.: −2,3 bis +2,3 °C; Niederschlag 17,4 mm + 5,2 mm, Niederschlagswahrscheinlichkeit 100 % / 95 %; aktuelle relative Feuchte 99 %. Nass/wechselhaft zu erwarten, Niederschlagsart nicht aufgeschlüsselt.",
+      "updated": "10.12.2026, 10:35 Uhr",
+      "sourceName": "Der Bayerische Wald – Live-Loipenbericht",
+      "sourceUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+      "webcamUrl": ""
+    },
+    {
+      "id": "arrach",
+      "ampel": "red",
+      "status": "Geschlossen",
+      "details": "Offizieller Live-Loipenbericht: Langlaufgebiet Lamer Winkel (Region Arrach-Eck-Riedelstein) geschlossen. Keine befahrbaren Kilometer ausgewiesen; Schneehöhe, Schneeart und Loipenfeuchte nicht angegeben.",
+      "weather": "11.–12.12.: −3,5 bis +2,2 °C; Niederschlag 10,7 mm + 6,5 mm, Niederschlagswahrscheinlichkeit 100 % / 97 %; aktuelle relative Feuchte 100 %. Nass/wechselhaft zu erwarten, Niederschlagsart nicht aufgeschlüsselt.",
+      "updated": "10.12.2026, 10:35 Uhr",
+      "sourceName": "Der Bayerische Wald – Live-Loipenbericht",
+      "sourceUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+      "webcamUrl": ""
+    },
+    {
+      "id": "bretterschachten",
+      "ampel": "red",
+      "status": "Geschlossen",
+      "details": "Offizieller Live-Loipenbericht: Aktivzentrum Bodenmais am Bretterschachten geschlossen. Keine befahrbaren Kilometer ausgewiesen; Schneehöhe, Schneeart und Loipenfeuchte nicht angegeben.",
+      "weather": "11.–12.12.: −4,4 bis +1,4 °C; Niederschlag 10,8 mm + 6,7 mm, Niederschlagswahrscheinlichkeit 100 % / 97 %; aktuelle relative Feuchte 100 %. Nass/wechselhaft zu erwarten, Niederschlagsart nicht aufgeschlüsselt.",
+      "updated": "10.12.2026, 10:35 Uhr",
+      "sourceName": "Der Bayerische Wald – Live-Loipenbericht",
+      "sourceUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+      "webcamUrl": ""
+    },
+    {
+      "id": "hohenzollern",
+      "ampel": "red",
+      "status": "Geschlossen",
+      "details": "Offizieller Live-Loipenbericht: Loipengebiet Bayerisch Eisenstein (Hohenzollern Skistadion) geschlossen. Keine befahrbaren Kilometer ausgewiesen; Schneehöhe, Schneeart und Loipenfeuchte nicht angegeben.",
+      "weather": "11.–12.12.: −4,2 bis +1,7 °C; Niederschlag 17,1 mm + 5,7 mm, Niederschlagswahrscheinlichkeit 100 % / 97 %; aktuelle relative Feuchte 100 %. Nass/wechselhaft zu erwarten, Niederschlagsart nicht aufgeschlüsselt.",
+      "updated": "10.12.2026, 10:35 Uhr",
+      "sourceName": "Der Bayerische Wald – Live-Loipenbericht",
+      "sourceUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+      "webcamUrl": ""
+    },
+    {
+      "id": "ochsenkopf",
+      "ampel": "red",
+      "status": "Geschlossen",
+      "details": "Offizieller Live-Loipenbericht für die Saison 2026/27: Loipengebiet Ochsenkopf geschlossen. Keine Kilometer oder aktuelle Schneehöhe angegeben.",
+      "weather": "11.–12.12.: −3,0 bis +3,0 °C; Niederschlag 10,5 mm + 4,5 mm, Niederschlagswahrscheinlichkeit 98 % / 75 %; aktuelle relative Feuchte 100 %. Nass/wechselhaft zu erwarten, Niederschlagsart nicht aufgeschlüsselt.",
+      "updated": "10.12.2026, 10:35 Uhr",
+      "sourceName": "Tourismuszentrale Fichtelgebirge – Schneebericht Langlauf",
+      "sourceUrl": "https://www.fichtelgebirge.bayern/natur/wintersport/schneebericht-langlauf",
+      "webcamUrl": "https://www.fichtelgebirge.bayern/webcam"
+    },
+    {
+      "id": "finsterau",
+      "ampel": "red",
+      "status": "Geschlossen",
+      "details": "Offizieller Live-Loipenbericht: Ski- & Sportzentrum Finsterau geschlossen. Keine befahrbaren Kilometer ausgewiesen; Schneehöhe, Schneeart und Loipenfeuchte nicht angegeben.",
+      "weather": "11.–12.12.: −3,6 bis +1,6 °C; Niederschlag 26,4 mm + 3,3 mm, Niederschlagswahrscheinlichkeit 100 % / 85 %; aktuelle relative Feuchte 97 %. Nass/wechselhaft zu erwarten, Niederschlagsart nicht aufgeschlüsselt.",
+      "updated": "10.12.2026, 10:35 Uhr",
+      "sourceName": "Der Bayerische Wald – Live-Loipenbericht",
+      "sourceUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+      "webcamUrl": ""
+    },
+    {
+      "id": "haidmuehle",
+      "ampel": "red",
+      "status": "Geschlossen",
+      "details": "Offizieller Live-Loipenbericht: Loipengebiet Haidmühle–Bischofsreut–Frauenberg geschlossen. Keine befahrbaren Kilometer ausgewiesen; Schneehöhe, Schneeart und Loipenfeuchte nicht angegeben.",
+      "weather": "11.–12.12.: −2,7 bis +2,1 °C; Niederschlag 27,5 mm + 2,1 mm, Niederschlagswahrscheinlichkeit 100 % / 85 %; aktuelle relative Feuchte 96 %. Nass/wechselhaft zu erwarten, Niederschlagsart nicht aufgeschlüsselt.",
+      "updated": "10.12.2026, 10:35 Uhr",
+      "sourceName": "Der Bayerische Wald – Live-Loipenbericht",
+      "sourceUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+      "webcamUrl": ""
+    },
+    {
+      "id": "klingenthal",
+      "ampel": "red",
+      "status": "Kein Wintersport möglich",
+      "details": "Offizielle Kammloipe-Meldung: Klingenthal & Mühlleithen zuletzt am 09.12.2026 aktualisiert, 5 cm Schnee; Statusanzeige „kein Wintersport möglich“. Keine präparierten Kilometer oder Schneeart angegeben.",
+      "weather": "11.–12.12.: −4,2 bis +2,7 °C; Niederschlag 14,6 mm + 2,7 mm, Niederschlagswahrscheinlichkeit 100 % / 90 %; aktuelle relative Feuchte 100 %. Nass/wechselhaft zu erwarten, Niederschlagsart nicht aufgeschlüsselt.",
+      "updated": "09.12.2026, 00:00 Uhr",
+      "sourceName": "Arbeitsgemeinschaft Kammloipe – Loipenbericht",
+      "sourceUrl": "https://www.kammloipe.com/die-kammloipe/loipenbericht",
+      "webcamUrl": ""
+    },
+    {
+      "id": "oberhof",
+      "ampel": "orange",
+      "status": "1,5 km Trainingsabschnitt gemeldet",
+      "details": "Thüringer Wintersportzentrum meldete am 27.11.2026 einen 1,5-km-Streckenabschnitt, auf dem Athleten bereits trainierten; technische Schneeproduktion lief. Eine Erweiterung auf 2,5 km war für den 07.12. angekündigt, aber nicht aktuell bestätigt. Klassik/Skating und Schneehöhe nicht angegeben.",
+      "weather": "11.–12.12.: −2,7 bis +3,8 °C; Niederschlag 12,3 mm + 4,1 mm, Niederschlagswahrscheinlichkeit 100 % / 58 %; aktuelle relative Feuchte 100 %. Nass/wechselhaft zu erwarten, Niederschlagsart nicht aufgeschlüsselt.",
+      "updated": "27.11.2026, 00:00 Uhr",
+      "sourceName": "Thüringer Wintersportzentrum – Oberhof schaltet auf Winter",
+      "sourceUrl": "https://www.wintersportzentrum-thueringen.de/news-detail/oberhof-schaltet-auf-winter",
+      "webcamUrl": ""
+    },
+    {
+      "id": "bayrischzell",
+      "ampel": "red",
+      "status": "Noch nicht gespurt",
+      "details": "Gemeindliche Meldung vom 09.12.2026: „Die Loipen können aktuell noch nicht gespurt werden.“ Keine Angaben zu befahrbaren Kilometern, Schneehöhe, Schneeart oder Loipenfeuchte.",
+      "weather": "11.–12.12.: −1,1 bis +5,3 °C; Niederschlag 23,9 mm + 4,5 mm, Niederschlagswahrscheinlichkeit 100 % / 80 %; aktuelle relative Feuchte 84 %. Mild und nass/wechselhaft zu erwarten, Niederschlagsart nicht aufgeschlüsselt.",
+      "updated": "09.12.2026, 00:00 Uhr",
+      "sourceName": "Gemeinde Bayrischzell – Aktuelles",
+      "sourceUrl": "https://www.bayrischzell.de/a-aktuelles-in-bayrischzell",
+      "webcamUrl": ""
+    }
+  ]
 }
