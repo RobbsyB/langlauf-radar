@@ -9,10 +9,13 @@ You are my automated Winter Sports & Ski Waxing Data Agent. Follow these steps s
 ### 2. Strict Time & Research Rules
 * **Season Filter (CRITICAL):** Only use reports and snow data from the **current winter season (November 2026 onwards)**. Ignore any reports from Winter 2025/2026 or earlier.
 * Check all `sources` URLs listed in `loipen.json` for each resort, as well as any other reliable online sources (web search, club social media, webcams, GPS groomer tracking like Bílé Stopy or Loipenmanager Bayerischer Wald).
-* Do not research or store weather forecasts. The website fetches live weather from Open-Meteo in the browser.
 * **Compact Rule:** Omit resorts that have no current season update (`"ampel": "red"`) from the `loipen` array (the frontend automatically marks missing IDs as Red). Only include resorts that have a current season update (`"green"` or `"orange"`) or an explicit closure notice from this season.
 * **Direct Page Visit Rule (CRITICAL):** Do NOT rely on Google search snippets for trail status! Search engine caches are often 3–7 days behind. For every resort, you MUST directly open/fetch the exact URLs listed in `sources` inside your browser tool to read the live page text and current timestamps (e.g., `Messzeitpunkt`).
 * **Freshness Check:** If a resort has a dedicated status page with a live sensor/timestamp (like Rotbühl or Silberhütte), always extract the exact latest timestamp shown on that page.
+* **Concise Details:** Write `details` as at most 2–3 short, factual points separated by semicolons. Do not write long prose and do not mention information that is missing or not reported.
+* **Update Timestamp:** In `updated`, include only the report date and, when available, its time. Never append explanations or qualifiers.
+* **Last Snowfall:** Put a reported last-snowfall date in the separate `lastSnowfall` field as `DD.MM.YYYY`; use an empty string when no date is reported. Do not put snowfall dates in `updated`.
+* **Source Links:** Keep `sourceName` to 2–3 words maximum. Use a valid deep link in `sourceUrl`: the exact trail-status source from `loipen.json` or a direct link to the specific report or map. Do not use unrelated general portal pages.
 
 ### 3. Build `data.json`
 Construct a valid JSON object matching this exact schema:
@@ -26,10 +29,11 @@ Construct a valid JSON object matching this exact schema:
       "id": "RESORT_ID_FROM_LOIPEN_JSON",
       "ampel": "green",
       "status": "Gespurt / Offen",
-      "details": "Groomed km, Classic/Skating, snow depth, snow type (Neuschnee/Kunstschnee/Altschnee) & moisture (trocken/griffig/nass/vereist)",
-      "updated": "DD.MM.YYYY, HH:MM Uhr",
-      "sourceName": "Source name",
-      "sourceUrl": "Exact URL of the report",
+      "details": "1 km Klassisch & Skating; 30 cm Schnee; Nachtloipe Mo/Do bis 20 Uhr",
+      "updated": "DD.MM.YYYY or DD.MM.YYYY, HH:MM Uhr",
+      "lastSnowfall": "DD.MM.YYYY",
+      "sourceName": "Short source name",
+      "sourceUrl": "Exact deep link to the status report or map",
       "webcamUrl": "Direct webcam URL or empty string"
     }
   ]
