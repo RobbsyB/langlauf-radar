@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "10.12.2026, 17:16 Uhr",
-  "changesSummary": "Bretterschachten ist laut dem höherrangigen Bodenmais-Bericht gespurt; der nachrangige Loipenmanager meldet abweichend geschlossen. Rotbühl meldet eine aktuelle Messung, Bayrischzell ist in Saisonvorbereitung. Drittportal-Schließungen bleiben orange, wenn keine Tier-1-Schließung bestätigt ist.",
+  "lastUpdated": "10.12.2026, 18:57 Uhr",
+  "changesSummary": "Bretterschachten ist laut aktuellem Loipenbereich des Bodenmais-Widgets geschlossen: alle 18 gelisteten Langlaufloipen sind geschlossen.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -70,10 +70,10 @@
     },
     {
       "id": "bretterschachten",
-      "ampel": "orange",
-      "status": "Gespurt laut Betreiber",
-      "details": "Bodenmais meldet den Saisonstart; Loipen am Bretterschachten gespurt",
-      "updated": "",
+      "ampel": "red",
+      "status": "Geschlossen",
+      "details": "18 Loipen geschlossen; keine Loipe klassisch oder skating offen; Saisonvorbereitung",
+      "updated": "10.12.2026",
       "lastSnowfall": "",
       "sourceName": "Bodenmais",
       "sourceUrl": "https://www.bodenmais.de/schneebericht",
@@ -180,4 +180,5 @@
     }
   ]
 }
+
 
