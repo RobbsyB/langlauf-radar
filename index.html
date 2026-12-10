@@ -212,6 +212,7 @@
         const badgeClass = item.ampel === 'green' ? 'badge-green' : 'badge-orange';
         const badgeLabel = item.ampel === 'green' ? '🟢 Aktuell' : '🟠 Älter';
         const badgeTitle = item.ampel === 'green' ? 'Aktuelle Meldung (< 48h)' : 'Ältere Meldung (> 48h) oder Drittportal';
+        const updated = item.updated.replace(/,?\s*\(Uhrzeit nicht angegeben\)?/gi, "").replace(/,?\s*00:00\s*Uhr/gi, "").trim();
         const webcamHtml = item.webcamUrl ? ` <a href="${escapeHtml(item.webcamUrl)}" target="_blank" rel="noopener">[Webcam]</a>` : '';
         const snowfall = String(item.lastSnowfall || '').trim();
         const snowfallHtml = snowfall
@@ -222,7 +223,7 @@
           <td class="area-cell"><strong class="area-name">${escapeHtml(item.name)}</strong><span class="badge ${badgeClass}" title="${badgeTitle}">${badgeLabel}</span><strong class="area-status">${escapeHtml(item.status)}</strong><a class="nav-link" href="${gmapsUrl}" target="_blank" rel="noopener">🧭 Navigieren</a></td>
           <td>${formatDetails(item.details)}</td>
           <td id="weather-${item.id}">Live-Wetter wird geladen …</td>
-          <td><small>${escapeHtml(item.updated)}</small>${snowfallHtml}<br><a class="source-link" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener" title="${escapeHtml(item.sourceName)}">${escapeHtml(item.sourceName)}</a>${webcamHtml}</td>
+          <td><small>${escapeHtml(updated)}</small>${snowfallHtml}<br><a class="source-link" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener" title="${escapeHtml(item.sourceName)}">${escapeHtml(item.sourceName)}</a>${webcamHtml}</td>
         `;
 
         tr.addEventListener('mouseenter', () => {

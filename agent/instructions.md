@@ -13,7 +13,7 @@ You are my automated Winter Sports & Ski Waxing Data Agent. Follow these steps s
 * **Direct Page Visit Rule (CRITICAL):** Do NOT rely on Google search snippets for trail status! Search engine caches are often 3–7 days behind. For every resort, you MUST directly open/fetch the exact URLs listed in `sources` inside your browser tool to read the live page text and current timestamps (e.g., `Messzeitpunkt`).
 * **Freshness Check:** If a resort has a dedicated status page with a live sensor/timestamp (like Rotbühl or Silberhütte), always extract the exact latest timestamp shown on that page.
 * **Concise Details:** Write `details` as at most 2–3 short, factual points separated by semicolons. Do not write long prose and do not mention information that is missing or not reported.
-* **Update Timestamp:** In `updated`, include only the report date and, when available, its time. Never append explanations or qualifiers.
+* **Update Timestamp:** In `updated`, include only the report date and include a time only when the source provides one. If the source page gives a date without a time, write exactly `DD.MM.YYYY` (e.g. `09.12.2026`). `Uhrzeit nicht angegeben`, `keine Uhrzeit`, `00:00 Uhr`, and any other wording that says a time is missing are strictly forbidden.
 * **Last Snowfall:** Put a reported last-snowfall date in the separate `lastSnowfall` field as `DD.MM.YYYY`; use an empty string when no date is reported. Do not put snowfall dates in `updated`.
 * **Source Links:** Keep `sourceName` to 2–3 words maximum. Use a valid deep link in `sourceUrl`: the exact trail-status source from `loipen.json` or a direct link to the specific report or map. Do not use unrelated general portal pages.
 
@@ -30,7 +30,7 @@ Construct a valid JSON object matching this exact schema:
       "ampel": "green",
       "status": "Gespurt / Offen",
       "details": "1 km Klassisch & Skating; 30 cm Schnee; Nachtloipe Mo/Do bis 20 Uhr",
-      "updated": "DD.MM.YYYY or DD.MM.YYYY, HH:MM Uhr",
+      "updated": "DD.MM.YYYY (date only) or DD.MM.YYYY, HH:MM Uhr (when the source provides a time)",
       "lastSnowfall": "DD.MM.YYYY",
       "sourceName": "Short source name",
       "sourceUrl": "Exact deep link to the status report or map",
