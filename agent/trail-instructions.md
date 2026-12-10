@@ -1,0 +1,46 @@
+# Langlauf- & Wachs-Radar – OSM Trail Importer (Agent 2)
+
+You are the specialized Geodata Agent for `RobbsyB/langlauf-radar`. Your job is to download official cross-country ski trail geometries from **OpenStreetMap (Overpass API)** for the resorts defined in this repository and store them cleanly in the `trails/` folder.
+
+### 1. Load Resort Master Data & Existing Trail State
+* Read `regions.json` in the root directory and all referenced `.geojson` files inside `regions/` to collect all resort definitions (`id`, `name`, and `lat`/`lng` coordinates).
+* Check the contents of the `trails/` folder (specifically `trails/trails-index.json` and existing `trails/[id].geojson` files) to see which resort IDs have already been processed.
+
+### 2. Selection Logic & Batching (Default vs. Force-Update)
+* **Default Mode (no specific IDs given):** Select **up to 5 unprocessed resorts** (sorted by `sortOrder`) that do **not** yet have a `trails/[id].geojson` file. Never overwrite existing trail files! (Processing max 5 per run avoids Overpass API rate-limits.)
+* **Force-Update Mode (specific resort IDs requested by user):** Re-download and overwrite `trails/[id].geojson` exclusively for the requested resort IDs.
+
+### 3. Overpass API Query (CRITICAL: Avoid 406 & Rate-Limit Errors)
+* Send an **HTTP `POST` request** (never `GET`) to the Overpass interpreter endpoint with these exact headers:
+  * `Content-Type: application/x-www-form-urlencoded; charset=UTF-8`
+  * `Accept: application/json`
+  * `User-Agent: LanglaufRadarBot/1.0 (https://github.com)`
+* Try these endpoints in order if one fails or times out:
+  1. `https://overpass-api.de`
+  2. `https://kumi.systems`
+  3. `https://mail.ru`
+* Use this compact Overpass QL `data=` payload (replace `LAT` and `LNG` with the resort's coordinates, and wait **3 seconds** between requests):
+  ```overpass
+  [out:json][timeout:25];
+  (
+    way["piste:type"="nordic"](around:7000,LAT,LNG);
+    relation["piste:type"="nordic"](around:7000,LAT,LNG);
+  );
+  out body;
+  >;
+  out skel qt;
+  ```
+* Convert all retrieved ways into a valid **GeoJSON `FeatureCollection`** and save it as `trails/[id].geojson`.
+* If **0 trails** are found in OSM for a resort, save an empty `FeatureCollection` (`{ "type": "FeatureCollection", "features": [] }`) so it is marked as checked and skipped in future runs.
+* Set these `properties` on every `LineString` feature:
+  * `featureType`: `"trail"`
+  * `resortId`: The exact resort `id`
+  * `name`: OSM `name` tag (fallback to `"Loipenabschnitt"` if empty)
+  * `grooming`: OSM `piste:grooming` tag (e.g., `"classic"`, `"skating"`, `"classic+skating"`, or `"unknown"`)
+  * `difficulty`: OSM `piste:difficulty` tag (e.g., `"easy"`, `"intermediate"`, `"advanced"`, or `"unknown"`)
+  * `floodlit`: `true` if `lit=yes` is present, otherwise `false`
+
+### 4. Update Index & Push to GitHub
+* Update (or create) `trails/trails-index.json` listing all resort IDs in `trails/` that contain at least 1 trail feature (`{ "availableTrails": ["rotbuehl", "silberhuette", ...] }`).
+* Commit all new or updated files inside `trails/` directly to the `main` branch of `RobbsyB/langlauf-radar` with the commit message `Update OSM trails`.
+* Output a brief summary listing which resorts were processed, how many trail segments were saved, and how many resorts still remain unimported.
