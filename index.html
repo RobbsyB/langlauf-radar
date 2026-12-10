@@ -60,13 +60,11 @@
     .status-dot-unknown { background: #94a3b8; }
     .summary-area .area-name { min-width: 0; overflow: hidden; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
     .weather-today { display: inline-block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    tr.loipe-row[aria-expanded="true"] .weather-today { visibility: hidden; }
+    tr.loipe-row[aria-expanded="true"] { grid-template-columns: minmax(0,1fr); }
+    tr.loipe-row[aria-expanded="true"] .weather-cell { display: none; }
     .desktop-splitter { display: none; }
-    .table-pane.compact-hide-date .loipe-row .compact-update { display: none; }
     .table-pane.compact-hide-weather .loipe-row .weather-cell,
-    .table-pane.compact-hide-weather th:nth-child(3) { display: none; }
-    .update-cell { display: flex; align-items: center; justify-content: space-between; gap: 3px; white-space: nowrap; }
-    .compact-update { overflow: hidden; color: #475569; font-size: 0.78rem; text-overflow: ellipsis; }
+    .table-pane.compact-hide-weather th:nth-child(2) { display: none; }
     .accordion-detail-row[hidden] { display: none !important; }
     .accordion-detail-row td { padding: 0 10px 12px !important; border-bottom: 1px solid #e2e8f0; }
     .accordion-content { padding: 12px; border: 1px solid #e2e8f0; border-radius: 0 0 10px 10px; background: #fff; }
@@ -132,7 +130,7 @@
       #map { height: 100%; }
       table, tbody { display: block; width: 100%; }
       thead { display: none; }
-      tr.loipe-row { display: grid; grid-template-columns: minmax(0,2fr) minmax(72px,1fr) minmax(58px,0.82fr); align-items: center; gap: 6px; margin: 0 0 6px; padding: 8px; border: 1px solid #e2e8f0; border-radius: 9px; background: #fff; box-shadow: 0 1px 4px rgba(15,23,42,0.06); }
+      tr.loipe-row { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 8px; margin: 0 0 6px; padding: 8px; border: 1px solid #e2e8f0; border-radius: 9px; background: #fff; box-shadow: 0 1px 4px rgba(15,23,42,0.06); }
       tr.loipe-row:hover { background: #fff !important; }
       tr.loipe-row.active-highlight { background: #fef08a !important; border-color: #eab308; }
       tr.loipe-row td { display: block; width: auto; min-width: 0; padding: 0; border: 0; }
@@ -141,7 +139,6 @@
       .status-dot-small { flex-basis: 8px; width: 8px; height: 8px; }
       .summary-area .area-name { font-size: 0.76rem; }
       .weather-today { font-size: 0.7rem; }
-      .compact-update { font-size: 0.65rem; }
       tr.accordion-detail-row { display: block; margin: -6px 0 8px; }
       tr.accordion-detail-row td { display: block; width: 100%; padding: 0 6px 8px !important; border: 0; }
       .accordion-content { padding: 10px; border-radius: 0 0 9px 9px; }
@@ -155,7 +152,7 @@
       .details-list { padding-left: 16px; }
       .mobile-day-label { display: inline; }
       .desktop-day-label { display: none; }
-      .weather-cell { padding: 8px !important; border-radius: 8px !important; background: #f8fafc; }
+      .weather-cell { justify-self: end; padding: 0 !important; border-radius: 0 !important; background: transparent !important; }
       .weather-days { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
       .weather-day { min-width: 0; }
       .weather-temp { font-size: 0.76rem; }
@@ -226,9 +223,8 @@
     <table>
       <thead>
         <tr>
-          <th style="width:52%;">Gebiet</th>
-          <th style="width:28%;">Wetter heute</th>
-          <th style="width:20%;">Update</th>
+          <th style="width:68%;">Gebiet</th>
+          <th style="width:32%;">Wetter heute</th>
         </tr>
       </thead>
       <tbody id="table-body"></tbody>
@@ -355,7 +351,6 @@
 
     function updateCompactRowVisibility(width = tablePane.getBoundingClientRect().width) {
       const desktop = window.innerWidth > 768;
-      tablePane.classList.toggle('compact-hide-date', desktop && width < 540);
       tablePane.classList.toggle('compact-hide-weather', desktop && width < 420);
       if (desktop) {
         splitter.setAttribute('aria-valuenow', String(Math.round(width)));
@@ -847,7 +842,6 @@
 
       const freshness = getFreshness(item);
       const updatedFull = item.updated || '–';
-      const compactUpdated = formatCompactUpdated(item.updated);
       const snowfall = String(item.lastSnowfall || '').trim();
       const detailList = formatDetailsList(item.details || 'Kein Saison-Update');
       const webcamHtml = item.webcamUrl
@@ -857,11 +851,10 @@
       tr.innerHTML = `
         <td class="area-cell"><span class="summary-area"><span class="status-dot-small status-dot-${availability}" role="img" aria-label="${availability === 'unknown' ? 'Status unbekannt' : escapeHtml(item.status)}"></span><strong class="area-name">${escapeHtml(item.name)}</strong></span></td>
         <td class="weather-cell"><span id="weather-today-${item.id}" class="weather-today">Wetter …</span></td>
-        <td><span class="update-cell"><small class="compact-update">${escapeHtml(compactUpdated)}</small></span></td>
       `;
 
       detailRow.innerHTML = `
-        <td class="accordion-detail-cell" colspan="3">
+        <td class="accordion-detail-cell" colspan="2">
           <div class="accordion-content">
             <div class="accordion-panels">
               <section class="accordion-section"><h3>Alle Details &amp; Schneeinfo</h3>${detailList}</section>
@@ -1008,13 +1001,6 @@
       }
     }
     return { className: 'freshness-none', label: '? Unbestätigt' };
-  }
-
-  function formatCompactUpdated(value) {
-    const text = String(value || '').trim();
-    const match = text.match(/^(\d{2})\.(\d{2})\.(\d{4})(?:,\s*(\d{1,2}:\d{2})\s*Uhr)?$/);
-    if (!match) return '–';
-    return `${match[1]}.${match[2]}.${match[4] ? `, ${match[4]}` : ''}`.replace(/, $/, '');
   }
 
   function loadLiveWeather(items, markers, mobileInfo) {
