@@ -64,7 +64,7 @@
           <th>Gebiet & Navigation</th>
           <th>Status</th>
           <th>Details & Schnee (Wachs-Info)</th>
-          <th>Wetter (24–48h)</th>
+          <th>Live-Wetter (heute &amp; morgen)</th>
           <th>Update & Links</th>
         </tr>
       </thead>
@@ -120,7 +120,6 @@
         ampel: upd.ampel || "red",
         status: upd.status || "Kein Saison-Update",
         details: upd.details || "Keine Meldung aus aktueller Saison vorhanden.",
-        weather: upd.weather || "–",
         updated: upd.updated || "Kein Update",
         sourceUrl: upd.sourceUrl || base.defaultUrl || "#",
         sourceName: upd.sourceName || "Infoseite",
@@ -149,10 +148,14 @@
 
       const popupHtml = item.ampel === 'red'
         ? `<strong>${item.name}</strong><br><span style="color:#dc2626;font-weight:bold;">🔴 ${item.status}</span><br><small>${item.details}</small><br><a href="${gmapsUrl}" target="_blank">🧭 Google Maps Route</a>`
-        : `<strong>${item.name}</strong><br><strong>Status:</strong> ${item.status}<br><strong>Schnee:</strong> ${item.details}<br><strong>Wetter:</strong> ${item.weather}<br><a href="${gmapsUrl}" target="_blank">🧭 Google Maps Route</a>`;
+        : `<strong>${item.name}</strong><br><strong>Status:</strong> ${item.status}<br><strong>Schnee:</strong> ${item.details}<br><strong>Wetter:</strong> <span id="popup-weather-${item.id}">Live-Wetter wird geladen …</span><br><a href="${gmapsUrl}" target="_blank">🧭 Google Maps Route</a>`;
 
       marker.bindPopup(popupHtml);
       markers[item.id] = marker;
+      marker.on('popupopen', function() {
+        const popupWeather = document.getElementById('popup-weather-' + item.id);
+        if (popupWeather && item.liveWeatherHtml) popupWeather.innerHTML = item.liveWeatherHtml;
+      });
 
       marker.on('mouseover', function() {
         this.openPopup();
@@ -183,7 +186,7 @@
           <td><strong>${item.name}</strong><br><a class="nav-link" href="${gmapsUrl}" target="_blank">🧭 Navigieren</a></td>
           <td><strong>${item.status}</strong></td>
           <td>${item.details}</td>
-          <td>${item.weather}</td>
+          <td id="weather-${item.id}">Live-Wetter wird geladen …</td>
           <td><small>${item.updated}</small><br><a href="${item.sourceUrl}" target="_blank">${item.sourceName}</a>${webcamHtml}</td>
         `;
 
@@ -199,6 +202,75 @@
         tbody.appendChild(tr);
       }
     });
+    loadLiveWeather(merged.filter(item => item.ampel !== 'red'));
+  }
+
+  function loadLiveWeather(items) {
+    if (!items.length) return;
+
+    const params = new URLSearchParams({
+      latitude: items.map(item => item.lat).join(','),
+      longitude: items.map(item => item.lng).join(','),
+      current: 'relative_humidity_2m',
+      daily: 'temperature_2m_min,temperature_2m_max,precipitation_sum,precipitation_probability_max,rain_sum,snowfall_sum',
+      timezone: 'Europe/Berlin',
+      forecast_days: '2'
+    });
+    const url = `https://api.open-meteo.com/v1/forecast?${params.toString()}`;
+
+    fetch(url, { cache: 'no-store' })
+      .then(response => {
+        if (!response.ok) throw new Error(`Open-Meteo HTTP ${response.status}`);
+        return response.json();
+      })
+      .then(data => {
+        const results = Array.isArray(data) ? data : [data];
+        items.forEach((item, index) => {
+          const weather = results[index];
+          const cell = document.getElementById('weather-' + item.id);
+          const popupWeather = document.getElementById('popup-weather-' + item.id);
+          if (!weather || weather.error || !weather.daily || !weather.current) {
+            item.liveWeatherHtml = '<small>Live-Wetter nicht verfügbar</small>';
+            if (cell) cell.textContent = 'Live-Wetter nicht verfügbar';
+            if (popupWeather) popupWeather.textContent = 'Live-Wetter nicht verfügbar';
+            return;
+          }
+
+          const daily = weather.daily;
+          const temperatures = [...(daily.temperature_2m_min || []), ...(daily.temperature_2m_max || [])];
+          const validTemperatures = temperatures.filter(Number.isFinite);
+          if (!validTemperatures.length) {
+            item.liveWeatherHtml = '<small>Live-Wetter nicht verfügbar</small>';
+            if (cell) cell.textContent = 'Live-Wetter nicht verfügbar';
+            if (popupWeather) popupWeather.textContent = 'Live-Wetter nicht verfügbar';
+            return;
+          }
+
+          const min = Math.min(...validTemperatures).toFixed(1);
+          const max = Math.max(...validTemperatures).toFixed(1);
+          const precipitation = (daily.precipitation_sum || []).reduce((sum, value) => sum + (Number(value) || 0), 0).toFixed(1);
+          const rain = (daily.rain_sum || []).reduce((sum, value) => sum + (Number(value) || 0), 0).toFixed(1);
+          const snow = (daily.snowfall_sum || []).reduce((sum, value) => sum + (Number(value) || 0), 0).toFixed(1);
+          const probabilities = (daily.precipitation_probability_max || []).filter(Number.isFinite);
+          const probability = probabilities.length ? Math.max(...probabilities) : null;
+          const humidity = weather.current.relative_humidity_2m;
+          const markup = `<strong>${min}°C bis ${max}°C</strong><br><small>Niederschlag: ${precipitation} mm (Regen ${rain} mm · Schnee ${snow} cm)${probability === null ? '' : ` · max. Chance ${probability}%`}<br>Luftfeuchte aktuell: ${humidity ?? '–'}%</small>`;
+
+          item.liveWeatherHtml = markup;
+          if (cell) cell.innerHTML = markup;
+          if (popupWeather) popupWeather.innerHTML = markup;
+        });
+      })
+      .catch(error => {
+        console.error('Open-Meteo Wetter-API Fehler:', error);
+        items.forEach(item => {
+          item.liveWeatherHtml = '<small>Live-Wetter nicht verfügbar</small>';
+          const cell = document.getElementById('weather-' + item.id);
+          const popupWeather = document.getElementById('popup-weather-' + item.id);
+          if (cell) cell.textContent = 'Live-Wetter nicht verfügbar';
+          if (popupWeather) popupWeather.textContent = 'Live-Wetter nicht verfügbar';
+        });
+      });
   }
 </script>
 </body>

@@ -8,7 +8,8 @@ You are my automated Winter Sports & Ski Waxing Data Agent. Follow these steps s
 
 ### 2. Strict Time & Research Rules
 * **Season Filter (CRITICAL):** Only use reports and snow data from the **current winter season (November 2026 onwards)**. Ignore any reports from Winter 2025/2026 or earlier.
-* Check all `sources` URLs listed in `loipen.json` for each resort, as well as any other reliable online sources (web search, club social media, webcams, GPS groomer tracking like Bílé Stopy or Loipenmanager Bayerischer Wald) and local 24–48 hour weather forecasts.
+* Check all `sources` URLs listed in `loipen.json` for each resort, as well as any other reliable online sources (web search, club social media, webcams, GPS groomer tracking like Bílé Stopy or Loipenmanager Bayerischer Wald).
+* Do not research or store weather forecasts. The website fetches live weather from Open-Meteo in the browser.
 * **Compact Rule:** Omit resorts that have no current season update (`"ampel": "red"`) from the `loipen` array (the frontend automatically marks missing IDs as Red). Only include resorts that have a current season update (`"green"` or `"orange"`) or an explicit closure notice from this season.
 * **Direct Page Visit Rule (CRITICAL):** Do NOT rely on Google search snippets for trail status! Search engine caches are often 3–7 days behind. For every resort, you MUST directly open/fetch the exact URLs listed in `sources` inside your browser tool to read the live page text and current timestamps (e.g., `Messzeitpunkt`).
 * **Freshness Check:** If a resort has a dedicated status page with a live sensor/timestamp (like Rotbühl or Silberhütte), always extract the exact latest timestamp shown on that page.
@@ -26,7 +27,6 @@ Construct a valid JSON object matching this exact schema:
       "ampel": "green",
       "status": "Gespurt / Offen",
       "details": "Groomed km, Classic/Skating, snow depth, snow type (Neuschnee/Kunstschnee/Altschnee) & moisture (trocken/griffig/nass/vereist)",
-      "weather": "Min/Max °C (next 24-48h) + precipitation/humidity for ski waxing",
       "updated": "DD.MM.YYYY, HH:MM Uhr",
       "sourceName": "Source name",
       "sourceUrl": "Exact URL of the report",
