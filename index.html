@@ -30,8 +30,6 @@
     #changes-panel[hidden] { display: none; }
     .container { display: flex; flex: 1; overflow: hidden; }
     .table-pane { flex: 0 0 65%; width: 65%; overflow: auto; padding: 15px; background: #fff; border-right: 1px solid #cbd5e1; }
-    .region-filter { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; color: #334155; font-size: 0.88rem; font-weight: 600; }
-    #region-filter { min-width: 0; max-width: 100%; padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 7px; background: #fff; color: #0f172a; font-size: inherit; }
     .map-pane { flex: 0 0 35%; width: 35%; height: 100%; position: relative; }
     #map { width: 100%; height: 100%; }
     #locate-btn { position: absolute; top: 10px; right: 10px; z-index: 1000; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; color: #1e293b; box-shadow: 0 2px 8px rgba(15,23,42,0.2); font-size: 20px; cursor: pointer; touch-action: manipulation; }
@@ -70,17 +68,19 @@
     .accordion-content { padding: 12px; border: 1px solid #e2e8f0; border-radius: 0 0 10px 10px; background: #fff; }
     .accordion-panels { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(220px,0.9fr) minmax(220px,0.95fr); gap: 16px; }
     .accordion-section { min-width: 0; }
+    .accordion-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
     .accordion-section h3 { margin: 0 0 6px; color: #334155; font-size: 0.8rem; }
+    .accordion-heading h3 { margin: 0; }
+    .accordion-heading .nav-link { flex: 0 0 auto; margin: 0; }
     .accordion-section .details-list { font-size: 0.82rem; }
     .accordion-weather .weather-days { display: flex; }
     .accordion-data { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; color: #475569; font-size: 0.8rem; }
-    .accordion-data .nav-link { align-self: flex-end; }
     .freshness-badge { display: inline-flex; align-items: center; padding: 3px 7px; border-radius: 999px; font-size: 0.73rem; font-weight: 700; }
     .freshness-current { background: #dcfce7; color: #166534; }
     .freshness-older { background: #ffedd5; color: #9a3412; }
     .freshness-none { background: #e2e8f0; color: #475569; }
     .accordion-source { display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
-    .show-on-map-mobile { display: none; }
+    .show-on-map-mobile { display: flex; align-items: center; justify-content: center; width: fit-content; min-height: 36px; margin: 12px auto 0; padding: 7px 11px; border: 0; border-radius: 8px; background: #0f172a; color: #fff; font-size: 0.8rem; font-weight: 700; cursor: pointer; }
     .details-list { margin: 0; padding-left: 17px; line-height: 1.35; }
     .details-list li { margin: 0 0 3px; }
     .details-list li:last-child { margin-bottom: 0; }
@@ -122,8 +122,6 @@
       #changes-panel { flex: 0 0 auto; padding: 10px 16px; }
       .container { flex: 1 1 auto; min-height: 0; overflow: hidden; }
       .container[data-mobile-view="list"] .table-pane { display: block; flex: 1 1 100%; width: 100%; height: 100%; min-height: 0; overflow: auto; padding: 12px; border: 0; }
-      .region-filter { gap: 6px; margin-bottom: 10px; font-size: 0.82rem; }
-      #region-filter { flex: 1; padding: 7px 8px; }
       .container[data-mobile-view="list"] .map-pane { display: none; }
       .container[data-mobile-view="map"] .table-pane { display: none; }
       .container[data-mobile-view="map"] .map-pane { display: block; flex: 1 1 100%; width: 100%; height: 100%; min-height: 0; }
@@ -148,7 +146,6 @@
       .accordion-weather .weather-days { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 6px; }
       .accordion-weather .weather-day { min-width: 0; }
       .accordion-data { gap: 6px; font-size: 0.76rem; }
-      .show-on-map-mobile { display: inline-flex; align-items: center; min-height: 36px; margin-top: 12px; padding: 7px 11px; border: 0; border-radius: 8px; background: #0f172a; color: #fff; font-size: 0.8rem; font-weight: 700; cursor: pointer; }
       .details-list { padding-left: 16px; }
       .mobile-day-label { display: inline; }
       .desktop-day-label { display: none; }
@@ -219,7 +216,6 @@
 
 <div class="container" data-mobile-view="list">
   <div class="table-pane">
-    <label class="region-filter" for="region-filter"><span>Region</span><select id="region-filter"><option value="all">Alle Regionen</option></select></label>
     <table>
       <thead>
         <tr>
@@ -330,10 +326,6 @@
     merged.sort((a, b) => (availabilityOrder[getAvailability(a)] - availabilityOrder[getAvailability(b)]) || (a.sortOrder - b.sortOrder));
 
     const tbody = document.getElementById('table-body');
-    const regionFilter = document.getElementById('region-filter');
-    regionFilter.innerHTML = '<option value="all">Alle Regionen</option>' + regions.map(region =>
-      `<option value="${escapeHtml(region.id)}">${escapeHtml(region.name)}</option>`
-    ).join('');
     document.getElementById('last-run').textContent = 'Stand: ' + (liveData.lastUpdated || 'Unbekannt');
     document.getElementById('changes-text').textContent = liveData.changesSummary || 'Keine Änderungen gemeldet.';
 
@@ -718,9 +710,7 @@
           cacheEntry.layer = layer;
           resortTrailLayers.set(resortId, layer);
           const item = resortById[resortId];
-          if (item && (regionFilter.value === 'all' || item.regionId === regionFilter.value)) {
-            trailLayerGroup.addLayer(layer);
-          }
+          if (item) trailLayerGroup.addLayer(layer);
           return data;
         })
         .catch(error => {
@@ -857,9 +847,9 @@
         <td class="accordion-detail-cell" colspan="2">
           <div class="accordion-content">
             <div class="accordion-panels">
-              <section class="accordion-section"><h3>Alle Details &amp; Schneeinfo</h3>${detailList}</section>
+              <section class="accordion-section"><div class="accordion-heading"><h3>Alle Details &amp; Schneeinfo</h3><a class="nav-link" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div>${detailList}</section>
               <section class="accordion-section accordion-weather"><h3>3-Tage-Wetter</h3><div id="weather-full-${item.id}">${item.liveWeatherHtml || 'Live-Wetter wird geladen …'}</div></section>
-              <section class="accordion-section"><h3>Datenstatus &amp; Links</h3><div class="accordion-data"><span><strong>Status:</strong> ${escapeHtml(item.status)}</span><span class="freshness-badge ${freshness.className}">${escapeHtml(freshness.label)}</span><span><strong>Update:</strong> ${escapeHtml(updatedFull)}</span>${snowfall ? `<span>❄️ Schneefall: ${escapeHtml(snowfall)}</span>` : ''}<span><strong>Quelle:</strong> <a class="accordion-source" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.sourceName)}</a></span>${webcamHtml ? `<span>${webcamHtml}</span>` : ''}<a class="nav-link" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div></section>
+              <section class="accordion-section"><h3>Datenstatus &amp; Links</h3><div class="accordion-data"><span><strong>Status:</strong> ${escapeHtml(item.status)}</span><span class="freshness-badge ${freshness.className}">${escapeHtml(freshness.label)}</span><span><strong>Update:</strong> ${escapeHtml(updatedFull)}</span>${snowfall ? `<span>❄️ Schneefall: ${escapeHtml(snowfall)}</span>` : ''}<span><strong>Quelle:</strong> <a class="accordion-source" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.sourceName)}</a></span>${webcamHtml ? `<span>${webcamHtml}</span>` : ''}</div></section>
             </div>
             <button class="show-on-map-mobile" type="button" data-show-on-map="${escapeHtml(item.id)}">🗺️ Auf Karte zeigen</button>
           </div>
@@ -890,10 +880,15 @@
       });
       detailRow.querySelector('[data-show-on-map]').addEventListener('click', event => {
         event.stopPropagation();
-        mobileInfo.focusOnMap(item, () => {
+        if (window.innerWidth <= 768) {
+          mobileInfo.focusOnMap(item, () => {
+            loadResortTrails(item.id);
+            mobileInfo.show(item);
+          });
+        } else {
           loadResortTrails(item.id);
-          mobileInfo.show(item);
-        });
+          pinSelectedArea(item, true);
+        }
       });
 
       tbody.appendChild(tr);
@@ -907,10 +902,9 @@
       if (!mapPane.clientWidth || !mapPane.clientHeight) return;
       const bounds = L.latLngBounds([]);
       merged.forEach(item => {
-        if (regionFilter.value === 'all' || item.regionId === regionFilter.value) bounds.extend([item.lat, item.lng]);
+        bounds.extend([item.lat, item.lng]);
       });
-      trailLayers.forEach(({ regionId, layer }) => {
-        if (regionFilter.value !== 'all' && regionFilter.value !== regionId) return;
+      trailLayers.forEach(({ layer }) => {
         const trailBounds = layer.getBounds();
         if (trailBounds.isValid()) bounds.extend(trailBounds);
       });
@@ -918,42 +912,9 @@
       if (bounds.isValid()) map.fitBounds(bounds.pad(0.1), { maxZoom: 10 });
     }
 
-    function applyRegionFilter() {
-      const selectedRegion = regionFilter.value;
-      merged.forEach(item => {
-        const visible = selectedRegion === 'all' || item.regionId === selectedRegion;
-        const marker = markers[item.id];
-        const row = rows[item.id];
-        const detailRow = detailRows[item.id];
-        if (!visible && expandedRowId === item.id) closeAccordion(item.id);
-        if (row) row.hidden = !visible;
-        if (detailRow) detailRow.hidden = !visible || expandedRowId !== item.id;
-        if (visible && !map.hasLayer(marker)) marker.addTo(map);
-        else if (!visible && map.hasLayer(marker)) map.removeLayer(marker);
-      });
-      trailLayers.forEach(({ regionId, layer }) => {
-        const visible = selectedRegion === 'all' || regionId === selectedRegion;
-        if (visible && !map.hasLayer(layer)) layer.addTo(map);
-        else if (!visible && map.hasLayer(layer)) map.removeLayer(layer);
-      });
-      resortTrailLayers.forEach((layer, resortId) => {
-        const item = resortById[resortId];
-        const visible = item && (selectedRegion === 'all' || item.regionId === selectedRegion);
-        if (visible && !trailLayerGroup.hasLayer(layer)) trailLayerGroup.addLayer(layer);
-        else if (!visible && trailLayerGroup.hasLayer(layer)) trailLayerGroup.removeLayer(layer);
-      });
-      groomerLayer.clearLayers();
-      groomerLayer.addData({
-        type: 'FeatureCollection',
-        features: groomerFeatures.filter(feature => {
-          const itemRegion = feature.properties?.regionId;
-          return selectedRegion === 'all' || !itemRegion || itemRegion === selectedRegion;
-        })
-      });
-      fitVisibleBounds();
-    }
-
-    regionFilter.addEventListener('change', applyRegionFilter);
+    trailLayers.forEach(({ layer }) => layer.addTo(map));
+    groomerLayer.addData({ type: 'FeatureCollection', features: groomerFeatures });
+    fitVisibleBounds();
     map.on('zoomend', () => {
       updateTrailLayerVisibility();
       if (map.getZoom() < 11) return;
@@ -963,7 +924,6 @@
         if (marker && map.hasLayer(marker) && bounds.contains(marker.getLatLng())) loadResortTrails(item.id);
       });
     });
-    applyRegionFilter();
     if (map.getZoom() >= 11) map.fire('zoomend');
     loadLiveWeather(merged, markers, mobileInfo);
   }
