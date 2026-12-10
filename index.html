@@ -353,6 +353,7 @@
     const locationState = { hasFix: false };
     const map = L.map('map').setView([49.25, 12.35], 7);
     const mapPane = document.querySelector('.map-pane');
+    const container = document.querySelector('.container');
     const tablePane = document.querySelector('.table-pane');
     const splitter = document.querySelector('.desktop-splitter');
     let splitDragging = false;
@@ -469,7 +470,6 @@
     map.getPane('markersPane').style.zIndex = '650';
     let savedCenter = map.getCenter();
     let savedZoom = map.getZoom();
-    const container = document.querySelector('.container');
     const mobileTabs = Array.from(document.querySelectorAll('.mobile-tab'));
     const mobileInfoPanel = document.getElementById('mobile-info-panel');
     const mobileInfo = {
@@ -1066,7 +1066,6 @@
             item.liveWeatherHtml = 'Live-Wetter nicht verfügbar';
             if (todayCell) todayCell.textContent = '–';
             if (fullCell) fullCell.textContent = 'Live-Wetter nicht verfügbar';
-            if (markers[item.id]) markers[item.id].setPopupContent(buildMarkerPopup(item));
             mobileInfo.refresh(item);
             return;
           }
@@ -1076,7 +1075,6 @@
             item.liveWeatherHtml = 'Live-Wetter nicht verfügbar';
             if (todayCell) todayCell.textContent = '–';
             if (fullCell) fullCell.textContent = 'Live-Wetter nicht verfügbar';
-            if (markers[item.id]) markers[item.id].setPopupContent(buildMarkerPopup(item));
             mobileInfo.refresh(item);
             return;
           }
@@ -1097,7 +1095,6 @@
           item.liveWeatherHtml = markup;
           if (todayCell) todayCell.innerHTML = todayMarkup;
           if (fullCell) fullCell.innerHTML = markup;
-          if (markers[item.id]) markers[item.id].setPopupContent(buildMarkerPopup(item));
           mobileInfo.refresh(item);
         });
       })
@@ -1109,7 +1106,6 @@
           const fullCell = document.getElementById('weather-full-' + item.id);
           if (todayCell) todayCell.textContent = '–';
           if (fullCell) fullCell.textContent = 'Live-Wetter nicht verfügbar';
-          if (markers[item.id]) markers[item.id].setPopupContent(buildMarkerPopup(item));
           mobileInfo.refresh(item);
         });
       });
