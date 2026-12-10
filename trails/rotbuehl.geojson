@@ -1,0 +1,1393 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0105752,
+            49.5098229
+          ],
+          [
+            12.0116402,
+            49.5099023
+          ],
+          [
+            12.0128771,
+            49.5098302
+          ],
+          [
+            12.0156089,
+            49.510358
+          ],
+          [
+            12.0156938,
+            49.5104531
+          ],
+          [
+            12.0155284,
+            49.5110131
+          ],
+          [
+            12.0152072,
+            49.5115989
+          ],
+          [
+            12.0149904,
+            49.5121019
+          ],
+          [
+            12.014886,
+            49.512411
+          ],
+          [
+            12.0146878,
+            49.5129435
+          ],
+          [
+            12.0142775,
+            49.5137958
+          ],
+          [
+            12.0134492,
+            49.5135316
+          ],
+          [
+            12.012293,
+            49.513176
+          ],
+          [
+            12.0115632,
+            49.5129614
+          ],
+          [
+            12.0111534,
+            49.5125385
+          ],
+          [
+            12.0107831,
+            49.5116145
+          ],
+          [
+            12.0099116,
+            49.5100903
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0054871,
+            49.508052
+          ],
+          [
+            12.00493,
+            49.508036
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.006084,
+            49.5090035
+          ],
+          [
+            12.0061323,
+            49.5087487
+          ],
+          [
+            12.0063271,
+            49.5081899
+          ],
+          [
+            12.0064271,
+            49.5080607
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0097175,
+            49.5097673
+          ],
+          [
+            12.0100668,
+            49.5095561
+          ],
+          [
+            12.0102081,
+            49.5094178
+          ],
+          [
+            12.0096777,
+            49.5092789
+          ],
+          [
+            12.0091881,
+            49.509171
+          ],
+          [
+            12.0088159,
+            49.5092028
+          ],
+          [
+            12.0083751,
+            49.5093277
+          ],
+          [
+            12.0079817,
+            49.5092959
+          ],
+          [
+            12.0070375,
+            49.5091767
+          ],
+          [
+            12.006795,
+            49.5091007
+          ],
+          [
+            12.0065982,
+            49.5092747
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0113734,
+            49.504089
+          ],
+          [
+            12.0112086,
+            49.5041148
+          ],
+          [
+            12.0105686,
+            49.5045273
+          ],
+          [
+            12.0100971,
+            49.5048868
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0065982,
+            49.5092747
+          ],
+          [
+            12.006084,
+            49.5090035
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0077656,
+            49.505961
+          ],
+          [
+            12.0085241,
+            49.5059219
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0100971,
+            49.5048868
+          ],
+          [
+            12.0098764,
+            49.5050318
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0095593,
+            49.5066187
+          ],
+          [
+            12.0098833,
+            49.5063522
+          ],
+          [
+            12.0102499,
+            49.5062278
+          ],
+          [
+            12.0111564,
+            49.5056064
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0098764,
+            49.5050318
+          ],
+          [
+            12.0092395,
+            49.5053036
+          ],
+          [
+            12.0087711,
+            49.5053118
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0162647,
+            49.5076559
+          ],
+          [
+            12.0166747,
+            49.5070707
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0091409,
+            49.5082381
+          ],
+          [
+            12.009135,
+            49.5080333
+          ],
+          [
+            12.008951,
+            49.5078364
+          ],
+          [
+            12.0088569,
+            49.5075495
+          ],
+          [
+            12.0087312,
+            49.5073282
+          ],
+          [
+            12.0083521,
+            49.5069048
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0083495,
+            49.5068182
+          ],
+          [
+            12.0083521,
+            49.5069048
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0058154,
+            49.5073007
+          ],
+          [
+            12.0054122,
+            49.5075448
+          ],
+          [
+            12.005132,
+            49.5077268
+          ],
+          [
+            12.00493,
+            49.508036
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0097175,
+            49.5097673
+          ],
+          [
+            12.0105752,
+            49.5098229
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0075398,
+            49.5074212
+          ],
+          [
+            12.0082785,
+            49.5068254
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0036938,
+            49.5074506
+          ],
+          [
+            12.0045037,
+            49.5079343
+          ],
+          [
+            12.0046231,
+            49.5080182
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0068958,
+            49.5080987
+          ],
+          [
+            12.007361,
+            49.5081503
+          ],
+          [
+            12.0082352,
+            49.5082118
+          ],
+          [
+            12.0091409,
+            49.5082381
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0075398,
+            49.5074212
+          ],
+          [
+            12.0076992,
+            49.50664
+          ],
+          [
+            12.0077773,
+            49.5061098
+          ],
+          [
+            12.0077656,
+            49.505961
+          ],
+          [
+            12.0074184,
+            49.5059549
+          ],
+          [
+            12.0069945,
+            49.5060391
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0114209,
+            49.5051374
+          ],
+          [
+            12.0113848,
+            49.5047978
+          ],
+          [
+            12.0113734,
+            49.504089
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0064271,
+            49.5080607
+          ],
+          [
+            12.0067528,
+            49.5080921
+          ],
+          [
+            12.0068958,
+            49.5080987
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0085241,
+            49.5059219
+          ],
+          [
+            12.0089417,
+            49.5059976
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0166747,
+            49.5070707
+          ],
+          [
+            12.0134125,
+            49.5060583
+          ],
+          [
+            12.0123401,
+            49.506743
+          ],
+          [
+            12.012331,
+            49.5068015
+          ],
+          [
+            12.0123851,
+            49.5068688
+          ],
+          [
+            12.0126374,
+            49.5069302
+          ],
+          [
+            12.0162647,
+            49.5076559
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0082785,
+            49.5068254
+          ],
+          [
+            12.0085241,
+            49.5059219
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0089417,
+            49.5059976
+          ],
+          [
+            12.0087116,
+            49.5063468
+          ],
+          [
+            12.0083495,
+            49.5068182
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.009272,
+            49.5099959
+          ],
+          [
+            12.008734,
+            49.5099209
+          ],
+          [
+            12.0076818,
+            49.5097696
+          ],
+          [
+            12.0072076,
+            49.5095761
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0122364,
+            49.5060056
+          ],
+          [
+            12.0109793,
+            49.506623
+          ],
+          [
+            12.0103575,
+            49.5070882
+          ],
+          [
+            12.0100601,
+            49.5074306
+          ],
+          [
+            12.0098877,
+            49.5077923
+          ],
+          [
+            12.009905,
+            49.5079092
+          ],
+          [
+            12.0103259,
+            49.5077846
+          ],
+          [
+            12.0106503,
+            49.507808
+          ],
+          [
+            12.0108261,
+            49.5078724
+          ],
+          [
+            12.0108261,
+            49.5080128
+          ],
+          [
+            12.0100826,
+            49.5082001
+          ],
+          [
+            12.0097356,
+            49.5082235
+          ],
+          [
+            12.0091409,
+            49.5082381
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0069945,
+            49.5060391
+          ],
+          [
+            12.0065535,
+            49.5060759
+          ],
+          [
+            12.0061982,
+            49.5064842
+          ],
+          [
+            12.0058154,
+            49.5073007
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0111564,
+            49.5056064
+          ],
+          [
+            12.0113964,
+            49.5053478
+          ],
+          [
+            12.0114209,
+            49.5051374
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0064271,
+            49.5080607
+          ],
+          [
+            12.0060074,
+            49.5080932
+          ],
+          [
+            12.0054871,
+            49.508052
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0087711,
+            49.5053118
+          ],
+          [
+            12.0085424,
+            49.5049353
+          ],
+          [
+            12.0083578,
+            49.5046734
+          ],
+          [
+            12.0081391,
+            49.5047133
+          ],
+          [
+            12.0080298,
+            49.5049752
+          ],
+          [
+            12.0075924,
+            49.5055433
+          ],
+          [
+            12.0069945,
+            49.5060391
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.00493,
+            49.508036
+          ],
+          [
+            12.0046231,
+            49.5080182
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0122364,
+            49.5060056
+          ],
+          [
+            12.0125924,
+            49.5058242
+          ],
+          [
+            12.012842,
+            49.5057147
+          ],
+          [
+            12.0129549,
+            49.5057221
+          ],
+          [
+            12.0130536,
+            49.5057147
+          ],
+          [
+            12.0132062,
+            49.5056726
+          ],
+          [
+            12.0133497,
+            49.5056244
+          ],
+          [
+            12.0135114,
+            49.5055845
+          ],
+          [
+            12.0137987,
+            49.5055517
+          ],
+          [
+            12.0139288,
+            49.5055351
+          ],
+          [
+            12.014076,
+            49.5055046
+          ],
+          [
+            12.0142087,
+            49.5054868
+          ],
+          [
+            12.0143058,
+            49.5054878
+          ],
+          [
+            12.0146715,
+            49.5056541
+          ],
+          [
+            12.014743,
+            49.5056766
+          ],
+          [
+            12.0153185,
+            49.505953
+          ],
+          [
+            12.0167648,
+            49.5068161
+          ],
+          [
+            12.0167694,
+            49.5068922
+          ],
+          [
+            12.0166747,
+            49.5070707
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0069945,
+            49.5060391
+          ],
+          [
+            12.0067941,
+            49.5065349
+          ],
+          [
+            12.0066218,
+            49.5072862
+          ],
+          [
+            12.0065303,
+            49.507715
+          ],
+          [
+            12.0064271,
+            49.5080607
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0095593,
+            49.5066187
+          ],
+          [
+            12.0096349,
+            49.5067929
+          ],
+          [
+            12.0099339,
+            49.5068542
+          ],
+          [
+            12.0101412,
+            49.5068073
+          ],
+          [
+            12.0105016,
+            49.5065879
+          ],
+          [
+            12.01079,
+            49.5063216
+          ],
+          [
+            12.0110469,
+            49.5060554
+          ],
+          [
+            12.0114028,
+            49.5059647
+          ],
+          [
+            12.0117318,
+            49.5058769
+          ],
+          [
+            12.011921,
+            49.5058652
+          ],
+          [
+            12.0122364,
+            49.5060056
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0046231,
+            49.5080182
+          ],
+          [
+            12.0044871,
+            49.5080242
+          ],
+          [
+            12.0032504,
+            49.5081015
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0036938,
+            49.5074506
+          ],
+          [
+            12.003477,
+            49.5075476
+          ],
+          [
+            12.0033418,
+            49.5076851
+          ],
+          [
+            12.0032652,
+            49.5078607
+          ],
+          [
+            12.0032504,
+            49.5081015
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0099116,
+            49.5100903
+          ],
+          [
+            12.009272,
+            49.5099959
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0072076,
+            49.5095761
+          ],
+          [
+            12.0065982,
+            49.5092747
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0068958,
+            49.5080987
+          ],
+          [
+            12.0075398,
+            49.5074212
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotbuehl",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    }
+  ]
+}
