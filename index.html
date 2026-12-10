@@ -46,35 +46,33 @@
     tr.loipe-row { cursor: pointer; transition: background 0.15s; }
     tr.loipe-row:focus-visible { outline: 3px solid #93c5fd; outline-offset: -3px; }
     tr.loipe-row:hover, tr.loipe-row.active-highlight { background: #fef08a !important; }
-    tr.loipe-row.selected-row { background: #dbeafe !important; }
+    tr.loipe-row.selected-row { background: #fff !important; }
+    tr.loipe-row td:first-child { box-shadow: inset 3px 0 0 transparent; }
+    tr.loipe-row.selected-row td:first-child { box-shadow: inset 3px 0 0 #0284c7; }
     .badge { display: inline-block; padding: 3px 7px; border-radius: 12px; font-weight: 600; font-size: 0.78rem; white-space: nowrap; }
     .badge-green { background: #dcfce7; color: #166534; }
-    .badge-orange { background: #ffedd5; color: #9a3412; }
     .area-name, .area-status { display: block; }
     .area-cell { min-width: 0; }
     .summary-area { display: flex; align-items: center; gap: 7px; min-width: 0; }
-    .list-status-icon { flex: 0 0 auto; font-size: 0.82rem; line-height: 1; }
     .status-dot-small { flex: 0 0 10px; width: 10px; height: 10px; border-radius: 50%; box-shadow: 0 0 0 1px rgba(15,23,42,0.12); }
     .status-dot-open { background: #16a34a; }
-    .status-dot-partial { background: #eab308; }
     .status-dot-closed { background: #dc2626; }
     .status-dot-unknown { background: #94a3b8; }
-    .summary-name-link { display: inline-flex; align-items: center; gap: 4px; min-width: 0; overflow: hidden; color: #0f172a; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
-    .summary-name-link:hover { color: #0369a1; }
+    .summary-name-link { display: inline-flex; align-items: center; gap: 4px; min-width: 0; overflow: hidden; padding: 2px 6px; border-radius: 6px; background: #eff6ff; color: #0f172a; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+    .summary-name-link:hover { background: #dbeafe; color: #0f172a; text-decoration: none; }
     .summary-compass { flex: 0 0 auto; font-size: 0.82em; }
-    .key-fact { display: block; min-width: 0; overflow: hidden; color: #334155; text-overflow: ellipsis; white-space: nowrap; }
+    .row-status { display: block; min-width: 0; overflow: hidden; color: #334155; text-overflow: ellipsis; white-space: nowrap; }
     .weather-today { display: inline-block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    tr.loipe-row[aria-expanded="true"] .weather-today { visibility: hidden; }
     .desktop-splitter { display: none; }
     .table-pane.compact-hide-date .loipe-row .compact-update { display: none; }
     .table-pane.compact-hide-weather .loipe-row .weather-cell,
     .table-pane.compact-hide-weather th:nth-child(3) { display: none; }
     .update-cell { display: flex; align-items: center; justify-content: space-between; gap: 3px; white-space: nowrap; }
     .compact-update { overflow: hidden; color: #475569; font-size: 0.78rem; text-overflow: ellipsis; }
-    .accordion-toggle { flex: 0 0 26px; width: 26px; height: 26px; padding: 0; border: 0; border-radius: 6px; background: transparent; color: #475569; font-size: 1rem; line-height: 1; cursor: pointer; }
-    .accordion-toggle:hover, .accordion-toggle:focus-visible { background: #e2e8f0; color: #0f172a; }
     .accordion-detail-row[hidden] { display: none !important; }
-    .accordion-detail-row td { padding: 0 10px 12px !important; border-bottom: 1px solid #cbd5e1; }
-    .accordion-content { padding: 12px; border-radius: 0 0 10px 10px; background: #f8fafc; }
+    .accordion-detail-row td { padding: 0 10px 12px !important; border-bottom: 1px solid #e2e8f0; }
+    .accordion-content { padding: 12px; border: 1px solid #e2e8f0; border-radius: 0 0 10px 10px; background: #fff; }
     .accordion-panels { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(220px,0.9fr) minmax(220px,0.95fr); gap: 16px; }
     .accordion-section { min-width: 0; }
     .accordion-section h3 { margin: 0 0 6px; color: #334155; font-size: 0.8rem; }
@@ -143,12 +141,10 @@
       tr.loipe-row td + td { margin-top: 0; }
       .summary-area { gap: 5px; }
       .status-dot-small { flex-basis: 8px; width: 8px; height: 8px; }
-      .summary-name-link { gap: 2px; font-size: 0.76rem; }
-      .summary-compass { font-size: 0.72em; }
-      .key-fact { font-size: 0.7rem; }
+      .summary-name-link { gap: 2px; padding: 2px 4px; font-size: 0.76rem; }
+      .row-status { font-size: 0.7rem; }
       .weather-today { font-size: 0.7rem; }
       .compact-update { font-size: 0.65rem; }
-      .accordion-toggle { flex-basis: 24px; width: 24px; height: 28px; font-size: 0.88rem; }
       tr.accordion-detail-row { display: block; margin: -6px 0 8px; }
       tr.accordion-detail-row td { display: block; width: 100%; padding: 0 6px 8px !important; border: 0; }
       .accordion-content { padding: 10px; border-radius: 0 0 9px 9px; }
@@ -234,7 +230,7 @@
       <thead>
         <tr>
           <th style="width:38%;">Gebiet</th>
-          <th style="width:28%;">Key-Fact</th>
+          <th style="width:28%;">Status</th>
           <th style="width:16%;">Wetter heute</th>
           <th style="width:18%;">Update</th>
         </tr>
@@ -250,9 +246,9 @@
     <section id="mobile-info-panel" class="mobile-info-panel" aria-live="polite" aria-label="Loipen-Details"></section>
     <div class="legend">
       <p class="legend-title">Datenstatus</p>
-      <div class="legend-item"><span class="dot" style="background:#16a34a;"></span><strong>Aktuell (&lt; 48h)</strong></div>
-      <div class="legend-item"><span class="dot" style="background:#ea580c;"></span><strong>Älter / Drittportal</strong></div>
-      <div class="legend-item"><span class="dot" style="background:#dc2626;"></span><strong>Kein Saison-Update</strong></div>
+      <div class="legend-item"><span class="dot" style="background:#16a34a;"></span><strong>Langlaufbetrieb möglich</strong></div>
+      <div class="legend-item"><span class="dot" style="background:#dc2626;"></span><strong>Geschlossen</strong></div>
+      <div class="legend-item"><span class="dot" style="background:#94a3b8;"></span><strong>Kein Saison-Update</strong></div>
     </div>
   </div>
 </div>
@@ -325,6 +321,7 @@
       return {
         ...base,
         sortOrder: base.sortOrder || index + 1,
+        hasUpdate: Boolean(updatesMap[base.id]),
         ampel: update.ampel || 'red',
         status: update.status || 'Kein Saison-Update',
         details: update.details || 'Keine Meldung aus aktueller Saison vorhanden.',
@@ -336,9 +333,9 @@
       };
     });
     const resortById = Object.fromEntries(merged.map(item => [item.id, item]));
-    const orderMap = { green: 1, orange: 2, red: 3 };
-    const colorMap = { green: '#16a34a', orange: '#ea580c', red: '#dc2626' };
-    merged.sort((a, b) => (orderMap[a.ampel] - orderMap[b.ampel]) || (a.sortOrder - b.sortOrder));
+    const availabilityOrder = { open: 0, closed: 1, unknown: 2 };
+    const colorMap = { open: '#16a34a', closed: '#dc2626', unknown: '#94a3b8' };
+    merged.sort((a, b) => (availabilityOrder[getAvailability(a)] - availabilityOrder[getAvailability(b)]) || (a.sortOrder - b.sortOrder));
 
     const tbody = document.getElementById('table-body');
     const regionFilter = document.getElementById('region-filter');
@@ -452,7 +449,7 @@
       const previousMarker = markers[previousId];
       if (rows[previousId]) rows[previousId].classList.remove('selected-row');
       if (previousMarker) {
-        previousMarker.setRadius(previousItem?.ampel === 'red' ? 6 : 9);
+        previousMarker.setRadius(previousItem && getAvailability(previousItem) === 'open' ? 9 : 6);
       }
     }
     function pinSelectedArea(item, flyTo = false) {
@@ -748,8 +745,6 @@
       const row = rows[resortId];
       const detailRow = detailRows[resortId];
       if (row) row.setAttribute('aria-expanded', 'false');
-      const chevron = row?.querySelector('.accordion-chevron');
-      if (chevron) chevron.textContent = '▾';
       if (detailRow) detailRow.hidden = true;
       if (expandedRowId === resortId) expandedRowId = null;
       if (selectedAreaId === resortId && window.innerWidth > 768) clearSelectedArea();
@@ -762,8 +757,6 @@
       if (!row || !detailRow) return;
       expandedRowId = item.id;
       row.setAttribute('aria-expanded', 'true');
-      const chevron = row.querySelector('.accordion-chevron');
-      if (chevron) chevron.textContent = '▴';
       detailRow.hidden = false;
       if (focusMap && window.innerWidth > 768) {
         loadResortTrails(item.id);
@@ -800,13 +793,14 @@
     }).addTo(map);
 
     merged.forEach(item => {
+      const availability = getAvailability(item);
       const gmapsUrl = `https://${mapsHost}/maps/dir/?api=1&destination=${item.lat},${item.lng}`;
       item.gmapsUrl = gmapsUrl;
 
       const marker = L.circleMarker([item.lat, item.lng], {
         pane: 'markersPane',
-        radius: item.ampel === 'red' ? 6 : 9,
-        fillColor: colorMap[item.ampel],
+        radius: availability === 'open' ? 9 : 6,
+        fillColor: colorMap[availability],
         color: "#fff",
         weight: 2,
         fillOpacity: 0.9
@@ -837,7 +831,7 @@
 
       marker.on('mouseout', function() {
         if (selectedAreaId === item.id) return;
-        this.setRadius(item.ampel === 'red' ? 6 : 9);
+        this.setRadius(availability === 'open' ? 9 : 6);
         const row = rows[item.id];
         if (row) row.classList.remove('active-highlight');
       });
@@ -856,9 +850,6 @@
       detailRow.dataset.regionId = item.regionId;
       detailRow.hidden = true;
 
-      const availability = getAvailability(item);
-      const statusIcon = { open: '🟢', partial: '🟡', closed: '🔴', unknown: '⚪' }[availability];
-      const keyFact = getKeyFact(item);
       const freshness = getFreshness(item);
       const updatedFull = item.updated || '–';
       const compactUpdated = formatCompactUpdated(item.updated);
@@ -869,10 +860,10 @@
         : '';
 
       tr.innerHTML = `
-        <td class="area-cell"><span class="summary-area"><span class="list-status-icon" aria-label="${availability === 'unknown' ? 'Status unbekannt' : escapeHtml(item.status)}">${statusIcon}</span><a class="summary-name-link" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" title="Route zu ${escapeHtml(item.name)} in Google Maps"><span>${escapeHtml(item.name)}</span><span class="summary-compass" aria-hidden="true">🧭</span></a></span></td>
-        <td><span class="key-fact" title="${escapeHtml(keyFact)}">${escapeHtml(keyFact)}</span></td>
+        <td class="area-cell"><span class="summary-area"><span class="status-dot-small status-dot-${availability}" role="img" aria-label="${availability === 'unknown' ? 'Status unbekannt' : escapeHtml(item.status)}"></span><a class="summary-name-link" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" title="Route zu ${escapeHtml(item.name)} in Google Maps"><span>${escapeHtml(item.name)}</span><span class="summary-compass" aria-hidden="true">🧭</span></a></span></td>
+        <td><span class="row-status" title="${escapeHtml(item.status)}">${escapeHtml(item.status)}</span></td>
         <td class="weather-cell"><span id="weather-today-${item.id}" class="weather-today">Wetter …</span></td>
-        <td><span class="update-cell"><small class="compact-update">${escapeHtml(compactUpdated)}</small><span class="accordion-chevron" aria-hidden="true">▾</span></span></td>
+        <td><span class="update-cell"><small class="compact-update">${escapeHtml(compactUpdated)}</small></span></td>
       `;
 
       detailRow.innerHTML = `
@@ -881,7 +872,7 @@
             <div class="accordion-panels">
               <section class="accordion-section"><h3>Alle Details &amp; Schneeinfo</h3>${detailList}</section>
               <section class="accordion-section accordion-weather"><h3>3-Tage-Wetter</h3><div id="weather-full-${item.id}">${item.liveWeatherHtml || 'Live-Wetter wird geladen …'}</div></section>
-              <section class="accordion-section"><h3>Datenstatus &amp; Links</h3><div class="accordion-data"><span class="freshness-badge ${freshness.className}">${escapeHtml(freshness.label)}</span><span><strong>Status:</strong> ${escapeHtml(item.status)}</span><span><strong>Update:</strong> ${escapeHtml(updatedFull)}</span>${snowfall ? `<span>❄️ Schneefall: ${escapeHtml(snowfall)}</span>` : ''}<span><strong>Quelle:</strong> <a class="accordion-source" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.sourceName)}</a></span>${webcamHtml ? `<span>${webcamHtml}</span>` : ''}</div></section>
+              <section class="accordion-section"><h3>Datenstatus &amp; Links</h3><div class="accordion-data"><span class="freshness-badge ${freshness.className}">${escapeHtml(freshness.label)}</span><span><strong>Update:</strong> ${escapeHtml(updatedFull)}</span>${snowfall ? `<span>❄️ Schneefall: ${escapeHtml(snowfall)}</span>` : ''}<span><strong>Quelle:</strong> <a class="accordion-source" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.sourceName)}</a></span>${webcamHtml ? `<span>${webcamHtml}</span>` : ''}</div></section>
             </div>
             <button class="show-on-map-mobile" type="button" data-show-on-map="${escapeHtml(item.id)}">🗺️ Auf Karte zeigen</button>
           </div>
@@ -899,7 +890,7 @@
       tr.addEventListener('mouseleave', () => {
         if (selectedAreaId === item.id) return;
         const marker = markers[item.id];
-        if (marker) marker.setRadius(item.ampel === 'red' ? 6 : 9);
+        if (marker) marker.setRadius(availability === 'open' ? 9 : 6);
       });
       tr.addEventListener('click', event => {
         if (event.target.closest('a')) return;
@@ -999,21 +990,14 @@
 
   function getAvailability(item) {
     const status = String(item.status || '').toLocaleLowerCase('de-DE');
-    const details = String(item.details || '').toLocaleLowerCase('de-DE');
-    if (/kein saison-update|unbekannt|keine loipenmeldung/.test(status)) return 'unknown';
-    if (/geschlossen|kein skilanglauf möglich|nicht befahrbar|0\s*\/\s*\d+\s+loipen/.test(status)) return 'closed';
-    if (/teilweise|eingeschränkt|kunstschnee/.test(status)) return 'partial';
-    if (/gespurt|offen|befahrbar|pflege|trainingsabschnitt/.test(status)) return 'open';
-    if (/alle .* geschlossen|0\s*km .*gespurt|keine loi(pe|pen).*offen/.test(details)) return 'closed';
-    if (item.ampel === 'red' && !item.updated) return 'unknown';
+    const ampel = String(item.ampel || '').toLocaleLowerCase('de-DE');
+    if (!item.hasUpdate) return 'unknown';
+    if (/geschlossen|saisonvorbereitung|\bclosed\b/.test(status)) return 'closed';
+    if (/gespurt|offen|befahrbar|pflege|trainingsabschnitt|teilweise|eingeschränkt|kunstschnee|\bopen\b|\bpartial\b/.test(status)) return 'open';
+    if (['red', 'closed'].includes(ampel)) return 'closed';
+    if (/kein saison-update|unbekannt|keine loipenmeldung|\bunknown\b/.test(status) || ampel === 'unknown') return 'unknown';
+    if (['green', 'orange', 'open', 'partial'].includes(ampel)) return 'open';
     return 'unknown';
-  }
-
-  function getKeyFact(item) {
-    const status = String(item.status || '').trim();
-    if (getAvailability(item) === 'unknown') return status || 'Kein Saison-Update';
-    const firstDetail = String(item.details || '').split(/;|\r?\n/).map(value => value.trim()).find(Boolean);
-    return firstDetail || status || '–';
   }
 
   function getFreshness(item) {
@@ -1114,12 +1098,15 @@
   function buildMobileInfoPanel(item) {
     const areaTitle = `<strong class="mobile-info-name">${escapeHtml(item.name)}</strong>`;
     const closeButton = '<button class="mobile-info-close" type="button" data-close-mobile-info aria-label="Details schließen">✕</button>';
-    if (item.ampel === 'red') {
-      return `<div class="mobile-info-header"><div class="mobile-info-title">${areaTitle}<div class="mobile-info-status"><strong style="color:#dc2626;">🔴 ${escapeHtml(item.status)}</strong></div></div>${closeButton}</div><button class="mobile-info-all-details" type="button" data-show-details>Alle Details →</button>`;
+    const availability = getAvailability(item);
+    if (availability !== 'open') {
+      const icon = availability === 'closed' ? '🔴' : '⚪';
+      const color = availability === 'closed' ? '#dc2626' : '#94a3b8';
+      return `<div class="mobile-info-header"><div class="mobile-info-title">${areaTitle}<div class="mobile-info-status"><strong style="color:${color};">${icon} ${escapeHtml(item.status)}</strong></div></div>${closeButton}</div><button class="mobile-info-all-details" type="button" data-show-details>Alle Details →</button>`;
     }
 
-    const badgeClass = item.ampel === 'green' ? 'badge-green' : 'badge-orange';
-    const badgeLabel = item.ampel === 'green' ? '🟢 Aktuell' : '🟠 Älter';
+    const badgeClass = 'badge-green';
+    const badgeLabel = '🟢 Langlaufbetrieb möglich';
     const weather = item.liveWeatherHtml || 'Live-Wetter wird geladen …';
     return `<div class="mobile-info-header"><div class="mobile-info-title">${areaTitle}<div class="mobile-info-status"><span class="badge ${badgeClass}">${badgeLabel}</span><strong>${escapeHtml(item.status)}</strong></div></div>${closeButton}</div><div class="mobile-info-details"><strong>Schnee:</strong> ${formatDetails(item.details)}</div><div class="mobile-info-weather">${weather}</div><button class="mobile-info-all-details" type="button" data-show-details>Alle Details →</button>`;
   }
