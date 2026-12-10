@@ -1,0 +1,7413 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0230189,
+            47.6224472
+          ],
+          [
+            12.0230246,
+            47.6222867
+          ],
+          [
+            12.023031,
+            47.6220134
+          ],
+          [
+            12.0229928,
+            47.6219168
+          ],
+          [
+            12.0228898,
+            47.6217907
+          ],
+          [
+            12.0227848,
+            47.6216422
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Nessler Runde",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0159819,
+            47.6107982
+          ],
+          [
+            12.0162258,
+            47.6104428
+          ],
+          [
+            12.0162897,
+            47.6101628
+          ],
+          [
+            12.016404,
+            47.6093342
+          ],
+          [
+            12.0164348,
+            47.6088163
+          ],
+          [
+            12.0164718,
+            47.6082068
+          ],
+          [
+            12.0165767,
+            47.6076889
+          ],
+          [
+            12.0166323,
+            47.6072271
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Ursprungrunde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0205257,
+            47.6173581
+          ],
+          [
+            12.0208761,
+            47.6173009
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0059447,
+            47.6298338
+          ],
+          [
+            12.0059267,
+            47.6297234
+          ],
+          [
+            12.005917,
+            47.6296638
+          ],
+          [
+            12.0057067,
+            47.6294743
+          ],
+          [
+            12.0054747,
+            47.6293381
+          ],
+          [
+            12.0053849,
+            47.629259
+          ],
+          [
+            12.0052828,
+            47.6292172
+          ],
+          [
+            12.0051688,
+            47.6291854
+          ],
+          [
+            12.0049487,
+            47.6291245
+          ],
+          [
+            12.0048229,
+            47.6291054
+          ],
+          [
+            12.004599,
+            47.6290331
+          ],
+          [
+            12.0044294,
+            47.6289369
+          ],
+          [
+            12.004285,
+            47.6288457
+          ],
+          [
+            12.0037527,
+            47.6284704
+          ],
+          [
+            12.0034936,
+            47.6283361
+          ],
+          [
+            12.0031378,
+            47.6282731
+          ],
+          [
+            12.0027294,
+            47.6282059
+          ],
+          [
+            12.0022794,
+            47.6281322
+          ],
+          [
+            12.0020577,
+            47.6280731
+          ],
+          [
+            12.0019107,
+            47.6280111
+          ],
+          [
+            12.0016704,
+            47.6278544
+          ],
+          [
+            12.0010157,
+            47.6275413
+          ],
+          [
+            11.9999621,
+            47.6271607
+          ],
+          [
+            11.9997348,
+            47.6271263
+          ],
+          [
+            11.9989201,
+            47.627003
+          ],
+          [
+            11.9987396,
+            47.6269942
+          ],
+          [
+            11.9985749,
+            47.6269862
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9833713,
+            47.6238592
+          ],
+          [
+            11.9839394,
+            47.6237326
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Route 36",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9805409,
+            47.6257025
+          ],
+          [
+            11.9803172,
+            47.6255799
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0172007,
+            47.627936
+          ],
+          [
+            12.0173814,
+            47.6279133
+          ],
+          [
+            12.0177098,
+            47.6278586
+          ],
+          [
+            12.0181314,
+            47.6277848
+          ],
+          [
+            12.0183584,
+            47.6277821
+          ],
+          [
+            12.0186313,
+            47.6278117
+          ],
+          [
+            12.018877,
+            47.6278128
+          ],
+          [
+            12.0191107,
+            47.6277569
+          ],
+          [
+            12.0192585,
+            47.6276865
+          ],
+          [
+            12.0193882,
+            47.6275936
+          ],
+          [
+            12.0194693,
+            47.6275007
+          ],
+          [
+            12.0195504,
+            47.627446
+          ],
+          [
+            12.0196882,
+            47.6273887
+          ],
+          [
+            12.0199348,
+            47.6273035
+          ],
+          [
+            12.0201369,
+            47.6271972
+          ],
+          [
+            12.0202272,
+            47.6271528
+          ],
+          [
+            12.0203376,
+            47.6271141
+          ],
+          [
+            12.0205218,
+            47.6270787
+          ],
+          [
+            12.0206709,
+            47.6270617
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Nessler Runde",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0219731,
+            47.6172042
+          ],
+          [
+            12.0220384,
+            47.6173738
+          ],
+          [
+            12.0222079,
+            47.617583
+          ],
+          [
+            12.0223493,
+            47.6177534
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Nessler Runde",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0176755,
+            47.6168079
+          ],
+          [
+            12.0176978,
+            47.6167855
+          ],
+          [
+            12.0177296,
+            47.6167404
+          ],
+          [
+            12.0178864,
+            47.616488
+          ],
+          [
+            12.017962,
+            47.6163714
+          ],
+          [
+            12.0180326,
+            47.6162423
+          ],
+          [
+            12.0181317,
+            47.6160167
+          ],
+          [
+            12.0182195,
+            47.6158742
+          ],
+          [
+            12.0183009,
+            47.6156945
+          ],
+          [
+            12.0183319,
+            47.6155688
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0159725,
+            47.6700211
+          ],
+          [
+            12.0158386,
+            47.6695733
+          ],
+          [
+            12.0158711,
+            47.6695028
+          ],
+          [
+            12.0159338,
+            47.6692579
+          ],
+          [
+            12.0176789,
+            47.6669118
+          ],
+          [
+            12.0179359,
+            47.6664742
+          ],
+          [
+            12.0183694,
+            47.665464
+          ],
+          [
+            12.0187362,
+            47.6650189
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Bayerischzell-Stocker",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9842521,
+            47.6811769
+          ],
+          [
+            11.9845167,
+            47.6811232
+          ],
+          [
+            11.9849695,
+            47.6809081
+          ],
+          [
+            11.9853304,
+            47.6807416
+          ],
+          [
+            11.9859447,
+            47.680685
+          ],
+          [
+            11.9863813,
+            47.6805248
+          ],
+          [
+            11.9876155,
+            47.6801603
+          ],
+          [
+            11.9883457,
+            47.6799249
+          ],
+          [
+            11.9887561,
+            47.679502
+          ],
+          [
+            11.9892449,
+            47.6790815
+          ],
+          [
+            11.9895853,
+            47.6787624
+          ],
+          [
+            11.9897862,
+            47.678482
+          ],
+          [
+            11.9899093,
+            47.6783326
+          ],
+          [
+            11.9904742,
+            47.677812
+          ],
+          [
+            11.9908161,
+            47.6777146
+          ],
+          [
+            11.9913781,
+            47.6778019
+          ],
+          [
+            11.991676,
+            47.6777812
+          ],
+          [
+            11.9918461,
+            47.6777579
+          ],
+          [
+            11.9919837,
+            47.6776899
+          ],
+          [
+            11.9926225,
+            47.6773059
+          ],
+          [
+            11.9932378,
+            47.677044
+          ],
+          [
+            11.993884,
+            47.6766994
+          ],
+          [
+            11.9941901,
+            47.6766329
+          ],
+          [
+            11.9943514,
+            47.6766406
+          ],
+          [
+            11.9945316,
+            47.6767524
+          ],
+          [
+            11.9947154,
+            47.6767679
+          ],
+          [
+            11.9948435,
+            47.6767398
+          ],
+          [
+            11.9953264,
+            47.6765265
+          ],
+          [
+            11.9961699,
+            47.676289
+          ],
+          [
+            11.9964994,
+            47.6763266
+          ],
+          [
+            11.9976211,
+            47.676344
+          ],
+          [
+            11.9979616,
+            47.6761746
+          ],
+          [
+            11.9986068,
+            47.6755956
+          ],
+          [
+            11.9987898,
+            47.6754028
+          ],
+          [
+            11.9988214,
+            47.6753695
+          ],
+          [
+            11.9999879,
+            47.6749131
+          ],
+          [
+            12.0004777,
+            47.6748988
+          ],
+          [
+            12.0005665,
+            47.6749409
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Geitau-Bayrischzell",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9811303,
+            47.6838157
+          ],
+          [
+            11.9812785,
+            47.6838516
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Geitau-Bayrischzell",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0156918,
+            47.6290231
+          ],
+          [
+            12.0160389,
+            47.6288161
+          ],
+          [
+            12.016485,
+            47.6285021
+          ],
+          [
+            12.0168924,
+            47.6281915
+          ],
+          [
+            12.0172007,
+            47.627936
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Nessler Runde",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9801241,
+            47.6254877
+          ],
+          [
+            11.9794496,
+            47.6252415
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0155303,
+            47.6698003
+          ],
+          [
+            12.0156316,
+            47.6697862
+          ],
+          [
+            12.0158386,
+            47.6695733
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9794496,
+            47.6252415
+          ],
+          [
+            11.979367,
+            47.6250101
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Route 36",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.014451,
+            47.6280312
+          ],
+          [
+            12.0143142,
+            47.6278514
+          ],
+          [
+            12.0142435,
+            47.6276033
+          ],
+          [
+            12.0142288,
+            47.6273641
+          ],
+          [
+            12.0142854,
+            47.6269384
+          ],
+          [
+            12.0144528,
+            47.6263723
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0126391,
+            47.6395162
+          ],
+          [
+            12.0125802,
+            47.6394488
+          ],
+          [
+            12.0125591,
+            47.6393414
+          ],
+          [
+            12.0125749,
+            47.639229
+          ],
+          [
+            12.0129007,
+            47.6384181
+          ],
+          [
+            12.0129752,
+            47.6380293
+          ],
+          [
+            12.0131632,
+            47.6376132
+          ],
+          [
+            12.0133627,
+            47.6372586
+          ],
+          [
+            12.0135938,
+            47.6369696
+          ],
+          [
+            12.014291,
+            47.636053
+          ],
+          [
+            12.0144886,
+            47.6357456
+          ],
+          [
+            12.0147434,
+            47.6355812
+          ],
+          [
+            12.0148377,
+            47.6354233
+          ],
+          [
+            12.014774,
+            47.6352289
+          ],
+          [
+            12.0145956,
+            47.634931
+          ],
+          [
+            12.0145332,
+            47.6347088
+          ],
+          [
+            12.0145244,
+            47.6344628
+          ],
+          [
+            12.0145698,
+            47.6341414
+          ],
+          [
+            12.0146948,
+            47.6337124
+          ],
+          [
+            12.0148226,
+            47.6332077
+          ],
+          [
+            12.0147963,
+            47.632557
+          ],
+          [
+            12.0145423,
+            47.6321702
+          ],
+          [
+            12.0144347,
+            47.6320217
+          ],
+          [
+            12.0141432,
+            47.6318728
+          ],
+          [
+            12.0140741,
+            47.6318452
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0128624,
+            47.6340208
+          ],
+          [
+            12.0131493,
+            47.6340693
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.982253,
+            47.62566
+          ],
+          [
+            11.9819832,
+            47.6257441
+          ],
+          [
+            11.981615,
+            47.6259758
+          ],
+          [
+            11.9815325,
+            47.6260339
+          ],
+          [
+            11.9813724,
+            47.6260885
+          ],
+          [
+            11.9810787,
+            47.6261165
+          ],
+          [
+            11.9808791,
+            47.6260758
+          ],
+          [
+            11.9807545,
+            47.6260272
+          ],
+          [
+            11.9805409,
+            47.6257025
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0126018,
+            47.6339746
+          ],
+          [
+            12.0128624,
+            47.6340208
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0181286,
+            47.6157369
+          ],
+          [
+            12.0182035,
+            47.6157022
+          ],
+          [
+            12.0183319,
+            47.6155688
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Ursprungrunde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9883657,
+            47.6247428
+          ],
+          [
+            11.9881523,
+            47.6245859
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0183372,
+            47.6205552
+          ],
+          [
+            12.0182301,
+            47.6202482
+          ],
+          [
+            12.0181299,
+            47.6199674
+          ],
+          [
+            12.0181135,
+            47.6197573
+          ],
+          [
+            12.0181521,
+            47.6196525
+          ],
+          [
+            12.0182509,
+            47.61956
+          ],
+          [
+            12.0184137,
+            47.6194243
+          ],
+          [
+            12.0189108,
+            47.6190845
+          ],
+          [
+            12.0192551,
+            47.6188241
+          ],
+          [
+            12.0196526,
+            47.6185919
+          ],
+          [
+            12.020013,
+            47.6184113
+          ],
+          [
+            12.020306,
+            47.6182263
+          ],
+          [
+            12.0204231,
+            47.6180786
+          ],
+          [
+            12.0205146,
+            47.6178918
+          ],
+          [
+            12.0205059,
+            47.6177606
+          ],
+          [
+            12.0204661,
+            47.6175936
+          ],
+          [
+            12.020469,
+            47.6174818
+          ],
+          [
+            12.0205257,
+            47.6173581
+          ],
+          [
+            12.0205347,
+            47.6172298
+          ],
+          [
+            12.0205433,
+            47.6168635
+          ],
+          [
+            12.0205023,
+            47.6167517
+          ],
+          [
+            12.0204376,
+            47.6166692
+          ],
+          [
+            12.0203848,
+            47.6166171
+          ],
+          [
+            12.0202436,
+            47.6165367
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0227848,
+            47.6216422
+          ],
+          [
+            12.0227211,
+            47.6216984
+          ],
+          [
+            12.022661,
+            47.621727
+          ],
+          [
+            12.0225953,
+            47.6217522
+          ],
+          [
+            12.0222074,
+            47.6218636
+          ],
+          [
+            12.0219425,
+            47.6220205
+          ],
+          [
+            12.0217934,
+            47.6221544
+          ],
+          [
+            12.0216706,
+            47.6222859
+          ],
+          [
+            12.0215803,
+            47.6223665
+          ],
+          [
+            12.0215069,
+            47.6224206
+          ],
+          [
+            12.0214387,
+            47.6224919
+          ],
+          [
+            12.0214182,
+            47.6225875
+          ],
+          [
+            12.0214265,
+            47.6227091
+          ],
+          [
+            12.0214549,
+            47.6228074
+          ],
+          [
+            12.0214792,
+            47.6229331
+          ],
+          [
+            12.0214752,
+            47.6230151
+          ],
+          [
+            12.0214387,
+            47.6230943
+          ],
+          [
+            12.02139,
+            47.6231408
+          ],
+          [
+            12.0212522,
+            47.6231544
+          ],
+          [
+            12.0210252,
+            47.6231271
+          ],
+          [
+            12.0207658,
+            47.6230916
+          ],
+          [
+            12.0206563,
+            47.6230506
+          ],
+          [
+            12.0205347,
+            47.6229932
+          ],
+          [
+            12.0204172,
+            47.6229632
+          ],
+          [
+            12.0202348,
+            47.622955
+          ],
+          [
+            12.0198269,
+            47.6229354
+          ],
+          [
+            12.0195592,
+            47.6229201
+          ],
+          [
+            12.0194487,
+            47.6229207
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Nessler Runde",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0126018,
+            47.6339746
+          ],
+          [
+            12.0125755,
+            47.633981
+          ],
+          [
+            12.012407,
+            47.6338977
+          ],
+          [
+            12.0121703,
+            47.6337703
+          ],
+          [
+            12.0117093,
+            47.6334048
+          ],
+          [
+            12.011278,
+            47.6328246
+          ],
+          [
+            12.0107223,
+            47.6321085
+          ],
+          [
+            12.0102745,
+            47.6315796
+          ],
+          [
+            12.0100693,
+            47.6312927
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0156126,
+            47.6112913
+          ],
+          [
+            12.0155926,
+            47.6111697
+          ],
+          [
+            12.0156666,
+            47.611021
+          ],
+          [
+            12.0159819,
+            47.6107982
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Ursprungrunde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0140741,
+            47.6318452
+          ],
+          [
+            12.0139658,
+            47.6317809
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0183291,
+            47.6226216
+          ],
+          [
+            12.0184498,
+            47.6223799
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0156126,
+            47.6112913
+          ],
+          [
+            12.0154314,
+            47.6109395
+          ],
+          [
+            12.0153207,
+            47.6108062
+          ],
+          [
+            12.0151546,
+            47.6107475
+          ],
+          [
+            12.0150755,
+            47.6107155
+          ],
+          [
+            12.0150518,
+            47.6106516
+          ],
+          [
+            12.0150439,
+            47.6105716
+          ],
+          [
+            12.0150834,
+            47.6104756
+          ],
+          [
+            12.0150913,
+            47.6103477
+          ],
+          [
+            12.0151309,
+            47.6102304
+          ],
+          [
+            12.0152732,
+            47.6099638
+          ],
+          [
+            12.0153049,
+            47.6097878
+          ],
+          [
+            12.0153444,
+            47.6096545
+          ],
+          [
+            12.015463,
+            47.6094733
+          ],
+          [
+            12.0158505,
+            47.609084
+          ],
+          [
+            12.0159099,
+            47.6089854
+          ],
+          [
+            12.0159217,
+            47.6088281
+          ],
+          [
+            12.0158822,
+            47.6087668
+          ],
+          [
+            12.0157121,
+            47.6087055
+          ],
+          [
+            12.0155856,
+            47.6085855
+          ],
+          [
+            12.0154156,
+            47.6084389
+          ],
+          [
+            12.0153642,
+            47.6083536
+          ],
+          [
+            12.0153523,
+            47.6082576
+          ],
+          [
+            12.0154986,
+            47.608047
+          ],
+          [
+            12.0160206,
+            47.6073112
+          ],
+          [
+            12.016072,
+            47.6071779
+          ],
+          [
+            12.0161155,
+            47.606938
+          ],
+          [
+            12.0162499,
+            47.6065621
+          ],
+          [
+            12.0163844,
+            47.6063514
+          ],
+          [
+            12.0165512,
+            47.6061709
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Ursprungrunde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0183319,
+            47.6155688
+          ],
+          [
+            12.018417,
+            47.6155451
+          ],
+          [
+            12.0184882,
+            47.6155686
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9604013,
+            47.6871487
+          ],
+          [
+            11.9608329,
+            47.6869883
+          ],
+          [
+            11.9610197,
+            47.6867162
+          ],
+          [
+            11.96137,
+            47.6855939
+          ],
+          [
+            11.9619207,
+            47.6838036
+          ],
+          [
+            11.9624295,
+            47.6824597
+          ],
+          [
+            11.9628906,
+            47.6809395
+          ],
+          [
+            11.9634431,
+            47.679456
+          ],
+          [
+            11.9637475,
+            47.678114
+          ],
+          [
+            11.9639778,
+            47.6771374
+          ],
+          [
+            11.9641567,
+            47.6766317
+          ],
+          [
+            11.9642779,
+            47.6763949
+          ],
+          [
+            11.9646202,
+            47.6763257
+          ],
+          [
+            11.9649794,
+            47.6764231
+          ],
+          [
+            11.9655313,
+            47.6768742
+          ],
+          [
+            11.965773,
+            47.6773257
+          ],
+          [
+            11.9665969,
+            47.6774418
+          ],
+          [
+            11.9666256,
+            47.6777127
+          ],
+          [
+            11.9666927,
+            47.677874
+          ],
+          [
+            11.9666448,
+            47.6782739
+          ],
+          [
+            11.9675028,
+            47.6793546
+          ],
+          [
+            11.9680409,
+            47.6798093
+          ],
+          [
+            11.9688183,
+            47.6804672
+          ],
+          [
+            11.9697088,
+            47.680937
+          ],
+          [
+            11.9702756,
+            47.6811801
+          ],
+          [
+            11.9710755,
+            47.6814833
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipe Mieseben-Runde",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9833289,
+            47.6258047
+          ],
+          [
+            11.9835758,
+            47.6258512
+          ],
+          [
+            11.9839397,
+            47.6259255
+          ],
+          [
+            11.9843525,
+            47.6259721
+          ],
+          [
+            11.9848744,
+            47.6260037
+          ],
+          [
+            11.9853655,
+            47.626023
+          ],
+          [
+            11.9859087,
+            47.6260856
+          ],
+          [
+            11.9863963,
+            47.6261376
+          ],
+          [
+            11.98679,
+            47.6261674
+          ],
+          [
+            11.9872374,
+            47.6262143
+          ],
+          [
+            11.9878984,
+            47.6262634
+          ],
+          [
+            11.9883584,
+            47.6263575
+          ],
+          [
+            11.9888109,
+            47.6263925
+          ],
+          [
+            11.9893523,
+            47.626354
+          ],
+          [
+            11.9899244,
+            47.6264202
+          ],
+          [
+            11.9904579,
+            47.6264811
+          ],
+          [
+            11.9909034,
+            47.6265509
+          ],
+          [
+            11.9915676,
+            47.6266387
+          ],
+          [
+            11.992439,
+            47.6267424
+          ],
+          [
+            11.9930843,
+            47.6267978
+          ],
+          [
+            11.9936565,
+            47.6268497
+          ],
+          [
+            11.993998,
+            47.6268915
+          ],
+          [
+            11.9942069,
+            47.6269035
+          ],
+          [
+            11.994426,
+            47.6269359
+          ],
+          [
+            11.9948261,
+            47.6269671
+          ],
+          [
+            11.9951398,
+            47.6269966
+          ],
+          [
+            11.9954937,
+            47.6270138
+          ],
+          [
+            11.9958495,
+            47.6269996
+          ],
+          [
+            11.9963571,
+            47.6270311
+          ],
+          [
+            11.9968179,
+            47.6270671
+          ],
+          [
+            11.9972654,
+            47.6270851
+          ],
+          [
+            11.9977662,
+            47.6271166
+          ],
+          [
+            11.9981736,
+            47.6271211
+          ],
+          [
+            11.9985749,
+            47.6269862
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0006537,
+            47.6751715
+          ],
+          [
+            12.0005665,
+            47.6749409
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Geitau-Bayrischzell",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0156366,
+            47.6576722
+          ],
+          [
+            12.0152643,
+            47.6573357
+          ],
+          [
+            12.0145358,
+            47.6569436
+          ],
+          [
+            12.0137147,
+            47.656472
+          ],
+          [
+            12.0132946,
+            47.6560011
+          ],
+          [
+            12.0131127,
+            47.6554758
+          ],
+          [
+            12.0131281,
+            47.6549512
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Bayerischzell-Stocker",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9883657,
+            47.6247428
+          ],
+          [
+            11.9884868,
+            47.6249918
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9899093,
+            47.6783326
+          ],
+          [
+            11.9898938,
+            47.6784535
+          ],
+          [
+            11.9904375,
+            47.6787905
+          ],
+          [
+            11.9909391,
+            47.6794044
+          ],
+          [
+            11.9914189,
+            47.6797739
+          ],
+          [
+            11.9920626,
+            47.6799936
+          ],
+          [
+            11.9921361,
+            47.68015
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Zubringer Loipe Osterhofen",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0171265,
+            47.6053326
+          ],
+          [
+            12.0173215,
+            47.605453
+          ],
+          [
+            12.0174498,
+            47.6056505
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Ursprungrunde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0155303,
+            47.6698003
+          ],
+          [
+            12.0159725,
+            47.6700211
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Geitau-Bayrischzell",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0176755,
+            47.6168079
+          ],
+          [
+            12.0175282,
+            47.6171082
+          ],
+          [
+            12.0173628,
+            47.6173062
+          ],
+          [
+            12.017169,
+            47.6177324
+          ],
+          [
+            12.0170953,
+            47.6180023
+          ],
+          [
+            12.0170636,
+            47.6181585
+          ],
+          [
+            12.0171567,
+            47.6183244
+          ],
+          [
+            12.017251,
+            47.6185366
+          ],
+          [
+            12.0174406,
+            47.6188594
+          ],
+          [
+            12.0176114,
+            47.6192543
+          ],
+          [
+            12.017614,
+            47.6195315
+          ],
+          [
+            12.0175682,
+            47.6198201
+          ],
+          [
+            12.0175686,
+            47.620114
+          ],
+          [
+            12.0176979,
+            47.6203894
+          ],
+          [
+            12.0179134,
+            47.6207728
+          ],
+          [
+            12.0180121,
+            47.6210925
+          ],
+          [
+            12.0182675,
+            47.6213804
+          ],
+          [
+            12.0183343,
+            47.621716
+          ],
+          [
+            12.018374,
+            47.6221214
+          ],
+          [
+            12.0184498,
+            47.6223799
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0093435,
+            47.6446973
+          ],
+          [
+            12.0095158,
+            47.6445533
+          ],
+          [
+            12.0098889,
+            47.6444906
+          ],
+          [
+            12.0100498,
+            47.6444038
+          ],
+          [
+            12.0100842,
+            47.6442485
+          ],
+          [
+            12.0100995,
+            47.6439215
+          ],
+          [
+            12.0101774,
+            47.6436715
+          ],
+          [
+            12.0106311,
+            47.6430991
+          ],
+          [
+            12.0115701,
+            47.642283
+          ],
+          [
+            12.0120343,
+            47.6419744
+          ],
+          [
+            12.0122114,
+            47.6418794
+          ],
+          [
+            12.0123851,
+            47.6417285
+          ],
+          [
+            12.0124896,
+            47.6415221
+          ],
+          [
+            12.0125348,
+            47.6412446
+          ],
+          [
+            12.0125139,
+            47.640886
+          ],
+          [
+            12.012422,
+            47.6405608
+          ],
+          [
+            12.012349,
+            47.6400644
+          ],
+          [
+            12.0123857,
+            47.6399747
+          ],
+          [
+            12.012663,
+            47.6397849
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Bayerischzell-Stocker",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9881523,
+            47.6245859
+          ],
+          [
+            11.9879998,
+            47.624495
+          ],
+          [
+            11.9870229,
+            47.6241724
+          ],
+          [
+            11.9861772,
+            47.6239014
+          ],
+          [
+            11.9856189,
+            47.6238474
+          ],
+          [
+            11.9852409,
+            47.6238541
+          ],
+          [
+            11.9848679,
+            47.6238457
+          ],
+          [
+            11.9845757,
+            47.6237756
+          ],
+          [
+            11.984293,
+            47.6237198
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0159819,
+            47.6107982
+          ],
+          [
+            12.0159613,
+            47.6109501
+          ],
+          [
+            12.0161312,
+            47.6110794
+          ],
+          [
+            12.016534,
+            47.6112585
+          ],
+          [
+            12.017048,
+            47.6114821
+          ],
+          [
+            12.0173482,
+            47.6116187
+          ],
+          [
+            12.0175774,
+            47.6117346
+          ],
+          [
+            12.0177604,
+            47.6119072
+          ],
+          [
+            12.017774,
+            47.6121192
+          ],
+          [
+            12.0176582,
+            47.6123794
+          ],
+          [
+            12.0173306,
+            47.6126459
+          ],
+          [
+            12.0170843,
+            47.6127415
+          ],
+          [
+            12.0168866,
+            47.6127842
+          ],
+          [
+            12.0166256,
+            47.6127362
+          ],
+          [
+            12.016369,
+            47.6126655
+          ],
+          [
+            12.0161818,
+            47.6125394
+          ],
+          [
+            12.0160602,
+            47.6124291
+          ],
+          [
+            12.0159617,
+            47.61235
+          ],
+          [
+            12.0159092,
+            47.6122741
+          ],
+          [
+            12.0158715,
+            47.6122363
+          ],
+          [
+            12.0158008,
+            47.6122335
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Ursprungrunde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0097257,
+            47.6497911
+          ],
+          [
+            12.0097047,
+            47.6494546
+          ],
+          [
+            12.0092705,
+            47.6489723
+          ],
+          [
+            12.0091425,
+            47.6486413
+          ],
+          [
+            12.0095858,
+            47.6464179
+          ],
+          [
+            12.0094908,
+            47.6459139
+          ],
+          [
+            12.009382,
+            47.6455014
+          ],
+          [
+            12.0092008,
+            47.645134
+          ],
+          [
+            12.009231,
+            47.6448823
+          ],
+          [
+            12.0093435,
+            47.6446973
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Bayerischzell-Stocker",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0144528,
+            47.6263723
+          ],
+          [
+            12.0146699,
+            47.626032
+          ],
+          [
+            12.0150659,
+            47.6256416
+          ],
+          [
+            12.015425,
+            47.6253304
+          ],
+          [
+            12.0156623,
+            47.6251437
+          ],
+          [
+            12.0160657,
+            47.6247541
+          ],
+          [
+            12.0164339,
+            47.6244756
+          ],
+          [
+            12.0168359,
+            47.6243185
+          ],
+          [
+            12.0171797,
+            47.6241016
+          ],
+          [
+            12.0176184,
+            47.6235826
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9790528,
+            47.6250669
+          ],
+          [
+            11.9789688,
+            47.6248028
+          ],
+          [
+            11.9784878,
+            47.6243778
+          ],
+          [
+            11.9777517,
+            47.6235622
+          ],
+          [
+            11.9773345,
+            47.6230613
+          ],
+          [
+            11.9771394,
+            47.6227506
+          ],
+          [
+            11.9770811,
+            47.6226332
+          ],
+          [
+            11.9771019,
+            47.6225076
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0227848,
+            47.6216422
+          ],
+          [
+            12.0228685,
+            47.6213015
+          ],
+          [
+            12.0228645,
+            47.620668
+          ],
+          [
+            12.0228761,
+            47.6205406
+          ],
+          [
+            12.0229117,
+            47.6204318
+          ],
+          [
+            12.02299,
+            47.6203184
+          ],
+          [
+            12.0230337,
+            47.6202373
+          ],
+          [
+            12.0229999,
+            47.6201485
+          ],
+          [
+            12.0227371,
+            47.6199765
+          ],
+          [
+            12.0225423,
+            47.6198397
+          ],
+          [
+            12.0224379,
+            47.6196899
+          ],
+          [
+            12.0224104,
+            47.619613
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Nessler Runde",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.014451,
+            47.6280312
+          ],
+          [
+            12.0148265,
+            47.6282589
+          ],
+          [
+            12.0151241,
+            47.6284916
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9884282,
+            47.6252369
+          ],
+          [
+            11.9880801,
+            47.6252498
+          ],
+          [
+            11.9875397,
+            47.6250675
+          ],
+          [
+            11.987001,
+            47.6250576
+          ],
+          [
+            11.9866885,
+            47.6251686
+          ],
+          [
+            11.9863239,
+            47.6253734
+          ],
+          [
+            11.9860316,
+            47.625399
+          ],
+          [
+            11.9856381,
+            47.6253762
+          ],
+          [
+            11.9852159,
+            47.6253518
+          ],
+          [
+            11.9847299,
+            47.6254336
+          ],
+          [
+            11.9839349,
+            47.6255365
+          ],
+          [
+            11.9837256,
+            47.6255532
+          ],
+          [
+            11.9834139,
+            47.625591
+          ],
+          [
+            11.9832486,
+            47.6255636
+          ],
+          [
+            11.9828184,
+            47.6255133
+          ],
+          [
+            11.9825748,
+            47.6255325
+          ],
+          [
+            11.9824069,
+            47.625601
+          ],
+          [
+            11.982253,
+            47.62566
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0218137,
+            47.6163494
+          ],
+          [
+            12.0219021,
+            47.6166432
+          ],
+          [
+            12.021893,
+            47.6168527
+          ],
+          [
+            12.0219322,
+            47.6170527
+          ],
+          [
+            12.0219731,
+            47.6172042
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Nessler Runde",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0183321,
+            47.6209874
+          ],
+          [
+            12.0183372,
+            47.6205552
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0006537,
+            47.6751715
+          ],
+          [
+            12.000977,
+            47.6752157
+          ],
+          [
+            12.0017574,
+            47.6751286
+          ],
+          [
+            12.0025626,
+            47.675144
+          ],
+          [
+            12.0051582,
+            47.6745927
+          ],
+          [
+            12.005969,
+            47.6744098
+          ],
+          [
+            12.0062004,
+            47.6743169
+          ],
+          [
+            12.007679,
+            47.6737232
+          ],
+          [
+            12.0083773,
+            47.6734825
+          ],
+          [
+            12.0087397,
+            47.6733065
+          ],
+          [
+            12.0093984,
+            47.6727581
+          ],
+          [
+            12.0098991,
+            47.6724426
+          ],
+          [
+            12.0102689,
+            47.6722705
+          ],
+          [
+            12.0106862,
+            47.6719824
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Geitau-Bayrischzell",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0135044,
+            47.6714998
+          ],
+          [
+            12.0133996,
+            47.6712342
+          ],
+          [
+            12.013295,
+            47.6709669
+          ],
+          [
+            12.0132619,
+            47.6707603
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9841411,
+            47.681136
+          ],
+          [
+            11.9842521,
+            47.6811769
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Geitau-Bayrischzell",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0224104,
+            47.619613
+          ],
+          [
+            12.0223957,
+            47.6194874
+          ],
+          [
+            12.0224038,
+            47.6193353
+          ],
+          [
+            12.022438,
+            47.6191184
+          ],
+          [
+            12.0224246,
+            47.618873
+          ],
+          [
+            12.0223795,
+            47.618574
+          ],
+          [
+            12.0223696,
+            47.6183332
+          ],
+          [
+            12.022388,
+            47.618193
+          ],
+          [
+            12.0224737,
+            47.6180533
+          ],
+          [
+            12.0224651,
+            47.6179412
+          ],
+          [
+            12.0223493,
+            47.6177534
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Nessler Runde",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0174498,
+            47.6056505
+          ],
+          [
+            12.0177984,
+            47.6054737
+          ],
+          [
+            12.0181008,
+            47.6053634
+          ],
+          [
+            12.0185851,
+            47.6052282
+          ],
+          [
+            12.0187055,
+            47.6052282
+          ],
+          [
+            12.0187641,
+            47.6052698
+          ],
+          [
+            12.0187826,
+            47.6054154
+          ],
+          [
+            12.0187579,
+            47.6056297
+          ],
+          [
+            12.0187116,
+            47.6058377
+          ],
+          [
+            12.0185882,
+            47.6060686
+          ],
+          [
+            12.0184432,
+            47.6062454
+          ],
+          [
+            12.0181409,
+            47.6065283
+          ],
+          [
+            12.0178355,
+            47.6067612
+          ],
+          [
+            12.0176627,
+            47.6068756
+          ],
+          [
+            12.0175701,
+            47.6069131
+          ],
+          [
+            12.0171166,
+            47.6070087
+          ],
+          [
+            12.0168143,
+            47.6070545
+          ],
+          [
+            12.0167233,
+            47.6071044
+          ],
+          [
+            12.0166323,
+            47.6072271
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Ursprungrunde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0107363,
+            47.6720409
+          ],
+          [
+            12.0110768,
+            47.6719007
+          ],
+          [
+            12.0116937,
+            47.6717237
+          ],
+          [
+            12.0129329,
+            47.6715106
+          ],
+          [
+            12.0135044,
+            47.6714998
+          ],
+          [
+            12.0136249,
+            47.6714975
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0059447,
+            47.6298338
+          ],
+          [
+            12.0060974,
+            47.6300571
+          ],
+          [
+            12.0065367,
+            47.6300988
+          ],
+          [
+            12.0067892,
+            47.6301048
+          ],
+          [
+            12.0072709,
+            47.6302066
+          ],
+          [
+            12.0080288,
+            47.6304336
+          ],
+          [
+            12.0084001,
+            47.6305545
+          ],
+          [
+            12.0087427,
+            47.6306155
+          ],
+          [
+            12.0091674,
+            47.6307108
+          ],
+          [
+            12.0095145,
+            47.6308938
+          ],
+          [
+            12.0099217,
+            47.6311267
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Hauswies Runde",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0169323,
+            47.6148649
+          ],
+          [
+            12.0168852,
+            47.6146752
+          ],
+          [
+            12.0168513,
+            47.6145129
+          ],
+          [
+            12.0168621,
+            47.6144183
+          ],
+          [
+            12.0169053,
+            47.6142852
+          ],
+          [
+            12.0169331,
+            47.6141781
+          ],
+          [
+            12.0169528,
+            47.6140643
+          ],
+          [
+            12.016933,
+            47.6139556
+          ],
+          [
+            12.0168204,
+            47.6138501
+          ],
+          [
+            12.0166298,
+            47.6137401
+          ],
+          [
+            12.0164472,
+            47.6136341
+          ],
+          [
+            12.0163614,
+            47.6135411
+          ],
+          [
+            12.0163324,
+            47.6134381
+          ],
+          [
+            12.0163328,
+            47.613299
+          ],
+          [
+            12.016296,
+            47.6130947
+          ],
+          [
+            12.016172,
+            47.6129006
+          ],
+          [
+            12.0159967,
+            47.6127243
+          ],
+          [
+            12.0158672,
+            47.6125944
+          ],
+          [
+            12.0158116,
+            47.6124581
+          ],
+          [
+            12.0157931,
+            47.6123635
+          ],
+          [
+            12.0158008,
+            47.6122335
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Ursprungrunde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.990056,
+            47.6813062
+          ],
+          [
+            11.9899902,
+            47.6813753
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Zubringer Loipe Osterhofen",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0187362,
+            47.6650189
+          ],
+          [
+            12.019484,
+            47.6665959
+          ],
+          [
+            12.0205545,
+            47.6681092
+          ],
+          [
+            12.0206137,
+            47.6691517
+          ],
+          [
+            12.0208487,
+            47.6698096
+          ],
+          [
+            12.0208308,
+            47.6699997
+          ],
+          [
+            12.0204462,
+            47.6702082
+          ],
+          [
+            12.0197619,
+            47.6702388
+          ],
+          [
+            12.0188303,
+            47.6700634
+          ],
+          [
+            12.0182299,
+            47.6699478
+          ],
+          [
+            12.0176709,
+            47.670132
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Bayerischzell-Stocker",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0104298,
+            47.628915
+          ],
+          [
+            12.0103673,
+            47.6286979
+          ],
+          [
+            12.0102467,
+            47.6284241
+          ],
+          [
+            12.0102658,
+            47.6283129
+          ],
+          [
+            12.0103546,
+            47.6282103
+          ],
+          [
+            12.0107481,
+            47.6280777
+          ],
+          [
+            12.0120403,
+            47.6275868
+          ],
+          [
+            12.01271,
+            47.6273225
+          ],
+          [
+            12.0129537,
+            47.6272078
+          ],
+          [
+            12.013099,
+            47.6270338
+          ],
+          [
+            12.0132269,
+            47.626818
+          ],
+          [
+            12.0134454,
+            47.626632
+          ],
+          [
+            12.0135775,
+            47.6265818
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9710755,
+            47.6814833
+          ],
+          [
+            11.9705435,
+            47.6815134
+          ],
+          [
+            11.969926,
+            47.681417
+          ],
+          [
+            11.9684786,
+            47.6812539
+          ],
+          [
+            11.9673588,
+            47.6812954
+          ],
+          [
+            11.9667979,
+            47.6814703
+          ],
+          [
+            11.9663824,
+            47.6816366
+          ],
+          [
+            11.9652963,
+            47.6819372
+          ],
+          [
+            11.9646771,
+            47.6820468
+          ],
+          [
+            11.9641915,
+            47.6822977
+          ],
+          [
+            11.9636911,
+            47.6826191
+          ],
+          [
+            11.9632677,
+            47.6828447
+          ],
+          [
+            11.9630546,
+            47.6830646
+          ],
+          [
+            11.9627952,
+            47.6833257
+          ],
+          [
+            11.9625427,
+            47.6839683
+          ],
+          [
+            11.9621459,
+            47.6849409
+          ],
+          [
+            11.9618779,
+            47.6855878
+          ],
+          [
+            11.9616469,
+            47.6861541
+          ],
+          [
+            11.9614449,
+            47.6865178
+          ],
+          [
+            11.9610943,
+            47.6870064
+          ],
+          [
+            11.9608345,
+            47.6871952
+          ],
+          [
+            11.9607422,
+            47.6872243
+          ],
+          [
+            11.96057,
+            47.6872079
+          ],
+          [
+            11.9604013,
+            47.6871487
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipe Mieseben-Runde",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0099975,
+            47.6311964
+          ],
+          [
+            12.0100276,
+            47.6312402
+          ],
+          [
+            12.0100693,
+            47.6312927
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9820642,
+            47.6804974
+          ],
+          [
+            11.9821449,
+            47.6803185
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Geitau-Bayrischzell",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0165512,
+            47.6061709
+          ],
+          [
+            12.016586,
+            47.6060748
+          ],
+          [
+            12.0166539,
+            47.6059833
+          ],
+          [
+            12.0168266,
+            47.6059188
+          ],
+          [
+            12.017021,
+            47.6058668
+          ],
+          [
+            12.0172431,
+            47.6058106
+          ],
+          [
+            12.0174498,
+            47.6056505
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Ursprungrunde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9821449,
+            47.6803185
+          ],
+          [
+            11.9825418,
+            47.6799697
+          ],
+          [
+            11.9835637,
+            47.679778
+          ],
+          [
+            11.9838835,
+            47.6798627
+          ],
+          [
+            11.9839854,
+            47.6799715
+          ],
+          [
+            11.9840665,
+            47.6801026
+          ],
+          [
+            11.9841088,
+            47.6802986
+          ],
+          [
+            11.9839966,
+            47.6808958
+          ],
+          [
+            11.9840736,
+            47.6810877
+          ],
+          [
+            11.9841411,
+            47.681136
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Geitau-Bayrischzell",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0158008,
+            47.6122335
+          ],
+          [
+            12.0157688,
+            47.612085
+          ],
+          [
+            12.0156696,
+            47.6118584
+          ],
+          [
+            12.0156014,
+            47.6114459
+          ],
+          [
+            12.0156126,
+            47.6112913
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Ursprungrunde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0071896,
+            47.6750803
+          ],
+          [
+            12.0074397,
+            47.675083
+          ],
+          [
+            12.0080566,
+            47.6749566
+          ],
+          [
+            12.009505,
+            47.6745303
+          ],
+          [
+            12.0098054,
+            47.67444
+          ],
+          [
+            12.0100844,
+            47.674487
+          ],
+          [
+            12.0102668,
+            47.6745231
+          ],
+          [
+            12.010417,
+            47.6745123
+          ],
+          [
+            12.0110607,
+            47.6742287
+          ],
+          [
+            12.0112431,
+            47.6740969
+          ],
+          [
+            12.0113745,
+            47.6739578
+          ],
+          [
+            12.0114255,
+            47.6738314
+          ],
+          [
+            12.0114201,
+            47.6737339
+          ],
+          [
+            12.0114309,
+            47.6736201
+          ],
+          [
+            12.0115596,
+            47.6735045
+          ],
+          [
+            12.0117527,
+            47.6733239
+          ],
+          [
+            12.0117044,
+            47.6731216
+          ],
+          [
+            12.0115918,
+            47.6730096
+          ],
+          [
+            12.0114899,
+            47.6729229
+          ],
+          [
+            12.0112967,
+            47.6728724
+          ],
+          [
+            12.01105,
+            47.6728579
+          ],
+          [
+            12.0108354,
+            47.6729446
+          ],
+          [
+            12.010653,
+            47.6731397
+          ],
+          [
+            12.0103633,
+            47.6732986
+          ],
+          [
+            12.0099664,
+            47.6734648
+          ],
+          [
+            12.0094728,
+            47.6735731
+          ],
+          [
+            12.0088828,
+            47.6737971
+          ],
+          [
+            12.0084965,
+            47.6739849
+          ],
+          [
+            12.0081961,
+            47.6742378
+          ],
+          [
+            12.0079386,
+            47.6745629
+          ],
+          [
+            12.007606,
+            47.6748663
+          ],
+          [
+            12.0074773,
+            47.6749674
+          ],
+          [
+            12.0071896,
+            47.6750803
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0168924,
+            47.6281915
+          ],
+          [
+            12.0169275,
+            47.6281297
+          ],
+          [
+            12.0169505,
+            47.6280659
+          ],
+          [
+            12.0169462,
+            47.6280147
+          ],
+          [
+            12.0169189,
+            47.6279742
+          ],
+          [
+            12.0168616,
+            47.6279442
+          ],
+          [
+            12.0167741,
+            47.6279345
+          ],
+          [
+            12.0166681,
+            47.6279838
+          ],
+          [
+            12.0164602,
+            47.6280843
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0097257,
+            47.6497911
+          ],
+          [
+            12.0098468,
+            47.6500597
+          ],
+          [
+            12.009935,
+            47.650339
+          ],
+          [
+            12.0099639,
+            47.650406
+          ],
+          [
+            12.0099964,
+            47.6504857
+          ],
+          [
+            12.0101647,
+            47.6507457
+          ],
+          [
+            12.0102681,
+            47.6508691
+          ],
+          [
+            12.0103314,
+            47.6509687
+          ],
+          [
+            12.0103432,
+            47.6510984
+          ],
+          [
+            12.0102897,
+            47.6512017
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Bayerischzell-Stocker",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0202436,
+            47.6165367
+          ],
+          [
+            12.0201042,
+            47.6164729
+          ],
+          [
+            12.0199018,
+            47.6163556
+          ],
+          [
+            12.0195725,
+            47.6162164
+          ],
+          [
+            12.0184882,
+            47.6155686
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9710755,
+            47.6814833
+          ],
+          [
+            11.9720834,
+            47.681421
+          ],
+          [
+            11.9740663,
+            47.681397
+          ],
+          [
+            11.9750277,
+            47.6814668
+          ],
+          [
+            11.9759064,
+            47.6815849
+          ],
+          [
+            11.9766518,
+            47.6816747
+          ],
+          [
+            11.9773255,
+            47.6816714
+          ],
+          [
+            11.9778696,
+            47.6818625
+          ],
+          [
+            11.978958,
+            47.682355
+          ],
+          [
+            11.9803137,
+            47.6834153
+          ],
+          [
+            11.9808929,
+            47.6837575
+          ],
+          [
+            11.9811303,
+            47.6838157
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Geitau-Bayrischzell",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0173261,
+            47.6598136
+          ],
+          [
+            12.0169289,
+            47.65992
+          ],
+          [
+            12.0165454,
+            47.6599499
+          ],
+          [
+            12.0161726,
+            47.6598394
+          ],
+          [
+            12.0155639,
+            47.659522
+          ],
+          [
+            12.0153712,
+            47.6593723
+          ],
+          [
+            12.0152891,
+            47.6588767
+          ],
+          [
+            12.015328,
+            47.6586655
+          ],
+          [
+            12.0154646,
+            47.6583153
+          ],
+          [
+            12.0157208,
+            47.6581248
+          ],
+          [
+            12.0156366,
+            47.6576722
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Bayerischzell-Stocker",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.989485,
+            47.6836103
+          ],
+          [
+            11.9896661,
+            47.683744
+          ],
+          [
+            11.9898713,
+            47.6837837
+          ],
+          [
+            11.9900429,
+            47.6837801
+          ],
+          [
+            11.990338,
+            47.683697
+          ],
+          [
+            11.9904774,
+            47.6836031
+          ],
+          [
+            11.9905686,
+            47.6834803
+          ],
+          [
+            11.9905418,
+            47.6833467
+          ],
+          [
+            11.9904882,
+            47.6832203
+          ],
+          [
+            11.9905096,
+            47.6831083
+          ],
+          [
+            11.9906437,
+            47.6829964
+          ],
+          [
+            11.9910192,
+            47.6828411
+          ],
+          [
+            11.991148,
+            47.6826605
+          ],
+          [
+            11.9911909,
+            47.6823138
+          ],
+          [
+            11.9910675,
+            47.6820538
+          ],
+          [
+            11.9907993,
+            47.6817793
+          ],
+          [
+            11.9903862,
+            47.6816276
+          ],
+          [
+            11.9901127,
+            47.6815554
+          ],
+          [
+            11.9900067,
+            47.6814732
+          ],
+          [
+            11.9899902,
+            47.6813753
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0100693,
+            47.6312927
+          ],
+          [
+            12.0103682,
+            47.6314488
+          ],
+          [
+            12.0106272,
+            47.631465
+          ],
+          [
+            12.0108602,
+            47.6314777
+          ],
+          [
+            12.011054,
+            47.6314291
+          ],
+          [
+            12.011254,
+            47.6313532
+          ],
+          [
+            12.0113752,
+            47.6312424
+          ],
+          [
+            12.0115335,
+            47.6310959
+          ],
+          [
+            12.0116856,
+            47.6309156
+          ],
+          [
+            12.0119103,
+            47.630841
+          ],
+          [
+            12.0121154,
+            47.6308834
+          ],
+          [
+            12.012303,
+            47.6309653
+          ],
+          [
+            12.0124391,
+            47.6312368
+          ],
+          [
+            12.0125743,
+            47.6315757
+          ],
+          [
+            12.0126987,
+            47.6319421
+          ],
+          [
+            12.0127955,
+            47.6322226
+          ],
+          [
+            12.0128683,
+            47.6324796
+          ],
+          [
+            12.0128199,
+            47.6334193
+          ],
+          [
+            12.0126708,
+            47.6338986
+          ],
+          [
+            12.0126018,
+            47.6339746
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.012663,
+            47.6397849
+          ],
+          [
+            12.0127254,
+            47.6397471
+          ],
+          [
+            12.0128213,
+            47.6396936
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Route 36",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0135775,
+            47.6265818
+          ],
+          [
+            12.0144528,
+            47.6263723
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0187362,
+            47.6650189
+          ],
+          [
+            12.0186158,
+            47.6643437
+          ],
+          [
+            12.0184286,
+            47.6642463
+          ],
+          [
+            12.017778,
+            47.6640362
+          ],
+          [
+            12.0175168,
+            47.6637464
+          ],
+          [
+            12.0175738,
+            47.663544
+          ],
+          [
+            12.0176742,
+            47.6631937
+          ],
+          [
+            12.0175562,
+            47.6628135
+          ],
+          [
+            12.0174798,
+            47.6624798
+          ],
+          [
+            12.0174824,
+            47.6621451
+          ],
+          [
+            12.0175643,
+            47.6616213
+          ],
+          [
+            12.0173393,
+            47.6613051
+          ],
+          [
+            12.017313,
+            47.6610469
+          ],
+          [
+            12.0173859,
+            47.660645
+          ],
+          [
+            12.0172781,
+            47.6604395
+          ],
+          [
+            12.0173202,
+            47.6602997
+          ],
+          [
+            12.0175488,
+            47.6601712
+          ],
+          [
+            12.0176134,
+            47.6600701
+          ],
+          [
+            12.017582,
+            47.6599548
+          ],
+          [
+            12.0173261,
+            47.6598136
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Bayerischzell-Stocker",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9921131,
+            47.6803248
+          ],
+          [
+            11.992072,
+            47.6804022
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Zubringer Loipe Osterhofen",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9885609,
+            47.6250929
+          ],
+          [
+            11.9884868,
+            47.6249918
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9921361,
+            47.68015
+          ],
+          [
+            11.9921314,
+            47.6801858
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Zubringer Loipe Osterhofen",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0206709,
+            47.6270617
+          ],
+          [
+            12.0208565,
+            47.6270768
+          ],
+          [
+            12.0210113,
+            47.6270933
+          ],
+          [
+            12.0212127,
+            47.6271002
+          ],
+          [
+            12.0213251,
+            47.627074
+          ],
+          [
+            12.0214134,
+            47.6270106
+          ],
+          [
+            12.0214649,
+            47.6269151
+          ],
+          [
+            12.0215309,
+            47.6267927
+          ],
+          [
+            12.0215675,
+            47.6267519
+          ],
+          [
+            12.0216236,
+            47.6267177
+          ],
+          [
+            12.0218037,
+            47.6266909
+          ],
+          [
+            12.0219637,
+            47.6266624
+          ],
+          [
+            12.022112,
+            47.6265993
+          ],
+          [
+            12.0225759,
+            47.626378
+          ],
+          [
+            12.0226027,
+            47.6263605
+          ],
+          [
+            12.0226442,
+            47.6263335
+          ],
+          [
+            12.0226963,
+            47.6262874
+          ],
+          [
+            12.0227546,
+            47.626168
+          ],
+          [
+            12.0227709,
+            47.6260284
+          ],
+          [
+            12.0227561,
+            47.6259434
+          ],
+          [
+            12.0227637,
+            47.6257963
+          ],
+          [
+            12.0228811,
+            47.6255865
+          ],
+          [
+            12.022951,
+            47.6254714
+          ],
+          [
+            12.0231039,
+            47.6253628
+          ],
+          [
+            12.0232897,
+            47.6252362
+          ],
+          [
+            12.0233924,
+            47.6250621
+          ],
+          [
+            12.02343,
+            47.6248152
+          ],
+          [
+            12.02341,
+            47.6245384
+          ],
+          [
+            12.0233617,
+            47.6241715
+          ],
+          [
+            12.0232745,
+            47.6237859
+          ],
+          [
+            12.023247,
+            47.6237278
+          ],
+          [
+            12.0231733,
+            47.6234398
+          ],
+          [
+            12.0231193,
+            47.6231742
+          ],
+          [
+            12.0231013,
+            47.622922
+          ],
+          [
+            12.0230868,
+            47.6228249
+          ],
+          [
+            12.0230683,
+            47.622728
+          ],
+          [
+            12.0230452,
+            47.6226031
+          ],
+          [
+            12.0230189,
+            47.6224472
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Nessler Runde",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0223493,
+            47.6177534
+          ],
+          [
+            12.0223764,
+            47.6178978
+          ],
+          [
+            12.0223789,
+            47.6179608
+          ],
+          [
+            12.0223005,
+            47.6180478
+          ],
+          [
+            12.0222528,
+            47.6180896
+          ],
+          [
+            12.0220976,
+            47.6181366
+          ],
+          [
+            12.0217811,
+            47.6182324
+          ],
+          [
+            12.0216489,
+            47.6183579
+          ],
+          [
+            12.0214697,
+            47.6185298
+          ],
+          [
+            12.0214604,
+            47.6186142
+          ],
+          [
+            12.0215635,
+            47.6188278
+          ],
+          [
+            12.0221252,
+            47.6195125
+          ],
+          [
+            12.0221219,
+            47.6196147
+          ],
+          [
+            12.022046,
+            47.6197522
+          ],
+          [
+            12.0219056,
+            47.6199331
+          ],
+          [
+            12.0218387,
+            47.6200384
+          ],
+          [
+            12.0218065,
+            47.6201701
+          ],
+          [
+            12.0217785,
+            47.6203259
+          ],
+          [
+            12.021757,
+            47.6204311
+          ],
+          [
+            12.0217592,
+            47.620521
+          ],
+          [
+            12.0217986,
+            47.6207772
+          ],
+          [
+            12.0218627,
+            47.6209572
+          ],
+          [
+            12.0219203,
+            47.6210068
+          ],
+          [
+            12.0220306,
+            47.621062
+          ],
+          [
+            12.0223191,
+            47.6211536
+          ],
+          [
+            12.0225253,
+            47.6212085
+          ],
+          [
+            12.0225933,
+            47.6212438
+          ],
+          [
+            12.0226686,
+            47.6213186
+          ],
+          [
+            12.0227257,
+            47.62144
+          ],
+          [
+            12.0227848,
+            47.6216422
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Nessler Runde",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9794496,
+            47.6252415
+          ],
+          [
+            11.9791719,
+            47.6251334
+          ],
+          [
+            11.9790528,
+            47.6250669
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0104508,
+            47.6310809
+          ],
+          [
+            12.0106275,
+            47.6308535
+          ],
+          [
+            12.0107671,
+            47.6303873
+          ],
+          [
+            12.0107291,
+            47.6302119
+          ],
+          [
+            12.0107037,
+            47.6298655
+          ],
+          [
+            12.010545,
+            47.629549
+          ],
+          [
+            12.0104879,
+            47.6293779
+          ],
+          [
+            12.0105266,
+            47.6292125
+          ],
+          [
+            12.0105089,
+            47.6291155
+          ],
+          [
+            12.0104298,
+            47.628915
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0219731,
+            47.6172042
+          ],
+          [
+            12.0221551,
+            47.6170764
+          ],
+          [
+            12.0221998,
+            47.6169887
+          ],
+          [
+            12.0221859,
+            47.6168083
+          ],
+          [
+            12.0222169,
+            47.6166315
+          ],
+          [
+            12.0222304,
+            47.6162972
+          ],
+          [
+            12.0221974,
+            47.6161208
+          ],
+          [
+            12.0220527,
+            47.6158429
+          ],
+          [
+            12.0219163,
+            47.615718
+          ],
+          [
+            12.0218113,
+            47.6156554
+          ],
+          [
+            12.0217415,
+            47.6156116
+          ],
+          [
+            12.0216829,
+            47.6156031
+          ],
+          [
+            12.021613,
+            47.6156198
+          ],
+          [
+            12.0215817,
+            47.6156372
+          ],
+          [
+            12.021565,
+            47.6156638
+          ],
+          [
+            12.0215656,
+            47.615721
+          ],
+          [
+            12.0215844,
+            47.6157821
+          ],
+          [
+            12.0216622,
+            47.6159195
+          ],
+          [
+            12.0217424,
+            47.6161679
+          ],
+          [
+            12.0218137,
+            47.6163494
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Nessler Runde",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0132619,
+            47.6707603
+          ],
+          [
+            12.0151167,
+            47.6700687
+          ],
+          [
+            12.015214,
+            47.6699841
+          ],
+          [
+            12.0154298,
+            47.6698085
+          ],
+          [
+            12.0155303,
+            47.6698003
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Geitau-Bayrischzell",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0127133,
+            47.6395795
+          ],
+          [
+            12.0126391,
+            47.6395162
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Route 36",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9897862,
+            47.678482
+          ],
+          [
+            11.9898938,
+            47.6784535
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.969926,
+            47.681417
+          ],
+          [
+            11.9702526,
+            47.6813502
+          ],
+          [
+            11.9703043,
+            47.6812536
+          ],
+          [
+            11.9702756,
+            47.6811801
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0173261,
+            47.6598136
+          ],
+          [
+            12.0173754,
+            47.6595581
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Bayerischzell-Stocker",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0104508,
+            47.6310809
+          ],
+          [
+            12.0103559,
+            47.6311568
+          ],
+          [
+            12.0102627,
+            47.6312138
+          ],
+          [
+            12.0100693,
+            47.6312927
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9812785,
+            47.6838516
+          ],
+          [
+            11.9813783,
+            47.6833076
+          ],
+          [
+            11.9813574,
+            47.6828268
+          ],
+          [
+            11.9810821,
+            47.6823318
+          ],
+          [
+            11.9807514,
+            47.6817238
+          ],
+          [
+            11.9803797,
+            47.6813687
+          ],
+          [
+            11.9805082,
+            47.6811836
+          ],
+          [
+            11.9809022,
+            47.6809043
+          ],
+          [
+            11.9820041,
+            47.6805081
+          ],
+          [
+            11.9820642,
+            47.6804974
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Geitau-Bayrischzell",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0166323,
+            47.6072271
+          ],
+          [
+            12.0165767,
+            47.6067862
+          ],
+          [
+            12.0165212,
+            47.6064076
+          ],
+          [
+            12.0165243,
+            47.6062454
+          ],
+          [
+            12.0165512,
+            47.6061709
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Ursprungrunde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0153473,
+            47.6711468
+          ],
+          [
+            12.0154109,
+            47.6710007
+          ],
+          [
+            12.0160352,
+            47.6707115
+          ],
+          [
+            12.016132,
+            47.6705545
+          ],
+          [
+            12.0159725,
+            47.6700211
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Bayerischzell-Stocker",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0194487,
+            47.6229207
+          ],
+          [
+            12.0191548,
+            47.622992
+          ],
+          [
+            12.0190454,
+            47.6230359
+          ],
+          [
+            12.0189931,
+            47.6230692
+          ],
+          [
+            12.0182806,
+            47.6238319
+          ],
+          [
+            12.0179392,
+            47.6241149
+          ],
+          [
+            12.017418,
+            47.6245034
+          ],
+          [
+            12.0172275,
+            47.6246743
+          ],
+          [
+            12.0170531,
+            47.6248159
+          ],
+          [
+            12.0167726,
+            47.6250429
+          ],
+          [
+            12.0164916,
+            47.6253232
+          ],
+          [
+            12.0162545,
+            47.6255913
+          ],
+          [
+            12.0161057,
+            47.6257567
+          ],
+          [
+            12.016006,
+            47.6258751
+          ],
+          [
+            12.0158553,
+            47.6261271
+          ],
+          [
+            12.0158519,
+            47.6261721
+          ],
+          [
+            12.015857,
+            47.6262076
+          ],
+          [
+            12.0158852,
+            47.6262879
+          ],
+          [
+            12.0159252,
+            47.626343
+          ],
+          [
+            12.0159775,
+            47.6263899
+          ],
+          [
+            12.0160769,
+            47.6264397
+          ],
+          [
+            12.016175,
+            47.6264784
+          ],
+          [
+            12.0163513,
+            47.626517
+          ],
+          [
+            12.0164651,
+            47.6265497
+          ],
+          [
+            12.0165556,
+            47.6265757
+          ],
+          [
+            12.0166599,
+            47.6266091
+          ],
+          [
+            12.0167121,
+            47.6267058
+          ],
+          [
+            12.0167251,
+            47.6268289
+          ],
+          [
+            12.0167006,
+            47.6269682
+          ],
+          [
+            12.0164544,
+            47.6272864
+          ],
+          [
+            12.0161382,
+            47.627708
+          ],
+          [
+            12.0159451,
+            47.6279981
+          ],
+          [
+            12.0157463,
+            47.628192
+          ],
+          [
+            12.0155943,
+            47.6282284
+          ],
+          [
+            12.0154797,
+            47.6282844
+          ],
+          [
+            12.0154424,
+            47.6283598
+          ],
+          [
+            12.0154911,
+            47.6285066
+          ],
+          [
+            12.0156918,
+            47.6290231
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Nessler Runde",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0171265,
+            47.6053326
+          ],
+          [
+            12.0171383,
+            47.6052569
+          ],
+          [
+            12.0171902,
+            47.6051343
+          ],
+          [
+            12.0172174,
+            47.6049941
+          ],
+          [
+            12.0172019,
+            47.6048763
+          ],
+          [
+            12.0170798,
+            47.6046589
+          ],
+          [
+            12.0170404,
+            47.6045667
+          ],
+          [
+            12.0170375,
+            47.6045006
+          ],
+          [
+            12.0170731,
+            47.604432
+          ],
+          [
+            12.017126,
+            47.6043564
+          ],
+          [
+            12.0171455,
+            47.6042796
+          ],
+          [
+            12.0171138,
+            47.6042053
+          ],
+          [
+            12.0170265,
+            47.6041015
+          ],
+          [
+            12.0169874,
+            47.6040323
+          ],
+          [
+            12.0169139,
+            47.603634
+          ],
+          [
+            12.0168584,
+            47.603332
+          ],
+          [
+            12.0168402,
+            47.6029559
+          ],
+          [
+            12.0168521,
+            47.6027911
+          ],
+          [
+            12.0169346,
+            47.6024447
+          ],
+          [
+            12.0169589,
+            47.6022778
+          ],
+          [
+            12.0169292,
+            47.6021323
+          ],
+          [
+            12.0168726,
+            47.6020538
+          ],
+          [
+            12.0168089,
+            47.6019973
+          ],
+          [
+            12.0166904,
+            47.6019495
+          ],
+          [
+            12.0165752,
+            47.6018603
+          ],
+          [
+            12.0164802,
+            47.6017091
+          ],
+          [
+            12.0163225,
+            47.6015216
+          ],
+          [
+            12.01626,
+            47.601435
+          ],
+          [
+            12.016241,
+            47.6012931
+          ],
+          [
+            12.0161897,
+            47.6011422
+          ],
+          [
+            12.015975,
+            47.6008828
+          ],
+          [
+            12.0157248,
+            47.6006014
+          ],
+          [
+            12.0154873,
+            47.6004544
+          ],
+          [
+            12.0154154,
+            47.6003761
+          ],
+          [
+            12.0153796,
+            47.6002037
+          ],
+          [
+            12.0153686,
+            47.5999845
+          ],
+          [
+            12.0153813,
+            47.599754
+          ],
+          [
+            12.0153438,
+            47.5995887
+          ],
+          [
+            12.0151661,
+            47.5991922
+          ],
+          [
+            12.0150835,
+            47.5989631
+          ],
+          [
+            12.015056,
+            47.5984387
+          ],
+          [
+            12.0150018,
+            47.5982227
+          ],
+          [
+            12.0149394,
+            47.5980857
+          ],
+          [
+            12.0148552,
+            47.5979387
+          ],
+          [
+            12.0147356,
+            47.5977604
+          ],
+          [
+            12.0146624,
+            47.5975918
+          ],
+          [
+            12.0146555,
+            47.5974848
+          ],
+          [
+            12.0146646,
+            47.5973741
+          ],
+          [
+            12.0148138,
+            47.5970584
+          ],
+          [
+            12.0148802,
+            47.5969098
+          ],
+          [
+            12.0148962,
+            47.5967923
+          ],
+          [
+            12.0148844,
+            47.5966907
+          ],
+          [
+            12.0148433,
+            47.5965208
+          ],
+          [
+            12.0147993,
+            47.5964215
+          ],
+          [
+            12.0147349,
+            47.5963205
+          ],
+          [
+            12.0147384,
+            47.5962282
+          ],
+          [
+            12.0147903,
+            47.5961363
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Ursprungrunde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0157463,
+            47.628192
+          ],
+          [
+            12.0159416,
+            47.6281942
+          ],
+          [
+            12.0164602,
+            47.6280843
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0181286,
+            47.6157369
+          ],
+          [
+            12.0179074,
+            47.6160131
+          ],
+          [
+            12.0177434,
+            47.6160699
+          ],
+          [
+            12.0176288,
+            47.6160748
+          ],
+          [
+            12.0175165,
+            47.6160141
+          ],
+          [
+            12.0174642,
+            47.6159047
+          ],
+          [
+            12.017456,
+            47.6157888
+          ],
+          [
+            12.0175578,
+            47.6155492
+          ],
+          [
+            12.0175833,
+            47.6154129
+          ],
+          [
+            12.0175347,
+            47.6153474
+          ],
+          [
+            12.0174389,
+            47.6152712
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Ursprungrunde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0128213,
+            47.6396936
+          ],
+          [
+            12.0127133,
+            47.6395795
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Route 36",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0104298,
+            47.628915
+          ],
+          [
+            12.0111138,
+            47.6285952
+          ],
+          [
+            12.0119414,
+            47.6283871
+          ],
+          [
+            12.0125402,
+            47.6282486
+          ],
+          [
+            12.0133509,
+            47.6280665
+          ],
+          [
+            12.01393,
+            47.6279627
+          ],
+          [
+            12.0142119,
+            47.6279648
+          ],
+          [
+            12.014451,
+            47.6280312
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9803172,
+            47.6255799
+          ],
+          [
+            11.9801241,
+            47.6254877
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0139658,
+            47.6317809
+          ],
+          [
+            12.0138181,
+            47.6319359
+          ],
+          [
+            12.0137165,
+            47.6319945
+          ],
+          [
+            12.013616,
+            47.6322631
+          ],
+          [
+            12.0133184,
+            47.6334261
+          ],
+          [
+            12.0131528,
+            47.6339775
+          ],
+          [
+            12.0131493,
+            47.6340693
+          ],
+          [
+            12.0131217,
+            47.6341874
+          ],
+          [
+            12.0131149,
+            47.6343002
+          ],
+          [
+            12.0129769,
+            47.6348914
+          ],
+          [
+            12.0129166,
+            47.6351217
+          ],
+          [
+            12.0128693,
+            47.6355503
+          ],
+          [
+            12.0128839,
+            47.6358445
+          ],
+          [
+            12.012916,
+            47.6360084
+          ],
+          [
+            12.0131539,
+            47.6366236
+          ],
+          [
+            12.0131825,
+            47.6368268
+          ],
+          [
+            12.013117,
+            47.6370521
+          ],
+          [
+            12.0129793,
+            47.6372037
+          ],
+          [
+            12.0128143,
+            47.6373715
+          ],
+          [
+            12.0127547,
+            47.6376433
+          ],
+          [
+            12.0127743,
+            47.6378273
+          ],
+          [
+            12.0128708,
+            47.6380698
+          ],
+          [
+            12.0128783,
+            47.6381484
+          ],
+          [
+            12.0128328,
+            47.6383989
+          ],
+          [
+            12.0125325,
+            47.6392304
+          ],
+          [
+            12.0125155,
+            47.6393485
+          ],
+          [
+            12.0125114,
+            47.6394625
+          ],
+          [
+            12.012549,
+            47.6395072
+          ],
+          [
+            12.0126391,
+            47.6395162
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9921314,
+            47.6801858
+          ],
+          [
+            11.9921131,
+            47.6803248
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Zubringer Loipe Osterhofen",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0156918,
+            47.6290231
+          ],
+          [
+            12.0155589,
+            47.6295775
+          ],
+          [
+            12.0154154,
+            47.6298505
+          ],
+          [
+            12.0153038,
+            47.6300764
+          ],
+          [
+            12.0152285,
+            47.6302759
+          ],
+          [
+            12.0150589,
+            47.6304722
+          ],
+          [
+            12.0148884,
+            47.6305826
+          ],
+          [
+            12.0146478,
+            47.6306905
+          ],
+          [
+            12.0143024,
+            47.6308665
+          ],
+          [
+            12.0141109,
+            47.6310533
+          ],
+          [
+            12.0138998,
+            47.6313336
+          ],
+          [
+            12.0138167,
+            47.6315433
+          ],
+          [
+            12.0138583,
+            47.6316689
+          ],
+          [
+            12.0139658,
+            47.6317809
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0033788,
+            47.6279836
+          ],
+          [
+            12.0033752,
+            47.6280889
+          ],
+          [
+            12.0034182,
+            47.628229
+          ],
+          [
+            12.0034531,
+            47.6282872
+          ],
+          [
+            12.0034936,
+            47.6283361
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0156918,
+            47.6290231
+          ],
+          [
+            12.0155032,
+            47.6289149
+          ],
+          [
+            12.0153627,
+            47.6288064
+          ],
+          [
+            12.0151241,
+            47.6284916
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9886178,
+            47.6246187
+          ],
+          [
+            11.9881523,
+            47.6245859
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.979367,
+            47.6250101
+          ],
+          [
+            11.979507,
+            47.6247485
+          ],
+          [
+            11.9797927,
+            47.6246199
+          ],
+          [
+            11.9803239,
+            47.6244444
+          ],
+          [
+            11.9814853,
+            47.6242274
+          ],
+          [
+            11.9820263,
+            47.6241358
+          ],
+          [
+            11.9833713,
+            47.6238592
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Route 36",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0173754,
+            47.6595581
+          ],
+          [
+            12.0174137,
+            47.6592518
+          ],
+          [
+            12.0173967,
+            47.6588954
+          ],
+          [
+            12.0173856,
+            47.6585962
+          ],
+          [
+            12.0172935,
+            47.6583234
+          ],
+          [
+            12.0169937,
+            47.6581531
+          ],
+          [
+            12.0163686,
+            47.6578699
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Bayerischzell-Stocker",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9883657,
+            47.6247428
+          ],
+          [
+            11.988429,
+            47.62467
+          ],
+          [
+            11.9886178,
+            47.6246187
+          ],
+          [
+            11.9891146,
+            47.624677
+          ],
+          [
+            11.9894846,
+            47.6247878
+          ],
+          [
+            11.9922759,
+            47.625638
+          ],
+          [
+            11.9932754,
+            47.6257889
+          ],
+          [
+            11.995237,
+            47.6257997
+          ],
+          [
+            11.996017,
+            47.6257654
+          ],
+          [
+            11.9966541,
+            47.6257374
+          ],
+          [
+            11.9974518,
+            47.6257677
+          ],
+          [
+            11.9980091,
+            47.6258924
+          ],
+          [
+            11.9985818,
+            47.6260331
+          ],
+          [
+            11.9988933,
+            47.6263106
+          ],
+          [
+            11.9995327,
+            47.6266364
+          ],
+          [
+            12.0001789,
+            47.6267335
+          ],
+          [
+            12.0012441,
+            47.6267844
+          ],
+          [
+            12.0020071,
+            47.6269624
+          ],
+          [
+            12.0024974,
+            47.6271032
+          ],
+          [
+            12.0031314,
+            47.6274128
+          ],
+          [
+            12.0033788,
+            47.6279836
+          ],
+          [
+            12.0038407,
+            47.6283033
+          ],
+          [
+            12.0044149,
+            47.6284619
+          ],
+          [
+            12.0052114,
+            47.628793
+          ],
+          [
+            12.0055507,
+            47.6289498
+          ],
+          [
+            12.005782,
+            47.6290567
+          ],
+          [
+            12.0064016,
+            47.6293314
+          ],
+          [
+            12.0069071,
+            47.6294193
+          ],
+          [
+            12.0075756,
+            47.6294963
+          ],
+          [
+            12.0081789,
+            47.6295182
+          ],
+          [
+            12.0091409,
+            47.6293754
+          ],
+          [
+            12.0096543,
+            47.6292287
+          ],
+          [
+            12.010217,
+            47.6289908
+          ],
+          [
+            12.0104298,
+            47.628915
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9839394,
+            47.6237326
+          ],
+          [
+            11.9837486,
+            47.6236612
+          ],
+          [
+            11.9834732,
+            47.6236027
+          ],
+          [
+            11.9830782,
+            47.6235389
+          ],
+          [
+            11.9828657,
+            47.6235035
+          ],
+          [
+            11.9825305,
+            47.6234419
+          ],
+          [
+            11.9821286,
+            47.6234054
+          ],
+          [
+            11.9816253,
+            47.6233298
+          ],
+          [
+            11.981233,
+            47.6232454
+          ],
+          [
+            11.9808351,
+            47.6231384
+          ],
+          [
+            11.9805853,
+            47.6231071
+          ],
+          [
+            11.98033,
+            47.6230986
+          ],
+          [
+            11.9798921,
+            47.6231573
+          ],
+          [
+            11.9796479,
+            47.6231345
+          ],
+          [
+            11.9790785,
+            47.6229688
+          ],
+          [
+            11.9785949,
+            47.6228659
+          ],
+          [
+            11.9782706,
+            47.6227643
+          ],
+          [
+            11.9778782,
+            47.6226518
+          ],
+          [
+            11.9775693,
+            47.6225955
+          ],
+          [
+            11.9772429,
+            47.6225263
+          ],
+          [
+            11.9771019,
+            47.6225076
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0156366,
+            47.6576722
+          ],
+          [
+            12.0163686,
+            47.6578699
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Bayerischzell-Stocker",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0184498,
+            47.6223799
+          ],
+          [
+            12.018552,
+            47.6222326
+          ],
+          [
+            12.0185834,
+            47.622098
+          ],
+          [
+            12.0185205,
+            47.6215921
+          ],
+          [
+            12.0183321,
+            47.6209874
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0176709,
+            47.670132
+          ],
+          [
+            12.0170034,
+            47.6705605
+          ],
+          [
+            12.0161646,
+            47.6709061
+          ],
+          [
+            12.0153473,
+            47.6711468
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Bayerischzell-Stocker",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0099975,
+            47.6311964
+          ],
+          [
+            12.0099217,
+            47.6311267
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0106862,
+            47.6719824
+          ],
+          [
+            12.0107862,
+            47.671832
+          ],
+          [
+            12.0115585,
+            47.671264
+          ],
+          [
+            12.0132619,
+            47.6707603
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Geitau-Bayrischzell",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9985749,
+            47.6269862
+          ],
+          [
+            11.9981298,
+            47.6268863
+          ],
+          [
+            11.9974536,
+            47.6267512
+          ],
+          [
+            11.9965682,
+            47.6267126
+          ],
+          [
+            11.9960257,
+            47.6266233
+          ],
+          [
+            11.9952137,
+            47.6263266
+          ],
+          [
+            11.9951575,
+            47.6263105
+          ],
+          [
+            11.994721,
+            47.6261858
+          ],
+          [
+            11.9938101,
+            47.6260643
+          ],
+          [
+            11.9928078,
+            47.6259648
+          ],
+          [
+            11.9923574,
+            47.6258616
+          ],
+          [
+            11.9917562,
+            47.6256483
+          ],
+          [
+            11.9911574,
+            47.6255318
+          ],
+          [
+            11.9903178,
+            47.6253152
+          ],
+          [
+            11.989389,
+            47.6251124
+          ],
+          [
+            11.9889886,
+            47.6250921
+          ],
+          [
+            11.9885609,
+            47.6250929
+          ],
+          [
+            11.9884282,
+            47.6252369
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0099217,
+            47.6311267
+          ],
+          [
+            12.0097079,
+            47.63083
+          ],
+          [
+            12.0093014,
+            47.6306042
+          ],
+          [
+            12.0083614,
+            47.6303232
+          ],
+          [
+            12.0075082,
+            47.6300981
+          ],
+          [
+            12.0066099,
+            47.6300074
+          ],
+          [
+            12.0059447,
+            47.6298338
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0062004,
+            47.6743169
+          ],
+          [
+            12.0064419,
+            47.6745412
+          ],
+          [
+            12.0066619,
+            47.6747146
+          ],
+          [
+            12.0068125,
+            47.6748984
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9808929,
+            47.6837575
+          ],
+          [
+            11.980918,
+            47.6839029
+          ],
+          [
+            11.980902,
+            47.6840798
+          ],
+          [
+            11.9808322,
+            47.6843073
+          ],
+          [
+            11.9806606,
+            47.684589
+          ],
+          [
+            11.9802475,
+            47.6849068
+          ],
+          [
+            11.9799203,
+            47.685268
+          ],
+          [
+            11.9797647,
+            47.685398
+          ],
+          [
+            11.9796359,
+            47.6855027
+          ],
+          [
+            11.9795716,
+            47.6855822
+          ],
+          [
+            11.9795555,
+            47.6856399
+          ],
+          [
+            11.9796467,
+            47.685667
+          ],
+          [
+            11.9797245,
+            47.685611
+          ],
+          [
+            11.9797352,
+            47.6855226
+          ],
+          [
+            11.9797647,
+            47.685398
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.992072,
+            47.6804022
+          ],
+          [
+            11.9918025,
+            47.6808023
+          ],
+          [
+            11.9914216,
+            47.6811003
+          ],
+          [
+            11.9910809,
+            47.6812339
+          ],
+          [
+            11.9907913,
+            47.6812628
+          ],
+          [
+            11.9902521,
+            47.6812123
+          ],
+          [
+            11.990056,
+            47.6813062
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Zubringer Loipe Osterhofen",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.982253,
+            47.62566
+          ],
+          [
+            11.9825341,
+            47.6257087
+          ],
+          [
+            11.9826834,
+            47.625737
+          ],
+          [
+            11.9828858,
+            47.6257658
+          ],
+          [
+            11.9833289,
+            47.6258047
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0169323,
+            47.6148649
+          ],
+          [
+            12.0169955,
+            47.6149173
+          ],
+          [
+            12.017135,
+            47.6150421
+          ],
+          [
+            12.0172243,
+            47.6151482
+          ],
+          [
+            12.0173182,
+            47.6152115
+          ],
+          [
+            12.0174389,
+            47.6152712
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Ursprungrunde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0176184,
+            47.6235826
+          ],
+          [
+            12.0178435,
+            47.6232657
+          ],
+          [
+            12.0181157,
+            47.6229
+          ],
+          [
+            12.0183291,
+            47.6226216
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Streinalm Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0055507,
+            47.6289498
+          ],
+          [
+            12.0054688,
+            47.6289678
+          ],
+          [
+            12.00541,
+            47.6290152
+          ],
+          [
+            12.0053914,
+            47.6291156
+          ],
+          [
+            12.0053814,
+            47.6292084
+          ],
+          [
+            12.0053849,
+            47.629259
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9839394,
+            47.6237326
+          ],
+          [
+            11.984293,
+            47.6237198
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Kloo-Ascher Runde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0147903,
+            47.5961363
+          ],
+          [
+            12.0148466,
+            47.5960227
+          ],
+          [
+            12.0149257,
+            47.595933
+          ],
+          [
+            12.0150367,
+            47.5958313
+          ],
+          [
+            12.0151878,
+            47.5957273
+          ],
+          [
+            12.0155377,
+            47.5954789
+          ],
+          [
+            12.0158465,
+            47.5952189
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Ursprungrunde",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            11.9899902,
+            47.6813753
+          ],
+          [
+            11.989485,
+            47.6819996
+          ],
+          [
+            11.9892624,
+            47.6826768
+          ],
+          [
+            11.9893053,
+            47.6832564
+          ],
+          [
+            11.989485,
+            47.6836103
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Zubringer Loipe Osterhofen",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0131281,
+            47.6549512
+          ],
+          [
+            12.0126696,
+            47.6543947
+          ],
+          [
+            12.0125909,
+            47.653973
+          ],
+          [
+            12.0120697,
+            47.6534302
+          ],
+          [
+            12.011981,
+            47.6529041
+          ],
+          [
+            12.0114973,
+            47.6525244
+          ],
+          [
+            12.0108628,
+            47.6522222
+          ],
+          [
+            12.010508,
+            47.6517407
+          ],
+          [
+            12.0103337,
+            47.6515476
+          ],
+          [
+            12.010278,
+            47.6514373
+          ],
+          [
+            12.0102533,
+            47.6513344
+          ],
+          [
+            12.0102897,
+            47.6512017
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "bayrischzell",
+        "name": "Bayerischzell-Stocker",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    }
+  ]
+}
