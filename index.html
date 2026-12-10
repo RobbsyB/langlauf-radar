@@ -52,6 +52,7 @@
     .weather-day { display: flex; flex: 1 1 0; min-width: 0; flex-direction: column; align-items: center; gap: 2px; text-align: center; }
     .weather-day-label, .weather-precip { color: #64748b; font-size: 0.72rem; }
     .mobile-day-label { display: none; }
+    .panel-day-label { display: none; }
     .weather-icon { font-size: 1.05rem; line-height: 1.2; }
     .weather-temp { font-size: 0.7rem; white-space: nowrap; }
     .snowfall-note { display: block; margin-top: 3px; color: #64748b; }
@@ -72,13 +73,13 @@
     .source-links { display: inline; }
     @media (max-width: 768px) {
       body { height: 100vh; height: 100dvh; min-height: 0; overflow: hidden; }
-      header { flex: 0 0 auto; flex-direction: column; align-items: stretch; gap: 8px; padding: 12px 16px; }
-      header h1 { font-size: 1rem; line-height: 1.3; }
-      .header-actions { width: 100%; justify-content: space-between; gap: 8px; margin-left: 0; }
-      #last-run { font-size: 0.82rem; }
-      .changes-button { min-height: 40px; padding: 8px 14px; font-size: 0.88rem; }
-      .mobile-tabs { display: flex; flex: 0 0 auto; gap: 4px; padding: 6px; background: #e2e8f0; border-bottom: 1px solid #cbd5e1; }
-      .mobile-tab { flex: 1 1 0; min-height: 44px; border: 0; border-radius: 8px; background: transparent; color: #334155; font-size: 1rem; font-weight: 700; cursor: pointer; }
+      header { display: grid; flex: 0 0 auto; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "title changes" "stamp changes"; align-items: start; column-gap: 8px; row-gap: 1px; padding: 7px 12px 8px; }
+      header h1 { grid-area: title; min-width: 0; font-size: 0.92rem; line-height: 1.2; }
+      .header-actions { display: contents; }
+      #last-run { grid-area: stamp; font-size: 0.72rem; line-height: 1.15; }
+      .changes-button { grid-area: changes; align-self: start; min-height: 36px; padding: 6px 10px; font-size: 0.78rem; }
+      .mobile-tabs { display: flex; flex: 0 0 auto; gap: 4px; padding: 4px 6px; background: #e2e8f0; border-bottom: 1px solid #cbd5e1; }
+      .mobile-tab { flex: 1 1 0; min-height: 36px; border: 0; border-radius: 8px; background: transparent; color: #334155; font-size: 0.88rem; font-weight: 700; cursor: pointer; }
       .mobile-tab[aria-pressed="true"] { background: #fff; color: #0f172a; box-shadow: 0 1px 4px rgba(15,23,42,0.18); }
       #changes-panel { flex: 0 0 auto; padding: 10px 16px; }
       .container { flex: 1 1 auto; min-height: 0; overflow: hidden; }
@@ -118,25 +119,28 @@
       .legend-item { gap: 3px; margin: 3px 0; }
       .legend .dot { width: 8px; height: 8px; margin-right: 2px; }
       .map-pane.mobile-info-open .legend { display: none; }
-      .mobile-info-panel { position: absolute; z-index: 1100; right: 0; bottom: 0; left: 0; display: none; height: 200px; overflow-y: auto; padding: 10px 12px; background: #fff; box-shadow: 0 -2px 10px rgba(0,0,0,0.15); }
+      .mobile-info-panel { position: absolute; z-index: 1100; right: 0; bottom: 0; left: 0; display: none; height: 230px; overflow: hidden; padding: 6px 10px; background: #fff; box-shadow: 0 -2px 10px rgba(0,0,0,0.15); }
       .mobile-info-panel.is-open { display: flex; flex-direction: column; }
       .leaflet-popup { display: none !important; }
-      .mobile-info-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+      .mobile-info-header { display: flex; flex: 0 0 auto; align-items: flex-start; justify-content: space-between; gap: 10px; }
       .mobile-info-title { min-width: 0; }
       .mobile-info-title a { color: #0f172a; }
-      .mobile-info-name { font-size: 1rem; }
-      .mobile-info-status { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 4px; font-size: 0.88rem; }
-      .mobile-info-close { flex: 0 0 44px; width: 44px; height: 44px; border: 0; border-radius: 8px; background: #f1f5f9; color: #0f172a; font-size: 1.25rem; cursor: pointer; }
-      .mobile-info-details { margin: 6px 0; font-size: 0.82rem; line-height: 1.3; }
-      .mobile-info-details .details-list { padding-left: 16px; }
-      .mobile-info-weather { margin-top: 2px; }
-      .mobile-info-weather .weather-days { grid-template-columns: minmax(0, 1fr); }
-      .mobile-info-weather .weather-day:not(:first-child) { display: none; }
-      .mobile-info-weather .weather-day { flex-direction: row; justify-content: flex-start; gap: 8px; }
-      .mobile-info-weather .weather-day-label { min-width: 48px; text-align: left; }
-      .mobile-info-weather .weather-icon { font-size: 1rem; }
-      .mobile-info-weather .weather-temp, .mobile-info-weather .weather-precip { font-size: 0.78rem; }
-      .mobile-info-all-details { align-self: flex-end; min-height: 40px; margin-top: auto; padding: 8px 12px; border: 0; border-radius: 8px; background: #0f172a; color: #fff; font-size: 0.9rem; font-weight: 700; cursor: pointer; }
+      .mobile-info-name { font-size: 0.92rem; }
+      .mobile-info-status { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: 2px; font-size: 0.78rem; }
+      .mobile-info-status .badge { padding: 2px 6px; font-size: 0.7rem; }
+      .mobile-info-close { flex: 0 0 38px; width: 38px; height: 38px; border: 0; border-radius: 8px; background: #f1f5f9; color: #0f172a; font-size: 1.1rem; cursor: pointer; }
+      .mobile-info-details { flex: 0 0 auto; margin: 2px 0; font-size: 0.68rem; line-height: 1.08; }
+      .mobile-info-details .details-list { margin-top: 2px; padding-left: 16px; line-height: 1.15; }
+      .mobile-info-details .details-list li { margin-bottom: 1px; }
+      .mobile-info-weather { flex: 0 0 auto; margin-top: 2px; }
+      .mobile-info-weather .weather-days { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+      .mobile-info-weather .weather-day { flex-direction: column; justify-content: center; gap: 1px; }
+      .mobile-info-weather .weather-day-label { min-width: 0; text-align: center; font-size: 0.64rem; }
+      .mobile-info-weather .weather-icon { font-size: 0.92rem; }
+      .mobile-info-weather .weather-temp, .mobile-info-weather .weather-precip { font-size: 0.64rem; }
+      .mobile-info-weather .mobile-day-label { display: none; }
+      .mobile-info-weather .panel-day-label { display: inline; }
+      .mobile-info-all-details { align-self: flex-end; flex: 0 0 32px; min-height: 32px; margin-top: auto; padding: 5px 10px; border: 0; border-radius: 8px; background: #0f172a; color: #fff; font-size: 0.78rem; font-weight: 700; cursor: pointer; }
     }
   </style>
 </head>
@@ -419,7 +423,7 @@
             const precipitation = formatMillimeters(daily.precipitation_sum?.[dayIndex]);
             const label = dayLabel(date, dayIndex);
             const mobileLabel = dayIndex === 2 ? 'Übermorgen' : label;
-            return `<div class="weather-day"><strong class="weather-day-label"><span class="desktop-day-label">${label}</span><span class="mobile-day-label">${mobileLabel}</span></strong><span class="weather-icon" aria-hidden="true">${weatherIcon(daily.weather_code?.[dayIndex])}</span><span class="weather-temp">${min} / ${max}</span><small class="weather-precip">${precipitation} mm</small></div>`;
+            return `<div class="weather-day"><strong class="weather-day-label"><span class="desktop-day-label">${label}</span><span class="mobile-day-label">${mobileLabel}</span><span class="panel-day-label">${label}</span></strong><span class="weather-icon" aria-hidden="true">${weatherIcon(daily.weather_code?.[dayIndex])}</span><span class="weather-temp">${min} / ${max}</span><small class="weather-precip">${precipitation} mm</small></div>`;
           });
           const markup = `<div class="weather-days">${daysMarkup.join('')}</div>`;
 
