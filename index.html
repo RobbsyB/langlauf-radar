@@ -211,6 +211,8 @@
     const changesPanel = document.getElementById('changes-panel');
     const locationState = { hasFix: false };
     const map = L.map('map').setView([49.25, 12.35], 7);
+    map.createPane('markersPane');
+    map.getPane('markersPane').style.zIndex = '650';
     let savedCenter = map.getCenter();
     let savedZoom = map.getZoom();
     const container = document.querySelector('.container');
@@ -505,7 +507,17 @@
     let selectedAreaId = null;
     const trailDataCache = new Map();
     const resortTrailLayers = new Map();
-    const trailLayerGroup = L.layerGroup().addTo(map);
+    const trailLayerGroup = L.layerGroup();
+    function updateTrailLayerVisibility() {
+      const zoom = map.getZoom();
+      const visible = zoom >= 11;
+      const weight = zoom >= 13 ? 3.5 : 2;
+
+      resortTrailLayers.forEach(layer => layer.setStyle({ weight }));
+      if (visible && !map.hasLayer(trailLayerGroup)) trailLayerGroup.addTo(map);
+      else if (!visible && map.hasLayer(trailLayerGroup)) map.removeLayer(trailLayerGroup);
+    }
+    updateTrailLayerVisibility();
     const availableTrailIds = new Set(availableTrails);
     const mapsHost = "www." + "google" + ".com";
 
@@ -596,7 +608,7 @@
           if (!data) return null;
           const layer = L.geoJSON(data, {
             filter: feature => feature.geometry?.type === 'LineString',
-            style: { color: '#0284c7', weight: 3.5, opacity: 0.85 },
+            style: { color: '#0284c7', weight: map.getZoom() >= 13 ? 3.5 : 2, opacity: 0.85 },
             onEachFeature: (feature, trail) => trail.bindPopup(buildTrailPopup(feature))
           });
           cacheEntry.layer = layer;
@@ -636,6 +648,7 @@
       item.gmapsUrl = gmapsUrl;
 
       const marker = L.circleMarker([item.lat, item.lng], {
+        pane: 'markersPane',
         radius: item.ampel === 'red' ? 6 : 9,
         fillColor: colorMap[item.ampel],
         color: "#fff",
@@ -786,6 +799,7 @@
 
     regionFilter.addEventListener('change', applyRegionFilter);
     map.on('zoomend', () => {
+      updateTrailLayerVisibility();
       if (map.getZoom() < 11) return;
       const bounds = map.getBounds();
       merged.forEach(item => {
