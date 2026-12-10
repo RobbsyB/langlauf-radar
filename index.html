@@ -52,7 +52,6 @@
     .area-name { margin-bottom: 5px; }
     .area-status { margin-top: 6px; }
     .area-cell .badge { margin-top: 2px; }
-    .area-cell .nav-link { margin-top: 8px; }
     .details-list { margin: 0; padding-left: 17px; line-height: 1.35; }
     .details-list li { margin: 0 0 3px; }
     .details-list li:last-child { margin-bottom: 0; }
@@ -68,8 +67,8 @@
     .popup-details { margin: 3px 0; font-size: 0.9em; }
     a { color: #0284c7; text-decoration: none; font-weight: 500; }
     a:hover { text-decoration: underline; }
-    .nav-link { display: inline-block; margin-top: 4px; font-size: 0.78rem; background: #f1f5f9; padding: 2px 7px; border-radius: 6px; color: #0f172a; border: 1px solid #cbd5e1; }
-    .nav-link:hover { background: #e2e8f0; text-decoration: none; }
+    .nav-link { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; margin-top: 6px; border: none; border-radius: 6px; background: #eff6ff; color: #1d4ed8; font-size: 12px; font-weight: 600; text-decoration: none; transition: background-color 0.15s ease; }
+    .nav-link:hover { background: #dbeafe; text-decoration: none; }
     .legend { position: absolute; bottom: 20px; left: 10px; background: #fff; padding: 12px 14px; border-radius: 10px; box-shadow: 0 4px 14px rgba(15,23,42,0.16); z-index: 1000; font-size: 0.82rem; }
     .legend-title { margin: 0 0 8px; font-size: 0.88rem; font-weight: 700; }
     .legend-item { display: flex; align-items: center; gap: 5px; margin: 5px 0; white-space: nowrap; }
@@ -78,7 +77,6 @@
     .floodlit-trail { filter: drop-shadow(0 0 4px #fde047); }
     .groomer-marker { display: flex; align-items: center; justify-content: center; border: 0; background: transparent; font-size: 24px; line-height: 1; }
     .mobile-tabs, .mobile-info-panel { display: none; }
-    .mobile-area-navigation { display: none; }
     .card-footer { display: block; }
     .card-footer .snowfall-note { display: block; margin-top: 3px; }
     .source-links { display: inline; }
@@ -109,12 +107,9 @@
       tr.loipe-row td { display: block; width: 100%; padding: 0; border: 0; }
       tr.loipe-row td + td { margin-top: 10px; }
       .area-cell { display: flex !important; flex-wrap: wrap; align-items: center; gap: 5px 8px; }
-      .desktop-area-name { display: none; }
-      .mobile-area-navigation { display: inline-flex; align-items: center; gap: 6px; min-height: 32px; color: #0f172a; }
       .area-name { margin: 0; font-size: 1.05rem; }
       .area-cell .badge { margin: 0; }
       .area-status { margin: 0; font-size: 0.9rem; }
-      .area-cell .nav-link { display: none; }
       .details-list { padding-left: 16px; }
       .mobile-day-label { display: inline; }
       .desktop-day-label { display: none; }
@@ -137,7 +132,6 @@
       .leaflet-popup { display: none !important; }
       .mobile-info-header { display: flex; flex: 0 0 auto; align-items: flex-start; justify-content: space-between; gap: 10px; }
       .mobile-info-title { min-width: 0; }
-      .mobile-info-title a { color: #0f172a; }
       .mobile-info-name { font-size: 0.92rem; }
       .mobile-info-status { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: 2px; font-size: 0.78rem; }
       .mobile-info-status .badge { padding: 2px 6px; font-size: 0.7rem; }
@@ -590,7 +584,7 @@
     }).addTo(map);
 
     merged.forEach(item => {
-      const gmapsUrl = proto + mapsHost + "/maps/dir/?api=1&destination=" + item.lat + "," + item.lng;
+      const gmapsUrl = `https://${mapsHost}/maps/dir/?api=1&destination=${item.lat},${item.lng}`;
       item.gmapsUrl = gmapsUrl;
 
       const marker = L.circleMarker([item.lat, item.lng], {
@@ -642,7 +636,7 @@
           : '';
 
         tr.innerHTML = `
-          <td class="area-cell"><strong class="area-name desktop-area-name">${escapeHtml(item.name)}</strong><a class="mobile-area-navigation" href="${gmapsUrl}" target="_blank" rel="noopener"><strong class="area-name">${escapeHtml(item.name)}</strong><span aria-hidden="true">🧭</span></a><span class="badge ${badgeClass}" title="${badgeTitle}">${badgeLabel}</span><strong class="area-status">${escapeHtml(item.status)}</strong><a class="nav-link" href="${gmapsUrl}" target="_blank" rel="noopener">🧭 Navigieren</a></td>
+          <td class="area-cell"><strong class="area-name">${escapeHtml(item.name)}</strong><span class="badge ${badgeClass}" title="${badgeTitle}">${badgeLabel}</span><strong class="area-status">${escapeHtml(item.status)}</strong><a class="nav-link" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.71 11.29l-9-9a.996.996 0 00-1.41 0l-9 9a.996.996 0 000 1.41l9 9c.39.39 1.02.39 1.41 0l9-9a.996.996 0 000-1.41zM14 14.5V12h-4v3H8v-4c0-.55.45-1 1-1h5V7.5l3.5 3.5-3.5 3.5z"/></svg>Route</a></td>
           <td class="details-cell">${formatDetails(item.details)}</td>
           <td id="weather-${item.id}" class="weather-cell">Live-Wetter wird geladen …</td>
           <td class="card-footer-cell"><div class="card-footer"><small>${escapeHtml(updated)}</small>${snowfallHtml}<br class="card-footer-break"><span class="source-links"><a class="source-link" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener" title="${escapeHtml(item.sourceName)}">${escapeHtml(item.sourceName)}</a>${webcamHtml}</span></div></td>
@@ -805,25 +799,24 @@
   }
 
   function buildMarkerPopup(item) {
-    const navigationLink = `<a href="${item.gmapsUrl}" target="_blank" rel="noopener">🧭 Google Maps Route</a>`;
     if (item.ampel === 'red') {
-      return `<strong>${escapeHtml(item.name)}</strong><br><span style="color:#dc2626;font-weight:bold;">🔴 ${escapeHtml(item.status)}</span><div class="popup-details">${formatDetails(item.details)}</div>${navigationLink}`;
+      return `<strong>${escapeHtml(item.name)}</strong><br><span style="color:#dc2626;font-weight:bold;">🔴 ${escapeHtml(item.status)}</span><div class="popup-details">${formatDetails(item.details)}</div>`;
     }
     const weather = item.liveWeatherHtml || 'Live-Wetter wird geladen …';
-    return `<strong>${escapeHtml(item.name)}</strong><br><strong>Status:</strong> ${escapeHtml(item.status)}<div class="popup-details"><strong>Schnee:</strong> ${formatDetails(item.details)}</div><strong>Wetter:</strong><div class="popup-weather">${weather}</div>${navigationLink}`;
+    return `<strong>${escapeHtml(item.name)}</strong><br><strong>Status:</strong> ${escapeHtml(item.status)}<div class="popup-details"><strong>Schnee:</strong> ${formatDetails(item.details)}</div><strong>Wetter:</strong><div class="popup-weather">${weather}</div>`;
   }
 
   function buildMobileInfoPanel(item) {
-    const navigationLink = `<a href="${escapeHtml(item.gmapsUrl)}" target="_blank" rel="noopener"><strong class="mobile-info-name">${escapeHtml(item.name)}</strong> 🧭</a>`;
+    const areaTitle = `<strong class="mobile-info-name">${escapeHtml(item.name)}</strong>`;
     const closeButton = '<button class="mobile-info-close" type="button" data-close-mobile-info aria-label="Details schließen">✕</button>';
     if (item.ampel === 'red') {
-      return `<div class="mobile-info-header"><div class="mobile-info-title">${navigationLink}<div class="mobile-info-status"><strong style="color:#dc2626;">🔴 ${escapeHtml(item.status)}</strong></div></div>${closeButton}</div>`;
+      return `<div class="mobile-info-header"><div class="mobile-info-title">${areaTitle}<div class="mobile-info-status"><strong style="color:#dc2626;">🔴 ${escapeHtml(item.status)}</strong></div></div>${closeButton}</div>`;
     }
 
     const badgeClass = item.ampel === 'green' ? 'badge-green' : 'badge-orange';
     const badgeLabel = item.ampel === 'green' ? '🟢 Aktuell' : '🟠 Älter';
     const weather = item.liveWeatherHtml || 'Live-Wetter wird geladen …';
-    return `<div class="mobile-info-header"><div class="mobile-info-title">${navigationLink}<div class="mobile-info-status"><span class="badge ${badgeClass}">${badgeLabel}</span><strong>${escapeHtml(item.status)}</strong></div></div>${closeButton}</div><div class="mobile-info-details"><strong>Schnee:</strong> ${formatDetails(item.details)}</div><div class="mobile-info-weather">${weather}</div><button class="mobile-info-all-details" type="button" data-show-details>Alle Details →</button>`;
+    return `<div class="mobile-info-header"><div class="mobile-info-title">${areaTitle}<div class="mobile-info-status"><span class="badge ${badgeClass}">${badgeLabel}</span><strong>${escapeHtml(item.status)}</strong></div></div>${closeButton}</div><div class="mobile-info-details"><strong>Schnee:</strong> ${formatDetails(item.details)}</div><div class="mobile-info-weather">${weather}</div><button class="mobile-info-all-details" type="button" data-show-details>Alle Details →</button>`;
   }
 
   function escapeHtml(value) {
