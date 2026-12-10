@@ -1,0 +1,2645 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3935643,
+            49.7573094
+          ],
+          [
+            12.3939364,
+            49.7569883
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.391962,
+            49.758956
+          ],
+          [
+            12.3920982,
+            49.7588298
+          ],
+          [
+            12.3922138,
+            49.7586901
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 11km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3937665,
+            49.7635863
+          ],
+          [
+            12.3939011,
+            49.7635628
+          ],
+          [
+            12.394113,
+            49.7635325
+          ],
+          [
+            12.394324,
+            49.7635044
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 11km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4028173,
+            49.7488464
+          ],
+          [
+            12.4020315,
+            49.7504725
+          ],
+          [
+            12.4012216,
+            49.7523331
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4026506,
+            49.7448667
+          ],
+          [
+            12.4032169,
+            49.7454388
+          ],
+          [
+            12.403383,
+            49.7457279
+          ],
+          [
+            12.4034402,
+            49.7459351
+          ],
+          [
+            12.4034775,
+            49.7462443
+          ],
+          [
+            12.4034781,
+            49.7465163
+          ],
+          [
+            12.4034224,
+            49.7474211
+          ],
+          [
+            12.4032051,
+            49.7480998
+          ],
+          [
+            12.4028766,
+            49.7487322
+          ],
+          [
+            12.4028173,
+            49.7488464
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.403536,
+            49.7311966
+          ],
+          [
+            12.4034484,
+            49.731326
+          ],
+          [
+            12.4034306,
+            49.7313523
+          ],
+          [
+            12.4031743,
+            49.7316667
+          ],
+          [
+            12.4027569,
+            49.7321128
+          ],
+          [
+            12.4020199,
+            49.7330781
+          ],
+          [
+            12.4010508,
+            49.7342356
+          ],
+          [
+            12.3994254,
+            49.7362334
+          ],
+          [
+            12.3991921,
+            49.7365507
+          ],
+          [
+            12.3991027,
+            49.7367333
+          ],
+          [
+            12.3990721,
+            49.7368655
+          ],
+          [
+            12.3990417,
+            49.7370494
+          ],
+          [
+            12.3990293,
+            49.7372345
+          ],
+          [
+            12.3990281,
+            49.7373159
+          ],
+          [
+            12.3990317,
+            49.7374759
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3918979,
+            49.7593737
+          ],
+          [
+            12.3918683,
+            49.7595234
+          ],
+          [
+            12.3916179,
+            49.7599926
+          ],
+          [
+            12.3914593,
+            49.7602082
+          ],
+          [
+            12.3909616,
+            49.7606774
+          ],
+          [
+            12.3898981,
+            49.7614509
+          ],
+          [
+            12.3894173,
+            49.7618546
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 11km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3922733,
+            49.7585858
+          ],
+          [
+            12.3923497,
+            49.7585464
+          ],
+          [
+            12.3935643,
+            49.7573094
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4008214,
+            49.7532976
+          ],
+          [
+            12.4010418,
+            49.7529068
+          ],
+          [
+            12.4012216,
+            49.7523331
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4015192,
+            49.7637521
+          ],
+          [
+            12.4016344,
+            49.7637278
+          ],
+          [
+            12.4017465,
+            49.7636957
+          ],
+          [
+            12.4017899,
+            49.7636698
+          ],
+          [
+            12.4018636,
+            49.7634973
+          ],
+          [
+            12.4019199,
+            49.7634188
+          ],
+          [
+            12.4019941,
+            49.7633489
+          ],
+          [
+            12.4021462,
+            49.7632444
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 12km Klassisch",
+        "grooming": "classic",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3963428,
+            49.7522618
+          ],
+          [
+            12.3963506,
+            49.7527268
+          ],
+          [
+            12.3963178,
+            49.7528678
+          ],
+          [
+            12.3962426,
+            49.7530531
+          ],
+          [
+            12.3961777,
+            49.7531424
+          ],
+          [
+            12.3959208,
+            49.753372
+          ],
+          [
+            12.3953243,
+            49.7536823
+          ],
+          [
+            12.3944481,
+            49.7540614
+          ],
+          [
+            12.3940904,
+            49.7541673
+          ],
+          [
+            12.3936544,
+            49.7542287
+          ],
+          [
+            12.3927973,
+            49.7543055
+          ],
+          [
+            12.3920152,
+            49.754325
+          ],
+          [
+            12.391737,
+            49.7543323
+          ],
+          [
+            12.3915032,
+            49.7543558
+          ],
+          [
+            12.3911909,
+            49.7544216
+          ],
+          [
+            12.3909629,
+            49.7545132
+          ],
+          [
+            12.3907858,
+            49.7546067
+          ],
+          [
+            12.390598,
+            49.7547662
+          ],
+          [
+            12.3904844,
+            49.754931
+          ],
+          [
+            12.3904207,
+            49.7550646
+          ],
+          [
+            12.3904215,
+            49.755263
+          ],
+          [
+            12.3905731,
+            49.7560071
+          ],
+          [
+            12.3907063,
+            49.7565033
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3894173,
+            49.7618546
+          ],
+          [
+            12.3892241,
+            49.7617807
+          ],
+          [
+            12.3891172,
+            49.7616462
+          ],
+          [
+            12.3886948,
+            49.761474
+          ],
+          [
+            12.3879334,
+            49.7615559
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 11km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4020226,
+            49.7410053
+          ],
+          [
+            12.4020004,
+            49.7412574
+          ],
+          [
+            12.4020045,
+            49.7417982
+          ],
+          [
+            12.4020019,
+            49.7428706
+          ],
+          [
+            12.4017886,
+            49.7437543
+          ],
+          [
+            12.4017844,
+            49.7438974
+          ],
+          [
+            12.4018491,
+            49.7440448
+          ],
+          [
+            12.4020194,
+            49.7442652
+          ],
+          [
+            12.4024514,
+            49.7446655
+          ],
+          [
+            12.4026506,
+            49.7448667
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3990618,
+            49.7375871
+          ],
+          [
+            12.3990128,
+            49.7380195
+          ],
+          [
+            12.3989868,
+            49.7381452
+          ],
+          [
+            12.3988836,
+            49.738591
+          ],
+          [
+            12.3987953,
+            49.7390005
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3878658,
+            49.7618468
+          ],
+          [
+            12.3878849,
+            49.762269
+          ],
+          [
+            12.3878605,
+            49.7623501
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 11km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3999918,
+            49.7541071
+          ],
+          [
+            12.4008214,
+            49.7532976
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3923072,
+            49.736323
+          ],
+          [
+            12.3922466,
+            49.736224
+          ],
+          [
+            12.3920089,
+            49.7358353
+          ],
+          [
+            12.391942,
+            49.735708
+          ],
+          [
+            12.3918889,
+            49.7355717
+          ],
+          [
+            12.3918943,
+            49.7353833
+          ],
+          [
+            12.3919411,
+            49.7353068
+          ],
+          [
+            12.3922372,
+            49.7350812
+          ],
+          [
+            12.3926821,
+            49.7348895
+          ],
+          [
+            12.3932781,
+            49.7347001
+          ],
+          [
+            12.3936749,
+            49.7344891
+          ],
+          [
+            12.3939321,
+            49.7342014
+          ],
+          [
+            12.3941638,
+            49.7338283
+          ],
+          [
+            12.3947134,
+            49.7330281
+          ],
+          [
+            12.3951738,
+            49.7326046
+          ],
+          [
+            12.3952993,
+            49.7324254
+          ],
+          [
+            12.3954866,
+            49.7320507
+          ],
+          [
+            12.3956735,
+            49.7315138
+          ],
+          [
+            12.3960872,
+            49.7307449
+          ],
+          [
+            12.3964372,
+            49.7302078
+          ],
+          [
+            12.3968871,
+            49.7296934
+          ],
+          [
+            12.3972063,
+            49.7294503
+          ],
+          [
+            12.3974535,
+            49.7293315
+          ],
+          [
+            12.3976679,
+            49.729248
+          ],
+          [
+            12.3981672,
+            49.729164
+          ],
+          [
+            12.398494,
+            49.7291464
+          ],
+          [
+            12.399228,
+            49.7291524
+          ],
+          [
+            12.3996003,
+            49.7292012
+          ],
+          [
+            12.3997646,
+            49.7292227
+          ],
+          [
+            12.4000461,
+            49.7292823
+          ],
+          [
+            12.4004064,
+            49.7293908
+          ],
+          [
+            12.4007377,
+            49.7295402
+          ],
+          [
+            12.4015431,
+            49.7300786
+          ],
+          [
+            12.4019269,
+            49.7303352
+          ],
+          [
+            12.403536,
+            49.7311966
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3992281,
+            49.7380554
+          ],
+          [
+            12.399154,
+            49.7378831
+          ],
+          [
+            12.3990252,
+            49.7376023
+          ],
+          [
+            12.3990843,
+            49.7371446
+          ],
+          [
+            12.3991433,
+            49.7367979
+          ],
+          [
+            12.3993632,
+            49.7363992
+          ],
+          [
+            12.3999479,
+            49.7356538
+          ],
+          [
+            12.400597,
+            49.7348737
+          ],
+          [
+            12.4010852,
+            49.7342704
+          ],
+          [
+            12.4017718,
+            49.7334522
+          ],
+          [
+            12.4023405,
+            49.7327622
+          ],
+          [
+            12.402775,
+            49.7321588
+          ],
+          [
+            12.4034402,
+            49.7314515
+          ],
+          [
+            12.4034484,
+            49.731326
+          ],
+          [
+            12.403349,
+            49.7311637
+          ],
+          [
+            12.4018845,
+            49.7303627
+          ],
+          [
+            12.401171,
+            49.7298981
+          ],
+          [
+            12.4006557,
+            49.7295446
+          ],
+          [
+            12.40013,
+            49.7293401
+          ],
+          [
+            12.3997974,
+            49.7292707
+          ],
+          [
+            12.3992717,
+            49.7291909
+          ],
+          [
+            12.3988104,
+            49.7291944
+          ],
+          [
+            12.3981827,
+            49.7292013
+          ],
+          [
+            12.3976999,
+            49.729295
+          ],
+          [
+            12.3976432,
+            49.7293115
+          ],
+          [
+            12.3975094,
+            49.7293506
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "9/12 km Klassik/Skating",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.394324,
+            49.7635044
+          ],
+          [
+            12.3965186,
+            49.7630784
+          ],
+          [
+            12.3999275,
+            49.7624085
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 11km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3939364,
+            49.7569883
+          ],
+          [
+            12.3940499,
+            49.7568827
+          ],
+          [
+            12.3941387,
+            49.7568344
+          ],
+          [
+            12.3945684,
+            49.7566506
+          ],
+          [
+            12.3954338,
+            49.7563341
+          ],
+          [
+            12.3961918,
+            49.7561265
+          ],
+          [
+            12.3969976,
+            49.7557413
+          ],
+          [
+            12.397935,
+            49.755388
+          ],
+          [
+            12.3983588,
+            49.755181
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3987953,
+            49.7390005
+          ],
+          [
+            12.3984126,
+            49.7386026
+          ],
+          [
+            12.3982532,
+            49.73843
+          ],
+          [
+            12.3980952,
+            49.7381788
+          ],
+          [
+            12.3975654,
+            49.7377212
+          ],
+          [
+            12.3974852,
+            49.7375917
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Klassisch",
+        "grooming": "classic",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3878605,
+            49.7623501
+          ],
+          [
+            12.3885522,
+            49.7629228
+          ],
+          [
+            12.3892689,
+            49.7631561
+          ],
+          [
+            12.3899884,
+            49.7632767
+          ],
+          [
+            12.390456,
+            49.7634913
+          ],
+          [
+            12.3910461,
+            49.7637755
+          ],
+          [
+            12.3916361,
+            49.7640457
+          ],
+          [
+            12.3922048,
+            49.7640873
+          ],
+          [
+            12.3927967,
+            49.7639029
+          ],
+          [
+            12.393201,
+            49.7637328
+          ],
+          [
+            12.3937665,
+            49.7635863
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 11km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3922138,
+            49.7586901
+          ],
+          [
+            12.3922733,
+            49.7585858
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 11km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3894173,
+            49.7618546
+          ],
+          [
+            12.3899908,
+            49.7621717
+          ],
+          [
+            12.3908966,
+            49.7626204
+          ],
+          [
+            12.3919702,
+            49.7631079
+          ],
+          [
+            12.3928057,
+            49.7634376
+          ],
+          [
+            12.3932605,
+            49.7635561
+          ],
+          [
+            12.3937665,
+            49.7635863
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 12km Klassisch",
+        "grooming": "classic",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3999275,
+            49.7624085
+          ],
+          [
+            12.4005216,
+            49.7623152
+          ],
+          [
+            12.4008845,
+            49.7622111
+          ],
+          [
+            12.4011084,
+            49.7620734
+          ],
+          [
+            12.401244,
+            49.7619351
+          ],
+          [
+            12.4014175,
+            49.7617222
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 11km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4014175,
+            49.7617222
+          ],
+          [
+            12.4015401,
+            49.7614708
+          ],
+          [
+            12.4015817,
+            49.7612595
+          ],
+          [
+            12.4014839,
+            49.7609886
+          ],
+          [
+            12.4013507,
+            49.7607389
+          ],
+          [
+            12.4005085,
+            49.7596541
+          ],
+          [
+            12.3999495,
+            49.7587984
+          ],
+          [
+            12.3998179,
+            49.7584028
+          ],
+          [
+            12.3998385,
+            49.7581305
+          ],
+          [
+            12.3999552,
+            49.7576715
+          ],
+          [
+            12.4001129,
+            49.7568486
+          ],
+          [
+            12.400187,
+            49.7564732
+          ],
+          [
+            12.4000325,
+            49.7560573
+          ],
+          [
+            12.3995862,
+            49.7556969
+          ],
+          [
+            12.3989596,
+            49.7554807
+          ],
+          [
+            12.3984173,
+            49.7553147
+          ],
+          [
+            12.3983588,
+            49.755181
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 11km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3987953,
+            49.7390005
+          ],
+          [
+            12.3987003,
+            49.7396819
+          ],
+          [
+            12.398627,
+            49.7399531
+          ],
+          [
+            12.3985571,
+            49.740345
+          ],
+          [
+            12.3985269,
+            49.7410469
+          ],
+          [
+            12.3984938,
+            49.7412261
+          ],
+          [
+            12.3984022,
+            49.7414257
+          ],
+          [
+            12.3982521,
+            49.7416122
+          ],
+          [
+            12.3981125,
+            49.7417219
+          ],
+          [
+            12.3979402,
+            49.7418146
+          ],
+          [
+            12.3977695,
+            49.7418454
+          ],
+          [
+            12.3975744,
+            49.7418469
+          ],
+          [
+            12.397342,
+            49.7418067
+          ],
+          [
+            12.3970934,
+            49.7417379
+          ],
+          [
+            12.3966492,
+            49.7416358
+          ],
+          [
+            12.3962951,
+            49.7415886
+          ],
+          [
+            12.3958696,
+            49.7415717
+          ],
+          [
+            12.3955893,
+            49.7416184
+          ],
+          [
+            12.3953748,
+            49.7417333
+          ],
+          [
+            12.3951666,
+            49.7419006
+          ],
+          [
+            12.394971,
+            49.7421191
+          ],
+          [
+            12.3948636,
+            49.742293
+          ],
+          [
+            12.3947831,
+            49.7425104
+          ],
+          [
+            12.3947087,
+            49.7429302
+          ],
+          [
+            12.3947548,
+            49.7434645
+          ],
+          [
+            12.3948531,
+            49.7437818
+          ],
+          [
+            12.3949769,
+            49.7440094
+          ],
+          [
+            12.3951047,
+            49.7441748
+          ],
+          [
+            12.3952636,
+            49.7443203
+          ],
+          [
+            12.395637,
+            49.7445718
+          ],
+          [
+            12.3962356,
+            49.7449264
+          ],
+          [
+            12.3971687,
+            49.7455477
+          ],
+          [
+            12.3973596,
+            49.7457319
+          ],
+          [
+            12.3975993,
+            49.7460251
+          ],
+          [
+            12.3979537,
+            49.7466718
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3918979,
+            49.7593737
+          ],
+          [
+            12.3918611,
+            49.7592376
+          ],
+          [
+            12.3918761,
+            49.7591219
+          ],
+          [
+            12.391962,
+            49.758956
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 11km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3976432,
+            49.7293115
+          ],
+          [
+            12.3975725,
+            49.729372
+          ],
+          [
+            12.3975452,
+            49.7294713
+          ],
+          [
+            12.3976373,
+            49.7298354
+          ],
+          [
+            12.3976271,
+            49.730109
+          ],
+          [
+            12.3973881,
+            49.7307843
+          ],
+          [
+            12.3970228,
+            49.7317353
+          ],
+          [
+            12.3968009,
+            49.7325584
+          ],
+          [
+            12.396463,
+            49.7329931
+          ],
+          [
+            12.3953432,
+            49.7341913
+          ],
+          [
+            12.3949574,
+            49.7346855
+          ],
+          [
+            12.3948926,
+            49.7348091
+          ],
+          [
+            12.3946024,
+            49.7349701
+          ],
+          [
+            12.3939981,
+            49.7350959
+          ],
+          [
+            12.3930081,
+            49.7354004
+          ],
+          [
+            12.3926189,
+            49.7355085
+          ],
+          [
+            12.3922092,
+            49.7357181
+          ],
+          [
+            12.392059,
+            49.7358373
+          ],
+          [
+            12.3920044,
+            49.7358925
+          ],
+          [
+            12.3919907,
+            49.7359322
+          ],
+          [
+            12.3919854,
+            49.7360023
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "9/12 km Klassik",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3999088,
+            49.7541831
+          ],
+          [
+            12.3999918,
+            49.7541071
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3907063,
+            49.7565033
+          ],
+          [
+            12.3907335,
+            49.7566053
+          ],
+          [
+            12.3908308,
+            49.7568295
+          ],
+          [
+            12.3910336,
+            49.7571126
+          ],
+          [
+            12.3911018,
+            49.7571942
+          ],
+          [
+            12.3913808,
+            49.757513
+          ],
+          [
+            12.3917376,
+            49.7579641
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4021462,
+            49.7632444
+          ],
+          [
+            12.4022028,
+            49.7631629
+          ],
+          [
+            12.4024013,
+            49.762842
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 12km Klassisch",
+        "grooming": "classic",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3990317,
+            49.7374759
+          ],
+          [
+            12.3990618,
+            49.7375871
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3974913,
+            49.7485246
+          ],
+          [
+            12.3969297,
+            49.7492358
+          ],
+          [
+            12.3966411,
+            49.749741
+          ],
+          [
+            12.3964426,
+            49.7501624
+          ],
+          [
+            12.3964222,
+            49.7506352
+          ],
+          [
+            12.3963375,
+            49.7512804
+          ],
+          [
+            12.3963135,
+            49.7517604
+          ],
+          [
+            12.3963428,
+            49.7522618
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.394324,
+            49.7635044
+          ],
+          [
+            12.3956646,
+            49.7639085
+          ],
+          [
+            12.3963961,
+            49.7643395
+          ],
+          [
+            12.3965673,
+            49.7647636
+          ],
+          [
+            12.3964524,
+            49.7652447
+          ],
+          [
+            12.3962713,
+            49.765663
+          ],
+          [
+            12.3961523,
+            49.765986
+          ],
+          [
+            12.3961141,
+            49.7660891
+          ],
+          [
+            12.3960905,
+            49.7662824
+          ],
+          [
+            12.3960965,
+            49.7666374
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 12km Klassisch",
+        "grooming": "classic",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4014175,
+            49.7617222
+          ],
+          [
+            12.4014771,
+            49.7618719
+          ],
+          [
+            12.4016404,
+            49.7620796
+          ],
+          [
+            12.4019268,
+            49.7623137
+          ],
+          [
+            12.4023776,
+            49.7627358
+          ],
+          [
+            12.4024013,
+            49.762842
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 12km Klassisch",
+        "grooming": "classic",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3879334,
+            49.7615559
+          ],
+          [
+            12.3878588,
+            49.7616988
+          ],
+          [
+            12.3878658,
+            49.7618468
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 11km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3917376,
+            49.7579641
+          ],
+          [
+            12.3922222,
+            49.7585444
+          ],
+          [
+            12.3922733,
+            49.7585858
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3975094,
+            49.7293506
+          ],
+          [
+            12.3973295,
+            49.7294327
+          ],
+          [
+            12.3969433,
+            49.7297233
+          ],
+          [
+            12.3965359,
+            49.7302055
+          ],
+          [
+            12.3962767,
+            49.730568
+          ],
+          [
+            12.3959487,
+            49.7311494
+          ],
+          [
+            12.3956736,
+            49.7316965
+          ],
+          [
+            12.3953244,
+            49.7322608
+          ],
+          [
+            12.3951551,
+            49.732507
+          ],
+          [
+            12.3948641,
+            49.7328045
+          ],
+          [
+            12.3945784,
+            49.7330644
+          ],
+          [
+            12.3937954,
+            49.7342201
+          ],
+          [
+            12.3934938,
+            49.7345245
+          ],
+          [
+            12.3930441,
+            49.7347125
+          ],
+          [
+            12.3923511,
+            49.7349964
+          ],
+          [
+            12.3919172,
+            49.7352049
+          ],
+          [
+            12.3918061,
+            49.7353383
+          ],
+          [
+            12.3917427,
+            49.7355332
+          ],
+          [
+            12.3918114,
+            49.7357555
+          ],
+          [
+            12.3919854,
+            49.7360023
+          ],
+          [
+            12.3922054,
+            49.7363144
+          ],
+          [
+            12.3925811,
+            49.7371211
+          ],
+          [
+            12.3930918,
+            49.7382173
+          ],
+          [
+            12.3931817,
+            49.7385182
+          ],
+          [
+            12.3932238,
+            49.7387465
+          ],
+          [
+            12.393224,
+            49.7388636
+          ],
+          [
+            12.3932558,
+            49.7389388
+          ],
+          [
+            12.3933966,
+            49.7390041
+          ],
+          [
+            12.3935996,
+            49.7389867
+          ],
+          [
+            12.3944303,
+            49.7386174
+          ],
+          [
+            12.3952926,
+            49.7382721
+          ],
+          [
+            12.3962767,
+            49.737937
+          ],
+          [
+            12.397102,
+            49.7376942
+          ],
+          [
+            12.3974454,
+            49.7376369
+          ],
+          [
+            12.397758,
+            49.7375848
+          ],
+          [
+            12.3983982,
+            49.7374891
+          ],
+          [
+            12.3986945,
+            49.7374685
+          ],
+          [
+            12.3989008,
+            49.737513
+          ],
+          [
+            12.3989696,
+            49.7375985
+          ],
+          [
+            12.3989143,
+            49.7381183
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "9/12 km Skating",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3990618,
+            49.7375871
+          ],
+          [
+            12.3992537,
+            49.7379373
+          ],
+          [
+            12.3993594,
+            49.7381111
+          ],
+          [
+            12.399651,
+            49.7386502
+          ],
+          [
+            12.3998479,
+            49.7390071
+          ],
+          [
+            12.4001922,
+            49.7394469
+          ],
+          [
+            12.4003974,
+            49.7396394
+          ],
+          [
+            12.4017261,
+            49.7405033
+          ],
+          [
+            12.4020496,
+            49.740699
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3960965,
+            49.7666374
+          ],
+          [
+            12.3966315,
+            49.7665808
+          ],
+          [
+            12.397174,
+            49.7664457
+          ],
+          [
+            12.3975283,
+            49.7663034
+          ],
+          [
+            12.3978065,
+            49.766149
+          ],
+          [
+            12.3983013,
+            49.7658001
+          ],
+          [
+            12.3985252,
+            49.7656772
+          ],
+          [
+            12.3988204,
+            49.7655464
+          ],
+          [
+            12.3990669,
+            49.7654555
+          ],
+          [
+            12.3993649,
+            49.7653515
+          ],
+          [
+            12.3997851,
+            49.7652373
+          ],
+          [
+            12.4001174,
+            49.7651253
+          ],
+          [
+            12.4002768,
+            49.765058
+          ],
+          [
+            12.4004841,
+            49.7649544
+          ],
+          [
+            12.4007366,
+            49.7647879
+          ],
+          [
+            12.4009222,
+            49.764631
+          ],
+          [
+            12.4013833,
+            49.7642005
+          ],
+          [
+            12.4014633,
+            49.7640891
+          ],
+          [
+            12.4015186,
+            49.7639328
+          ],
+          [
+            12.4015277,
+            49.7638248
+          ],
+          [
+            12.4015192,
+            49.7637521
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 12km Klassisch",
+        "grooming": "classic",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4020496,
+            49.740699
+          ],
+          [
+            12.4020226,
+            49.7410053
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3932883,
+            49.7390027
+          ],
+          [
+            12.3933291,
+            49.7389174
+          ],
+          [
+            12.3932814,
+            49.7385618
+          ],
+          [
+            12.3930838,
+            49.7379799
+          ],
+          [
+            12.3930277,
+            49.7378148
+          ],
+          [
+            12.3927361,
+            49.7371873
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3983588,
+            49.755181
+          ],
+          [
+            12.3984909,
+            49.7551033
+          ],
+          [
+            12.3989016,
+            49.7548618
+          ],
+          [
+            12.39944,
+            49.7545242
+          ],
+          [
+            12.3999088,
+            49.7541831
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3932883,
+            49.7390027
+          ],
+          [
+            12.3934389,
+            49.7389588
+          ],
+          [
+            12.3938819,
+            49.7388231
+          ],
+          [
+            12.3946975,
+            49.7384396
+          ],
+          [
+            12.3958044,
+            49.7380607
+          ],
+          [
+            12.3963294,
+            49.7378719
+          ],
+          [
+            12.3963876,
+            49.7378509
+          ],
+          [
+            12.3969948,
+            49.7376846
+          ],
+          [
+            12.3974852,
+            49.7375917
+          ],
+          [
+            12.3979812,
+            49.7375061
+          ],
+          [
+            12.3985568,
+            49.7374297
+          ],
+          [
+            12.3987063,
+            49.7374203
+          ],
+          [
+            12.3988552,
+            49.7374337
+          ],
+          [
+            12.3990317,
+            49.7374759
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3927361,
+            49.7371873
+          ],
+          [
+            12.3923072,
+            49.736323
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3927361,
+            49.7371873
+          ],
+          [
+            12.3929817,
+            49.7372807
+          ],
+          [
+            12.3932781,
+            49.7373753
+          ],
+          [
+            12.3937841,
+            49.7374698
+          ],
+          [
+            12.3939013,
+            49.7374767
+          ],
+          [
+            12.3939751,
+            49.7374737
+          ],
+          [
+            12.3940893,
+            49.737458
+          ],
+          [
+            12.3943325,
+            49.7373684
+          ],
+          [
+            12.3947411,
+            49.7372581
+          ],
+          [
+            12.3950404,
+            49.7371843
+          ],
+          [
+            12.3951409,
+            49.7371478
+          ],
+          [
+            12.3952285,
+            49.7371321
+          ],
+          [
+            12.395516,
+            49.7371587
+          ],
+          [
+            12.3958655,
+            49.7372138
+          ],
+          [
+            12.3959895,
+            49.7372502
+          ],
+          [
+            12.3960693,
+            49.7372876
+          ],
+          [
+            12.3961451,
+            49.7373014
+          ],
+          [
+            12.3962042,
+            49.7373014
+          ],
+          [
+            12.3963026,
+            49.7372906
+          ],
+          [
+            12.3963597,
+            49.737265
+          ],
+          [
+            12.396407,
+            49.7372345
+          ],
+          [
+            12.3964513,
+            49.7371852
+          ],
+          [
+            12.3965438,
+            49.7371281
+          ],
+          [
+            12.3966098,
+            49.7371025
+          ],
+          [
+            12.3966709,
+            49.7370956
+          ],
+          [
+            12.3967573,
+            49.7371157
+          ],
+          [
+            12.3971068,
+            49.7372629
+          ],
+          [
+            12.3973392,
+            49.7373921
+          ],
+          [
+            12.3974852,
+            49.7375917
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Klassisch",
+        "grooming": "classic",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3979537,
+            49.7466718
+          ],
+          [
+            12.3980713,
+            49.7468864
+          ],
+          [
+            12.3981323,
+            49.7471387
+          ],
+          [
+            12.3981437,
+            49.747333
+          ],
+          [
+            12.3981092,
+            49.7476223
+          ],
+          [
+            12.3980357,
+            49.7478246
+          ],
+          [
+            12.3979101,
+            49.7480467
+          ],
+          [
+            12.3974913,
+            49.7485246
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "fahrenberg",
+        "name": "Loipe Silberhütte 9km Skating",
+        "grooming": "skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    }
+  ]
+}

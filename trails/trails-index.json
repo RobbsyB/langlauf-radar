@@ -1,9 +1,14 @@
 {
   "availableTrails": [
+    "arrach",
     "bretterschachten",
     "englmar",
+    "fahrenberg",
+    "hohenzollern",
+    "ochsenkopf",
     "rotbuehl",
     "rusel",
-    "silberhuette"
+    "silberhuette",
+    "zeleznaruda"
   ]
 }
