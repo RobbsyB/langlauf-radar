@@ -34,6 +34,12 @@
     #region-filter { min-width: 0; max-width: 100%; padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 7px; background: #fff; color: #0f172a; font-size: inherit; }
     .map-pane { flex: 0 0 35%; width: 35%; height: 100%; position: relative; }
     #map { width: 100%; height: 100%; }
+    #locate-btn { position: absolute; top: 10px; right: 10px; z-index: 1000; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; color: #1e293b; box-shadow: 0 2px 8px rgba(15,23,42,0.2); font-size: 20px; cursor: pointer; touch-action: manipulation; }
+    #locate-btn:hover { background: #f8fafc; }
+    #locate-btn:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
+    #locate-btn[aria-pressed="true"] { border-color: #2563eb; background: #dbeafe; color: #1d4ed8; }
+    .locate-status { position: absolute; top: 58px; right: 10px; z-index: 1000; max-width: min(260px, calc(100% - 20px)); padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; color: #334155; box-shadow: 0 2px 8px rgba(15,23,42,0.16); font-size: 0.78rem; }
+    .locate-status[hidden] { display: none; }
     table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 0.85rem; }
     th { background: #f1f5f9; position: sticky; top: 0; text-align: left; padding: 10px 8px; border-bottom: 2px solid #cbd5e1; z-index: 10; }
     td { padding: 10px 8px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
@@ -187,6 +193,8 @@
   </div>
   <div class="map-pane">
     <div id="map"></div>
+    <button id="locate-btn" type="button" aria-label="Live-Standort aktivieren" aria-pressed="false" title="Live-Standort aktivieren">📍</button>
+    <div id="locate-status" class="locate-status" role="status" aria-live="polite" hidden></div>
     <section id="mobile-info-panel" class="mobile-info-panel" aria-live="polite" aria-label="Loipen-Details"></section>
     <div class="legend">
       <p class="legend-title">Datenstatus</p>
@@ -206,6 +214,7 @@
   function initApp() {
     const changesToggle = document.getElementById('changes-toggle');
     const changesPanel = document.getElementById('changes-panel');
+    const locationState = { hasFix: false };
     const map = L.map('map').setView([49.25, 12.35], 7);
     const container = document.querySelector('.container');
     const mobileTabs = Array.from(document.querySelectorAll('.mobile-tab'));
@@ -271,6 +280,124 @@
     const tileHost = "{s}.tile." + "openstreetmap" + ".org";
     L.tileLayer(proto + tileHost + "/{z}/{x}/{y}.png", { attribution: '&copy; OpenStreetMap' }).addTo(map);
 
+    const locateButton = document.getElementById('locate-btn');
+    const locateStatus = document.getElementById('locate-status');
+    let geolocationWatchId = null;
+    let locationTrackingActive = false;
+    let userLocationMarker = null;
+    let userAccuracyCircle = null;
+    let locateStatusTimer = null;
+
+    function showLocateStatus(message) {
+      locateStatus.textContent = message;
+      locateStatus.hidden = false;
+      window.clearTimeout(locateStatusTimer);
+      locateStatusTimer = window.setTimeout(() => { locateStatus.hidden = true; }, 5000);
+    }
+
+    function clearUserLocationLayers() {
+      if (userLocationMarker) map.removeLayer(userLocationMarker);
+      if (userAccuracyCircle) map.removeLayer(userAccuracyCircle);
+      userLocationMarker = null;
+      userAccuracyCircle = null;
+      locationState.hasFix = false;
+    }
+
+    function stopLocationTracking() {
+      locationTrackingActive = false;
+      if (geolocationWatchId !== null) navigator.geolocation?.clearWatch(geolocationWatchId);
+      geolocationWatchId = null;
+      clearUserLocationLayers();
+      locateButton.setAttribute('aria-pressed', 'false');
+      locateButton.setAttribute('aria-label', 'Live-Standort aktivieren');
+      locateButton.title = 'Live-Standort aktivieren';
+    }
+
+    function handleLocationError(error) {
+      const message = error.code === 1
+        ? 'Standortfreigabe wurde verweigert.'
+        : error.code === 2
+          ? 'GPS-Standort ist gerade nicht verfügbar.'
+          : error.code === 3
+            ? 'GPS-Ortung hat zu lange gedauert.'
+            : 'GPS-Ortung ist fehlgeschlagen.';
+      stopLocationTracking();
+      showLocateStatus(message);
+    }
+
+    function startLocationTracking() {
+      if (!navigator.geolocation?.watchPosition) {
+        showLocateStatus('GPS-Standort wird von diesem Gerät nicht unterstützt.');
+        return;
+      }
+
+      locateButton.setAttribute('aria-pressed', 'true');
+      locateButton.setAttribute('aria-label', 'Live-Standort beenden');
+      locateButton.title = 'Live-Standort beenden';
+      locationTrackingActive = true;
+      let firstFix = true;
+
+      try {
+        geolocationWatchId = navigator.geolocation.watchPosition(position => {
+          if (!locationTrackingActive) return;
+          const { latitude, longitude, accuracy } = position.coords;
+          const latLng = [latitude, longitude];
+          const accuracyMeters = Number.isFinite(accuracy) ? Math.max(0, accuracy) : 0;
+
+          if (!userAccuracyCircle) {
+            userAccuracyCircle = L.circle(latLng, {
+              radius: accuracyMeters,
+              color: '#2563eb',
+              weight: 1,
+              opacity: 0.45,
+              fillColor: '#2563eb',
+              fillOpacity: 0.12,
+              interactive: false
+            }).addTo(map);
+          } else {
+            userAccuracyCircle.setLatLng(latLng).setRadius(accuracyMeters);
+          }
+
+          if (!userLocationMarker) {
+            userLocationMarker = L.circleMarker(latLng, {
+              radius: 8,
+              color: '#fff',
+              weight: 3,
+              fillColor: '#2563eb',
+              fillOpacity: 1,
+              interactive: false
+            }).addTo(map);
+          } else {
+            userLocationMarker.setLatLng(latLng);
+          }
+
+          if (firstFix) {
+            firstFix = false;
+            locationState.hasFix = true;
+            map.setView([latitude, longitude], 14);
+            if (map.getZoom() >= 11) map.fire('zoomend');
+          }
+        }, handleLocationError, {
+          enableHighAccuracy: true,
+          maximumAge: 5000,
+          timeout: 10000
+        });
+      } catch (error) {
+        stopLocationTracking();
+        showLocateStatus('GPS-Ortung konnte nicht gestartet werden.');
+      }
+    }
+
+    locateButton.addEventListener('click', () => {
+      if (geolocationWatchId !== null) {
+        stopLocationTracking();
+        window.clearTimeout(locateStatusTimer);
+        locateStatus.hidden = true;
+      } else {
+        startLocationTracking();
+      }
+    });
+
     const cacheBuster = '?t=' + Date.now();
     const fetchJson = async file => {
       const response = await fetch(file + cacheBuster);
@@ -310,7 +437,7 @@
         region,
         collection: await fetchJson(region.file)
       })));
-      renderDashboard(map, regions, regionCollections, liveData, groomers, availableTrails, mobileInfo);
+      renderDashboard(map, regions, regionCollections, liveData, groomers, availableTrails, mobileInfo, locationState);
     })
     .catch(err => {
       document.getElementById('changes-text').innerText = "Fehler beim Laden der Regions-, GeoJSON- oder Statusdaten. Prüfe die Browser-Konsole (F12).";
@@ -318,7 +445,7 @@
     });
   }
 
-  function renderDashboard(map, regions, regionCollections, liveData, groomerData, availableTrails, mobileInfo) {
+  function renderDashboard(map, regions, regionCollections, liveData, groomerData, availableTrails, mobileInfo, locationState) {
     document.getElementById('last-run').innerText = "Stand: " + (liveData.lastUpdated || "Unbekannt");
     document.getElementById('changes-text').innerText = liveData.changesSummary || "Keine Änderungen gemeldet.";
 
@@ -541,6 +668,7 @@
     });
 
     function fitVisibleBounds() {
+      if (locationState.hasFix) return;
       if (!mapPane.clientWidth || !mapPane.clientHeight) return;
       const bounds = L.latLngBounds([]);
       merged.forEach(item => {
@@ -598,6 +726,7 @@
     });
     map.on('mobileviewshown', fitVisibleBounds);
     applyRegionFilter();
+    if (map.getZoom() >= 11) map.fire('zoomend');
     loadLiveWeather(merged.filter(item => item.ampel === 'green' || item.ampel === 'orange'), markers, mobileInfo);
   }
 
