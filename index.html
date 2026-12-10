@@ -45,6 +45,7 @@
     td { padding: 10px 8px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
     tr.loipe-row { cursor: pointer; transition: background 0.15s; }
     tr.loipe-row:hover, tr.loipe-row.active-highlight { background: #fef08a !important; }
+    tr.loipe-row.selected-row { background: #dbeafe !important; }
     .badge { display: inline-block; padding: 3px 7px; border-radius: 12px; font-weight: 600; font-size: 0.78rem; white-space: nowrap; }
     .badge-green { background: #dcfce7; color: #166534; }
     .badge-orange { background: #ffedd5; color: #9a3412; }
@@ -127,7 +128,7 @@
       .legend-item { gap: 3px; margin: 3px 0; }
       .legend .dot { width: 16px; height: 16px; margin-right: 0; }
       .map-pane.mobile-info-open .legend { display: none; }
-      .mobile-info-panel { position: absolute; z-index: 1100; right: 0; bottom: 0; left: 0; display: none; height: 230px; overflow: hidden; padding: 6px 10px; background: #fff; box-shadow: 0 -2px 10px rgba(0,0,0,0.15); }
+      .mobile-info-panel { position: absolute; z-index: 1100; right: 0; bottom: 0; left: 0; display: none; height: 200px; overflow: hidden; padding: 6px 10px; background: #fff; box-shadow: 0 -2px 10px rgba(0,0,0,0.15); }
       .mobile-info-panel.is-open { display: flex; flex-direction: column; }
       .leaflet-popup { display: none !important; }
       .mobile-info-header { display: flex; flex: 0 0 auto; align-items: flex-start; justify-content: space-between; gap: 10px; }
@@ -210,6 +211,8 @@
     const changesPanel = document.getElementById('changes-panel');
     const locationState = { hasFix: false };
     const map = L.map('map').setView([49.25, 12.35], 7);
+    let savedCenter = map.getCenter();
+    let savedZoom = map.getZoom();
     const container = document.querySelector('.container');
     const mobileTabs = Array.from(document.querySelectorAll('.mobile-tab'));
     const mapPane = document.querySelector('.map-pane');
@@ -240,22 +243,40 @@
       refresh(item) {
         if (this.selectedItem === item) this.show(item);
       },
+      focusOnMap(item, afterFocus) {
+        setMobileView('map', {
+          restoreView: false,
+          afterMapShown: () => {
+            map.setView([item.lat, item.lng], 13);
+            afterFocus();
+          }
+        });
+      },
       close() {
         this.selectedItem = null;
         mobileInfoPanel.classList.remove('is-open');
         mapPane.classList.remove('mobile-info-open');
       }
     };
-    function setMobileView(view) {
+    function setMobileView(view, options = {}) {
       container.dataset.mobileView = view;
       mobileTabs.forEach(tab => tab.setAttribute('aria-pressed', String(tab.dataset.mobileView === view)));
       if (view === 'map') requestAnimationFrame(() => {
         map.invalidateSize();
-        map.fire('mobileviewshown');
+        if (window.innerWidth <= 768) {
+          if (options.restoreView === false) options.afterMapShown?.();
+          else map.setView(savedCenter, savedZoom, { animate: false });
+        }
       });
       else mobileInfo.close();
     }
     mobileTabs.forEach(tab => tab.addEventListener('click', () => setMobileView(tab.dataset.mobileView)));
+    map.on('moveend', () => {
+      if (window.innerWidth <= 768 && container.dataset.mobileView === 'map') {
+        savedCenter = map.getCenter();
+        savedZoom = map.getZoom();
+      }
+    });
 
     changesToggle.addEventListener('click', () => {
       const isExpanded = changesToggle.getAttribute('aria-expanded') === 'true';
@@ -481,11 +502,38 @@
     const mapPane = document.querySelector('.map-pane');
     const markers = {};
     const rows = {};
+    let selectedAreaId = null;
     const trailDataCache = new Map();
     const resortTrailLayers = new Map();
     const trailLayerGroup = L.layerGroup().addTo(map);
     const availableTrailIds = new Set(availableTrails);
     const mapsHost = "www." + "google" + ".com";
+
+    function clearSelectedArea() {
+      const previousId = selectedAreaId;
+      selectedAreaId = null;
+      if (!previousId) return;
+      const previousItem = resortById[previousId];
+      const previousMarker = markers[previousId];
+      if (rows[previousId]) rows[previousId].classList.remove('selected-row');
+      if (previousMarker) {
+        previousMarker.setRadius(previousItem?.ampel === 'red' ? 6 : 9);
+        previousMarker.closePopup();
+      }
+    }
+
+    function pinSelectedArea(item, flyTo = false) {
+      if (selectedAreaId !== item.id) clearSelectedArea();
+      selectedAreaId = item.id;
+      document.querySelectorAll('tr.loipe-row').forEach(row => row.classList.remove('selected-row', 'active-highlight'));
+      if (rows[item.id]) rows[item.id].classList.add('selected-row');
+      const marker = markers[item.id];
+      if (marker) {
+        marker.setRadius(14);
+        if (flyTo) map.flyTo([item.lat, item.lng], 13);
+        marker.openPopup();
+      }
+    }
 
     regionFilter.innerHTML = '<option value="all">Alle Regionen</option>' + regions.map(region =>
       `<option value="${escapeHtml(region.id)}">${escapeHtml(region.name)}</option>`
@@ -597,16 +645,26 @@
 
       marker.bindPopup(buildMarkerPopup(item));
       markers[item.id] = marker;
+      marker.on('popupclose', () => {
+        if (selectedAreaId !== item.id) return;
+        selectedAreaId = null;
+        if (rows[item.id]) rows[item.id].classList.remove('selected-row', 'active-highlight');
+        marker.setRadius(item.ampel === 'red' ? 6 : 9);
+      });
 
       marker.on('click', () => {
         loadResortTrails(item.id);
         if (window.innerWidth <= 768) mobileInfo.show(item);
+        else pinSelectedArea(item);
       });
 
       marker.on('mouseover', function() {
         loadResortTrails(item.id);
-        if (window.innerWidth > 768) this.openPopup();
-        if (window.innerWidth > 768 && item.ampel !== 'red') {
+        if (window.innerWidth > 768 && (selectedAreaId === null || selectedAreaId === item.id)) {
+          this.setRadius(14);
+          this.openPopup();
+        }
+        if (window.innerWidth > 768 && selectedAreaId === null && item.ampel !== 'red') {
           const row = document.getElementById('row-' + item.id);
           if (row) {
             document.querySelectorAll('tr.loipe-row').forEach(r => r.classList.remove('active-highlight'));
@@ -617,7 +675,11 @@
       });
 
       marker.on('mouseout', function() {
-        if (item.ampel === 'red') this.closePopup();
+        if (selectedAreaId === item.id) return;
+        this.setRadius(item.ampel === 'red' ? 6 : 9);
+        this.closePopup();
+        const row = rows[item.id];
+        if (row) row.classList.remove('active-highlight');
       });
 
       if (item.ampel !== 'red') {
@@ -644,17 +706,30 @@
 
         tr.addEventListener('mouseenter', () => {
           loadResortTrails(item.id);
+          if (window.innerWidth <= 768 || selectedAreaId !== null) return;
           const m = markers[item.id];
           if (m) {
             m.setRadius(14);
-            if (window.innerWidth > 768) m.openPopup();
+            m.openPopup();
           }
         });
         tr.addEventListener('mouseleave', () => {
+          if (selectedAreaId === item.id) return;
           const m = markers[item.id];
-          if (m) { m.setRadius(9); m.closePopup(); }
+          if (m) { m.setRadius(item.ampel === 'red' ? 6 : 9); if (window.innerWidth > 768) m.closePopup(); }
         });
-        tr.addEventListener('click', () => loadResortTrails(item.id));
+        tr.addEventListener('click', event => {
+          if (event.target.closest('a')) return;
+          if (window.innerWidth <= 768) {
+            mobileInfo.focusOnMap(item, () => {
+              loadResortTrails(item.id);
+              mobileInfo.show(item);
+            });
+            return;
+          }
+          loadResortTrails(item.id);
+          pinSelectedArea(item, true);
+        });
 
         tbody.appendChild(tr);
         rows[item.id] = tr;
@@ -718,7 +793,6 @@
         if (marker && map.hasLayer(marker) && bounds.contains(marker.getLatLng())) loadResortTrails(item.id);
       });
     });
-    map.on('mobileviewshown', fitVisibleBounds);
     applyRegionFilter();
     if (map.getZoom() >= 11) map.fire('zoomend');
     loadLiveWeather(merged.filter(item => item.ampel === 'green' || item.ampel === 'orange'), markers, mobileInfo);
