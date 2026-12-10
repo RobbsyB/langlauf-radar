@@ -59,7 +59,6 @@
     .status-dot-closed { background: #dc2626; }
     .status-dot-unknown { background: #94a3b8; }
     .summary-area .area-name { min-width: 0; overflow: hidden; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
-    .row-status { display: block; min-width: 0; overflow: hidden; color: #334155; text-overflow: ellipsis; white-space: nowrap; }
     .weather-today { display: inline-block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     tr.loipe-row[aria-expanded="true"] .weather-today { visibility: hidden; }
     .desktop-splitter { display: none; }
@@ -133,7 +132,7 @@
       #map { height: 100%; }
       table, tbody { display: block; width: 100%; }
       thead { display: none; }
-      tr.loipe-row { display: grid; grid-template-columns: minmax(0,1.45fr) minmax(0,1.12fr) minmax(64px,0.8fr) minmax(58px,0.72fr); align-items: center; gap: 6px; margin: 0 0 6px; padding: 8px; border: 1px solid #e2e8f0; border-radius: 9px; background: #fff; box-shadow: 0 1px 4px rgba(15,23,42,0.06); }
+      tr.loipe-row { display: grid; grid-template-columns: minmax(0,2fr) minmax(72px,1fr) minmax(58px,0.82fr); align-items: center; gap: 6px; margin: 0 0 6px; padding: 8px; border: 1px solid #e2e8f0; border-radius: 9px; background: #fff; box-shadow: 0 1px 4px rgba(15,23,42,0.06); }
       tr.loipe-row:hover { background: #fff !important; }
       tr.loipe-row.active-highlight { background: #fef08a !important; border-color: #eab308; }
       tr.loipe-row td { display: block; width: auto; min-width: 0; padding: 0; border: 0; }
@@ -141,7 +140,6 @@
       .summary-area { gap: 5px; }
       .status-dot-small { flex-basis: 8px; width: 8px; height: 8px; }
       .summary-area .area-name { font-size: 0.76rem; }
-      .row-status { font-size: 0.7rem; }
       .weather-today { font-size: 0.7rem; }
       .compact-update { font-size: 0.65rem; }
       tr.accordion-detail-row { display: block; margin: -6px 0 8px; }
@@ -228,10 +226,9 @@
     <table>
       <thead>
         <tr>
-          <th style="width:38%;">Gebiet</th>
-          <th style="width:28%;">Status</th>
-          <th style="width:16%;">Wetter heute</th>
-          <th style="width:18%;">Update</th>
+          <th style="width:52%;">Gebiet</th>
+          <th style="width:28%;">Wetter heute</th>
+          <th style="width:20%;">Update</th>
         </tr>
       </thead>
       <tbody id="table-body"></tbody>
@@ -859,18 +856,17 @@
 
       tr.innerHTML = `
         <td class="area-cell"><span class="summary-area"><span class="status-dot-small status-dot-${availability}" role="img" aria-label="${availability === 'unknown' ? 'Status unbekannt' : escapeHtml(item.status)}"></span><strong class="area-name">${escapeHtml(item.name)}</strong></span></td>
-        <td><span class="row-status" title="${escapeHtml(item.status)}">${escapeHtml(item.status)}</span></td>
         <td class="weather-cell"><span id="weather-today-${item.id}" class="weather-today">Wetter …</span></td>
         <td><span class="update-cell"><small class="compact-update">${escapeHtml(compactUpdated)}</small></span></td>
       `;
 
       detailRow.innerHTML = `
-        <td class="accordion-detail-cell" colspan="4">
+        <td class="accordion-detail-cell" colspan="3">
           <div class="accordion-content">
             <div class="accordion-panels">
               <section class="accordion-section"><h3>Alle Details &amp; Schneeinfo</h3>${detailList}</section>
               <section class="accordion-section accordion-weather"><h3>3-Tage-Wetter</h3><div id="weather-full-${item.id}">${item.liveWeatherHtml || 'Live-Wetter wird geladen …'}</div></section>
-              <section class="accordion-section"><h3>Datenstatus &amp; Links</h3><div class="accordion-data"><span class="freshness-badge ${freshness.className}">${escapeHtml(freshness.label)}</span><span><strong>Update:</strong> ${escapeHtml(updatedFull)}</span>${snowfall ? `<span>❄️ Schneefall: ${escapeHtml(snowfall)}</span>` : ''}<span><strong>Quelle:</strong> <a class="accordion-source" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.sourceName)}</a></span>${webcamHtml ? `<span>${webcamHtml}</span>` : ''}<a class="nav-link" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div></section>
+              <section class="accordion-section"><h3>Datenstatus &amp; Links</h3><div class="accordion-data"><span><strong>Status:</strong> ${escapeHtml(item.status)}</span><span class="freshness-badge ${freshness.className}">${escapeHtml(freshness.label)}</span><span><strong>Update:</strong> ${escapeHtml(updatedFull)}</span>${snowfall ? `<span>❄️ Schneefall: ${escapeHtml(snowfall)}</span>` : ''}<span><strong>Quelle:</strong> <a class="accordion-source" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.sourceName)}</a></span>${webcamHtml ? `<span>${webcamHtml}</span>` : ''}<a class="nav-link" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div></section>
             </div>
             <button class="show-on-map-mobile" type="button" data-show-on-map="${escapeHtml(item.id)}">🗺️ Auf Karte zeigen</button>
           </div>
@@ -1161,5 +1157,6 @@
 </script>
 </body>
 </html>
+
 
 
