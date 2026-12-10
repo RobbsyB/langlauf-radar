@@ -2,20 +2,23 @@
 
 You are my automated Winter Sports & Ski Waxing Data Agent. Follow these steps strictly:
 
-### 1. Load Current Resort List & Previous State
-* Read **`loipen.json`** from the root of this repository (`robbsyb/langlauf-radar`) to get the full list of resorts, their IDs, and their `sources` URLs.
+### 1. Load Regions, Resorts & Previous State
+* Read **`regions.json`** from the root of this repository (`robbsyb/langlauf-radar`), then read every referenced GeoJSON file. Each file is a GeoJSON `FeatureCollection`; use features with `properties.featureType === "resort"` as the resort list and keep their IDs, region IDs, coordinates, and source objects.
 * Read the existing **`data.json`** from the root of this repository so you can compare the new findings against the previous run.
 
 ### 2. Strict Time & Research Rules
 * **Season Filter (CRITICAL):** Only use reports and snow data from the **current winter season (November 2026 onwards)**. Ignore any reports from Winter 2025/2026 or earlier.
-* Check all `sources` URLs listed in `loipen.json` for each resort, as well as any other reliable online sources (web search, club social media, webcams, GPS groomer tracking like Bílé Stopy or Loipenmanager Bayerischer Wald).
+* Check the resort's `properties.sources` URLs from its GeoJSON feature in priority order: check **tier 1 before tier 2**. Tier 1 sources include clubs, municipalities, and GPS groomer trackers. Tier 2 sources include aggregators such as Bergfex and Snow-Online.
+* Also consult **`https://xc-ski.de` as a global tier 2 source** when it has relevant resort information. Other reliable sources include club social media, webcams, and GPS groomer tracking such as Bílé Stopy or Loipenmanager Bayerischer Wald.
 * **Compact Rule:** Omit resorts that have no current season update (`"ampel": "red"`) from the `loipen` array (the frontend automatically marks missing IDs as Red). Only include resorts that have a current season update (`"green"` or `"orange"`) or an explicit closure notice from this season.
-* **Direct Page Visit Rule (CRITICAL):** Do NOT rely on Google search snippets for trail status! Search engine caches are often 3–7 days behind. For every resort, you MUST directly open/fetch the exact URLs listed in `sources` inside your browser tool to read the live page text and current timestamps (e.g., `Messzeitpunkt`).
+* **Direct Page Visit Rule (CRITICAL):** Do NOT rely on Google search snippets for trail status! Search engine caches are often 3–7 days behind. For every resort, you MUST directly open/fetch the exact URLs listed in `properties.sources` inside its GeoJSON feature in your browser tool to read the live page text and current timestamps (e.g., `Messzeitpunkt`).
 * **Freshness Check:** If a resort has a dedicated status page with a live sensor/timestamp (like Rotbühl or Silberhütte), always extract the exact latest timestamp shown on that page.
 * **Concise Details:** Write `details` as at most 2–3 short, factual points separated by semicolons. Do not write long prose and do not mention information that is missing or not reported.
 * **Update Timestamp:** In `updated`, include only the report date and include a time only when the source provides one. If the source page gives a date without a time, write exactly `DD.MM.YYYY` (e.g. `09.12.2026`). `Uhrzeit nicht angegeben`, `keine Uhrzeit`, `00:00 Uhr`, and any other wording that says a time is missing are strictly forbidden.
 * **Last Snowfall:** Put a reported last-snowfall date in the separate `lastSnowfall` field as `DD.MM.YYYY`; use an empty string when no date is reported. Do not put snowfall dates in `updated`.
-* **Source Links:** Keep `sourceName` to 2–3 words maximum. Use a valid deep link in `sourceUrl`: the exact trail-status source from `loipen.json` or a direct link to the specific report or map. Do not use unrelated general portal pages.
+* **Source Links:** Keep `sourceName` to 2–3 words maximum. Use a valid deep link in `sourceUrl`: the exact trail-status URL from the resort feature's `properties.sources` or a direct link to the specific report or map. Do not use unrelated general portal pages.
+
+* **Adding Resorts:** Add every new resort to the appropriate GeoJSON file referenced by `regions.json` as a `Feature` with `geometry.type: "Point"` and `properties.featureType: "resort"`. Store coordinates as `[longitude, latitude]`. Include `id`, `featureType`, `name`, `sortOrder`, `defaultUrl`, and `sources`; each source must be an object with `url`, `tier` (`1` or `2`), and a short `label`. Do not add resorts to a separate JSON list.
 
 ### 3. Build `data.json`
 Construct a valid JSON object matching this exact schema:
@@ -26,7 +29,7 @@ Construct a valid JSON object matching this exact schema:
   "changesSummary": "Short German summary of changes compared to the previous data.json (e.g., newly groomed trails, closures, or 'Keine wesentlichen Änderungen').",
   "loipen": [
     {
-      "id": "RESORT_ID_FROM_LOIPEN_JSON",
+      "id": "RESORT_ID_FROM_GEOJSON_FEATURE",
       "ampel": "green",
       "status": "Gespurt / Offen",
       "details": "1 km Klassisch & Skating; 30 cm Schnee; Nachtloipe Mo/Do bis 20 Uhr",

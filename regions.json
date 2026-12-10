@@ -1,0 +1,17 @@
+[
+  {
+    "id": "ostbayern",
+    "name": "Ostbayern & Böhmerwald",
+    "file": "regions/ostbayern.geojson"
+  },
+  {
+    "id": "mittelgebirge",
+    "name": "Fichtelgebirge, Erzgebirge & Thüringen",
+    "file": "regions/mittelgebirge.geojson"
+  },
+  {
+    "id": "alpen",
+    "name": "Bayerische Alpen & Europa",
+    "file": "regions/alpen.geojson"
+  }
+]

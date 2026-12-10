@@ -1,0 +1,478 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.045075,
+          49.051966
+        ]
+      },
+      "properties": {
+        "id": "lappersdorf",
+        "featureType": "resort",
+        "name": "Tremmelhauser Höhe",
+        "sortOrder": 1,
+        "defaultUrl": "https://www.landkreis-regensburg.de/Freizeit-Tourismus/Erleben/Wintersport/Langlaufloipen/",
+        "sources": [
+          {
+            "url": "https://www.landkreis-regensburg.de/Freizeit-Tourismus/Erleben/Wintersport/Langlaufloipen/",
+            "tier": 1,
+            "label": "Landkreis Regensburg"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.7972273,
+          49.0548253
+        ]
+      },
+      "properties": {
+        "id": "hemau",
+        "featureType": "resort",
+        "name": "Langlaufloipe Hemau",
+        "sortOrder": 2,
+        "defaultUrl": "https://rsc-kelheim.de",
+        "sources": [
+          {
+            "url": "https://rsc-kelheim.de",
+            "tier": 1,
+            "label": "RSC Kelheim"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.7076626,
+          49.1544197
+        ]
+      },
+      "properties": {
+        "id": "parsberg",
+        "featureType": "resort",
+        "name": "Loipe Parsberg",
+        "sortOrder": 3,
+        "defaultUrl": "https://facebook.com",
+        "sources": [
+          {
+            "url": "https://facebook.com",
+            "tier": 2,
+            "label": "Facebook"
+          },
+          {
+            "url": "https://heimat-info.de",
+            "tier": 2,
+            "label": "Heimat-Info"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.7058353,
+          48.9926081
+        ]
+      },
+      "properties": {
+        "id": "riedenburg",
+        "featureType": "resort",
+        "name": "Langlaufloipe Riedenburg",
+        "sortOrder": 4,
+        "defaultUrl": "https://skiclub-riedenburg.de/",
+        "sources": [
+          {
+            "url": "https://skiclub-riedenburg.de/",
+            "tier": 1,
+            "label": "Skiclub Riedenburg"
+          },
+          {
+            "url": "https://www.naturpark-altmuehltal.de/freizeit/a-z/langlaufloipe_riedenburg-2534/",
+            "tier": 1,
+            "label": "Naturpark Altmühltal"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.595545,
+          49.3016
+        ]
+      },
+      "properties": {
+        "id": "neumarkt",
+        "featureType": "resort",
+        "name": "Nordic Zentrum Neumarkt-Hilzhofen",
+        "sortOrder": 5,
+        "defaultUrl": "https://www.langlaufneumarkt.de/index.php/loipenplan",
+        "sources": [
+          {
+            "url": "https://www.langlaufneumarkt.de/index.php/loipenplan",
+            "tier": 1,
+            "label": "Loipenplan Neumarkt"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.004782,
+          49.508845
+        ]
+      },
+      "properties": {
+        "id": "rotbuehl",
+        "featureType": "resort",
+        "name": "Langlaufzentrum Rotbühl",
+        "sortOrder": 6,
+        "defaultUrl": "https://sc-montekaolino.com/loipeninformation/",
+        "sources": [
+          {
+            "url": "https://sc-montekaolino.com/loipeninformation/",
+            "tier": 1,
+            "label": "SC Monte Kaolino"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.377204,
+          49.673851
+        ]
+      },
+      "properties": {
+        "id": "fahrenberg",
+        "featureType": "resort",
+        "name": "Skilanglaufzentrum Fahrenberg-Mitterberg",
+        "sortOrder": 7,
+        "defaultUrl": "https://www.oberpfaelzerwald.de/winter/langlauf",
+        "sources": [
+          {
+            "url": "https://www.oberpfaelzerwald.de/winter/langlauf",
+            "tier": 1,
+            "label": "Oberpfälzer Wald"
+          },
+          {
+            "url": "https://www.snow-online.de/langlauf/fahrenberg.html",
+            "tier": 2,
+            "label": "Snow-Online"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.8355998,
+          49.0055707
+        ]
+      },
+      "properties": {
+        "id": "englmar",
+        "featureType": "resort",
+        "name": "Langlaufgebiet St. Englmar",
+        "sortOrder": 8,
+        "defaultUrl": "https://www.urlaubsregion-sankt-englmar.de/informieren/ferienplanung/schnee-und-loipenbericht.html",
+        "sources": [
+          {
+            "url": "https://www.urlaubsregion-sankt-englmar.de/informieren/ferienplanung/schnee-und-loipenbericht.html",
+            "tier": 1,
+            "label": "Urlaubsregion Englmar"
+          },
+          {
+            "url": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+            "tier": 2,
+            "label": "Bayerischer Wald"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.512277,
+          49.507366
+        ]
+      },
+      "properties": {
+        "id": "schoensee",
+        "featureType": "resort",
+        "name": "Nordic Sport Centrum Schönsee",
+        "sortOrder": 9,
+        "defaultUrl": "https://wsvschoensee.de/nordic-sport-zentrum/",
+        "sources": [
+          {
+            "url": "https://wsvschoensee.de/nordic-sport-zentrum/",
+            "tier": 1,
+            "label": "WSV Schönsee"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.065266,
+          48.875906
+        ]
+      },
+      "properties": {
+        "id": "rusel",
+        "featureType": "resort",
+        "name": "DSV nordic aktiv Zentrum Rusel-Oberbreitenau",
+        "sortOrder": 10,
+        "defaultUrl": "https://skiundbike.de",
+        "sources": [
+          {
+            "url": "https://skiundbike.de",
+            "tier": 1,
+            "label": "Ski & Bike"
+          },
+          {
+            "url": "https://bayerischer-wald.de",
+            "tier": 2,
+            "label": "Bayerischer Wald"
+          },
+          {
+            "url": "https://module.tourinfra.com/skiundbike/loipen_uebersicht.php",
+            "tier": 2,
+            "label": "TourInfra"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.990472,
+          49.163286
+        ]
+      },
+      "properties": {
+        "id": "arrach",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Lamer Winkel",
+        "sortOrder": 11,
+        "defaultUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+            "tier": 2,
+            "label": "Bayerischer Wald"
+          },
+          {
+            "url": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
+            "tier": 2,
+            "label": "TourInfra"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.391461,
+          49.75779
+        ]
+      },
+      "properties": {
+        "id": "silberhuette",
+        "featureType": "resort",
+        "name": "Skilanglaufzentrum Silberhütte",
+        "sortOrder": 12,
+        "defaultUrl": "https://www.slz-silberhuette.org/de/loipenstatus/",
+        "sources": [
+          {
+            "url": "https://www.slz-silberhuette.org/de/loipenstatus/",
+            "tier": 1,
+            "label": "SLZ Silberhütte"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.1558412,
+          49.0740126
+        ]
+      },
+      "properties": {
+        "id": "bretterschachten",
+        "featureType": "resort",
+        "name": "Langlaufzentrum Bretterschachten",
+        "sortOrder": 13,
+        "defaultUrl": "https://www.bodenmais.de/schneebericht",
+        "sources": [
+          {
+            "url": "https://www.bodenmais.de/schneebericht",
+            "tier": 1,
+            "label": "Bodenmais"
+          },
+          {
+            "url": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+            "tier": 2,
+            "label": "Bayerischer Wald"
+          },
+          {
+            "url": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
+            "tier": 2,
+            "label": "TourInfra"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.160117,
+          49.101937
+        ]
+      },
+      "properties": {
+        "id": "hohenzollern",
+        "featureType": "resort",
+        "name": "Loipengebiet Bayerisch Eisenstein (Hohenzollern Skistadion)",
+        "sortOrder": 14,
+        "defaultUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+            "tier": 2,
+            "label": "Bayerischer Wald"
+          },
+          {
+            "url": "https://www.bayerischer-wald.org/winter/langlaufen/",
+            "tier": 2,
+            "label": "Bayerischer Wald"
+          },
+          {
+            "url": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
+            "tier": 2,
+            "label": "TourInfra"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.225456,
+          49.173077
+        ]
+      },
+      "properties": {
+        "id": "zeleznaruda",
+        "featureType": "resort",
+        "name": "Železná Ruda",
+        "sortOrder": 15,
+        "defaultUrl": "https://bilestopy.com",
+        "sources": [
+          {
+            "url": "https://bilestopy.com",
+            "tier": 1,
+            "label": "Bílé Stopy"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5748674,
+          48.9410565
+        ]
+      },
+      "properties": {
+        "id": "finsterau",
+        "featureType": "resort",
+        "name": "Langlaufzentrum Mauth-Finsterau",
+        "sortOrder": 17,
+        "defaultUrl": "https://www.ferienregion-nationalpark.de/winter/schneebericht",
+        "sources": [
+          {
+            "url": "https://www.ferienregion-nationalpark.de/winter/schneebericht",
+            "tier": 1,
+            "label": "Ferienregion Nationalpark"
+          },
+          {
+            "url": "https://module.tourinfra.com/nationalpark_ferienregion/loipen_uebersicht.php",
+            "tier": 2,
+            "label": "TourInfra"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7709669,
+          48.8200303
+        ]
+      },
+      "properties": {
+        "id": "haidmuehle",
+        "featureType": "resort",
+        "name": "Loipengebiet Haidmühle–Bischofsreut–Frauenberg",
+        "sortOrder": 18,
+        "defaultUrl": "https://haidmuehle.eu/erlebnisse/erlebnisse_winter/",
+        "sources": [
+          {
+            "url": "https://haidmuehle.eu/erlebnisse/erlebnisse_winter/",
+            "tier": 1,
+            "label": "Gemeinde Haidmühle"
+          },
+          {
+            "url": "https://www.snow-online.de/loipenbericht/langlauf/loipenparadies-haidmuehle-bischofsreut-frauenberg.html",
+            "tier": 2,
+            "label": "Snow-Online"
+          }
+        ]
+      }
+    }
+  ]
+}

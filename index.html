@@ -30,6 +30,8 @@
     #changes-panel[hidden] { display: none; }
     .container { display: flex; flex: 1; overflow: hidden; }
     .table-pane { flex: 0 0 65%; width: 65%; overflow: auto; padding: 15px; background: #fff; border-right: 1px solid #cbd5e1; }
+    .region-filter { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; color: #334155; font-size: 0.88rem; font-weight: 600; }
+    #region-filter { min-width: 0; max-width: 100%; padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 7px; background: #fff; color: #0f172a; font-size: inherit; }
     .map-pane { flex: 0 0 35%; width: 35%; height: 100%; position: relative; }
     #map { width: 100%; height: 100%; }
     table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 0.85rem; }
@@ -66,6 +68,9 @@
     .legend-title { margin: 0 0 8px; font-size: 0.88rem; font-weight: 700; }
     .legend-item { display: flex; align-items: center; gap: 5px; margin: 5px 0; white-space: nowrap; }
     .dot { height: 16px; width: 16px; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 0 1px #cbd5e1; display: inline-block; margin-right: 0; }
+    .loipe-row[hidden] { display: none !important; }
+    .floodlit-trail { filter: drop-shadow(0 0 4px #fde047); }
+    .groomer-marker { display: flex; align-items: center; justify-content: center; border: 0; background: transparent; font-size: 24px; line-height: 1; }
     .mobile-tabs, .mobile-info-panel { display: none; }
     .mobile-area-navigation { display: none; }
     .card-footer { display: block; }
@@ -84,6 +89,8 @@
       #changes-panel { flex: 0 0 auto; padding: 10px 16px; }
       .container { flex: 1 1 auto; min-height: 0; overflow: hidden; }
       .container[data-mobile-view="list"] .table-pane { display: block; flex: 1 1 100%; width: 100%; height: 100%; min-height: 0; overflow: auto; padding: 12px; border: 0; }
+      .region-filter { gap: 6px; margin-bottom: 10px; font-size: 0.82rem; }
+      #region-filter { flex: 1; padding: 7px 8px; }
       .container[data-mobile-view="list"] .map-pane { display: none; }
       .container[data-mobile-view="map"] .table-pane { display: none; }
       .container[data-mobile-view="map"] .map-pane { display: block; flex: 1 1 100%; width: 100%; height: 100%; min-height: 0; }
@@ -165,6 +172,7 @@
 
 <div class="container" data-mobile-view="list">
   <div class="table-pane">
+    <label class="region-filter" for="region-filter"><span>Region</span><select id="region-filter"><option value="all">Alle Regionen</option></select></label>
     <table>
       <thead>
         <tr>
@@ -238,7 +246,10 @@
     function setMobileView(view) {
       container.dataset.mobileView = view;
       mobileTabs.forEach(tab => tab.setAttribute('aria-pressed', String(tab.dataset.mobileView === view)));
-      if (view === 'map') requestAnimationFrame(() => map.invalidateSize());
+      if (view === 'map') requestAnimationFrame(() => {
+        map.invalidateSize();
+        map.fire('mobileviewshown');
+      });
       else mobileInfo.close();
     }
     mobileTabs.forEach(tab => tab.addEventListener('click', () => setMobileView(tab.dataset.mobileView)));
@@ -261,26 +272,54 @@
     L.tileLayer(proto + tileHost + "/{z}/{x}/{y}.png", { attribution: '&copy; OpenStreetMap' }).addTo(map);
 
     const cacheBuster = '?t=' + Date.now();
+    const fetchJson = async file => {
+      const response = await fetch(file + cacheBuster);
+      if (!response.ok) throw new Error(`${file} HTTP ${response.status}`);
+      return response.json();
+    };
+    const fetchOptionalGroomers = async () => {
+      try {
+        const response = await fetch('groomers.json' + cacheBuster);
+        if (response.status === 404) return null;
+        if (!response.ok) throw new Error(`groomers.json HTTP ${response.status}`);
+        return await response.json();
+      } catch (error) {
+        console.warn('Optionale Pistenraupen-Daten nicht verfügbar:', error);
+        return null;
+      }
+    };
 
-    Promise.all([
-      fetch('loipen.json' + cacheBuster).then(res => res.json()),
-      fetch('data.json' + cacheBuster).then(res => res.json())
-    ])
-    .then(([baseLoipen, liveData]) => renderDashboard(map, baseLoipen, liveData, mobileInfo))
+    Promise.all([fetchJson('regions.json'), fetchJson('data.json'), fetchOptionalGroomers()])
+    .then(async ([regions, liveData, groomers]) => {
+      const regionCollections = await Promise.all(regions.map(async region => ({
+        region,
+        collection: await fetchJson(region.file)
+      })));
+      renderDashboard(map, regions, regionCollections, liveData, groomers, mobileInfo);
+    })
     .catch(err => {
-      document.getElementById('changes-text').innerText = "Fehler beim Laden von loipen.json oder data.json. Prüfe die Browser-Konsole (F12).";
+      document.getElementById('changes-text').innerText = "Fehler beim Laden der Regions-, GeoJSON- oder Statusdaten. Prüfe die Browser-Konsole (F12).";
       console.error(err);
     });
   }
 
-  function renderDashboard(map, baseLoipen, liveData, mobileInfo) {
+  function renderDashboard(map, regions, regionCollections, liveData, groomerData, mobileInfo) {
     document.getElementById('last-run').innerText = "Stand: " + (liveData.lastUpdated || "Unbekannt");
     document.getElementById('changes-text').innerText = liveData.changesSummary || "Keine Änderungen gemeldet.";
 
     const updatesMap = {};
     (liveData.loipen || []).forEach(u => { updatesMap[u.id] = u; });
 
-    const merged = baseLoipen.map((base, index) => {
+    const resorts = regionCollections.flatMap(({ region, collection }) => (collection.features || [])
+      .filter(feature => feature.properties?.featureType === 'resort' && feature.geometry?.type === 'Point')
+      .map(feature => ({
+        ...feature.properties,
+        lat: feature.geometry.coordinates[1],
+        lng: feature.geometry.coordinates[0],
+        regionId: region.id,
+        regionName: region.name
+      })));
+    const merged = resorts.map((base, index) => {
       const upd = updatesMap[base.id] || {};
       return {
         ...base,
@@ -301,8 +340,55 @@
     merged.sort((a, b) => (orderMap[a.ampel] - orderMap[b.ampel]) || (a.sortOrder - b.sortOrder));
 
     const tbody = document.getElementById('table-body');
+    const regionFilter = document.getElementById('region-filter');
+    const mapPane = document.querySelector('.map-pane');
     const markers = {};
+    const rows = {};
     const mapsHost = "www." + "google" + ".com";
+
+    regionFilter.innerHTML = '<option value="all">Alle Regionen</option>' + regions.map(region =>
+      `<option value="${escapeHtml(region.id)}">${escapeHtml(region.name)}</option>`
+    ).join('');
+
+    const trailLayers = regionCollections.map(({ region, collection }) => {
+      const trails = (collection.features || []).filter(feature =>
+        feature.properties?.featureType === 'trail' && feature.geometry?.type === 'LineString'
+      );
+      const layer = L.geoJSON({ type: 'FeatureCollection', features: trails }, {
+        style: feature => {
+          const properties = feature.properties || {};
+          const floodlit = properties.floodlit === true;
+          const statusColor = { green: '#16a34a', orange: '#ea580c', red: '#dc2626' }[properties.ampel];
+          return {
+            color: properties.color || statusColor || (floodlit ? '#ca8a04' : '#0f766e'),
+            weight: floodlit ? 4 : 3,
+            opacity: 0.9,
+            dashArray: floodlit ? '8 6' : null,
+            className: floodlit ? 'trail-line floodlit-trail' : 'trail-line'
+          };
+        },
+        onEachFeature: (feature, trail) => {
+          const name = feature.properties?.name;
+          if (name) trail.bindTooltip(escapeHtml(name));
+        }
+      });
+      return { regionId: region.id, layer };
+    });
+
+    const groomers = normalizeFeatureCollection(groomerData);
+    const groomerFeatures = (groomers?.features || []).filter(feature =>
+      feature.type === 'Feature' && feature.geometry?.type === 'Point'
+    );
+    const groomerLayer = L.geoJSON(null, {
+      pointToLayer: (feature, latlng) => L.marker(latlng, {
+        icon: L.divIcon({ className: 'groomer-marker', html: '🚜', iconSize: [30, 30], iconAnchor: [15, 15] }),
+        title: feature.properties?.name || 'Pistenraupe'
+      }),
+      onEachFeature: (feature, marker) => {
+        const label = feature.properties?.name || feature.properties?.id || 'Pistenraupe';
+        marker.bindTooltip(escapeHtml(label));
+      }
+    }).addTo(map);
 
     merged.forEach(item => {
       const gmapsUrl = proto + mapsHost + "/maps/dir/?api=1&destination=" + item.lat + "," + item.lng;
@@ -343,6 +429,7 @@
         const tr = document.createElement('tr');
         tr.id = 'row-' + item.id;
         tr.className = 'loipe-row';
+        tr.dataset.regionId = item.regionId;
         const badgeClass = item.ampel === 'green' ? 'badge-green' : 'badge-orange';
         const badgeLabel = item.ampel === 'green' ? '🟢 Aktuell' : '🟠 Älter';
         const badgeTitle = item.ampel === 'green' ? 'Aktuelle Meldung (< 48h)' : 'Ältere Meldung (> 48h) oder Drittportal';
@@ -373,9 +460,62 @@
         });
 
         tbody.appendChild(tr);
+        rows[item.id] = tr;
       }
     });
+
+    function fitVisibleBounds() {
+      if (!mapPane.clientWidth || !mapPane.clientHeight) return;
+      const bounds = L.latLngBounds([]);
+      merged.forEach(item => {
+        if (regionFilter.value === 'all' || item.regionId === regionFilter.value) bounds.extend([item.lat, item.lng]);
+      });
+      trailLayers.forEach(({ regionId, layer }) => {
+        if (regionFilter.value !== 'all' && regionFilter.value !== regionId) return;
+        const trailBounds = layer.getBounds();
+        if (trailBounds.isValid()) bounds.extend(trailBounds);
+      });
+      groomerLayer.eachLayer(layer => bounds.extend(layer.getLatLng()));
+      if (bounds.isValid()) map.fitBounds(bounds.pad(0.1), { maxZoom: 10 });
+    }
+
+    function applyRegionFilter() {
+      const selectedRegion = regionFilter.value;
+      merged.forEach(item => {
+        const visible = selectedRegion === 'all' || item.regionId === selectedRegion;
+        const marker = markers[item.id];
+        const row = rows[item.id];
+        if (row) row.hidden = !visible;
+        if (visible && !map.hasLayer(marker)) marker.addTo(map);
+        else if (!visible && map.hasLayer(marker)) map.removeLayer(marker);
+      });
+      trailLayers.forEach(({ regionId, layer }) => {
+        const visible = selectedRegion === 'all' || regionId === selectedRegion;
+        if (visible && !map.hasLayer(layer)) layer.addTo(map);
+        else if (!visible && map.hasLayer(layer)) map.removeLayer(layer);
+      });
+      groomerLayer.clearLayers();
+      groomerLayer.addData({
+        type: 'FeatureCollection',
+        features: groomerFeatures.filter(feature => {
+          const itemRegion = feature.properties?.regionId;
+          return selectedRegion === 'all' || !itemRegion || itemRegion === selectedRegion;
+        })
+      });
+      fitVisibleBounds();
+    }
+
+    regionFilter.addEventListener('change', applyRegionFilter);
+    map.on('mobileviewshown', fitVisibleBounds);
+    applyRegionFilter();
     loadLiveWeather(merged.filter(item => item.ampel === 'green' || item.ampel === 'orange'), markers, mobileInfo);
+  }
+
+  function normalizeFeatureCollection(data) {
+    if (data?.type === 'FeatureCollection' && Array.isArray(data.features)) return data;
+    if (data?.type === 'Feature') return { type: 'FeatureCollection', features: [data] };
+    if (Array.isArray(data)) return { type: 'FeatureCollection', features: data };
+    return null;
   }
 
   function loadLiveWeather(items, markers, mobileInfo) {

@@ -1,0 +1,126 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.8409086,
+          50.010455
+        ]
+      },
+      "properties": {
+        "id": "ochsenkopf",
+        "featureType": "resort",
+        "name": "Loipengebiet Ochsenkopf",
+        "sortOrder": 16,
+        "defaultUrl": "https://www.fichtelgebirge.bayern/natur/wintersport/schneebericht-langlauf",
+        "sources": [
+          {
+            "url": "https://www.fichtelgebirge.bayern/natur/wintersport/schneebericht-langlauf",
+            "tier": 1,
+            "label": "Fichtelgebirge"
+          },
+          {
+            "url": "https://module.tourinfra.com/fichtelgebirge/loipen_uebersicht.php",
+            "tier": 2,
+            "label": "TourInfra"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.48744,
+          50.405704
+        ]
+      },
+      "properties": {
+        "id": "klingenthal",
+        "featureType": "resort",
+        "name": "Klingenthal & Mühlleithen",
+        "sortOrder": 19,
+        "defaultUrl": "https://kammloipe.com",
+        "sources": [
+          {
+            "url": "https://kammloipe.com",
+            "tier": 1,
+            "label": "Kammloipe"
+          },
+          {
+            "url": "https://kammloipe.com/die-kammloipe/loipenbericht",
+            "tier": 1,
+            "label": "Kammloipe"
+          },
+          {
+            "url": "https://www.klingenthal.de/tourismus/winter/langlauf/",
+            "tier": 1,
+            "label": "Klingenthal"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.924454,
+          50.409734
+        ]
+      },
+      "properties": {
+        "id": "bozidar",
+        "featureType": "resort",
+        "name": "Boží Dar - Oberwiesenthal",
+        "sortOrder": 20,
+        "defaultUrl": "https://bilestopy.com",
+        "sources": [
+          {
+            "url": "https://www.bozidar.cz/cs/aktivity/zimni/bezecke-lyzovani.html",
+            "tier": 1,
+            "label": "Boží Dar"
+          },
+          {
+            "url": "https://bilestopy.com",
+            "tier": 1,
+            "label": "Bílé Stopy"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.693416,
+          50.706131
+        ]
+      },
+      "properties": {
+        "id": "oberhof",
+        "featureType": "resort",
+        "name": "Langlaufzentrum Oberhof (Rennsteig)",
+        "sortOrder": 21,
+        "defaultUrl": "https://www.thueringer-wald.com/langlauf-aktuell",
+        "sources": [
+          {
+            "url": "https://www.thueringer-wald.com/langlauf-aktuell",
+            "tier": 1,
+            "label": "Thüringer Wald"
+          },
+          {
+            "url": "https://www.wintersportzentrum-thueringen.de/news-detail/oberhof-schaltet-auf-winter",
+            "tier": 1,
+            "label": "Wintersportzentrum Thüringen"
+          }
+        ]
+      }
+    }
+  ]
+}

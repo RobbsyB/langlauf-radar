@@ -1,0 +1,73 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.6225419,
+          47.7113224
+        ]
+      },
+      "properties": {
+        "id": "ruhpolding",
+        "featureType": "resort",
+        "name": "Ruhpolding - Reit im Winkl - Inzell",
+        "sortOrder": 22,
+        "defaultUrl": "https://www.chiemsee-chiemgau.info/schneebericht",
+        "sources": [
+          {
+            "url": "https://www.chiemsee-chiemgau.info/schneebericht",
+            "tier": 1,
+            "label": "Chiemsee-Chiemgau"
+          },
+          {
+            "url": "https://www.inzell.de/schneebericht",
+            "tier": 1,
+            "label": "Gemeinde Inzell"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0205822,
+          47.6731122
+        ]
+      },
+      "properties": {
+        "id": "bayrischzell",
+        "featureType": "resort",
+        "name": "Bayrischzell - Sudelfeld & Schliersee",
+        "sortOrder": 23,
+        "defaultUrl": "https://www.bayrischzell.de/schneebericht",
+        "sources": [
+          {
+            "url": "https://bayrischzell.de",
+            "tier": 1,
+            "label": "Gemeinde Bayrischzell"
+          },
+          {
+            "url": "https://treffpunkt-bayrischzell.de",
+            "tier": 1,
+            "label": "Treffpunkt Bayrischzell"
+          },
+          {
+            "url": "https://www.bayrischzell.de/schneebericht",
+            "tier": 1,
+            "label": "Gemeinde Bayrischzell"
+          },
+          {
+            "url": "https://www.snow-online.de/langlauf/bayrischzell.html",
+            "tier": 2,
+            "label": "Snow-Online"
+          }
+        ]
+      }
+    }
+  ]
+}
