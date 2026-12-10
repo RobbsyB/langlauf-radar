@@ -65,7 +65,7 @@
     .legend { position: absolute; bottom: 20px; left: 10px; background: #fff; padding: 12px 14px; border-radius: 10px; box-shadow: 0 4px 14px rgba(15,23,42,0.16); z-index: 1000; font-size: 0.82rem; }
     .legend-title { margin: 0 0 8px; font-size: 0.88rem; font-weight: 700; }
     .legend-item { display: flex; align-items: center; gap: 5px; margin: 5px 0; white-space: nowrap; }
-    .dot { height: 10px; width: 10px; border-radius: 50%; display: inline-block; margin-right: 5px; }
+    .dot { height: 16px; width: 16px; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 0 1px #cbd5e1; display: inline-block; margin-right: 0; }
     .mobile-tabs, .mobile-info-panel { display: none; }
     .mobile-area-navigation { display: none; }
     .card-footer { display: block; }
@@ -117,7 +117,7 @@
       .legend { bottom: 10px; left: 8px; padding: 7px 9px; font-size: 0.68rem; }
       .legend-title { margin-bottom: 4px; font-size: 0.74rem; }
       .legend-item { gap: 3px; margin: 3px 0; }
-      .legend .dot { width: 8px; height: 8px; margin-right: 2px; }
+      .legend .dot { width: 16px; height: 16px; margin-right: 0; }
       .map-pane.mobile-info-open .legend { display: none; }
       .mobile-info-panel { position: absolute; z-index: 1100; right: 0; bottom: 0; left: 0; display: none; height: 230px; overflow: hidden; padding: 6px 10px; background: #fff; box-shadow: 0 -2px 10px rgba(0,0,0,0.15); }
       .mobile-info-panel.is-open { display: flex; flex-direction: column; }
@@ -182,9 +182,9 @@
     <section id="mobile-info-panel" class="mobile-info-panel" aria-live="polite" aria-label="Loipen-Details"></section>
     <div class="legend">
       <p class="legend-title">Datenstatus</p>
-      <div class="legend-item"><span class="dot" style="background:#16a34a;"></span>🟢 <strong>Aktuell (&lt; 48h)</strong></div>
-      <div class="legend-item"><span class="dot" style="background:#ea580c;"></span>🟠 <strong>Älter / Drittportal</strong></div>
-      <div class="legend-item"><span class="dot" style="background:#dc2626;"></span>🔴 <strong>Kein Saison-Update</strong></div>
+      <div class="legend-item"><span class="dot" style="background:#16a34a;"></span><strong>Aktuell (&lt; 48h)</strong></div>
+      <div class="legend-item"><span class="dot" style="background:#ea580c;"></span><strong>Älter / Drittportal</strong></div>
+      <div class="legend-item"><span class="dot" style="background:#dc2626;"></span><strong>Kein Saison-Update</strong></div>
     </div>
   </div>
 </div>
