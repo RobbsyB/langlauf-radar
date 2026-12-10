@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Langlauf- & Wachs-Radar</title>
+  <script>
+    const proto = "https://";
+    const cdnHost = "cdnjs." + "cloudflare" + ".com";
+    const cdnBase = proto + cdnHost + "/ajax/libs/leaflet/1.9.4";
+
+    const cssLink = document.createElement("link");
+    cssLink.rel = "stylesheet";
+    cssLink.href = cdnBase + "/leaflet.min.css";
+    document.head.appendChild(cssLink);
+  </script>
+  <style>
+    * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { margin: 0; padding: 0; background: #f4f6f9; color: #1e293b; display: flex; flex-direction: column; height: 100vh; }
+    header { background: #0f172a; color: #fff; padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    header h1 { margin: 0; font-size: 1.15rem; }
+    #changes-summary { background: #e0f2fe; border-left: 4px solid #0284c7; padding: 10px 20px; font-size: 0.9rem; color: #0c4a6e; }
+    .container { display: flex; flex: 1; overflow: hidden; }
+    .table-pane { width: 58%; overflow-y: auto; padding: 15px; background: #fff; border-right: 1px solid #cbd5e1; }
+    .map-pane { width: 42%; height: 100%; position: relative; }
+    #map { width: 100%; height: 100%; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+    th { background: #f1f5f9; position: sticky; top: 0; text-align: left; padding: 10px 8px; border-bottom: 2px solid #cbd5e1; z-index: 10; }
+    td { padding: 10px 8px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+    tr.loipe-row { cursor: pointer; transition: background 0.15s; }
+    tr.loipe-row:hover, tr.loipe-row.active-highlight { background: #fef08a !important; }
+    .badge { display: inline-block; padding: 3px 7px; border-radius: 12px; font-weight: 600; font-size: 0.78rem; white-space: nowrap; }
+    .badge-green { background: #dcfce7; color: #166534; }
+    .badge-orange { background: #ffedd5; color: #9a3412; }
+    a { color: #0284c7; text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    .nav-link { display: inline-block; margin-top: 4px; font-size: 0.78rem; background: #f1f5f9; padding: 2px 7px; border-radius: 6px; color: #0f172a; border: 1px solid #cbd5e1; }
+    .nav-link:hover { background: #e2e8f0; text-decoration: none; }
+    .legend { position: absolute; bottom: 20px; left: 10px; background: rgba(255,255,255,0.95); padding: 8px 12px; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.2); z-index: 1000; font-size: 0.8rem; }
+    .dot { height: 10px; width: 10px; border-radius: 50%; display: inline-block; margin-right: 5px; }
+    @media (max-width: 900px) { .container { flex-direction: column-reverse; } .table-pane, .map-pane { width: 100%; height: 50%; } }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>❄️ Langlauf- & Wachs-Radar</h1>
+  <span id="last-run" style="font-size:0.85rem; opacity:0.85;">Lade Daten...</span>
+</header>
+
+<div id="changes-summary">
+  <strong>Änderungen zum letzten Check:</strong> <span id="changes-text">Lade...</span>
+</div>
+
+<div class="container">
+  <div class="table-pane">
+    <p style="margin-top:0; font-size:0.8rem; color:#64748b;">
+      Hinweis: In der Tabelle erscheinen nur aktive/gemeldete Gebiete (🟢 & 🟠). Gebiete ohne Saison-Update (🔴) sind direkt auf der Karte als rote Pins mit Popup sichtbar.
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th>Ampel</th>
+          <th>Gebiet & Navigation</th>
+          <th>Status</th>
+          <th>Details & Schnee (Wachs-Info)</th>
+          <th>Wetter (24–48h)</th>
+          <th>Update & Links</th>
+        </tr>
+      </thead>
+      <tbody id="table-body"></tbody>
+    </table>
+  </div>
+  <div class="map-pane">
+    <div id="map"></div>
+    <div class="legend">
+      <div><span class="dot" style="background:#16a34a;"></span>🟢 Aktuell (< 48h)</div>
+      <div><span class="dot" style="background:#ea580c;"></span>🟠 Älter / Drittportal</div>
+      <div><span class="dot" style="background:#dc2626;"></span>🔴 Kein Saison-Update (nur Popup)</div>
+    </div>
+  </div>
+</div>
+
+<script>
+  const leafletScript = document.createElement("script");
+  leafletScript.src = cdnBase + "/leaflet.min.js";
+  leafletScript.onload = initApp;
+  document.body.appendChild(leafletScript);
+
+  function initApp() {
+    const map = L.map('map').setView([49.35, 12.35], 8);
+    const tileHost = "{s}.tile." + "openstreetmap" + ".org";
+    L.tileLayer(proto + tileHost + "/{z}/{x}/{y}.png", { attribution: '&copy; OpenStreetMap' }).addTo(map);
+
+    const cacheBuster = '?t=' + Date.now();
+
+    Promise.all([
+      fetch('loipen.json' + cacheBuster).then(res => res.json()),
+      fetch('data.json' + cacheBuster).then(res => res.json())
+    ])
+    .then(([baseLoipen, liveData]) => renderDashboard(map, baseLoipen, liveData))
+    .catch(err => {
+      document.getElementById('changes-text').innerText = "Fehler beim Laden von loipen.json oder data.json. Prüfe die Browser-Konsole (F12).";
+      console.error(err);
+    });
+  }
+
+  function renderDashboard(map, baseLoipen, liveData) {
+    document.getElementById('last-run').innerText = "Stand: " + (liveData.lastUpdated || "Unbekannt");
+    document.getElementById('changes-text').innerText = liveData.changesSummary || "Keine Änderungen gemeldet.";
+
+    const updatesMap = {};
+    (liveData.loipen || []).forEach(u => { updatesMap[u.id] = u; });
+
+    const merged = baseLoipen.map((base, index) => {
+      const upd = updatesMap[base.id] || {};
+      return {
+        ...base,
+        sortOrder: base.sortOrder || (index + 1),
+        ampel: upd.ampel || "red",
+        status: upd.status || "Kein Saison-Update",
+        details: upd.details || "Keine Meldung aus aktueller Saison vorhanden.",
+        weather: upd.weather || "–",
+        updated: upd.updated || "Kein Update",
+        sourceUrl: upd.sourceUrl || base.defaultUrl || "#",
+        sourceName: upd.sourceName || "Infoseite",
+        webcamUrl: upd.webcamUrl || ""
+      };
+    });
+
+    const orderMap = { green: 1, orange: 2, red: 3 };
+    const colorMap = { green: "#16a34a", orange: "#ea580c", red: "#dc2626" };
+    merged.sort((a, b) => (orderMap[a.ampel] - orderMap[b.ampel]) || (a.sortOrder - b.sortOrder));
+
+    const tbody = document.getElementById('table-body');
+    const markers = {};
+    const mapsHost = "www." + "google" + ".com";
+
+    merged.forEach(item => {
+      const gmapsUrl = proto + mapsHost + "/maps/dir/?api=1&destination=" + item.lat + "," + item.lng;
+
+      const marker = L.circleMarker([item.lat, item.lng], {
+        radius: item.ampel === 'red' ? 6 : 9,
+        fillColor: colorMap[item.ampel],
+        color: "#fff",
+        weight: 2,
+        fillOpacity: 0.9
+      }).addTo(map);
+
+      const popupHtml = item.ampel === 'red'
+        ? `<strong>${item.name}</strong><br><span style="color:#dc2626;font-weight:bold;">🔴 ${item.status}</span><br><small>${item.details}</small><br><a href="${gmapsUrl}" target="_blank">🧭 Google Maps Route</a>`
+        : `<strong>${item.name}</strong><br><strong>Status:</strong> ${item.status}<br><strong>Schnee:</strong> ${item.details}<br><strong>Wetter:</strong> ${item.weather}<br><a href="${gmapsUrl}" target="_blank">🧭 Google Maps Route</a>`;
+
+      marker.bindPopup(popupHtml);
+      markers[item.id] = marker;
+
+      marker.on('mouseover', function() {
+        this.openPopup();
+        if (item.ampel !== 'red') {
+          const row = document.getElementById('row-' + item.id);
+          if (row) {
+            document.querySelectorAll('tr.loipe-row').forEach(r => r.classList.remove('active-highlight'));
+            row.classList.add('active-highlight');
+            row.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        }
+      });
+
+      marker.on('mouseout', function() {
+        if (item.ampel === 'red') this.closePopup();
+      });
+
+      if (item.ampel !== 'red') {
+        const tr = document.createElement('tr');
+        tr.id = 'row-' + item.id;
+        tr.className = 'loipe-row';
+        const badgeClass = item.ampel === 'green' ? 'badge-green' : 'badge-orange';
+        const badgeLabel = item.ampel === 'green' ? '🟢 Hoch' : '🟠 Mittel';
+        const webcamHtml = item.webcamUrl ? ` · <a href="${item.webcamUrl}" target="_blank">[Webcam]</a>` : '';
+
+        tr.innerHTML = `
+          <td><span class="badge ${badgeClass}">${badgeLabel}</span></td>
+          <td><strong>${item.name}</strong><br><a class="nav-link" href="${gmapsUrl}" target="_blank">🧭 Navigieren</a></td>
+          <td><strong>${item.status}</strong></td>
+          <td>${item.details}</td>
+          <td>${item.weather}</td>
+          <td><small>${item.updated}</small><br><a href="${item.sourceUrl}" target="_blank">${item.sourceName}</a>${webcamHtml}</td>
+        `;
+
+        tr.addEventListener('mouseenter', () => {
+          const m = markers[item.id];
+          if (m) { m.setRadius(14); m.openPopup(); }
+        });
+        tr.addEventListener('mouseleave', () => {
+          const m = markers[item.id];
+          if (m) { m.setRadius(9); m.closePopup(); }
+        });
+
+        tbody.appendChild(tr);
+      }
+    });
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,275 @@
+[
+  {
+    "id": "lappersdorf",
+    "name": "Tremmelhauser Höhe / Lappersdorf",
+    "sortOrder": 1,
+    "lat": 49.0558,
+    "lng": 12.0672,
+    "defaultUrl": "https://landkreis-regensburg.de",
+    "sources": [
+      "https://landkreis-regensburg.de"
+    ]
+  },
+  {
+    "id": "hemau",
+    "name": "Langlaufloipe Hemau",
+    "sortOrder": 2,
+    "lat": 49.0581,
+    "lng": 11.7711,
+    "defaultUrl": "https://rsc-kelheim.de",
+    "sources": [
+      "https://rsc-kelheim.de"
+    ]
+  },
+  {
+    "id": "parsberg",
+    "name": "Loipe Parsberg / Möbelhof",
+    "sortOrder": 3,
+    "lat": 49.1565,
+    "lng": 11.7248,
+    "defaultUrl": "https://facebook.com",
+    "sources": [
+      "https://facebook.com",
+      "https://heimat-info.de"
+    ]
+  },
+  {
+    "id": "riedenburg",
+    "name": "Langlaufloipe Riedenburg",
+    "sortOrder": 4,
+    "lat": 48.9950,
+    "lng": 11.6730,
+    "defaultUrl": "https://skiclub-riedenburg.de",
+    "sources": [
+      "https://skiclub-riedenburg.de",
+      "https://naturpark-altmuehltal.de"
+    ]
+  },
+  {
+    "id": "neumarkt",
+    "name": "Nordic Zentrum Neumarkt-Hilzhofen",
+    "sortOrder": 5,
+    "lat": 49.3082,
+    "lng": 11.5586,
+    "defaultUrl": "https://langlaufneumarkt.de",
+    "sources": [
+      "https://langlaufneumarkt.de"
+    ]
+  },
+  {
+    "id": "rotbuehl",
+    "name": "Langlaufzentrum Rotbühl",
+    "sortOrder": 6,
+    "lat": 49.5126,
+    "lng": 11.9685,
+    "defaultUrl": "https://sc-montekaolino.com",
+    "sources": [
+      "https://sc-montekaolino.com"
+    ]
+  },
+  {
+    "id": "fahrenberg",
+    "name": "Skilanglaufzentrum Fahrenberg-Mitterberg",
+    "sortOrder": 7,
+    "lat": 49.6698,
+    "lng": 12.3533,
+    "defaultUrl": "https://oberpfaelzerwald.de",
+    "sources": [
+      "https://oberpfaelzerwald.de",
+      "https://bergfex.de",
+      "https://snow-online.de"
+    ]
+  },
+  {
+    "id": "englmar",
+    "name": "Grandsberg / St. Englmar",
+    "sortOrder": 8,
+    "lat": 48.9835,
+    "lng": 12.8256,
+    "defaultUrl": "https://urlaubsregion-sankt-englmar.de",
+    "sources": [
+      "https://urlaubsregion-sankt-englmar.de",
+      "https://bayerischer-wald.de"
+    ]
+  },
+  {
+    "id": "schoensee",
+    "name": "Nordic Sport Centrum Schönsee",
+    "sortOrder": 9,
+    "lat": 49.5142,
+    "lng": 12.5645,
+    "defaultUrl": "https://wsvschoensee.de",
+    "sources": [
+      "https://wsvschoensee.de",
+      "https://snow-online.de"
+    ]
+  },
+  {
+    "id": "rusel",
+    "name": "Ruselabsatz / Rusel-Oberbreitenau",
+    "sortOrder": 10,
+    "lat": 48.8758,
+    "lng": 13.0805,
+    "defaultUrl": "https://skiundbike.de",
+    "sources": [
+      "https://skiundbike.de",
+      "https://bayerischer-wald.de"
+    ]
+  },
+  {
+    "id": "arrach",
+    "name": "Arrach-Eck-Riedelstein",
+    "sortOrder": 11,
+    "lat": 49.1645,
+    "lng": 13.0218,
+    "defaultUrl": "https://bayerischer-wald.org",
+    "sources": [
+      "https://bayerischer-wald.org",
+      "https://bergfex.de"
+    ]
+  },
+  {
+    "id": "silberhuette",
+    "name": "Skilanglaufzentrum Silberhütte",
+    "sortOrder": 12,
+    "lat": 49.7615,
+    "lng": 12.4214,
+    "defaultUrl": "http://xn--silberhtte-geb.de",
+    "sources": [
+      "http://xn--silberhtte-geb.de",
+      "https://bergfex.de"
+    ]
+  },
+  {
+    "id": "bretterschachten",
+    "name": "Langlaufzentrum Bretterschachten / Bodenmais",
+    "sortOrder": 13,
+    "lat": 49.0912,
+    "lng": 13.1125,
+    "defaultUrl": "https://bodenmais.de",
+    "sources": [
+      "https://bodenmais.de",
+      "https://bayerischer-wald.de"
+    ]
+  },
+  {
+    "id": "hohenzollern",
+    "name": "Hohenzollern Skistadion / Bayerisch Eisenstein",
+    "sortOrder": 14,
+    "lat": 49.1311,
+    "lng": 13.1492,
+    "defaultUrl": "https://bayerischer-wald.de",
+    "sources": [
+      "https://bayerischer-wald.de",
+      "https://bayerischer-wald.org"
+    ]
+  },
+  {
+    "id": "zeleznaruda",
+    "name": "Železná Ruda / Špičák",
+    "sortOrder": 15,
+    "lat": 49.1558,
+    "lng": 13.2185,
+    "defaultUrl": "https://bilestopy.cz",
+    "sources": [
+      "https://bergfex.com",
+      "https://bilestopy.cz"
+    ]
+  },
+  {
+    "id": "ochsenkopf",
+    "name": "Ochsenkopf / Nordic Parc Fichtelgebirge",
+    "sortOrder": 16,
+    "lat": 50.0195,
+    "lng": 11.8122,
+    "defaultUrl": "https://fichtelgebirge.bayern",
+    "sources": [
+      "https://fichtelgebirge.bayern",
+      "https://erlebnis-ochsenkopf.de"
+    ]
+  },
+  {
+    "id": "finsterau",
+    "name": "Langlaufzentrum Mauth-Finsterau",
+    "sortOrder": 17,
+    "lat": 48.9325,
+    "lng": 13.5681,
+    "defaultUrl": "https://ferienregion-nationalpark.de",
+    "sources": [
+      "https://ferienregion-nationalpark.de",
+      "https://bergfex.de"
+    ]
+  },
+  {
+    "id": "haidmuehle",
+    "name": "Loipenparadies Haidmühle-Bischofsreut / Dreisessel",
+    "sortOrder": 18,
+    "lat": 48.8265,
+    "lng": 13.7742,
+    "defaultUrl": "https://haidmuehle.eu",
+    "sources": [
+      "https://haidmuehle.eu",
+      "https://bergfex.de"
+    ]
+  },
+  {
+    "id": "klingenthal",
+    "name": "Klingenthal / Mühlleithen (Kammloipe)",
+    "sortOrder": 19,
+    "lat": 50.3958,
+    "lng": 12.4825,
+    "defaultUrl": "https://klingenthal.de",
+    "sources": [
+      "https://klingenthal.de",
+      "https://snow-online.de"
+    ]
+  },
+  {
+    "id": "bozidar",
+    "name": "Boží Dar / Oberwiesenthal",
+    "sortOrder": 20,
+    "lat": 50.4095,
+    "lng": 12.9248,
+    "defaultUrl": "https://bozidar.cz",
+    "sources": [
+      "https://bozidar.cz",
+      "https://bilestopy.cz"
+    ]
+  },
+  {
+    "id": "oberhof",
+    "name": "Langlaufzentrum Oberhof (Rennsteig)",
+    "sortOrder": 21,
+    "lat": 50.7088,
+    "lng": 10.7185,
+    "defaultUrl": "https://oberhof.de",
+    "sources": [
+      "https://oberhof.de",
+      "https://thueringer-wald.com"
+    ]
+  },
+  {
+    "id": "ruhpolding",
+    "name": "Ruhpolding / Reit im Winkl / Inzell",
+    "sortOrder": 22,
+    "lat": 47.7125,
+    "lng": 12.6382,
+    "defaultUrl": "https://chiemsee-chiemgau.info",
+    "sources": [
+      "https://chiemsee-chiemgau.info",
+      "https://bergfex.de"
+    ]
+  },
+  {
+    "id": "bayrischzell",
+    "name": "Bayrischzell / Sudelfeld & Schliersee",
+    "sortOrder": 23,
+    "lat": 47.6742,
+    "lng": 12.0155,
+    "defaultUrl": "https://chiemsee-alpenland.de",
+    "sources": [
+      "https://chiemsee-alpenland.de",
+      "https://snow-online.de"
+    ]
+  }
+]
