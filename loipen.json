@@ -5,9 +5,9 @@
     "sortOrder": 1,
     "lat": 49.0558,
     "lng": 12.0672,
-    "defaultUrl": "https://landkreis-regensburg.de",
+    "defaultUrl": "https://www.landkreis-regensburg.de/Freizeit-Tourismus/Erleben/Wintersport/Langlaufloipen/",
     "sources": [
-      "https://landkreis-regensburg.de"
+      "https://www.landkreis-regensburg.de/Freizeit-Tourismus/Erleben/Wintersport/Langlaufloipen/"
     ]
   },
   {
@@ -16,9 +16,9 @@
     "sortOrder": 2,
     "lat": 49.0581,
     "lng": 11.7711,
-    "defaultUrl": "https://rsc-kelheim.de",
+    "defaultUrl": "https://www.landkreis-regensburg.de/Freizeit-Tourismus/Erleben/Wintersport/Langlaufloipen/",
     "sources": [
-      "https://rsc-kelheim.de"
+      "https://www.landkreis-regensburg.de/Freizeit-Tourismus/Erleben/Wintersport/Langlaufloipen/"
     ]
   },
   {
@@ -27,22 +27,20 @@
     "sortOrder": 3,
     "lat": 49.1565,
     "lng": 11.7248,
-    "defaultUrl": "https://facebook.com",
+    "defaultUrl": "https://www.parsberg.de/freizeit-tourismus/langlaufloipen/",
     "sources": [
-      "https://facebook.com",
-      "https://heimat-info.de"
+      "https://www.parsberg.de/freizeit-tourismus/langlaufloipen/"
     ]
   },
   {
     "id": "riedenburg",
     "name": "Langlaufloipe Riedenburg",
     "sortOrder": 4,
-    "lat": 48.9950,
-    "lng": 11.6730,
-    "defaultUrl": "https://skiclub-riedenburg.de",
+    "lat": 48.995,
+    "lng": 11.673,
+    "defaultUrl": "https://www.naturpark-altmuehltal.de/aktiv/langlaufen/",
     "sources": [
-      "https://skiclub-riedenburg.de",
-      "https://naturpark-altmuehltal.de"
+      "https://www.naturpark-altmuehltal.de/aktiv/langlaufen/"
     ]
   },
   {
@@ -51,9 +49,9 @@
     "sortOrder": 5,
     "lat": 49.3082,
     "lng": 11.5586,
-    "defaultUrl": "https://langlaufneumarkt.de",
+    "defaultUrl": "https://www.langlaufneumarkt.de/index.php/loipenplan",
     "sources": [
-      "https://langlaufneumarkt.de"
+      "https://www.langlaufneumarkt.de/index.php/loipenplan"
     ]
   },
   {
@@ -62,9 +60,9 @@
     "sortOrder": 6,
     "lat": 49.5126,
     "lng": 11.9685,
-    "defaultUrl": "https://sc-montekaolino.com",
+    "defaultUrl": "https://sc-montekaolino.com/loipeninformation/",
     "sources": [
-      "https://sc-montekaolino.com"
+      "https://sc-montekaolino.com/loipeninformation/"
     ]
   },
   {
@@ -73,11 +71,9 @@
     "sortOrder": 7,
     "lat": 49.6698,
     "lng": 12.3533,
-    "defaultUrl": "https://oberpfaelzerwald.de",
+    "defaultUrl": "https://www.oberpfaelzerwald.de/winter/langlauf",
     "sources": [
-      "https://oberpfaelzerwald.de",
-      "https://bergfex.de",
-      "https://snow-online.de"
+      "https://www.oberpfaelzerwald.de/winter/langlauf"
     ]
   },
   {
@@ -86,10 +82,9 @@
     "sortOrder": 8,
     "lat": 48.9835,
     "lng": 12.8256,
-    "defaultUrl": "https://urlaubsregion-sankt-englmar.de",
+    "defaultUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
     "sources": [
-      "https://urlaubsregion-sankt-englmar.de",
-      "https://bayerischer-wald.de"
+      "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht"
     ]
   },
   {
@@ -98,10 +93,9 @@
     "sortOrder": 9,
     "lat": 49.5142,
     "lng": 12.5645,
-    "defaultUrl": "https://wsvschoensee.de",
+    "defaultUrl": "https://wsvschoensee.de/langlauf/",
     "sources": [
-      "https://wsvschoensee.de",
-      "https://snow-online.de"
+      "https://wsvschoensee.de/langlauf/"
     ]
   },
   {
@@ -110,10 +104,9 @@
     "sortOrder": 10,
     "lat": 48.8758,
     "lng": 13.0805,
-    "defaultUrl": "https://skiundbike.de",
+    "defaultUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
     "sources": [
-      "https://skiundbike.de",
-      "https://bayerischer-wald.de"
+      "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht"
     ]
   },
   {
@@ -122,10 +115,9 @@
     "sortOrder": 11,
     "lat": 49.1645,
     "lng": 13.0218,
-    "defaultUrl": "https://bayerischer-wald.org",
+    "defaultUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
     "sources": [
-      "https://bayerischer-wald.org",
-      "https://bergfex.de"
+      "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht"
     ]
   },
   {
@@ -134,10 +126,9 @@
     "sortOrder": 12,
     "lat": 49.7615,
     "lng": 12.4214,
-    "defaultUrl": "http://xn--silberhtte-geb.de",
+    "defaultUrl": "http://xn--silberhtte-geb.de/de/loipenstatus/index.php",
     "sources": [
-      "http://xn--silberhtte-geb.de",
-      "https://bergfex.de"
+      "http://xn--silberhtte-geb.de/de/loipenstatus/index.php"
     ]
   },
   {
@@ -146,10 +137,9 @@
     "sortOrder": 13,
     "lat": 49.0912,
     "lng": 13.1125,
-    "defaultUrl": "https://bodenmais.de",
+    "defaultUrl": "https://www.bodenmais.de/schneebericht",
     "sources": [
-      "https://bodenmais.de",
-      "https://bayerischer-wald.de"
+      "https://www.bodenmais.de/schneebericht"
     ]
   },
   {
@@ -158,10 +148,9 @@
     "sortOrder": 14,
     "lat": 49.1311,
     "lng": 13.1492,
-    "defaultUrl": "https://bayerischer-wald.de",
+    "defaultUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
     "sources": [
-      "https://bayerischer-wald.de",
-      "https://bayerischer-wald.org"
+      "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht"
     ]
   },
   {
@@ -170,10 +159,9 @@
     "sortOrder": 15,
     "lat": 49.1558,
     "lng": 13.2185,
-    "defaultUrl": "https://bilestopy.cz",
+    "defaultUrl": "https://bilestopy.cz/oblast/zeleznaruda/",
     "sources": [
-      "https://bergfex.com",
-      "https://bilestopy.cz"
+      "https://bilestopy.cz/oblast/zeleznaruda/"
     ]
   },
   {
@@ -182,10 +170,9 @@
     "sortOrder": 16,
     "lat": 50.0195,
     "lng": 11.8122,
-    "defaultUrl": "https://fichtelgebirge.bayern",
+    "defaultUrl": "https://www.fichtelgebirge.bayern/natur/wintersport/schneebericht-langlauf",
     "sources": [
-      "https://fichtelgebirge.bayern",
-      "https://erlebnis-ochsenkopf.de"
+      "https://www.fichtelgebirge.bayern/natur/wintersport/schneebericht-langlauf"
     ]
   },
   {
@@ -194,10 +181,9 @@
     "sortOrder": 17,
     "lat": 48.9325,
     "lng": 13.5681,
-    "defaultUrl": "https://ferienregion-nationalpark.de",
+    "defaultUrl": "https://www.bergfex.de/bayern/langlaufen/mauth-finsterau/loipen/",
     "sources": [
-      "https://ferienregion-nationalpark.de",
-      "https://bergfex.de"
+      "https://www.bergfex.de/bayern/langlaufen/mauth-finsterau/loipen/"
     ]
   },
   {
@@ -206,10 +192,9 @@
     "sortOrder": 18,
     "lat": 48.8265,
     "lng": 13.7742,
-    "defaultUrl": "https://haidmuehle.eu",
+    "defaultUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
     "sources": [
-      "https://haidmuehle.eu",
-      "https://bergfex.de"
+      "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht"
     ]
   },
   {
@@ -218,10 +203,9 @@
     "sortOrder": 19,
     "lat": 50.3958,
     "lng": 12.4825,
-    "defaultUrl": "https://klingenthal.de",
+    "defaultUrl": "https://www.kammloipe.com/die-kammloipe/loipenbericht",
     "sources": [
-      "https://klingenthal.de",
-      "https://snow-online.de"
+      "https://www.kammloipe.com/die-kammloipe/loipenbericht"
     ]
   },
   {
@@ -230,10 +214,9 @@
     "sortOrder": 20,
     "lat": 50.4095,
     "lng": 12.9248,
-    "defaultUrl": "https://bozidar.cz",
+    "defaultUrl": "https://bilestopy.cz/oblast/bozi-dar/",
     "sources": [
-      "https://bozidar.cz",
-      "https://bilestopy.cz"
+      "https://bilestopy.cz/oblast/bozi-dar/"
     ]
   },
   {
@@ -242,10 +225,9 @@
     "sortOrder": 21,
     "lat": 50.7088,
     "lng": 10.7185,
-    "defaultUrl": "https://oberhof.de",
+    "defaultUrl": "https://www.wintersportzentrum-thueringen.de/news-detail/oberhof-schaltet-auf-winter",
     "sources": [
-      "https://oberhof.de",
-      "https://thueringer-wald.com"
+      "https://www.wintersportzentrum-thueringen.de/news-detail/oberhof-schaltet-auf-winter"
     ]
   },
   {
@@ -254,10 +236,9 @@
     "sortOrder": 22,
     "lat": 47.7125,
     "lng": 12.6382,
-    "defaultUrl": "https://chiemsee-chiemgau.info",
+    "defaultUrl": "https://www.bergfex.de/bayern/langlaufen/ruhpolding/loipen/",
     "sources": [
-      "https://chiemsee-chiemgau.info",
-      "https://bergfex.de"
+      "https://www.bergfex.de/bayern/langlaufen/ruhpolding/loipen/"
     ]
   },
   {
@@ -266,10 +247,9 @@
     "sortOrder": 23,
     "lat": 47.6742,
     "lng": 12.0155,
-    "defaultUrl": "https://chiemsee-alpenland.de",
+    "defaultUrl": "https://www.bayrischzell.de/a-aktuelles-in-bayrischzell",
     "sources": [
-      "https://chiemsee-alpenland.de",
-      "https://snow-online.de"
+      "https://www.bayrischzell.de/a-aktuelles-in-bayrischzell"
     ]
   }
 ]
