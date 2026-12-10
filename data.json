@@ -8,7 +8,7 @@
       "status": "Teilweise gespurt / offen",
       "details": "Messung 10.12.2026, 11:14:47: 30 cm Schnee, 1-km-Runde klassisch und skating gespurt. Naturschnee- und Kunstschneeloipen insgesamt mit 1–2 km bzw. 1–8 km angegeben. Öffentliche Nachtloipe Montag und Donnerstag bis 20:00 Uhr; während Trainingszeiten kein öffentlicher Betrieb.",
       "updated": "10.12.2026, 11:14 Uhr",
-      "sourceName": "SC Monte Kaolino – Loipeninformation",
+      "sourceName": "SC Monte Kaolino",
       "sourceUrl": "https://sc-montekaolino.com/loipeninformation/",
       "webcamUrl": ""
     },
@@ -18,7 +18,7 @@
       "status": "Teilweise gespurt / offen",
       "details": "Statusseite aktualisiert am 10.12.2026 um 11:09 Uhr: 600-m-Trainingsrunde für Klassik und Skating präpariert, Zustand sehr gut; Nachtloipe heute 17:00–21:00 Uhr. 6-km-Skatingloipe eingeschränkt befahrbar, Gasleitungstrasse gewalzt, dünne Auflage. Schneehöhe 30 cm, davon 12 cm Neuschnee (manuell gepflegte Angaben).",
       "updated": "10.12.2026, 11:09 Uhr",
-      "sourceName": "Skilanglaufzentrum Silberhütte – Loipenstatus",
+      "sourceName": "SLZ Silberhütte",
       "sourceUrl": "https://www.slz-silberhuette.org/de/loipenstatus/",
       "webcamUrl": ""
     },
@@ -28,7 +28,7 @@
       "status": "Maschinelle Pflege auf mehreren Abschnitten gemeldet",
       "details": "Offizielle ArcGIS-Loipenkarte: mehrere Routenabschnitte im Bereich Boží Dar mit Maschinenpflege markiert (Osetreni=1). Der Kartenausschnitt weist keine verlässliche Gesamtkilometerzahl, Lauftechnik oder Schneehöhe aus.",
       "updated": "09.12.2026, 12:23 Uhr",
-      "sourceName": "Karlovarský kraj – offizielle Loipenkarte / Bílé Stopy-Daten",
+      "sourceName": "Bílé Stopy",
       "sourceUrl": "https://geo-ags.kr-karlovarsky.cz/arcgis/rest/services/KLM/KLM_trasy/MapServer/5/query?f=json&geometry=12.83%2C50.39%2C12.94%2C50.44&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=false&where=1%3D1",
       "webcamUrl": ""
     },
@@ -38,7 +38,7 @@
       "status": "Unbekannt",
       "details": "Snow-Online führt als letzten Schneefall den 09.12.2026; der aktuelle Eintrag enthält keine belastbare Angabe zu geöffneten oder präparierten Kilometern, Laufstil oder Schneehöhe. Kein aktuelles Betreiber-Update gefunden.",
       "updated": "09.12.2026 (letzter Schneefall; Uhrzeit nicht angegeben)",
-      "sourceName": "Snow-Online – Fahrenberg Loipenbericht",
+      "sourceName": "Snow-Online",
       "sourceUrl": "https://www.snow-online.de/langlauf/fahrenberg.html",
       "webcamUrl": ""
     },
@@ -48,7 +48,7 @@
       "status": "Unbekannt / keine Loipenmeldung",
       "details": "Der eingebettete Bergfex-Loipenbericht ist vom 10.12.2026 um 08:14 Uhr und weist 0,0 km klassisch sowie 0,0 km skating mit „keine Meldung“ aus. Das ist keine bestätigte Schließung; gespurte Kilometer und Schneequalität sind unbekannt.",
       "updated": "10.12.2026, 08:14 Uhr",
-      "sourceName": "Urlaubsregion Sankt Englmar – eingebetteter Bergfex-Loipenbericht",
+      "sourceName": "Urlaubsregion Englmar",
       "sourceUrl": "https://www.urlaubsregion-sankt-englmar.de/informieren/ferienplanung/schnee-und-loipenbericht.html",
       "webcamUrl": ""
     },
@@ -58,7 +58,7 @@
       "status": "Unbekannt",
       "details": "Snow-Online meldet 0 cm Schnee am Berg und im Tal; als letzter Schneefall ist der 10.12.2026 angegeben. Keine Kilometer oder aktuelle Präparierung gemeldet. Die Gemeinde beschreibt die Präparierung als schneeabhängig; eine Bestätigung für den heutigen Betrieb fehlt.",
       "updated": "10.12.2026 (letzter Schneefall; Uhrzeit nicht angegeben)",
-      "sourceName": "Snow-Online – Loipenbericht Haidmühle-Bischofsreut-Frauenberg",
+      "sourceName": "Snow-Online",
       "sourceUrl": "https://www.snow-online.de/loipenbericht/langlauf/loipenparadies-haidmuehle-bischofsreut-frauenberg.html",
       "webcamUrl": ""
     },
@@ -68,7 +68,7 @@
       "status": "Trainingsabschnitt gemeldet; aktueller Betrieb unbestätigt",
       "details": "Thüringer Wintersportzentrum meldete am 27.11.2026 einen 1,5-km-Trainingsabschnitt; technische Schneeproduktion lief. Eine Erweiterung auf 2,5 km war für den 07.12. angekündigt, ist im aktuellen Loipenportal aber nicht bestätigt. Kein aktuelles bestätigendes Update gefunden.",
       "updated": "27.11.2026 (Uhrzeit nicht angegeben)",
-      "sourceName": "Thüringer Wintersportzentrum – Oberhof schaltet auf Winter",
+      "sourceName": "Thüringer Wintersport",
       "sourceUrl": "https://www.wintersportzentrum-thueringen.de/news-detail/oberhof-schaltet-auf-winter",
       "webcamUrl": ""
     },
@@ -78,7 +78,7 @@
       "status": "Geschlossen",
       "details": "WSV-Live-Dashboard meldete am 06.12.2026 um 09:09 Uhr alle 12 Strecken geschlossen; keine Loipe gespurt und 0 cm Schnee. Seitdem wurde kein neuerer Status gefunden.",
       "updated": "06.12.2026, 09:09 Uhr",
-      "sourceName": "WSV Schönsee – Nordic Sport Centrum Live-Dashboard",
+      "sourceName": "WSV Schönsee",
       "sourceUrl": "https://master.dnh2mo6brd2v9.amplifyapp.com/dashboard/",
       "webcamUrl": ""
     },
@@ -88,7 +88,7 @@
       "status": "Geschlossen",
       "details": "Loipenmanager: alle 11 erfassten Loipen geschlossen; für die Rusel-Loipe 0/5,7 km klassisch und skating. Letzte angezeigte Pflege-/Statusmeldung 25.11.2026, 09:30 Uhr.",
       "updated": "25.11.2026, 09:30 Uhr",
-      "sourceName": "Loipenmanager Ski und Bike Deggendorf",
+      "sourceName": "Ski & Bike",
       "sourceUrl": "https://module.tourinfra.com/skiundbike/loipen_uebersicht.php",
       "webcamUrl": ""
     },
@@ -98,7 +98,7 @@
       "status": "Geschlossen",
       "details": "Loipenmanager Bayerischer Wald weist die Loipen im Gebiet Lamer Winkel als geschlossen aus; 0 km gespurt. Letzte einschlägige Meldung am 08.12.2026. Keine aktuelle Schneehöhe ausgewiesen.",
       "updated": "08.12.2026 (Uhrzeit nicht angegeben)",
-      "sourceName": "Loipenmanager ARBERLAND",
+      "sourceName": "Bayerischer Wald",
       "sourceUrl": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
       "webcamUrl": ""
     },
@@ -108,7 +108,7 @@
       "status": "Geschlossen",
       "details": "Loipenmanager führt 18 Strecken des Aktivzentrums Bodenmais am Bretterschachten als geschlossen; 0 km klassisch bzw. skating präpariert. Eine Loipe wurde zuletzt am 30.11.2026 um 15:15 Uhr aktualisiert. Bodenmais meldet Saisonvorbereitung; kein Öffnungstermin bestätigt.",
       "updated": "30.11.2026, 15:15 Uhr",
-      "sourceName": "Loipenmanager ARBERLAND / Bodenmais Schneebericht",
+      "sourceName": "Bodenmais",
       "sourceUrl": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
       "webcamUrl": ""
     },
@@ -118,7 +118,7 @@
       "status": "Geschlossen",
       "details": "Loipenmanager für Bayerisch Eisenstein weist 0 km gespurt aus. Die jüngste Streckenmeldung vom 10.12.2026 um 09:10 Uhr zeigt die Arberhüttenrunde mit 0/8,4 km klassisch und skating; keine präparierte Loipe gemeldet.",
       "updated": "10.12.2026, 09:10 Uhr",
-      "sourceName": "Loipenmanager ARBERLAND",
+      "sourceName": "Bayerischer Wald",
       "sourceUrl": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
       "webcamUrl": ""
     },
@@ -128,7 +128,7 @@
       "status": "Geschlossen",
       "details": "Loipenmanager meldet alle 31 Strecken am Ochsenkopf geschlossen und 0 km klassisch bzw. skating gespurt. Letzte Aktualisierungen der Strecken am 16.11.2026 um 15:38–15:39 Uhr.",
       "updated": "16.11.2026, 15:39 Uhr",
-      "sourceName": "Tourismuszentrale Fichtelgebirge – Loipenmanager",
+      "sourceName": "Fichtelgebirge",
       "sourceUrl": "https://module.tourinfra.com/fichtelgebirge/loipen_uebersicht.php",
       "webcamUrl": "https://www.fichtelgebirge.bayern/webcam"
     },
@@ -138,7 +138,7 @@
       "status": "Geschlossen",
       "details": "Loipenmanager weist alle 8 Strecken im Ski- und Sportzentrum Finsterau mit 0 km klassisch bzw. skating aus. Die jüngste Meldung auf der Wenzlwiese stammt vom 07.12.2026 um 09:06 Uhr.",
       "updated": "07.12.2026, 09:06 Uhr",
-      "sourceName": "Loipenmanager Ferienregion Nationalpark Bayerischer Wald",
+      "sourceName": "Nationalpark",
       "sourceUrl": "https://module.tourinfra.com/nationalpark_ferienregion/loipen_uebersicht.php",
       "webcamUrl": ""
     },
@@ -148,7 +148,7 @@
       "status": "Kein Skilanglauf möglich",
       "details": "Kammloipenbericht aktualisiert am 10.12.2026 um 11:52 Uhr: 15 cm Schnee; die Rollerbahn wurde heute erstmals in diesem Winter gewalzt. Für die Ski-Loipen wird weiterhin „kein Wintersport möglich“ gemeldet; keine klassisch oder skating präparierte Strecke ausgewiesen.",
       "updated": "10.12.2026, 11:52 Uhr",
-      "sourceName": "Arbeitsgemeinschaft Kammloipe – Loipenbericht",
+      "sourceName": "Kammloipe",
       "sourceUrl": "https://www.kammloipe.com/die-kammloipe/loipenbericht",
       "webcamUrl": ""
     },
@@ -158,7 +158,7 @@
       "status": "Geschlossen / nicht präpariert",
       "details": "Inzeller Schneebericht zuletzt am 10.12.2026 aktualisiert; letzter Schneefall 09.12. (2 cm), 55 cm an der Kesselalm und 0 cm in der Ortsmitte. Der aktuelle Loipenbericht kennzeichnet die angezeigten Inzeller Loipen als geschlossen bzw. nicht präpariert. Für Ruhpolding und Reit im Winkl ist damit keine separate aktuelle Öffnung bestätigt.",
       "updated": "10.12.2026 (Uhrzeit nicht angegeben)",
-      "sourceName": "Inzell – Schneebericht und Loipenstatus",
+      "sourceName": "Gemeinde Inzell",
       "sourceUrl": "https://www.inzell.de/schneebericht",
       "webcamUrl": ""
     },
@@ -168,7 +168,7 @@
       "status": "Noch nicht gespurt",
       "details": "Gemeindliche Meldung vom 09.12.2026: Die Loipen können aktuell noch nicht gespurt werden. Der Schneebericht zeigt am 10.12. 50 cm am Berg, 0 cm im Tal und 10 cm Neuschnee in den letzten 24 Stunden; Saisonvorbereitungen laufen. Keine befahrbaren Kilometer gemeldet.",
       "updated": "09.12.2026 (Uhrzeit nicht angegeben)",
-      "sourceName": "Gemeinde Bayrischzell – Aktuelles und Schneebericht",
+      "sourceName": "Bayrischzell",
       "sourceUrl": "https://www.bayrischzell.de/a-aktuelles-in-bayrischzell",
       "webcamUrl": ""
     }
