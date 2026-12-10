@@ -19,9 +19,14 @@
     body { margin: 0; padding: 0; background: #f4f6f9; color: #1e293b; display: flex; flex-direction: column; height: 100vh; }
     header { background: #0f172a; color: #fff; padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
     header h1 { margin: 0; font-size: 1.15rem; }
-    #changes-summary { background: #e0f2fe; border-left: 4px solid #0284c7; padding: 10px 20px; font-size: 0.9rem; color: #0c4a6e; }
+    .header-actions { display: flex; align-items: center; gap: 12px; margin-left: auto; }
+    #last-run { font-size: 0.85rem; opacity: 0.85; }
+    .changes-button { border: 1px solid #475569; border-radius: 999px; padding: 6px 12px; background: #1e293b; color: #f8fafc; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
+    .changes-button:hover, .changes-button[aria-expanded="true"] { background: #334155; }
+    #changes-panel { padding: 10px 20px; background: #f8fafc; border-bottom: 1px solid #cbd5e1; color: #334155; font-size: 0.9rem; }
+    #changes-panel[hidden] { display: none; }
     .container { display: flex; flex: 1; overflow: hidden; }
-    .table-pane { width: 58%; overflow-y: auto; padding: 15px; background: #fff; border-right: 1px solid #cbd5e1; }
+    .table-pane { width: 58%; overflow: auto; padding: 15px; background: #fff; border-right: 1px solid #cbd5e1; }
     .map-pane { width: 42%; height: 100%; position: relative; }
     #map { width: 100%; height: 100%; }
     table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
@@ -32,11 +37,25 @@
     .badge { display: inline-block; padding: 3px 7px; border-radius: 12px; font-weight: 600; font-size: 0.78rem; white-space: nowrap; }
     .badge-green { background: #dcfce7; color: #166534; }
     .badge-orange { background: #ffedd5; color: #9a3412; }
+    .status-cell { min-width: 140px; }
+    .details-list { margin: 0; padding-left: 17px; }
+    .details-list li { margin: 0 0 3px; }
+    .details-list li:last-child { margin-bottom: 0; }
+    .weather-days { display: flex; gap: 8px; min-width: 270px; }
+    .weather-day { display: flex; min-width: 76px; flex-direction: column; align-items: center; gap: 2px; text-align: center; }
+    .weather-day-label, .weather-precip { color: #64748b; font-size: 0.72rem; }
+    .weather-icon { font-size: 1.05rem; line-height: 1.2; }
+    .weather-temp { font-size: 0.75rem; white-space: nowrap; }
+    .snowfall-note { display: block; margin-top: 3px; color: #64748b; }
+    .source-link { display: inline-block; max-width: 190px; overflow: hidden; text-overflow: ellipsis; vertical-align: bottom; white-space: nowrap; }
+    .popup-details { margin: 3px 0; font-size: 0.9em; }
     a { color: #0284c7; text-decoration: none; font-weight: 500; }
     a:hover { text-decoration: underline; }
     .nav-link { display: inline-block; margin-top: 4px; font-size: 0.78rem; background: #f1f5f9; padding: 2px 7px; border-radius: 6px; color: #0f172a; border: 1px solid #cbd5e1; }
     .nav-link:hover { background: #e2e8f0; text-decoration: none; }
-    .legend { position: absolute; bottom: 20px; left: 10px; background: rgba(255,255,255,0.95); padding: 8px 12px; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.2); z-index: 1000; font-size: 0.8rem; }
+    .legend { position: absolute; bottom: 20px; left: 10px; background: #fff; padding: 12px 14px; border-radius: 10px; box-shadow: 0 4px 14px rgba(15,23,42,0.16); z-index: 1000; font-size: 0.82rem; }
+    .legend-title { margin: 0 0 8px; font-size: 0.88rem; font-weight: 700; }
+    .legend-item { display: flex; align-items: center; gap: 5px; margin: 5px 0; white-space: nowrap; }
     .dot { height: 10px; width: 10px; border-radius: 50%; display: inline-block; margin-right: 5px; }
     @media (max-width: 900px) { .container { flex-direction: column-reverse; } .table-pane, .map-pane { width: 100%; height: 50%; } }
   </style>
@@ -45,26 +64,26 @@
 
 <header>
   <h1>❄️ Langlauf- & Wachs-Radar</h1>
-  <span id="last-run" style="font-size:0.85rem; opacity:0.85;">Lade Daten...</span>
+  <div class="header-actions">
+    <span id="last-run">Lade Daten...</span>
+    <button id="changes-toggle" class="changes-button" type="button" aria-expanded="false" aria-controls="changes-panel">Änderungen</button>
+  </div>
 </header>
 
-<div id="changes-summary">
+<section id="changes-panel" aria-label="Änderungen zum letzten Check" hidden>
   <strong>Änderungen zum letzten Check:</strong> <span id="changes-text">Lade...</span>
-</div>
+</section>
 
 <div class="container">
   <div class="table-pane">
-    <p style="margin-top:0; font-size:0.8rem; color:#64748b;">
-      Hinweis: In der Tabelle erscheinen nur aktive/gemeldete Gebiete (🟢 & 🟠). Gebiete ohne Saison-Update (🔴) sind direkt auf der Karte als rote Pins mit Popup sichtbar.
-    </p>
     <table>
       <thead>
         <tr>
-          <th>Ampel</th>
-          <th>Gebiet & Navigation</th>
+          <th>Datenstand</th>
+          <th>Gebiet</th>
           <th>Status</th>
-          <th>Details & Schnee (Wachs-Info)</th>
-          <th>Live-Wetter (heute &amp; morgen)</th>
+          <th>Details &amp; Schneeinfo</th>
+          <th>Wetter</th>
           <th>Update & Links</th>
         </tr>
       </thead>
@@ -74,9 +93,10 @@
   <div class="map-pane">
     <div id="map"></div>
     <div class="legend">
-      <div><span class="dot" style="background:#16a34a;"></span>🟢 Aktuell (< 48h)</div>
-      <div><span class="dot" style="background:#ea580c;"></span>🟠 Älter / Drittportal</div>
-      <div><span class="dot" style="background:#dc2626;"></span>🔴 Kein Saison-Update (nur Popup)</div>
+      <p class="legend-title">Datenstatus</p>
+      <div class="legend-item"><span class="dot" style="background:#16a34a;"></span>🟢 <strong>Aktuell (&lt; 48h)</strong></div>
+      <div class="legend-item"><span class="dot" style="background:#ea580c;"></span>🟠 <strong>Älter / Drittportal</strong></div>
+      <div class="legend-item"><span class="dot" style="background:#dc2626;"></span>🔴 <strong>Kein Saison-Update</strong></div>
     </div>
   </div>
 </div>
@@ -88,6 +108,21 @@
   document.body.appendChild(leafletScript);
 
   function initApp() {
+    const changesToggle = document.getElementById('changes-toggle');
+    const changesPanel = document.getElementById('changes-panel');
+    changesToggle.addEventListener('click', () => {
+      const isExpanded = changesToggle.getAttribute('aria-expanded') === 'true';
+      changesToggle.setAttribute('aria-expanded', String(!isExpanded));
+      changesPanel.hidden = isExpanded;
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !changesPanel.hidden) {
+        changesPanel.hidden = true;
+        changesToggle.setAttribute('aria-expanded', 'false');
+        changesToggle.focus();
+      }
+    });
+
     const map = L.map('map').setView([49.35, 12.35], 8);
     const tileHost = "{s}.tile." + "openstreetmap" + ".org";
     L.tileLayer(proto + tileHost + "/{z}/{x}/{y}.png", { attribution: '&copy; OpenStreetMap' }).addTo(map);
@@ -120,6 +155,7 @@
         ampel: upd.ampel || "red",
         status: upd.status || "Kein Saison-Update",
         details: upd.details || "Keine Meldung aus aktueller Saison vorhanden.",
+        lastSnowfall: upd.lastSnowfall || "",
         updated: upd.updated || "Kein Update",
         sourceUrl: upd.sourceUrl || base.defaultUrl || "#",
         sourceName: upd.sourceName || "Infoseite",
@@ -147,8 +183,8 @@
       }).addTo(map);
 
       const popupHtml = item.ampel === 'red'
-        ? `<strong>${item.name}</strong><br><span style="color:#dc2626;font-weight:bold;">🔴 ${item.status}</span><br><small>${item.details}</small><br><a href="${gmapsUrl}" target="_blank">🧭 Google Maps Route</a>`
-        : `<strong>${item.name}</strong><br><strong>Status:</strong> ${item.status}<br><strong>Schnee:</strong> ${item.details}<br><strong>Wetter:</strong> <span id="popup-weather-${item.id}">Live-Wetter wird geladen …</span><br><a href="${gmapsUrl}" target="_blank">🧭 Google Maps Route</a>`;
+        ? `<strong>${escapeHtml(item.name)}</strong><br><span style="color:#dc2626;font-weight:bold;">🔴 ${escapeHtml(item.status)}</span><div class="popup-details">${formatDetails(item.details)}</div><a href="${gmapsUrl}" target="_blank" rel="noopener">🧭 Google Maps Route</a>`
+        : `<strong>${escapeHtml(item.name)}</strong><br><strong>Status:</strong> ${escapeHtml(item.status)}<div class="popup-details"><strong>Schnee:</strong> ${formatDetails(item.details)}</div><strong>Wetter:</strong> <span id="popup-weather-${escapeHtml(item.id)}">Live-Wetter wird geladen …</span><br><a href="${gmapsUrl}" target="_blank" rel="noopener">🧭 Google Maps Route</a>`;
 
       marker.bindPopup(popupHtml);
       markers[item.id] = marker;
@@ -178,16 +214,20 @@
         tr.id = 'row-' + item.id;
         tr.className = 'loipe-row';
         const badgeClass = item.ampel === 'green' ? 'badge-green' : 'badge-orange';
-        const badgeLabel = item.ampel === 'green' ? '🟢 Hoch' : '🟠 Mittel';
-        const webcamHtml = item.webcamUrl ? ` · <a href="${item.webcamUrl}" target="_blank">[Webcam]</a>` : '';
+        const badgeLabel = item.ampel === 'green' ? '🟢 Aktuell (&lt; 48h)' : '🟠 Älter / Drittportal';
+        const webcamHtml = item.webcamUrl ? ` <a href="${escapeHtml(item.webcamUrl)}" target="_blank" rel="noopener">[Webcam]</a>` : '';
+        const snowfall = String(item.lastSnowfall || '').trim();
+        const snowfallHtml = snowfall
+          ? `<small class="snowfall-note">❄️ Schneefall: ${escapeHtml(snowfall)}</small>`
+          : '';
 
         tr.innerHTML = `
           <td><span class="badge ${badgeClass}">${badgeLabel}</span></td>
-          <td><strong>${item.name}</strong><br><a class="nav-link" href="${gmapsUrl}" target="_blank">🧭 Navigieren</a></td>
-          <td><strong>${item.status}</strong></td>
-          <td>${item.details}</td>
+          <td><strong>${escapeHtml(item.name)}</strong><br><a class="nav-link" href="${gmapsUrl}" target="_blank" rel="noopener">🧭 Navigieren</a></td>
+          <td class="status-cell"><strong>${escapeHtml(item.status)}</strong></td>
+          <td>${formatDetails(item.details)}</td>
           <td id="weather-${item.id}">Live-Wetter wird geladen …</td>
-          <td><small>${item.updated}</small><br><a href="${item.sourceUrl}" target="_blank">${item.sourceName}</a>${webcamHtml}</td>
+          <td><small>${escapeHtml(item.updated)}</small>${snowfallHtml}<br><a class="source-link" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener" title="${escapeHtml(item.sourceName)}">${escapeHtml(item.sourceName)}</a>${webcamHtml}</td>
         `;
 
         tr.addEventListener('mouseenter', () => {
@@ -202,7 +242,7 @@
         tbody.appendChild(tr);
       }
     });
-    loadLiveWeather(merged.filter(item => item.ampel !== 'red'));
+    loadLiveWeather(merged.filter(item => item.ampel === 'green' || item.ampel === 'orange'));
   }
 
   function loadLiveWeather(items) {
@@ -211,10 +251,9 @@
     const params = new URLSearchParams({
       latitude: items.map(item => item.lat).join(','),
       longitude: items.map(item => item.lng).join(','),
-      current: 'relative_humidity_2m',
-      daily: 'temperature_2m_min,temperature_2m_max,precipitation_sum,precipitation_probability_max,rain_sum,snowfall_sum',
+      daily: 'weather_code,temperature_2m_min,temperature_2m_max,precipitation_sum',
       timezone: 'Europe/Berlin',
-      forecast_days: '2'
+      forecast_days: '3'
     });
     const url = `https://api.open-meteo.com/v1/forecast?${params.toString()}`;
 
@@ -229,7 +268,7 @@
           const weather = results[index];
           const cell = document.getElementById('weather-' + item.id);
           const popupWeather = document.getElementById('popup-weather-' + item.id);
-          if (!weather || weather.error || !weather.daily || !weather.current) {
+          if (!weather || weather.error || !weather.daily) {
             item.liveWeatherHtml = '<small>Live-Wetter nicht verfügbar</small>';
             if (cell) cell.textContent = 'Live-Wetter nicht verfügbar';
             if (popupWeather) popupWeather.textContent = 'Live-Wetter nicht verfügbar';
@@ -237,24 +276,19 @@
           }
 
           const daily = weather.daily;
-          const temperatures = [...(daily.temperature_2m_min || []), ...(daily.temperature_2m_max || [])];
-          const validTemperatures = temperatures.filter(Number.isFinite);
-          if (!validTemperatures.length) {
+          if (!Array.isArray(daily.time) || daily.time.length < 3) {
             item.liveWeatherHtml = '<small>Live-Wetter nicht verfügbar</small>';
             if (cell) cell.textContent = 'Live-Wetter nicht verfügbar';
             if (popupWeather) popupWeather.textContent = 'Live-Wetter nicht verfügbar';
             return;
           }
 
-          const min = Math.min(...validTemperatures).toFixed(1);
-          const max = Math.max(...validTemperatures).toFixed(1);
-          const precipitation = (daily.precipitation_sum || []).reduce((sum, value) => sum + (Number(value) || 0), 0).toFixed(1);
-          const rain = (daily.rain_sum || []).reduce((sum, value) => sum + (Number(value) || 0), 0).toFixed(1);
-          const snow = (daily.snowfall_sum || []).reduce((sum, value) => sum + (Number(value) || 0), 0).toFixed(1);
-          const probabilities = (daily.precipitation_probability_max || []).filter(Number.isFinite);
-          const probability = probabilities.length ? Math.max(...probabilities) : null;
-          const humidity = weather.current.relative_humidity_2m;
-          const markup = `<strong>${min}°C bis ${max}°C</strong><br><small>Niederschlag: ${precipitation} mm (Regen ${rain} mm · Schnee ${snow} cm)${probability === null ? '' : ` · max. Chance ${probability}%`}<br>Luftfeuchte aktuell: ${humidity ?? '–'}%</small>`;
+          const markup = `<div class="weather-days">${daily.time.slice(0, 3).map((date, dayIndex) => {
+            const min = formatTemperature(daily.temperature_2m_min?.[dayIndex]);
+            const max = formatTemperature(daily.temperature_2m_max?.[dayIndex]);
+            const precipitation = formatMillimeters(daily.precipitation_sum?.[dayIndex]);
+            return `<div class="weather-day"><strong class="weather-day-label">${dayLabel(date, dayIndex)}</strong><span class="weather-icon" aria-hidden="true">${weatherIcon(daily.weather_code?.[dayIndex])}</span><span class="weather-temp">${min} / ${max}</span><small class="weather-precip">${precipitation} mm</small></div>`;
+          }).join('')}</div>`;
 
           item.liveWeatherHtml = markup;
           if (cell) cell.innerHTML = markup;
@@ -271,6 +305,51 @@
           if (popupWeather) popupWeather.textContent = 'Live-Wetter nicht verfügbar';
         });
       });
+  }
+
+  function escapeHtml(value) {
+    return String(value ?? '').replace(/[&<>"']/g, character => ({
+      '&': '&amp;',
+      '<': '&lt;',
+      '>': '&gt;',
+      '"': '&quot;',
+      "'": '&#39;'
+    })[character]);
+  }
+
+  function formatDetails(value) {
+    const points = String(value ?? '').split(/;|\r?\n/).map(point => point.trim()).filter(Boolean);
+    if (points.length > 1) {
+      return `<ul class="details-list">${points.map(point => `<li>${escapeHtml(point)}</li>`).join('')}</ul>`;
+    }
+    return escapeHtml(points[0] || '–');
+  }
+
+  function formatTemperature(value) {
+    return Number.isFinite(value) ? `${Math.round(value)}°` : '–';
+  }
+
+  function formatMillimeters(value) {
+    return Number.isFinite(value)
+      ? value.toLocaleString('de-DE', { minimumFractionDigits: 1, maximumFractionDigits: 1 })
+      : '–';
+  }
+
+  function dayLabel(date, index) {
+    if (index === 0) return 'Heute';
+    if (index === 1) return 'Morgen';
+    const dateAtNoonUtc = new Date(`${date}T12:00:00Z`);
+    return new Intl.DateTimeFormat('de-DE', { weekday: 'short', timeZone: 'Europe/Berlin' }).format(dateAtNoonUtc);
+  }
+
+  function weatherIcon(code) {
+    if (code === 0) return '☀️';
+    if ([1, 2].includes(code)) return '⛅';
+    if (code === 3) return '☁️';
+    if ([45, 48].includes(code)) return '🌫️';
+    if ([51, 53, 55, 56, 57, 61, 63, 65, 66, 67, 80, 81, 82, 95, 96, 99].includes(code)) return '🌧️';
+    if ([71, 73, 75, 77, 85, 86].includes(code)) return '❄️';
+    return '☁️';
   }
 </script>
 </body>
