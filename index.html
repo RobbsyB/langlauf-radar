@@ -289,13 +289,28 @@
       }
     };
 
-    Promise.all([fetchJson('regions.json'), fetchJson('data.json'), fetchOptionalGroomers()])
-    .then(async ([regions, liveData, groomers]) => {
+    const fetchOptionalTrailIndex = async () => {
+      try {
+        const response = await fetch('trails/trails-index.json?t=' + Date.now());
+        if (response.status === 404) return [];
+        if (!response.ok) throw new Error(`trails/trails-index.json HTTP ${response.status}`);
+        const trailIndex = await response.json();
+        return Array.isArray(trailIndex.availableTrails)
+          ? trailIndex.availableTrails.filter(id => typeof id === 'string')
+          : [];
+      } catch (error) {
+        console.warn('Optionale Loipendaten nicht verfügbar:', error);
+        return [];
+      }
+    };
+
+    Promise.all([fetchJson('regions.json'), fetchJson('data.json'), fetchOptionalGroomers(), fetchOptionalTrailIndex()])
+    .then(async ([regions, liveData, groomers, availableTrails]) => {
       const regionCollections = await Promise.all(regions.map(async region => ({
         region,
         collection: await fetchJson(region.file)
       })));
-      renderDashboard(map, regions, regionCollections, liveData, groomers, mobileInfo);
+      renderDashboard(map, regions, regionCollections, liveData, groomers, availableTrails, mobileInfo);
     })
     .catch(err => {
       document.getElementById('changes-text').innerText = "Fehler beim Laden der Regions-, GeoJSON- oder Statusdaten. Prüfe die Browser-Konsole (F12).";
@@ -303,7 +318,7 @@
     });
   }
 
-  function renderDashboard(map, regions, regionCollections, liveData, groomerData, mobileInfo) {
+  function renderDashboard(map, regions, regionCollections, liveData, groomerData, availableTrails, mobileInfo) {
     document.getElementById('last-run').innerText = "Stand: " + (liveData.lastUpdated || "Unbekannt");
     document.getElementById('changes-text').innerText = liveData.changesSummary || "Keine Änderungen gemeldet.";
 
@@ -334,6 +349,7 @@
         webcamUrl: upd.webcamUrl || ""
       };
     });
+    const resortById = Object.fromEntries(merged.map(item => [item.id, item]));
 
     const orderMap = { green: 1, orange: 2, red: 3 };
     const colorMap = { green: "#16a34a", orange: "#ea580c", red: "#dc2626" };
@@ -344,6 +360,10 @@
     const mapPane = document.querySelector('.map-pane');
     const markers = {};
     const rows = {};
+    const trailDataCache = new Map();
+    const resortTrailLayers = new Map();
+    const trailLayerGroup = L.layerGroup().addTo(map);
+    const availableTrailIds = new Set(availableTrails);
     const mapsHost = "www." + "google" + ".com";
 
     regionFilter.innerHTML = '<option value="all">Alle Regionen</option>' + regions.map(region =>
@@ -374,6 +394,58 @@
       });
       return { regionId: region.id, layer };
     });
+
+    function buildTrailPopup(feature) {
+      const properties = feature.properties || {};
+      const name = properties.name ? escapeHtml(properties.name) : 'Loipe';
+      const groomingValue = String(properties.grooming || '').toLowerCase();
+      const groomingParts = groomingValue.split(/[;+]/).map(value => value.trim()).filter(Boolean);
+      const groomingLabels = groomingParts
+        .map(value => ({ classic: 'Klassisch', skating: 'Skating' }[value]))
+        .filter(Boolean);
+      const grooming = groomingLabels.length
+        ? `<br><strong>Laufstil:</strong> ${escapeHtml([...new Set(groomingLabels)].join(' & '))}`
+        : '';
+      return `<strong>${name}</strong>${grooming}`;
+    }
+
+    function loadResortTrails(resortId) {
+      if (!availableTrailIds.has(resortId)) return Promise.resolve(null);
+
+      const cached = trailDataCache.get(resortId);
+      if (cached) return cached.promise;
+
+      const cacheEntry = { data: null, layer: null, promise: null };
+      cacheEntry.promise = fetch(`trails/${encodeURIComponent(resortId)}.geojson?t=${Date.now()}`)
+        .then(response => {
+          if (response.status === 404) return null;
+          if (!response.ok) throw new Error(`trails/${resortId}.geojson HTTP ${response.status}`);
+          return response.json();
+        })
+        .then(data => {
+          cacheEntry.data = data;
+          if (!data) return null;
+          const layer = L.geoJSON(data, {
+            filter: feature => feature.geometry?.type === 'LineString',
+            style: { color: '#0284c7', weight: 3.5, opacity: 0.85 },
+            onEachFeature: (feature, trail) => trail.bindPopup(buildTrailPopup(feature))
+          });
+          cacheEntry.layer = layer;
+          resortTrailLayers.set(resortId, layer);
+          const item = resortById[resortId];
+          if (item && (regionFilter.value === 'all' || item.regionId === regionFilter.value)) {
+            trailLayerGroup.addLayer(layer);
+          }
+          return data;
+        })
+        .catch(error => {
+          console.warn(`Loipendaten für ${resortId} konnten nicht geladen werden:`, error);
+          return null;
+        });
+
+      trailDataCache.set(resortId, cacheEntry);
+      return cacheEntry.promise;
+    }
 
     const groomers = normalizeFeatureCollection(groomerData);
     const groomerFeatures = (groomers?.features || []).filter(feature =>
@@ -406,10 +478,12 @@
       markers[item.id] = marker;
 
       marker.on('click', () => {
+        loadResortTrails(item.id);
         if (window.innerWidth <= 768) mobileInfo.show(item);
       });
 
       marker.on('mouseover', function() {
+        loadResortTrails(item.id);
         if (window.innerWidth > 768) this.openPopup();
         if (window.innerWidth > 768 && item.ampel !== 'red') {
           const row = document.getElementById('row-' + item.id);
@@ -448,6 +522,7 @@
         `;
 
         tr.addEventListener('mouseenter', () => {
+          loadResortTrails(item.id);
           const m = markers[item.id];
           if (m) {
             m.setRadius(14);
@@ -458,6 +533,7 @@
           const m = markers[item.id];
           if (m) { m.setRadius(9); m.closePopup(); }
         });
+        tr.addEventListener('click', () => loadResortTrails(item.id));
 
         tbody.appendChild(tr);
         rows[item.id] = tr;
@@ -494,6 +570,12 @@
         if (visible && !map.hasLayer(layer)) layer.addTo(map);
         else if (!visible && map.hasLayer(layer)) map.removeLayer(layer);
       });
+      resortTrailLayers.forEach((layer, resortId) => {
+        const item = resortById[resortId];
+        const visible = item && (selectedRegion === 'all' || item.regionId === selectedRegion);
+        if (visible && !trailLayerGroup.hasLayer(layer)) trailLayerGroup.addLayer(layer);
+        else if (!visible && trailLayerGroup.hasLayer(layer)) trailLayerGroup.removeLayer(layer);
+      });
       groomerLayer.clearLayers();
       groomerLayer.addData({
         type: 'FeatureCollection',
@@ -506,6 +588,14 @@
     }
 
     regionFilter.addEventListener('change', applyRegionFilter);
+    map.on('zoomend', () => {
+      if (map.getZoom() < 11) return;
+      const bounds = map.getBounds();
+      merged.forEach(item => {
+        const marker = markers[item.id];
+        if (marker && map.hasLayer(marker) && bounds.contains(marker.getLatLng())) loadResortTrails(item.id);
+      });
+    });
     map.on('mobileviewshown', fitVisibleBounds);
     applyRegionFilter();
     loadLiveWeather(merged.filter(item => item.ampel === 'green' || item.ampel === 'orange'), markers, mobileInfo);
