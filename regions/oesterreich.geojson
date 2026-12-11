@@ -44,12 +44,12 @@
         "featureType": "resort",
         "name": "Langlaufregion Ramsau am Dachstein",
         "sortOrder": 2,
-        "defaultUrl": "https://www.ramsau.com/de/langlaufen.html",
+        "defaultUrl": "https://www.schladming-dachstein.at/de/aktivitaeten/langlaufen/geoeffnete-loipen",
         "sources": [
           {
-            "url": "https://www.ramsau.com/de/langlaufen.html",
+            "url": "https://www.schladming-dachstein.at/de/aktivitaeten/langlaufen/geoeffnete-loipen",
             "tier": 1,
-            "label": "Ramsau am Dachstein"
+            "label": "Ramsau Loipenbericht"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=47.4215145&mlon=13.6548793#map=16/47.4215145/13.6548793",
@@ -73,12 +73,17 @@
         "featureType": "resort",
         "name": "Langlaufregion Achensee",
         "sortOrder": 3,
-        "defaultUrl": "https://www.achensee.com/de/winterurlaub/langlaufen-tirol-oesterreich/",
+        "defaultUrl": "https://www.achensee.com/de/live/schneebericht/",
         "sources": [
           {
-            "url": "https://www.achensee.com/de/winterurlaub/langlaufen-tirol-oesterreich/",
+            "url": "https://www.achensee.com/de/live/schneebericht/",
             "tier": 1,
-            "label": "Achensee"
+            "label": "Achensee Schneebericht"
+          },
+          {
+            "url": "https://maps.achensee.com/v2/de/gdi_winter/2d/-1/category/12/47.48832500495756/11.648254394531252/18367/-1/",
+            "tier": 1,
+            "label": "Achensee Winterkarte"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=47.4395848&mlon=11.6881811#map=16/47.4395848/11.6881811",
@@ -102,12 +107,12 @@
         "featureType": "resort",
         "name": "Langlaufgebiet Tannheimer Tal",
         "sortOrder": 4,
-        "defaultUrl": "https://www.tannheimertal.com/de/erleben/winter/langlaufen",
+        "defaultUrl": "https://www.tannheimertal.com/de/erleben/winter/langlaufen/geoeffnete-loipen",
         "sources": [
           {
-            "url": "https://www.tannheimertal.com/de/erleben/winter/langlaufen",
+            "url": "https://www.tannheimertal.com/de/erleben/winter/langlaufen/geoeffnete-loipen",
             "tier": 1,
-            "label": "Tannheimer Tal"
+            "label": "Tannheimer Loipen"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=47.499369&mlon=10.516194#map=16/47.499369/10.516194",
@@ -131,12 +136,12 @@
         "featureType": "resort",
         "name": "Koasalauf-Region St. Johann in Tirol",
         "sortOrder": 5,
-        "defaultUrl": "https://www.kitzalps.cc/de/stjo/aktuelles/loipen-status.html",
+        "defaultUrl": "https://www.kitzbueheler-alpen.com/de/stjo/aktuelles/loipen-status.html",
         "sources": [
           {
-            "url": "https://www.kitzalps.cc/de/stjo/aktuelles/loipen-status.html",
+            "url": "https://www.kitzbueheler-alpen.com/de/stjo/aktuelles/loipen-status.html",
             "tier": 1,
-            "label": "St. Johann in Tirol"
+            "label": "St. Johann Loipen"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=47.5264771&mlon=12.4216239#map=16/47.5264771/12.4216239",
@@ -160,12 +165,12 @@
         "featureType": "resort",
         "name": "Langlaufgebiet Pillerseetal",
         "sortOrder": 6,
-        "defaultUrl": "https://www.pillerseetal.at/de/pital/aktuelles/loipen-status.html",
+        "defaultUrl": "https://www.kitzbueheler-alpen.com/de/pital/aktuelles/loipen-status.html",
         "sources": [
           {
-            "url": "https://www.pillerseetal.at/de/pital/aktuelles/loipen-status.html",
+            "url": "https://www.kitzbueheler-alpen.com/de/pital/aktuelles/loipen-status.html",
             "tier": 1,
-            "label": "Pillerseetal"
+            "label": "Pillerseetal Loipen"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=47.4702484&mlon=12.6221827#map=16/47.4702484/12.6221827",
@@ -247,12 +252,12 @@
         "featureType": "resort",
         "name": "Langlaufgebiet Galtür-Paznaun",
         "sortOrder": 9,
-        "defaultUrl": "https://www.galtuer.com/de/winter/langlaufen",
+        "defaultUrl": "https://www.galtuer.com/de/winter/skigebiet-silvapark/geoeffnete-anlagen?type=cross-country",
         "sources": [
           {
-            "url": "https://www.galtuer.com/de/winter/langlaufen",
+            "url": "https://www.galtuer.com/de/winter/skigebiet-silvapark/geoeffnete-anlagen?type=cross-country",
             "tier": 1,
-            "label": "Galtür"
+            "label": "Galtür Loipenstatus"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.9665299&mlon=10.1899473#map=16/46.9665299/10.1899473",
@@ -363,12 +368,12 @@
         "featureType": "resort",
         "name": "Pinzga-Loipe Zell am See-Kaprun",
         "sortOrder": 13,
-        "defaultUrl": "https://www.zellamsee-kaprun.com/de/sport/winter/langlaufen",
+        "defaultUrl": "https://www.zellamsee-kaprun.com/de/sport/winter/langlaufen/langlaufkarte",
         "sources": [
           {
-            "url": "https://www.zellamsee-kaprun.com/de/sport/winter/langlaufen",
+            "url": "https://www.zellamsee-kaprun.com/de/sport/winter/langlaufen/langlaufkarte",
             "tier": 1,
-            "label": "Zell am See-Kaprun"
+            "label": "Zell Langlaufkarte"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=47.287859&mlon=12.7742678#map=16/47.287859/12.7742678",
@@ -479,12 +484,12 @@
         "featureType": "resort",
         "name": "Langlaufdorf Faistenau",
         "sortOrder": 17,
-        "defaultUrl": "https://www.fuschlseeregion.com/de/winter/langlaufen/faistenau",
+        "defaultUrl": "https://www.langlaufdorf.at/news.html",
         "sources": [
           {
-            "url": "https://www.fuschlseeregion.com/de/winter/langlaufen/faistenau",
+            "url": "https://www.langlaufdorf.at/news.html",
             "tier": 1,
-            "label": "Fuschlseeregion"
+            "label": "Faistenau Schneebericht"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=47.7688889&mlon=13.2319444#map=16/47.7688889/13.2319444",
@@ -508,12 +513,12 @@
         "featureType": "resort",
         "name": "Langlaufregion Bregenzerwald",
         "sortOrder": 18,
-        "defaultUrl": "https://www.bregenzerwald.at/aktivitaet/langlaufen/",
+        "defaultUrl": "https://www.bregenzerwald.at/berichte/loipenbericht/",
         "sources": [
           {
-            "url": "https://www.bregenzerwald.at/aktivitaet/langlaufen/",
+            "url": "https://www.bregenzerwald.at/berichte/loipenbericht/",
             "tier": 1,
-            "label": "Bregenzerwald"
+            "label": "Bregenzerwald Loipen"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=47.4579&mlon=9.959#map=16/47.4579/9.959",
@@ -537,12 +542,12 @@
         "featureType": "resort",
         "name": "Langlaufregion Bad Mitterndorf-Tauplitzalm",
         "sortOrder": 19,
-        "defaultUrl": "https://www.schladming-dachstein.at/en/activities/cross-country-skiing",
+        "defaultUrl": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Region/Winterfrische/Langlaufen/Loipenbericht-Ausseerland",
         "sources": [
           {
-            "url": "https://www.schladming-dachstein.at/en/activities/cross-country-skiing",
+            "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Region/Winterfrische/Langlaufen/Loipenbericht-Ausseerland",
             "tier": 1,
-            "label": "Schladming-Dachstein"
+            "label": "Ausseerland Loipenbericht"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=47.5452136&mlon=13.9293052#map=16/47.5452136/13.9293052",
@@ -566,12 +571,12 @@
         "featureType": "resort",
         "name": "Jogllandloipe St. Jakob im Walde",
         "sortOrder": 20,
-        "defaultUrl": "https://www.joglland-waldheimat.at/aktivitaeten/langlaufen/",
+        "defaultUrl": "https://www.orthofer.at/at/natur-bewegen/langlaufen/schneebericht",
         "sources": [
           {
-            "url": "https://www.joglland-waldheimat.at/aktivitaeten/langlaufen/",
+            "url": "https://www.orthofer.at/at/natur-bewegen/langlaufen/schneebericht",
             "tier": 1,
-            "label": "Joglland-Waldheimat"
+            "label": "Orthofer Schneebericht"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=47.4795735&mlon=15.7505141#map=16/47.4795735/15.7505141",
