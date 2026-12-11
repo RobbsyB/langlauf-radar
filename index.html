@@ -566,7 +566,7 @@
     const freshnessLabels = {
       'freshness-current': 'Aktuell',
       'freshness-older': 'Älter',
-      'freshness-none': 'Ohne Datenstand'
+      'freshness-none': 'Update-Zeit unbekannt'
     };
     let activeFilterTrigger = null;
     const mapsHost = 'www.google.com';
@@ -1321,7 +1321,7 @@
             <div class="accordion-panels">
               <section class="accordion-section"><div class="accordion-heading"><h3>Alle Details &amp; Schneeinfo</h3><a class="nav-link mobile-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div>${detailList}</section>
               <section class="accordion-section accordion-weather"><h3>3-Tage-Wetter</h3><div id="weather-full-${item.id}">${item.liveWeatherHtml || 'Live-Wetter wird geladen …'}</div></section>
-              <section class="accordion-section"><div class="accordion-heading"><h3>Datenstatus &amp; Links</h3><a class="nav-link desktop-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div><div class="accordion-data"><span><strong>Status:</strong> ${escapeHtml(item.status)}</span><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(item.freshnessLabel)}</span><span><strong>Update:</strong> ${escapeHtml(updatedFull)}</span>${snowfall ? `<span>❄️ Schneefall: ${escapeHtml(snowfall)}</span>` : ''}<span><strong>Quelle:</strong> <a class="accordion-source" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.sourceName)}</a></span>${webcamHtml ? `<span>${webcamHtml}</span>` : ''}</div></section>
+              <section class="accordion-section"><div class="accordion-heading"><h3>Datenstatus &amp; Links</h3><a class="nav-link desktop-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div><div class="accordion-data"><span><strong>Status:</strong> ${escapeHtml(item.status)}</span><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(item.freshnessLabel)}</span><span><strong>Update:</strong> ${escapeHtml(updatedFull)}</span>${checkedAtDisplay ? `<span><strong>Geprüft:</strong> ${escapeHtml(checkedAtDisplay)}</span>` : ''}${snowfall ? `<span>❄️ Schneefall: ${escapeHtml(snowfall)}</span>` : ''}<span><strong>Quelle:</strong> <a class="accordion-source" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.sourceName)}</a></span>${webcamHtml ? `<span>${webcamHtml}</span>` : ''}</div></section>
             </div>
             <button class="show-on-map-mobile" type="button" data-show-on-map="${escapeHtml(item.id)}">🗺️ Auf Karte zeigen</button>
           </div>

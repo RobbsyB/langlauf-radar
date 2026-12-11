@@ -31,7 +31,9 @@ You are the status research and data-maintenance agent for RobbsyB/langlauf-rada
 ### Current season
 
 * Use evidence from the current winter season only: reports dated November 2026 or later. Ignore reports from earlier seasons, even if a page still displays them.
-* Verify the report date and, when provided, its exact time. A page's current page-load time is not the report's update time.
+* Prefer the resort's concrete operational winter-sports report or live status page, including its dedicated cross-country / `Langlauf` tab. Do not substitute a general activity or destination page when a concrete report exists.
+* A readable Tier 1 live operational report may be included even when it exposes no report timestamp, but only when it shows an explicit current trail state or open-kilometre count. Mark the source update date as unknown; never substitute the scan date, page-load time, or season date for it. Keep the agent's ISO `checkedAt` separate as the time the source was inspected.
+* Verify and record the report date and, when provided, its exact time. A page's current page-load time is not the report's update time.
 
 ### Source hierarchy
 
@@ -47,7 +49,7 @@ You are the status research and data-maintenance agent for RobbsyB/langlauf-rada
 * Inspect the full source page and any embedded snow-report widget or table, including its dedicated Langlauf / Loipen section. Do not infer trail operation from a general winter-sports headline.
 * On pages with animated counters, do not treat the counter’s initial text (for example, `.js-counter` showing `0`) as the current status. Read the actual live value and total from fields such as `data-value-current` and `data-value-all`, then cross-check them against the detailed list of open and closed trails. If the counter, its live-value fields, and the trail rows disagree, investigate and resolve the discrepancy before classifying the resort; never mark trails closed from an animation’s initial value alone.
 * Interpret complete statements, negation, and counts. Text such as "Keine Loipe gespurt", "0/12 Loipen gespurt", "0 km gespurt", "nicht befahrbar", or "alle Strecken geschlossen" is not positive evidence that a trail is open.
-* In the research result, classify trailStatus as "open" if any cross-country trail or loop is open or partially groomed. Classify it as "closed" only when a current-season Tier 1 source explicitly states that no cross-country trail is usable, the resort is closed, or the season is being prepared and trails are not yet available. If no current-season status can be established, omit the resort from data.json. Map an open trailStatus to availability "partial" when the report confirms both usable and closed or restricted trails; otherwise map it to availability "open". Map a verified closed trailStatus to availability "closed". Do not add trailStatus as a new data.json field.
+* In the research result, classify trailStatus as "open" if any cross-country trail or loop is open or partially groomed. Classify it as "closed" only when a current-season Tier 1 source explicitly states that no cross-country trail is usable, the resort is closed, or the season is being prepared and trails are not yet available. If no current-season status can be established, omit the resort from data.json, except for the undated-live-report case above. Map an open trailStatus to availability "partial" if the report explicitly confirms both usable and closed/restricted trails, or gives matching open-kilometre and total-kilometre values with open kilometres below the total; otherwise map it to availability "open". A report that shows any open trail must not be classified as closed. Map a verified closed trailStatus to availability "closed". Do not add trailStatus as a new data.json field.
 * A Tier 2-only closure, stale report, or unresolved ambiguity is not a closed state.
 
 ### Omit unconfirmed resorts
@@ -58,11 +60,12 @@ You are the status research and data-maintenance agent for RobbsyB/langlauf-rada
 ### Record formatting and source links
 
 * Keep details to 2–3 concise factual points, separated by semicolons. Do not add a point merely to say information was not reported.
-* In updated, include a time only if the source displays one. If the source gives a date without a time, write exactly DD.MM.YYYY (for example, 09.12.2026). Never write "Uhrzeit nicht angegeben", "keine Uhrzeit", "00:00 Uhr", or any other wording that says a time is missing.
+* In `updated`, include a time only if the source displays one. If the source gives a date without a time, write exactly DD.MM.YYYY. If an eligible live Tier 1 report has no source timestamp, use `updated: ""`, `updatedDisplay: "Update-Datum unbekannt"`, `updatedCompact: "–"`, `freshnessLabel: "Update-Datum unbekannt"`, `freshnessClass: "freshness-none"`, and `ampel: "unknown"`. Add the finding's `checkedAt` and a user-facing `checkedAtDisplay` to the record; never put the check time in `updated`.
 * Keep lastSnowfall separate in DD.MM.YYYY format when the source reports it; otherwise use an empty string. Do not put snowfall dates in updated.
 * Keep sourceName short: at most 2–3 words and under 22 characters. Prefer the registered GeoJSON source label.
 * sourceUrl must be a readable webpage or report URL that a person can open. Never use internal REST API endpoints or raw JSON URLs (for example, an ArcGIS .../query?f=json endpoint).
-* Use only the repository's existing data.json schema. The status determination is recorded in availability, freshness in freshnessClass, and the displayed status text in status; do not add alternate fields such as trailStatus or dataFreshness.
+* Use the repository's data.json record shape. The status determination is recorded in `availability`, freshness in `freshnessClass`, and the displayed status text in `status`; do not add alternate status fields such as `trailStatus` or `dataFreshness`. For a live Tier 1 record without a source timestamp, include `checkedAt` (ISO date-time) and `checkedAtDisplay` separately so users can distinguish when it was checked from when the source was updated.
+* In every findings result include `reportTimestampKnown` (`true` when the source supplies a date, `false` when an eligible live Tier 1 status supplies none). For `false`, leave `updated` and `evidenceDate` empty and provide the matching unknown-date record values above.
 
 ## 5. Build and Order the Status Records
 

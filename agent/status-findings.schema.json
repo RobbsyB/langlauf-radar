@@ -117,6 +117,7 @@
         "sourceTier",
         "sourceName",
         "sourceUrl",
+        "reportTimestampKnown",
         "updated",
         "checkedAt",
         "evidenceQuote",
@@ -180,6 +181,9 @@
         "checkedAt": {
           "type": "string",
           "format": "date-time"
+        },
+        "reportTimestampKnown": {
+          "type": "boolean"
         }
       }
     }
