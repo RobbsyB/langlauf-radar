@@ -1,0 +1,585 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2233072,
+          46.7187283
+        ]
+      },
+      "properties": {
+        "id": "nordic-arena-toblach",
+        "featureType": "resort",
+        "name": "Nordic Arena Toblach Drei Zinnen",
+        "sortOrder": 1,
+        "defaultUrl": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen",
+        "sources": [
+          {
+            "url": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen",
+            "tier": 1,
+            "label": "3 Zinnen"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.7187283&mlon=12.2233072#map=16/46.7187283/12.2233072",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2478481,
+          46.8415824
+        ]
+      },
+      "properties": {
+        "id": "gsiesertal",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Gsiesertal",
+        "sortOrder": 2,
+        "defaultUrl": "https://www.gsieser-tal.com/de/aktiv-erleben/langlaufen.html",
+        "sources": [
+          {
+            "url": "https://www.gsieser-tal.com/de/aktiv-erleben/langlaufen.html",
+            "tier": 1,
+            "label": "Gsiesertal"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.8415824&mlon=12.2478481#map=16/46.8415824/12.2478481",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.1535357,
+          46.8850829
+        ]
+      },
+      "properties": {
+        "id": "suedtirol-arena-antholzertal",
+        "featureType": "resort",
+        "name": "Südtirol Arena Antholzertal",
+        "sortOrder": 3,
+        "defaultUrl": "https://www.antholzertal.com/en/sports-activities/cross-country-skiing/cross-country-trails",
+        "sources": [
+          {
+            "url": "https://www.antholzertal.com/en/sports-activities/cross-country-skiing/cross-country-trails",
+            "tier": 1,
+            "label": "Antholzertal"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.8850829&mlon=12.1535357#map=16/46.8850829/12.1535357",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6170037,
+          46.5423625
+        ]
+      },
+      "properties": {
+        "id": "seiser-alm",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Seiser Alm",
+        "sortOrder": 4,
+        "defaultUrl": "https://www.seiseralm.it/de/aktiv/winter/langlaufen.html",
+        "sources": [
+          {
+            "url": "https://www.seiseralm.it/de/aktiv/winter/langlaufen.html",
+            "tier": 1,
+            "label": "Seiser Alm"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.5423625&mlon=11.6170037#map=16/46.5423625/11.6170037",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5236371,
+          46.2812136
+        ]
+      },
+      "properties": {
+        "id": "val-di-fiemme-lago-di-tesero",
+        "featureType": "resort",
+        "name": "Centro del Fondo Val di Fiemme",
+        "sortOrder": 5,
+        "defaultUrl": "https://www.visitfiemme.it/it/attivita/sci/sci-di-fondo",
+        "sources": [
+          {
+            "url": "https://www.visitfiemme.it/it/attivita/sci/sci-di-fondo",
+            "tier": 1,
+            "label": "Val di Fiemme"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.2812136&mlon=11.5236371#map=16/46.2812136/11.5236371",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7264435,
+          46.5167411
+        ]
+      },
+      "properties": {
+        "id": "biathlonzentrum-martelltal",
+        "featureType": "resort",
+        "name": "Biathlonzentrum Martelltal",
+        "sortOrder": 6,
+        "defaultUrl": "https://www.vinschgau.net/de/aktivurlaub/ski-wintersport/langlauf-biathlon.html",
+        "sources": [
+          {
+            "url": "https://www.vinschgau.net/de/aktivurlaub/ski-wintersport/langlauf-biathlon.html",
+            "tier": 1,
+            "label": "Vinschgau"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.5167411&mlon=10.7264435#map=16/46.5167411/10.7264435",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4679685,
+          46.7063501
+        ]
+      },
+      "properties": {
+        "id": "schlinig",
+        "featureType": "resort",
+        "name": "Nordisches Skizentrum Schlinig",
+        "sortOrder": 7,
+        "defaultUrl": "https://www.vinschgau.net/de/aktivurlaub/ski-wintersport/langlauf-biathlon.html",
+        "sources": [
+          {
+            "url": "https://www.vinschgau.net/de/aktivurlaub/ski-wintersport/langlauf-biathlon.html",
+            "tier": 1,
+            "label": "Vinschgau"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.7063501&mlon=10.4679685#map=16/46.7063501/10.4679685",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.6553485,
+          46.837148
+        ]
+      },
+      "properties": {
+        "id": "langtaufers",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Langtaufers",
+        "sortOrder": 8,
+        "defaultUrl": "https://www.vinschgau.net/de/aktivurlaub/ski-wintersport/langlauf-biathlon.html",
+        "sources": [
+          {
+            "url": "https://www.vinschgau.net/de/aktivurlaub/ski-wintersport/langlauf-biathlon.html",
+            "tier": 1,
+            "label": "Vinschgau"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.8371480&mlon=10.6553485#map=16/46.8371480/10.6553485",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.0646396,
+          46.9490246
+        ]
+      },
+      "properties": {
+        "id": "tauferer-ahrntal",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Tauferer Ahrntal",
+        "sortOrder": 9,
+        "defaultUrl": "https://www.ahrntal.com/de/urlaub/winterurlaub-im-ahrntal/langlaufen.html",
+        "sources": [
+          {
+            "url": "https://www.ahrntal.com/de/urlaub/winterurlaub-im-ahrntal/langlaufen.html",
+            "tier": 1,
+            "label": "Ahrntal"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.9490246&mlon=12.0646396#map=16/46.9490246/12.0646396",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2805885,
+          46.9229216
+        ]
+      },
+      "properties": {
+        "id": "ridnauntal",
+        "featureType": "resort",
+        "name": "Biathlonzentrum Ridnauntal",
+        "sortOrder": 10,
+        "defaultUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
+        "sources": [
+          {
+            "url": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
+            "tier": 1,
+            "label": "Ratschings"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.9229216&mlon=11.2805885#map=16/46.9229216/11.2805885",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2542012,
+          46.8679103
+        ]
+      },
+      "properties": {
+        "id": "ratschings-jaufental",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Ratschings Jaufental",
+        "sortOrder": 11,
+        "defaultUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
+        "sources": [
+          {
+            "url": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
+            "tier": 1,
+            "label": "Ratschings"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.8679103&mlon=11.2542012#map=16/46.8679103/11.2542012",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.9541253,
+          46.5611909
+        ]
+      },
+      "properties": {
+        "id": "alta-badia-armentarola",
+        "featureType": "resort",
+        "name": "Langlaufzentrum Alta Badia Armentarola",
+        "sortOrder": 12,
+        "defaultUrl": "https://www.altabadia.org/it/piste-da-fondo/centro-fondo-alta-badia",
+        "sources": [
+          {
+            "url": "https://www.altabadia.org/it/piste-da-fondo/centro-fondo-alta-badia",
+            "tier": 1,
+            "label": "Alta Badia"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.5611909&mlon=11.9541253#map=16/46.5611909/11.9541253",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.7136712,
+          46.5491143
+        ]
+      },
+      "properties": {
+        "id": "groeden-wolkenstein",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Gröden Wolkenstein",
+        "sortOrder": 13,
+        "defaultUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/",
+        "sources": [
+          {
+            "url": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/",
+            "tier": 1,
+            "label": "Val Gardena"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.5491143&mlon=11.7136712#map=16/46.5491143/11.7136712",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.1494203,
+          46.677536
+        ]
+      },
+      "properties": {
+        "id": "plaetzwiese-prags",
+        "featureType": "resort",
+        "name": "Hochplateau Plätzwiese Prags",
+        "sortOrder": 14,
+        "defaultUrl": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen",
+        "sources": [
+          {
+            "url": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen",
+            "tier": 1,
+            "label": "3 Zinnen"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.6775360&mlon=12.1494203#map=16/46.6775360/12.1494203",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.7985547,
+          46.2894425
+        ]
+      },
+      "properties": {
+        "id": "passo-rolle-san-martino",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Passo Rolle San Martino",
+        "sortOrder": 15,
+        "defaultUrl": "https://www.sanmartino.com/it/cosa-fare/skiarea/sci-nordico",
+        "sources": [
+          {
+            "url": "https://www.sanmartino.com/it/cosa-fare/skiarea/sci-nordico",
+            "tier": 1,
+            "label": "San Martino"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.2894425&mlon=11.7985547#map=16/46.2894425/11.7985547",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.1371027,
+          46.5366839
+        ]
+      },
+      "properties": {
+        "id": "livigno",
+        "featureType": "resort",
+        "name": "Centro Sci Fondo Livigno",
+        "sortOrder": 16,
+        "defaultUrl": "https://www.livigno.eu/sci-fondo",
+        "sources": [
+          {
+            "url": "https://www.livigno.eu/sci-fondo",
+            "tier": 1,
+            "label": "Livigno"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.5366839&mlon=10.1371027#map=16/46.5366839/10.1371027",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4982172,
+          46.4113062
+        ]
+      },
+      "properties": {
+        "id": "santa-caterina-valfurva",
+        "featureType": "resort",
+        "name": "Centro La Fonte Santa Caterina Valfurva",
+        "sortOrder": 17,
+        "defaultUrl": "https://www.bormio.eu/it/sci-di-fondo",
+        "sources": [
+          {
+            "url": "https://www.bormio.eu/it/sci-di-fondo",
+            "tier": 1,
+            "label": "Bormio"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.4113062&mlon=10.4982172#map=16/46.4113062/10.4982172",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3560226,
+          45.6087425
+        ]
+      },
+      "properties": {
+        "id": "cogne",
+        "featureType": "resort",
+        "name": "Prati di Sant'Orso Cogne",
+        "sortOrder": 18,
+        "defaultUrl": "https://www.visitcogne.it/outdoor/sci-nordico-nella-valle-di-cogne/",
+        "sources": [
+          {
+            "url": "https://www.visitcogne.it/outdoor/sci-nordico-nella-valle-di-cogne/",
+            "tier": 1,
+            "label": "Cogne"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=45.6087425&mlon=7.3560226#map=16/45.6087425/7.3560226",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.685787,
+          46.5664853
+        ]
+      },
+      "properties": {
+        "id": "sappada",
+        "featureType": "resort",
+        "name": "Stadio del Fondo Sappada",
+        "sortOrder": 19,
+        "defaultUrl": "https://www.sappadadolomiti.com/attivita/sci-nordico/",
+        "sources": [
+          {
+            "url": "https://www.sappadadolomiti.com/attivita/sci-nordico/",
+            "tier": 1,
+            "label": "Sappada"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.5664853&mlon=12.6857870#map=16/46.5664853/12.6857870",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5783734,
+          46.5052624
+        ]
+      },
+      "properties": {
+        "id": "arena-paruzzi-tarvisio",
+        "featureType": "resort",
+        "name": "Arena Paruzzi Tarvisio",
+        "sortOrder": 20,
+        "defaultUrl": "https://www.tarvisiano.org/it/Winter-World/Outdoor-Relax-World/Fondo",
+        "sources": [
+          {
+            "url": "https://www.tarvisiano.org/it/Winter-World/Outdoor-Relax-World/Fondo",
+            "tier": 1,
+            "label": "Tarvisiano"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.5052624&mlon=13.5783734#map=16/46.5052624/13.5783734",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    }
+  ]
+}
