@@ -151,8 +151,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          10.7215472,
-          46.5154661
+          10.7264435,
+          46.5167411
         ]
       },
       "properties": {
@@ -168,7 +168,7 @@
             "label": "Vinschgau"
           },
           {
-            "url": "https://www.openstreetmap.org/?mlat=46.5154661&mlon=10.7215472#map=16/46.5154661/10.7215472",
+            "url": "https://www.openstreetmap.org/?mlat=46.5167411&mlon=10.7264435#map=16/46.5167411/10.7264435",
             "tier": 2,
             "label": "OpenStreetMap"
           }
@@ -296,8 +296,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.2769562,
-          46.8640673
+          11.2542012,
+          46.8679103
         ]
       },
       "properties": {
@@ -313,7 +313,7 @@
             "label": "Ratschings"
           },
           {
-            "url": "https://www.openstreetmap.org/?mlat=46.8640673&mlon=11.2769562#map=16/46.8640673/11.2769562",
+            "url": "https://www.openstreetmap.org/?mlat=46.8679103&mlon=11.2542012#map=16/46.8679103/11.2542012",
             "tier": 2,
             "label": "OpenStreetMap"
           }
