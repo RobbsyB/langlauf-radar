@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "11.12.2026, 12:38 Uhr",
-  "changesSummary": "Batch 9 (10 italienische Gebiete): keine aktuellen, datierten Langlaufmeldungen in den geprüften Quellen bestätigt.",
+  "lastUpdated": "11.12.2026, 12:41 Uhr",
+  "changesSummary": "Batch 10 (9 italienische Gebiete + Klingenthal): Klingenthal geschlossen; für die 9 italienischen Gebiete keine datierten aktuellen Langlaufmeldungen bestätigt.",
   "loipen": [
     {
       "id": "olympiaregion-seefeld",
@@ -243,11 +243,31 @@
       "displayOrder": 12
     },
     {
+      "id": "klingenthal",
+      "availability": "closed",
+      "markerColor": "#dc2626",
+      "markerRadius": 6,
+      "ampel": "red",
+      "sourceTier": 1,
+      "status": "Geschlossen",
+      "details": "Kein Wintersport möglich; 5 cm Neuschnee; Walzen der Kammloipe für den 12.12. angekündigt",
+      "updated": "09.12.2026, 13:00 Uhr",
+      "updatedDisplay": "09.12.2026, 13:00 Uhr",
+      "updatedCompact": "09.12., 13:00",
+      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "freshnessClass": "freshness-current",
+      "lastSnowfall": "",
+      "sourceName": "Kammloipe",
+      "sourceUrl": "https://kammloipe.com/die-kammloipe/loipenbericht",
+      "webcamUrl": "",
+      "displayOrder": 13
+    },
+    {
       "id": "bayrischzell",
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 13,
+      "displayOrder": 14,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -280,7 +300,7 @@
       "sourceName": "Notschrei",
       "sourceUrl": "https://www.notschrei-loipe.de/",
       "webcamUrl": "",
-      "displayOrder": 14
+      "displayOrder": 15
     },
     {
       "id": "bernau_schwarzwald",
@@ -300,27 +320,7 @@
       "sourceName": "Loipenzentrum",
       "sourceUrl": "https://www.loipenzentrum.de/schneebericht/",
       "webcamUrl": "",
-      "displayOrder": 15
-    },
-    {
-      "id": "klingenthal",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 16,
-      "ampel": "green",
-      "sourceTier": 1,
-      "status": "Unbekannt",
-      "details": "Kammloipe: Wintersport eingeschränkt möglich; Mühlleithen: 5 cm Schnee, kein Wintersport",
-      "updated": "10.12.2026, 11:52 Uhr",
-      "updatedDisplay": "10.12.2026, 11:52 Uhr",
-      "updatedCompact": "10.12., 11:52",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
-      "freshnessClass": "freshness-current",
-      "lastSnowfall": "",
-      "sourceName": "Kammloipe",
-      "sourceUrl": "https://kammloipe.com/die-kammloipe/loipenbericht",
-      "webcamUrl": ""
+      "displayOrder": 16
     }
   ]
 }
