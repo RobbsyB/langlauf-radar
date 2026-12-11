@@ -29,10 +29,8 @@
     #changes-panel { padding: 10px 20px; background: #f8fafc; border-bottom: 1px solid #cbd5e1; color: #334155; font-size: 0.9rem; }
     #changes-panel[hidden] { display: none; }
     .container { display: flex; flex: 1; overflow: hidden; }
-    .table-pane { flex: 0 0 65%; width: 65%; overflow: auto; padding: 15px; background: #fff; border-right: 1px solid #cbd5e1; }
-    .region-filter { display: flex; align-items: center; gap: 8px; margin: 0 0 12px; color: #334155; font-size: 0.88rem; font-weight: 600; }
-    #region-filter { min-width: 0; max-width: 100%; padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 7px; background: #fff; color: #0f172a; font-size: inherit; }
-    .map-pane { flex: 0 0 35%; width: 35%; height: 100%; position: relative; }
+    .table-pane { flex: 0 0 55%; width: 55%; overflow: auto; padding: 15px; background: #fff; border-right: 1px solid #cbd5e1; }
+    .map-pane { flex: 0 0 45%; width: 45%; height: 100%; position: relative; }
     #map { width: 100%; height: 100%; }
     #locate-btn { position: absolute; top: 10px; right: 10px; z-index: 1000; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; color: #1e293b; box-shadow: 0 2px 8px rgba(15,23,42,0.2); font-size: 20px; cursor: pointer; touch-action: manipulation; }
     #locate-btn:hover { background: #f8fafc; }
@@ -50,40 +48,37 @@
     tr.loipe-row td:first-child { box-shadow: inset 3px 0 0 transparent; }
     tr.loipe-row.selected-row td:first-child { box-shadow: inset 3px 0 0 #0284c7; }
     .badge { display: inline-block; padding: 3px 7px; border-radius: 12px; font-weight: 600; font-size: 0.78rem; white-space: nowrap; }
-    .badge-green { background: #dcfce7; color: #166534; }
     .area-name, .area-status { display: block; }
     .area-cell { min-width: 0; }
     .summary-area { display: flex; align-items: center; gap: 7px; min-width: 0; }
     .status-dot-small { flex: 0 0 10px; width: 10px; height: 10px; border-radius: 50%; box-shadow: 0 0 0 1px rgba(15,23,42,0.12); }
-    .status-dot-open { background: #16a34a; }
-    .status-dot-closed { background: #dc2626; }
-    .status-dot-unknown { background: #94a3b8; }
     .summary-area .area-name { min-width: 0; overflow: hidden; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
-    .row-status { display: block; min-width: 0; overflow: hidden; color: #334155; text-overflow: ellipsis; white-space: nowrap; }
     .weather-today { display: inline-block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    tr.loipe-row[aria-expanded="true"] .weather-today { visibility: hidden; }
+    tr.loipe-row[aria-expanded="true"] { grid-template-columns: minmax(0,1fr); }
+    tr.loipe-row[aria-expanded="true"] .weather-cell { display: none; }
     .desktop-splitter { display: none; }
-    .table-pane.compact-hide-date .loipe-row .compact-update { display: none; }
     .table-pane.compact-hide-weather .loipe-row .weather-cell,
-    .table-pane.compact-hide-weather th:nth-child(3) { display: none; }
-    .update-cell { display: flex; align-items: center; justify-content: space-between; gap: 3px; white-space: nowrap; }
-    .compact-update { overflow: hidden; color: #475569; font-size: 0.78rem; text-overflow: ellipsis; }
+    .table-pane.compact-hide-weather th:nth-child(2) { display: none; }
     .accordion-detail-row[hidden] { display: none !important; }
     .accordion-detail-row td { padding: 0 10px 12px !important; border-bottom: 1px solid #e2e8f0; }
     .accordion-content { padding: 12px; border: 1px solid #e2e8f0; border-radius: 0 0 10px 10px; background: #fff; }
     .accordion-panels { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(220px,0.9fr) minmax(220px,0.95fr); gap: 16px; }
     .accordion-section { min-width: 0; }
+    .accordion-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
     .accordion-section h3 { margin: 0 0 6px; color: #334155; font-size: 0.8rem; }
+    .accordion-heading h3 { margin: 0; }
+    .accordion-heading .nav-link { flex: 0 0 auto; margin: 0; }
+    .accordion-heading .desktop-route { display: inline-flex; }
+    .accordion-heading .mobile-route { display: none; }
     .accordion-section .details-list { font-size: 0.82rem; }
     .accordion-weather .weather-days { display: flex; }
     .accordion-data { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; color: #475569; font-size: 0.8rem; }
-    .accordion-data .nav-link { align-self: flex-end; }
     .freshness-badge { display: inline-flex; align-items: center; padding: 3px 7px; border-radius: 999px; font-size: 0.73rem; font-weight: 700; }
     .freshness-current { background: #dcfce7; color: #166534; }
     .freshness-older { background: #ffedd5; color: #9a3412; }
     .freshness-none { background: #e2e8f0; color: #475569; }
     .accordion-source { display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
-    .show-on-map-mobile { display: none; }
+    .show-on-map-mobile { display: none; align-items: center; justify-content: center; width: fit-content; min-height: 36px; margin: 12px auto 0; padding: 7px 11px; border: 0; border-radius: 8px; background: #0f172a; color: #fff; font-size: 0.8rem; font-weight: 700; cursor: pointer; }
     .details-list { margin: 0; padding-left: 17px; line-height: 1.35; }
     .details-list li { margin: 0 0 3px; }
     .details-list li:last-child { margin-bottom: 0; }
@@ -125,15 +120,13 @@
       #changes-panel { flex: 0 0 auto; padding: 10px 16px; }
       .container { flex: 1 1 auto; min-height: 0; overflow: hidden; }
       .container[data-mobile-view="list"] .table-pane { display: block; flex: 1 1 100%; width: 100%; height: 100%; min-height: 0; overflow: auto; padding: 12px; border: 0; }
-      .region-filter { gap: 6px; margin-bottom: 10px; font-size: 0.82rem; }
-      #region-filter { flex: 1; padding: 7px 8px; }
       .container[data-mobile-view="list"] .map-pane { display: none; }
       .container[data-mobile-view="map"] .table-pane { display: none; }
       .container[data-mobile-view="map"] .map-pane { display: block; flex: 1 1 100%; width: 100%; height: 100%; min-height: 0; }
       #map { height: 100%; }
       table, tbody { display: block; width: 100%; }
       thead { display: none; }
-      tr.loipe-row { display: grid; grid-template-columns: minmax(0,1.45fr) minmax(0,1.12fr) minmax(64px,0.8fr) minmax(58px,0.72fr); align-items: center; gap: 6px; margin: 0 0 6px; padding: 8px; border: 1px solid #e2e8f0; border-radius: 9px; background: #fff; box-shadow: 0 1px 4px rgba(15,23,42,0.06); }
+      tr.loipe-row { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 8px; margin: 0 0 6px; padding: 8px; border: 1px solid #e2e8f0; border-radius: 9px; background: #fff; box-shadow: 0 1px 4px rgba(15,23,42,0.06); }
       tr.loipe-row:hover { background: #fff !important; }
       tr.loipe-row.active-highlight { background: #fef08a !important; border-color: #eab308; }
       tr.loipe-row td { display: block; width: auto; min-width: 0; padding: 0; border: 0; }
@@ -141,23 +134,23 @@
       .summary-area { gap: 5px; }
       .status-dot-small { flex-basis: 8px; width: 8px; height: 8px; }
       .summary-area .area-name { font-size: 0.76rem; }
-      .row-status { font-size: 0.7rem; }
       .weather-today { font-size: 0.7rem; }
-      .compact-update { font-size: 0.65rem; }
       tr.accordion-detail-row { display: block; margin: -6px 0 8px; }
       tr.accordion-detail-row td { display: block; width: 100%; padding: 0 6px 8px !important; border: 0; }
       .accordion-content { padding: 10px; border-radius: 0 0 9px 9px; }
       .accordion-panels { grid-template-columns: minmax(0,1fr); gap: 12px; }
       .accordion-section h3 { margin-bottom: 4px; }
       .accordion-section .details-list { font-size: 0.78rem; }
+      .accordion-heading .desktop-route { display: none; }
+      .accordion-heading .mobile-route { display: inline-flex; }
+      .show-on-map-mobile { display: flex; }
       .accordion-weather .weather-days { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 6px; }
       .accordion-weather .weather-day { min-width: 0; }
       .accordion-data { gap: 6px; font-size: 0.76rem; }
-      .show-on-map-mobile { display: inline-flex; align-items: center; min-height: 36px; margin-top: 12px; padding: 7px 11px; border: 0; border-radius: 8px; background: #0f172a; color: #fff; font-size: 0.8rem; font-weight: 700; cursor: pointer; }
       .details-list { padding-left: 16px; }
       .mobile-day-label { display: inline; }
       .desktop-day-label { display: none; }
-      .weather-cell { padding: 8px !important; border-radius: 8px !important; background: #f8fafc; }
+      .weather-cell { justify-self: end; padding: 0 !important; border-radius: 0 !important; background: transparent !important; }
       .weather-days { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
       .weather-day { min-width: 0; }
       .weather-temp { font-size: 0.76rem; }
@@ -194,7 +187,7 @@
       .mobile-info-all-details { align-self: flex-end; flex: 0 0 32px; min-height: 32px; margin-top: auto; padding: 5px 10px; border: 0; border-radius: 8px; background: #0f172a; color: #fff; font-size: 0.78rem; font-weight: 700; cursor: pointer; }
     }
     @media (min-width: 769px) {
-      .table-pane { flex: 0 0 var(--desktop-table-width, 65%); width: var(--desktop-table-width, 65%); min-width: 320px; border-right: 0; }
+      .table-pane { flex: 0 0 var(--desktop-table-width, 55%); width: var(--desktop-table-width, 55%); min-width: 320px; border-right: 0; }
       .desktop-splitter { display: block; flex: 0 0 6px; width: 6px; background: #e2e8f0; cursor: col-resize; touch-action: none; }
       .desktop-splitter:hover, .desktop-splitter:focus-visible { background: #94a3b8; }
       .desktop-splitter:focus-visible { outline: 3px solid #93c5fd; outline-offset: -2px; }
@@ -224,14 +217,11 @@
 
 <div class="container" data-mobile-view="list">
   <div class="table-pane">
-    <label class="region-filter" for="region-filter"><span>Region</span><select id="region-filter"><option value="all">Alle Regionen</option></select></label>
     <table>
       <thead>
         <tr>
-          <th style="width:38%;">Gebiet</th>
-          <th style="width:28%;">Status</th>
-          <th style="width:16%;">Wetter heute</th>
-          <th style="width:18%;">Update</th>
+          <th style="width:68%;">Gebiet</th>
+          <th style="width:32%;">Wetter heute</th>
         </tr>
       </thead>
       <tbody id="table-body"></tbody>
@@ -305,44 +295,25 @@
       return;
     }
 
-    const updatesMap = Object.fromEntries((liveData.loipen || []).map(update => [update.id, update]));
-    const resorts = regionCollections.flatMap(({ region, collection }) => (collection.features || [])
+    const resortMetadataById = new Map(regionCollections.flatMap(({ region, collection }) => (collection.features || [])
       .filter(feature => feature.properties?.featureType === 'resort' && feature.geometry?.type === 'Point')
-      .map(feature => ({
+      .map(feature => [feature.properties.id, {
         ...feature.properties,
         lat: feature.geometry.coordinates[1],
         lng: feature.geometry.coordinates[0],
         regionId: region.id,
         regionName: region.name
-      })));
-    const merged = resorts.map((base, index) => {
-      const update = updatesMap[base.id] || {};
-      return {
-        ...base,
-        sortOrder: base.sortOrder || index + 1,
-        hasUpdate: Boolean(updatesMap[base.id]),
-        ampel: update.ampel || 'red',
-        status: update.status || 'Kein Saison-Update',
-        details: update.details || 'Keine Meldung aus aktueller Saison vorhanden.',
-        lastSnowfall: update.lastSnowfall || '',
-        updated: update.updated || '',
-        sourceUrl: update.sourceUrl || base.defaultUrl || '#',
-        sourceName: update.sourceName || 'Infoseite',
-        webcamUrl: update.webcamUrl || ''
-      };
+      }])));
+    const merged = liveData.loipen.map(update => {
+      const base = resortMetadataById.get(update.id);
+      if (!base) throw new Error(`Kein GeoJSON-Resort für Daten-ID ${update.id}`);
+      return { ...base, ...update };
     });
     const resortById = Object.fromEntries(merged.map(item => [item.id, item]));
-    const availabilityOrder = { open: 0, closed: 1, unknown: 2 };
-    const colorMap = { open: '#16a34a', closed: '#dc2626', unknown: '#94a3b8' };
-    merged.sort((a, b) => (availabilityOrder[getAvailability(a)] - availabilityOrder[getAvailability(b)]) || (a.sortOrder - b.sortOrder));
 
     const tbody = document.getElementById('table-body');
-    const regionFilter = document.getElementById('region-filter');
-    regionFilter.innerHTML = '<option value="all">Alle Regionen</option>' + regions.map(region =>
-      `<option value="${escapeHtml(region.id)}">${escapeHtml(region.name)}</option>`
-    ).join('');
-    document.getElementById('last-run').textContent = 'Stand: ' + (liveData.lastUpdated || 'Unbekannt');
-    document.getElementById('changes-text').textContent = liveData.changesSummary || 'Keine Änderungen gemeldet.';
+    document.getElementById('last-run').textContent = 'Stand: ' + liveData.lastUpdated;
+    document.getElementById('changes-text').textContent = liveData.changesSummary;
 
     const changesToggle = document.getElementById('changes-toggle');
     const changesPanel = document.getElementById('changes-panel');
@@ -358,7 +329,6 @@
 
     function updateCompactRowVisibility(width = tablePane.getBoundingClientRect().width) {
       const desktop = window.innerWidth > 768;
-      tablePane.classList.toggle('compact-hide-date', desktop && width < 540);
       tablePane.classList.toggle('compact-hide-weather', desktop && width < 420);
       if (desktop) {
         splitter.setAttribute('aria-valuenow', String(Math.round(width)));
@@ -448,7 +418,7 @@
       const previousMarker = markers[previousId];
       if (rows[previousId]) rows[previousId].classList.remove('selected-row');
       if (previousMarker) {
-        previousMarker.setRadius(previousItem && getAvailability(previousItem) === 'open' ? 9 : 6);
+        if (previousItem) previousMarker.setRadius(previousItem.markerRadius);
       }
     }
     function pinSelectedArea(item, flyTo = false) {
@@ -462,8 +432,15 @@
         if (flyTo) map.flyTo([item.lat, item.lng], 13);
       }
     }
+    function clearMapSelection() {
+      if (window.innerWidth <= 768 || !selectedAreaId) return;
+      const previousId = selectedAreaId;
+      clearSelectedArea();
+      if (expandedRowId === previousId) closeAccordion(previousId);
+    }
     map.createPane('markersPane');
     map.getPane('markersPane').style.zIndex = '650';
+    map.getPane('tooltipPane').style.zIndex = '660';
     let savedCenter = map.getCenter();
     let savedZoom = map.getZoom();
     const mobileTabs = Array.from(document.querySelectorAll('.mobile-tab'));
@@ -671,9 +648,8 @@
         style: feature => {
           const properties = feature.properties || {};
           const floodlit = properties.floodlit === true;
-          const statusColor = { green: '#16a34a', orange: '#ea580c', red: '#dc2626' }[properties.ampel];
           return {
-            color: properties.color || statusColor || (floodlit ? '#ca8a04' : '#0f766e'),
+            color: properties.color || (floodlit ? '#ca8a04' : '#0f766e'),
             weight: floodlit ? 4 : 3,
             opacity: 0.9,
             dashArray: floodlit ? '8 6' : null,
@@ -726,9 +702,7 @@
           cacheEntry.layer = layer;
           resortTrailLayers.set(resortId, layer);
           const item = resortById[resortId];
-          if (item && (regionFilter.value === 'all' || item.regionId === regionFilter.value)) {
-            trailLayerGroup.addLayer(layer);
-          }
+          if (item) trailLayerGroup.addLayer(layer);
           return data;
         })
         .catch(error => {
@@ -748,6 +722,7 @@
       if (expandedRowId === resortId) expandedRowId = null;
       if (selectedAreaId === resortId && window.innerWidth > 768) clearSelectedArea();
     }
+    map.on('click', clearMapSelection);
 
     function openAccordion(item, { focusMap = true } = {}) {
       if (expandedRowId && expandedRowId !== item.id) closeAccordion(expandedRowId);
@@ -792,44 +767,51 @@
     }).addTo(map);
 
     merged.forEach(item => {
-      const availability = getAvailability(item);
       const gmapsUrl = `https://${mapsHost}/maps/dir/?api=1&destination=${item.lat},${item.lng}`;
 
       const marker = L.circleMarker([item.lat, item.lng], {
         pane: 'markersPane',
-        radius: availability === 'open' ? 9 : 6,
-        fillColor: colorMap[availability],
+        radius: item.markerRadius,
+        fillColor: item.markerColor,
         color: "#fff",
         weight: 2,
-        fillOpacity: 0.9
+        fillOpacity: 0.9,
+        bubblingMouseEvents: false
       }).addTo(map);
+      marker.bindTooltip(escapeHtml(item.name), {
+        direction: 'top',
+        offset: [0, -8],
+        opacity: 0.95,
+        className: 'resort-marker-tooltip'
+      });
 
       markers[item.id] = marker;
 
       marker.on('click', () => {
         loadResortTrails(item.id);
         if (window.innerWidth <= 768) mobileInfo.show(item);
-        else pinSelectedArea(item);
+        else {
+          openAccordion(item, { focusMap: false });
+          pinSelectedArea(item);
+          rows[item.id]?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
       });
 
       marker.on('mouseover', function() {
         loadResortTrails(item.id);
-        if (window.innerWidth > 768 && (selectedAreaId === null || selectedAreaId === item.id)) {
-          this.setRadius(14);
-        }
-        if (window.innerWidth > 768 && selectedAreaId === null) {
-          const row = document.getElementById('row-' + item.id);
-          if (row) {
-            document.querySelectorAll('tr.loipe-row').forEach(r => r.classList.remove('active-highlight'));
-            row.classList.add('active-highlight');
-            row.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          }
+        if (window.innerWidth <= 768) return;
+        this.setRadius(14);
+        document.querySelectorAll('tr.loipe-row.active-highlight').forEach(row => row.classList.remove('active-highlight'));
+        const row = rows[item.id];
+        if (row && item.id !== selectedAreaId) {
+          row.classList.add('active-highlight');
+          row.scrollIntoView({ behavior: 'smooth', block: 'center' });
         }
       });
 
       marker.on('mouseout', function() {
-        if (selectedAreaId === item.id) return;
-        this.setRadius(availability === 'open' ? 9 : 6);
+        if (window.innerWidth <= 768) return;
+        this.setRadius(selectedAreaId === item.id ? 14 : item.markerRadius);
         const row = rows[item.id];
         if (row) row.classList.remove('active-highlight');
       });
@@ -848,29 +830,25 @@
       detailRow.dataset.regionId = item.regionId;
       detailRow.hidden = true;
 
-      const freshness = getFreshness(item);
-      const updatedFull = item.updated || '–';
-      const compactUpdated = formatCompactUpdated(item.updated);
-      const snowfall = String(item.lastSnowfall || '').trim();
-      const detailList = formatDetailsList(item.details || 'Kein Saison-Update');
+      const updatedFull = item.updatedDisplay;
+      const snowfall = item.lastSnowfall;
+      const detailList = formatDetailsList(item.details);
       const webcamHtml = item.webcamUrl
         ? `<a href="${escapeHtml(item.webcamUrl)}" target="_blank" rel="noopener noreferrer">Webcam</a>`
         : '';
 
       tr.innerHTML = `
-        <td class="area-cell"><span class="summary-area"><span class="status-dot-small status-dot-${availability}" role="img" aria-label="${availability === 'unknown' ? 'Status unbekannt' : escapeHtml(item.status)}"></span><strong class="area-name">${escapeHtml(item.name)}</strong></span></td>
-        <td><span class="row-status" title="${escapeHtml(item.status)}">${escapeHtml(item.status)}</span></td>
+        <td class="area-cell"><span class="summary-area"><span class="status-dot-small" style="background:${escapeHtml(item.markerColor)}" role="img" aria-label="${escapeHtml(item.status)}"></span><strong class="area-name">${escapeHtml(item.name)}</strong></span></td>
         <td class="weather-cell"><span id="weather-today-${item.id}" class="weather-today">Wetter …</span></td>
-        <td><span class="update-cell"><small class="compact-update">${escapeHtml(compactUpdated)}</small></span></td>
       `;
 
       detailRow.innerHTML = `
-        <td class="accordion-detail-cell" colspan="4">
+        <td class="accordion-detail-cell" colspan="2">
           <div class="accordion-content">
             <div class="accordion-panels">
-              <section class="accordion-section"><h3>Alle Details &amp; Schneeinfo</h3>${detailList}</section>
+              <section class="accordion-section"><div class="accordion-heading"><h3>Alle Details &amp; Schneeinfo</h3><a class="nav-link mobile-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div>${detailList}</section>
               <section class="accordion-section accordion-weather"><h3>3-Tage-Wetter</h3><div id="weather-full-${item.id}">${item.liveWeatherHtml || 'Live-Wetter wird geladen …'}</div></section>
-              <section class="accordion-section"><h3>Datenstatus &amp; Links</h3><div class="accordion-data"><span class="freshness-badge ${freshness.className}">${escapeHtml(freshness.label)}</span><span><strong>Update:</strong> ${escapeHtml(updatedFull)}</span>${snowfall ? `<span>❄️ Schneefall: ${escapeHtml(snowfall)}</span>` : ''}<span><strong>Quelle:</strong> <a class="accordion-source" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.sourceName)}</a></span>${webcamHtml ? `<span>${webcamHtml}</span>` : ''}<a class="nav-link" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div></section>
+              <section class="accordion-section"><div class="accordion-heading"><h3>Datenstatus &amp; Links</h3><a class="nav-link desktop-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div><div class="accordion-data"><span><strong>Status:</strong> ${escapeHtml(item.status)}</span><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(item.freshnessLabel)}</span><span><strong>Update:</strong> ${escapeHtml(updatedFull)}</span>${snowfall ? `<span>❄️ Schneefall: ${escapeHtml(snowfall)}</span>` : ''}<span><strong>Quelle:</strong> <a class="accordion-source" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.sourceName)}</a></span>${webcamHtml ? `<span>${webcamHtml}</span>` : ''}</div></section>
             </div>
             <button class="show-on-map-mobile" type="button" data-show-on-map="${escapeHtml(item.id)}">🗺️ Auf Karte zeigen</button>
           </div>
@@ -879,16 +857,16 @@
 
       tr.addEventListener('mouseenter', () => {
         loadResortTrails(item.id);
-        if (window.innerWidth <= 768 || selectedAreaId !== null) return;
+        if (window.innerWidth <= 768) return;
         const marker = markers[item.id];
         if (marker) {
           marker.setRadius(14);
         }
       });
       tr.addEventListener('mouseleave', () => {
-        if (selectedAreaId === item.id) return;
+        if (window.innerWidth <= 768) return;
         const marker = markers[item.id];
-        if (marker) marker.setRadius(availability === 'open' ? 9 : 6);
+        if (marker) marker.setRadius(selectedAreaId === item.id ? 14 : item.markerRadius);
       });
       tr.addEventListener('click', event => {
         if (event.target.closest('a')) return;
@@ -901,10 +879,15 @@
       });
       detailRow.querySelector('[data-show-on-map]').addEventListener('click', event => {
         event.stopPropagation();
-        mobileInfo.focusOnMap(item, () => {
+        if (window.innerWidth <= 768) {
+          mobileInfo.focusOnMap(item, () => {
+            loadResortTrails(item.id);
+            mobileInfo.show(item);
+          });
+        } else {
           loadResortTrails(item.id);
-          mobileInfo.show(item);
-        });
+          pinSelectedArea(item, true);
+        }
       });
 
       tbody.appendChild(tr);
@@ -918,10 +901,9 @@
       if (!mapPane.clientWidth || !mapPane.clientHeight) return;
       const bounds = L.latLngBounds([]);
       merged.forEach(item => {
-        if (regionFilter.value === 'all' || item.regionId === regionFilter.value) bounds.extend([item.lat, item.lng]);
+        bounds.extend([item.lat, item.lng]);
       });
-      trailLayers.forEach(({ regionId, layer }) => {
-        if (regionFilter.value !== 'all' && regionFilter.value !== regionId) return;
+      trailLayers.forEach(({ layer }) => {
         const trailBounds = layer.getBounds();
         if (trailBounds.isValid()) bounds.extend(trailBounds);
       });
@@ -929,42 +911,9 @@
       if (bounds.isValid()) map.fitBounds(bounds.pad(0.1), { maxZoom: 10 });
     }
 
-    function applyRegionFilter() {
-      const selectedRegion = regionFilter.value;
-      merged.forEach(item => {
-        const visible = selectedRegion === 'all' || item.regionId === selectedRegion;
-        const marker = markers[item.id];
-        const row = rows[item.id];
-        const detailRow = detailRows[item.id];
-        if (!visible && expandedRowId === item.id) closeAccordion(item.id);
-        if (row) row.hidden = !visible;
-        if (detailRow) detailRow.hidden = !visible || expandedRowId !== item.id;
-        if (visible && !map.hasLayer(marker)) marker.addTo(map);
-        else if (!visible && map.hasLayer(marker)) map.removeLayer(marker);
-      });
-      trailLayers.forEach(({ regionId, layer }) => {
-        const visible = selectedRegion === 'all' || regionId === selectedRegion;
-        if (visible && !map.hasLayer(layer)) layer.addTo(map);
-        else if (!visible && map.hasLayer(layer)) map.removeLayer(layer);
-      });
-      resortTrailLayers.forEach((layer, resortId) => {
-        const item = resortById[resortId];
-        const visible = item && (selectedRegion === 'all' || item.regionId === selectedRegion);
-        if (visible && !trailLayerGroup.hasLayer(layer)) trailLayerGroup.addLayer(layer);
-        else if (!visible && trailLayerGroup.hasLayer(layer)) trailLayerGroup.removeLayer(layer);
-      });
-      groomerLayer.clearLayers();
-      groomerLayer.addData({
-        type: 'FeatureCollection',
-        features: groomerFeatures.filter(feature => {
-          const itemRegion = feature.properties?.regionId;
-          return selectedRegion === 'all' || !itemRegion || itemRegion === selectedRegion;
-        })
-      });
-      fitVisibleBounds();
-    }
-
-    regionFilter.addEventListener('change', applyRegionFilter);
+    trailLayers.forEach(({ layer }) => layer.addTo(map));
+    groomerLayer.addData({ type: 'FeatureCollection', features: groomerFeatures });
+    fitVisibleBounds();
     map.on('zoomend', () => {
       updateTrailLayerVisibility();
       if (map.getZoom() < 11) return;
@@ -974,7 +923,6 @@
         if (marker && map.hasLayer(marker) && bounds.contains(marker.getLatLng())) loadResortTrails(item.id);
       });
     });
-    applyRegionFilter();
     if (map.getZoom() >= 11) map.fire('zoomend');
     loadLiveWeather(merged, markers, mobileInfo);
   }
@@ -984,41 +932,6 @@
     if (data?.type === 'Feature') return { type: 'FeatureCollection', features: [data] };
     if (Array.isArray(data)) return { type: 'FeatureCollection', features: data };
     return null;
-  }
-
-  function getAvailability(item) {
-    const status = String(item.status || '').toLocaleLowerCase('de-DE');
-    const ampel = String(item.ampel || '').toLocaleLowerCase('de-DE');
-    if (!item.hasUpdate) return 'unknown';
-    if (/geschlossen|saisonvorbereitung|\bclosed\b/.test(status)) return 'closed';
-    if (/gespurt|offen|befahrbar|pflege|trainingsabschnitt|teilweise|eingeschränkt|kunstschnee|\bopen\b|\bpartial\b/.test(status)) return 'open';
-    if (['red', 'closed'].includes(ampel)) return 'closed';
-    if (/kein saison-update|unbekannt|keine loipenmeldung|\bunknown\b/.test(status) || ampel === 'unknown') return 'unknown';
-    if (['green', 'orange', 'open', 'partial'].includes(ampel)) return 'open';
-    return 'unknown';
-  }
-
-  function getFreshness(item) {
-    if (item.ampel === 'green') return { className: 'freshness-current', label: '✓ Verifiziert (< 48h)' };
-    if (item.ampel === 'orange') return { className: 'freshness-older', label: '~ Älter / Drittportal' };
-    if (item.updated && getAvailability(item) === 'closed') {
-      const dateMatch = String(item.updated).match(/^(\d{2})\.(\d{2})\.(\d{4})/);
-      if (dateMatch) {
-        const reportDate = new Date(Number(dateMatch[3]), Number(dateMatch[2]) - 1, Number(dateMatch[1]));
-        if (Number.isFinite(reportDate.getTime()) && Date.now() - reportDate.getTime() < 48 * 60 * 60 * 1000) {
-          return { className: 'freshness-current', label: '✓ Verifiziert (< 48h)' };
-        }
-        return { className: 'freshness-older', label: '~ Älter / Drittportal' };
-      }
-    }
-    return { className: 'freshness-none', label: '? Unbestätigt' };
-  }
-
-  function formatCompactUpdated(value) {
-    const text = String(value || '').trim();
-    const match = text.match(/^(\d{2})\.(\d{2})\.(\d{4})(?:,\s*(\d{1,2}:\d{2})\s*Uhr)?$/);
-    if (!match) return '–';
-    return `${match[1]}.${match[2]}.${match[4] ? `, ${match[4]}` : ''}`.replace(/, $/, '');
   }
 
   function loadLiveWeather(items, markers, mobileInfo) {
@@ -1096,17 +1009,8 @@
   function buildMobileInfoPanel(item) {
     const areaTitle = `<strong class="mobile-info-name">${escapeHtml(item.name)}</strong>`;
     const closeButton = '<button class="mobile-info-close" type="button" data-close-mobile-info aria-label="Details schließen">✕</button>';
-    const availability = getAvailability(item);
-    if (availability !== 'open') {
-      const icon = availability === 'closed' ? '🔴' : '⚪';
-      const color = availability === 'closed' ? '#dc2626' : '#94a3b8';
-      return `<div class="mobile-info-header"><div class="mobile-info-title">${areaTitle}<div class="mobile-info-status"><strong style="color:${color};">${icon} ${escapeHtml(item.status)}</strong></div></div>${closeButton}</div><button class="mobile-info-all-details" type="button" data-show-details>Alle Details →</button>`;
-    }
-
-    const badgeClass = 'badge-green';
-    const badgeLabel = '🟢 Langlaufbetrieb möglich';
     const weather = item.liveWeatherHtml || 'Live-Wetter wird geladen …';
-    return `<div class="mobile-info-header"><div class="mobile-info-title">${areaTitle}<div class="mobile-info-status"><span class="badge ${badgeClass}">${badgeLabel}</span><strong>${escapeHtml(item.status)}</strong></div></div>${closeButton}</div><div class="mobile-info-details"><strong>Schnee:</strong> ${formatDetails(item.details)}</div><div class="mobile-info-weather">${weather}</div><button class="mobile-info-all-details" type="button" data-show-details>Alle Details →</button>`;
+    return `<div class="mobile-info-header"><div class="mobile-info-title">${areaTitle}<div class="mobile-info-status"><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(item.freshnessLabel)}</span><strong>${escapeHtml(item.status)}</strong></div></div>${closeButton}</div><div class="mobile-info-details"><strong>Schnee:</strong> ${formatDetails(item.details)}</div><div class="mobile-info-weather">${weather}</div><button class="mobile-info-all-details" type="button" data-show-details>Alle Details →</button>`;
   }
 
   function escapeHtml(value) {

@@ -1,0 +1,154 @@
+const fs = require('node:fs');
+const path = require('node:path');
+
+const root = path.resolve(__dirname, '..');
+const errors = [];
+
+function readJson(relativePath) {
+  return JSON.parse(fs.readFileSync(path.join(root, relativePath), 'utf8'));
+}
+
+function report(condition, message) {
+  if (!condition) errors.push(message);
+}
+
+let regions;
+let data;
+try {
+  regions = readJson('regions.json');
+  data = readJson('data.json');
+} catch (error) {
+  console.error(`Could not read regions.json or data.json: ${error.message}`);
+  process.exit(1);
+}
+
+const resorts = new Map();
+for (const region of regions) {
+  let collection;
+  try {
+    collection = readJson(region.file);
+  } catch (error) {
+    errors.push(`${region.file}: ${error.message}`);
+    continue;
+  }
+
+  for (const feature of collection.features || []) {
+    const properties = feature.properties || {};
+    if (properties.featureType !== 'resort') continue;
+    const id = properties.id;
+    report(!resorts.has(id), `Duplicate resort id in GeoJSON: ${id}`);
+    if (!resorts.has(id)) resorts.set(id, { region, feature, properties });
+  }
+}
+
+report(Array.isArray(data.loipen), 'data.json loipen must be an array');
+if (!Array.isArray(data.loipen)) process.exit(1);
+report(data.loipen.length === resorts.size, `Expected ${resorts.size} resort records; found ${data.loipen.length}`);
+
+const seen = new Set();
+const availabilityRank = { open: 0, partial: 0, closed: 1, unknown: 2 };
+const colorByAvailability = {
+  open: '#16a34a',
+  partial: '#16a34a',
+  closed: '#dc2626',
+  unknown: '#94a3b8'
+};
+const radiusByAvailability = { open: 9, partial: 9, closed: 6, unknown: 6 };
+const allowedAmpel = new Set(['green', 'orange', 'red', 'unknown']);
+const allowedFreshnessClass = new Set(['freshness-current', 'freshness-older', 'freshness-none']);
+
+let previousRank = -1;
+let previousSortOrder = -Infinity;
+for (let index = 0; index < data.loipen.length; index += 1) {
+  const item = data.loipen[index];
+  const label = `loipen[${index}] (${item.id || 'missing id'})`;
+  const resort = resorts.get(item.id);
+
+  report(Boolean(resort), `${label}: id is not a resort feature in regions.json`);
+  report(!seen.has(item.id), `${label}: duplicate data id`);
+  seen.add(item.id);
+  report(item.displayOrder === index + 1, `${label}: displayOrder must equal its array position (${index + 1})`);
+
+  report(Object.hasOwn(availabilityRank, item.availability), `${label}: invalid availability`);
+  report(Object.hasOwn(colorByAvailability, item.availability), `${label}: no color rule for availability`);
+  report(item.markerColor === colorByAvailability[item.availability], `${label}: markerColor does not match its declared availability`);
+  report(item.markerRadius === radiusByAvailability[item.availability], `${label}: markerRadius does not match its declared availability`);
+  report(allowedAmpel.has(item.ampel), `${label}: invalid ampel`);
+  report(item.sourceTier === null || item.sourceTier === 1 || item.sourceTier === 2, `${label}: sourceTier must be 1, 2, or null`);
+  report(typeof item.status === 'string' && item.status.length > 0, `${label}: status is required`);
+  report(typeof item.details === 'string', `${label}: details must be a string`);
+  report(typeof item.freshnessLabel === 'string' && item.freshnessLabel.length > 0, `${label}: freshnessLabel is required`);
+  report(allowedFreshnessClass.has(item.freshnessClass), `${label}: invalid freshnessClass`);
+  report(typeof item.updatedDisplay === 'string', `${label}: updatedDisplay is required`);
+  report(typeof item.updatedCompact === 'string', `${label}: updatedCompact is required`);
+
+  if (Object.hasOwn(availabilityRank, item.availability)) {
+    const rank = availabilityRank[item.availability];
+    const resortSortOrder = resort?.properties.sortOrder ?? Infinity;
+    report(rank >= previousRank, `${label}: groups must be ordered open/partial, closed, unknown`);
+    if (rank === previousRank) {
+      report(resortSortOrder >= previousSortOrder, `${label}: resort sortOrder is out of order within its group`);
+    }
+    if (rank !== previousRank) previousSortOrder = -Infinity;
+    previousRank = rank;
+    previousSortOrder = resortSortOrder;
+  }
+
+  if (item.sourceTier === null) {
+    report(item.availability === 'unknown', `${label}: missing source must have unknown availability`);
+    report(item.ampel === 'unknown', `${label}: missing source must have unknown ampel`);
+    report(!item.sourceName && !item.sourceUrl, `${label}: missing source must not name a source`);
+    report(!item.updated, `${label}: missing source must not have an update time`);
+  } else {
+    report(typeof item.sourceName === 'string' && item.sourceName.length > 0, `${label}: sourceName is required`);
+    report(typeof item.sourceUrl === 'string' && item.sourceUrl.length > 0, `${label}: sourceUrl is required`);
+    if (resort && item.sourceUrl) {
+      let host = '';
+      try {
+        host = new URL(item.sourceUrl).hostname.toLowerCase().replace(/^www\./, '');
+      } catch {
+        errors.push(`${label}: sourceUrl is not an absolute URL`);
+      }
+      const sourceMatch = (resort.properties.sources || []).some(source => {
+        try {
+          const sourceHost = new URL(source.url).hostname.toLowerCase().replace(/^www\./, '');
+          return source.tier === item.sourceTier && sourceHost === host;
+        } catch {
+          return false;
+        }
+      });
+      report(sourceMatch, `${label}: sourceTier/sourceUrl do not match a registered GeoJSON source`);
+    }
+  }
+
+  if (item.availability === 'closed') {
+    report(item.sourceTier === 1, `${label}: only a Tier 1 source may set closed availability`);
+    report(item.ampel === 'red', `${label}: Tier 1 closure must have red ampel`);
+  }
+  if (item.ampel === 'red') {
+    report(item.sourceTier === 1 && item.availability === 'closed', `${label}: red ampel requires a Tier 1 closure`);
+  }
+  if (item.sourceTier === 2) {
+    report(item.ampel !== 'green' && item.ampel !== 'red', `${label}: Tier 2 cannot set green or red ampel`);
+  }
+
+  const evidenceText = `${item.status} ${item.details}`.toLocaleLowerCase('de-DE');
+  if (item.availability === 'open') {
+    report(!/keine\s+(?:strecke|loipe|loipen)\s+gespurt|\b0\s*\/\s*\d+\s*(?:loipen|strecken)\b|\b0\s*km\b|geschlossen|nicht befahrbar/.test(evidenceText), `${label}: open conflicts with an explicit negative/zero/closure statement`);
+  }
+
+  if (resort) {
+    report(item.id === resort.properties.id, `${label}: id mismatch`);
+  }
+}
+
+for (const id of resorts.keys()) report(seen.has(id), `Missing resort record: ${id}`);
+for (const item of data.loipen) report(resorts.has(item.id), `Unexpected data id: ${item.id}`);
+
+if (errors.length) {
+  console.error(`Status data validation failed (${errors.length} issue${errors.length === 1 ? '' : 's'}):`);
+  for (const error of errors) console.error(`- ${error}`);
+  process.exit(1);
+}
+
+console.log(`Status data valid: ${data.loipen.length} complete resort records, ordered for display.`);
