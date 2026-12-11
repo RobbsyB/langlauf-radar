@@ -14,7 +14,7 @@
   ],
   "properties": {
     "protocolVersion": {
-      "const": 1
+      "const": 2
     },
     "status": {
       "enum": [
@@ -123,7 +123,8 @@
         "evidenceQuote",
         "evidenceDate",
         "reason",
-        "record"
+        "record",
+        "accessMode"
       ],
       "properties": {
         "id": {
@@ -132,7 +133,8 @@
         "decision": {
           "enum": [
             "reportable",
-            "omit"
+            "omit",
+            "blocked"
           ]
         },
         "availability": {
@@ -184,8 +186,90 @@
         },
         "reportTimestampKnown": {
           "type": "boolean"
+        },
+        "accessMode": {
+          "enum": [
+            "headless-js",
+            "visual-browser",
+            "http-only",
+            "none"
+          ]
+        },
+        "blockedReason": {
+          "enum": [
+            "browser-start-error",
+            "page-load-error",
+            "dom-timeout",
+            "status-container-missing",
+            "resort-mapping-ambiguous",
+            "other"
+          ]
         }
-      }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "decision": {
+                "const": "blocked"
+              }
+            },
+            "required": [
+              "decision"
+            ]
+          },
+          "then": {
+            "required": [
+              "blockedReason"
+            ],
+            "properties": {
+              "availability": {
+                "type": "null"
+              },
+              "reportTimestampKnown": {
+                "const": false
+              },
+              "updated": {
+                "const": ""
+              },
+              "evidenceQuote": {
+                "const": ""
+              },
+              "evidenceDate": {
+                "const": ""
+              },
+              "reason": {
+                "minLength": 1
+              },
+              "record": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "decision": {
+                "enum": [
+                  "reportable",
+                  "omit"
+                ]
+              }
+            },
+            "required": [
+              "decision"
+            ]
+          },
+          "then": {
+            "not": {
+              "required": [
+                "blockedReason"
+              ]
+            }
+          }
+        }
+      ]
     }
   }
 }

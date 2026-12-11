@@ -20,7 +20,12 @@
           {
             "url": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen/alle-touren",
             "tier": 1,
-            "label": "3 Zinnen Loipen"
+            "label": "3 Zinnen Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "nordic-arena-toblach",
+              "plaetzwiese-prags"
+            ]
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.7187283&mlon=12.2233072#map=16/46.7187283/12.2233072",
@@ -397,7 +402,12 @@
           {
             "url": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen/alle-touren",
             "tier": 1,
-            "label": "3 Zinnen Loipen"
+            "label": "3 Zinnen Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "nordic-arena-toblach",
+              "plaetzwiese-prags"
+            ]
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.6775360&mlon=12.1494203#map=16/46.6775360/12.1494203",

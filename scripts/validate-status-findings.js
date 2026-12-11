@@ -76,18 +76,23 @@ function sourcePathMatches(registered, candidate) {
   }
   return candidatePath === basePath || candidatePath.startsWith(basePath + '/');
 }
-function sourceAllowed(feature, tier, rawUrl) {
+function matchingSource(feature, tier, rawUrl) {
   const candidate = normalizedUrl(rawUrl);
-  if (!candidate || isUnsafeStatusUrl(candidate)) return false;
-  return (feature.properties.sources || []).some(source => {
+  if (!candidate || isUnsafeStatusUrl(candidate)) return null;
+  return (feature.properties.sources || []).find(source => {
     if (tier !== null && source.tier !== tier) return false;
+    if (source.resortIds !== undefined
+        && (!Array.isArray(source.resortIds) || !source.resortIds.includes(feature.properties.id))) return false;
     const registered = normalizedUrl(source.url);
     if (!registered || registered.origin !== candidate.origin || isUnsafeStatusUrl(registered)) return false;
     for (const [key, value] of registered.searchParams) {
       if (candidate.searchParams.get(key) !== value) return false;
     }
     return sourcePathMatches(registered, candidate);
-  });
+  }) || null;
+}
+function isBrowserAccess(mode) {
+  return mode === 'headless-js' || mode === 'visual-browser';
 }
 function loadResorts() {
   const regions = readJson('regions.json');
@@ -125,7 +130,7 @@ function main() {
   const region = catalog.regions.find(item => item.id === report.regionId);
   if (!region) fail('Unknown regionId: ' + report.regionId);
   const regionResorts = catalog.byRegion.get(report.regionId) || new Map();
-  if (report.protocolVersion !== 1) fail('protocolVersion must be 1');
+  if (report.protocolVersion !== 2) fail('protocolVersion must be 2');
   if (!['ready', 'blocked'].includes(report.status)) fail('status must be ready or blocked');
   if (!Array.isArray(report.assignedResortIds) || report.assignedResortIds.length === 0) fail('assignedResortIds must not be empty');
   if ((report.assignedResortIds || []).length > 10) fail('one findings envelope may cover at most 10 resort IDs');
@@ -144,8 +149,11 @@ function main() {
     if (preflight.status !== 'passed' || preflight.opened !== true || preflight.relevantContentVisible !== true) fail('ready envelope requires a passed page-content preflight');
     if (!assigned.has(preflight.resortId)) fail('preflight resortId must be assigned to this worker');
     const preflightFeature = regionResorts.get(preflight.resortId);
-    if (preflightFeature && !sourceAllowed(preflightFeature, null, preflight.sourceUrl)) {
+    const preflightSource = preflightFeature ? matchingSource(preflightFeature, null, preflight.sourceUrl) : null;
+    if (!preflightSource) {
       fail('preflight sourceUrl must match a registered status page for its resort');
+    } else if (preflightSource.requiresBrowser && !isBrowserAccess(access)) {
+      fail('preflight for a requiresBrowser source must use headless-js or visual-browser access');
     }
     if (!Number.isFinite(parseIsoDateTime(preflight.checkedAt))) fail('preflight.checkedAt must be an ISO date-time with an explicit timezone');
     const results = report.results || [];
@@ -158,17 +166,41 @@ function main() {
       const checkedAt = parseIsoDateTime(item.checkedAt);
       if (!Number.isFinite(checkedAt)) fail(item.id + ': checkedAt must be an ISO date-time with an explicit timezone for this resort check');
       if (typeof item.reportTimestampKnown !== 'boolean') fail(item.id + ': reportTimestampKnown must be a boolean');
-      if (!['reportable', 'omit'].includes(item.decision)) fail(item.id + ': decision must be reportable or omit');
+      if (!['reportable', 'omit', 'blocked'].includes(item.decision)) fail(item.id + ': decision must be reportable, omit, or blocked');
+      const feature = regionResorts.get(item.id);
+      if (!feature) { fail(item.id + ': resort is not registered in this region'); continue; }
+      if (![1, 2].includes(item.sourceTier)) fail(item.id + ': sourceTier must be 1 or 2');
+      const registeredSource = matchingSource(feature, item.sourceTier, item.sourceUrl);
+      if (!registeredSource) fail(item.id + ': source URL/tier is not registered for this resort');
+      const allowedModes = ['headless-js', 'visual-browser', 'http-only', 'none'];
+      if (!allowedModes.includes(item.accessMode)) fail(item.id + ': accessMode must identify the method used for this resort');
+      if (item.decision !== 'blocked' && item.accessMode === 'none') fail(item.id + ': reportable/omit decisions require usable web access');
+      if (registeredSource?.requiresBrowser && item.decision !== 'blocked' && !isBrowserAccess(item.accessMode)) {
+        fail(item.id + ': requiresBrowser source needs JavaScript-capable browser access for reportable/omit findings');
+      }
+      if (item.decision !== 'blocked' && Object.hasOwn(item, 'blockedReason')) fail(item.id + ': blockedReason is only allowed for a blocked decision');
+      if (item.decision === 'blocked') {
+        const blockedReasons = ['browser-start-error', 'page-load-error', 'dom-timeout', 'status-container-missing', 'resort-mapping-ambiguous', 'other'];
+        if (!blockedReasons.includes(item.blockedReason)) fail(item.id + ': blocked decision requires a recognized blockedReason');
+        if (registeredSource?.requiresBrowser && item.blockedReason === 'browser-start-error' && item.accessMode !== 'none') {
+          fail(item.id + ': browser-start-error requires accessMode none');
+        }
+        if (registeredSource?.requiresBrowser && item.blockedReason !== 'browser-start-error' && !isBrowserAccess(item.accessMode)) {
+          fail(item.id + ': browser/DOM failure requires a browser access attempt');
+        }
+        if (!item.reason || !item.reason.trim()) fail(item.id + ': blocked decision requires a specific failure reason');
+        if (item.availability !== null || item.record !== null) fail(item.id + ': blocked result must have null availability and record');
+        if (item.reportTimestampKnown !== false || item.updated !== '' || item.evidenceDate !== '' || item.evidenceQuote !== '') {
+          fail(item.id + ': blocked result must not claim status evidence or a report timestamp');
+        }
+        continue;
+      }
       if (item.decision === 'omit') {
         if (!item.reason || !item.reason.trim()) fail(item.id + ': omit decision requires a reason');
         if (item.record !== null || item.availability !== null) fail(item.id + ': omitted result must have null record and availability');
         continue;
       }
-      const feature = regionResorts.get(item.id);
-      if (!feature) { fail(item.id + ': resort is not registered in this region'); continue; }
       if (!['open', 'partial', 'closed'].includes(item.availability)) fail(item.id + ': invalid availability');
-      if (![1, 2].includes(item.sourceTier)) fail(item.id + ': sourceTier must be 1 or 2');
-      if (!sourceAllowed(feature, item.sourceTier, item.sourceUrl)) fail(item.id + ': source URL path/tier is not registered or a related status deep link');
       if (!item.evidenceQuote || item.evidenceQuote.trim().length < 8) fail(item.id + ': evidenceQuote must include the relevant source statement');
       let evidenceDate = null;
       if (item.reportTimestampKnown) {
@@ -231,6 +263,8 @@ function main() {
     process.exitCode = 2;
     return;
   }
-  console.log('Status findings valid: ' + report.results.length + ' assigned resorts covered for ' + report.regionId + '.');
+  const blockedCount = report.results.filter(item => item.decision === 'blocked').length;
+  const processedCount = report.results.length - blockedCount;
+  console.log('Status findings valid for ' + report.regionId + ': ' + processedCount + ' processable, ' + blockedCount + ' blocked/pending out of ' + report.results.length + ' assigned resorts.');
 }
 main();
