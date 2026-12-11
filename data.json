@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "11.12.2026, 13:17 Uhr",
-  "changesSummary": "Arosa teilweise geöffnet: 12/35 km klassisch und skating; Isel leicht, Isel schwer und Herzloipe Isel offen. Quelle aktualisiert 11.12., 13:07 Uhr.",
+  "lastUpdated": "11.12.2026, 14:22 Uhr",
+  "changesSummary": "Bayrischzell und Schwedentritt sind laut aktuellen Tier-1-Berichten geschlossen; Nordic Surselva ist teilweise offen. Für die übrigen 7 geprüften Gebiete war kein datierter Saisonstatus verifizierbar.",
   "loipen": [
     {
       "id": "olympiaregion-seefeld",
@@ -87,10 +87,11 @@
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
+      "displayOrder": 5,
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise gespurt / offen",
-      "details": "Trun–Surrein 4 km teilweise offen; Plaun Surrein 3,5 km und Disentis/Fontanivas 1 km offen; Trun-Nachtloipe und Nordic Segnas 5 km geschlossen",
+      "details": "Trun–Surrein 4 km teilweise offen; Plaun Surrein 3,5 km und Fontanivas 1 km offen; Nachtloipe Trun und Nordic Segnas 5 km geschlossen",
       "updated": "11.12.2026",
       "updatedDisplay": "11.12.2026",
       "updatedCompact": "11.12.",
@@ -99,8 +100,7 @@
       "lastSnowfall": "",
       "sourceName": "Nordic Surselva",
       "sourceUrl": "https://www.nordic-surselva.ch",
-      "webcamUrl": "",
-      "displayOrder": 5
+      "webcamUrl": ""
     },
     {
       "id": "biathlon-arena-lenzerheide",
@@ -167,10 +167,11 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
+      "displayOrder": 9,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle Runden von 4 bis 21,1 km klassisch und skating geschlossen; Gross-Runde 5 km geschlossen; Regen und Wärme haben den Schnee schmelzen lassen",
+      "details": "Alle Loipen geschlossen; Klassisch und Skating geschlossen; Wärme und Regen ließen den Schnee schmelzen",
       "updated": "11.12.2026",
       "updatedDisplay": "11.12.2026",
       "updatedCompact": "11.12.",
@@ -179,8 +180,7 @@
       "lastSnowfall": "",
       "sourceName": "Schwedentritt",
       "sourceUrl": "https://www.schwedentritt.ch",
-      "webcamUrl": "",
-      "displayOrder": 9
+      "webcamUrl": ""
     },
     {
       "id": "klingenthal",
@@ -211,15 +211,15 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Loipen in Bayrischzell nicht befahrbar; Schliersee: Loipen nicht befahrbar",
-      "updated": "11.12.2026, 09:04 Uhr",
-      "updatedDisplay": "11.12.2026, 09:04 Uhr",
-      "updatedCompact": "11.12., 09:04",
+      "details": "Alle aufgeführten Loipen nicht befahrbar; 50 cm Schnee am Berg; 10 cm Neuschnee in 24 h",
+      "updated": "11.12.2026, 09:00 Uhr",
+      "updatedDisplay": "11.12.2026, 09:00 Uhr",
+      "updatedCompact": "11.12., 09:00",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Bayrischzell",
-      "sourceUrl": "https://treffpunkt-bayrischzell.de",
+      "sourceUrl": "https://www.bayrischzell.de/schneebericht",
       "webcamUrl": ""
     },
     {
