@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "11.12.2026, 14:29 Uhr",
-  "changesSummary": "Für 10 weitere Alpen- und Italien-Gebiete war auf den registrierten Primärseiten kein datierter aktueller Loipenstatus verifizierbar; es wird kein unbestätigter Datensatz geführt.",
+  "lastUpdated": "11.12.2026, 14:36 Uhr",
+  "changesSummary": "Lenzerheide teilweise geöffnet: 12/57 km klassisch und 29/57 km skating offen; Detailkarte weist weitere Loipen als geschlossen aus. Quelle aktualisiert 11.12., 14:25 Uhr.",
   "loipen": [
     {
       "id": "olympiaregion-seefeld",
@@ -23,11 +23,31 @@
       "webcamUrl": ""
     },
     {
+      "id": "biathlon-arena-lenzerheide",
+      "availability": "partial",
+      "markerColor": "#16a34a",
+      "markerRadius": 9,
+      "ampel": "green",
+      "sourceTier": 1,
+      "status": "Teilweise gespurt / offen",
+      "details": "12/57 km klassisch und 29/57 km skating geöffnet; weitere Loipen in der Detailkarte als geschlossen markiert",
+      "updated": "11.12.2026, 14:25 Uhr",
+      "updatedDisplay": "11.12.2026, 14:25 Uhr",
+      "updatedCompact": "11.12., 14:25",
+      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "freshnessClass": "freshness-current",
+      "lastSnowfall": "",
+      "sourceName": "Lenzerheide",
+      "sourceUrl": "https://arosalenzerheide.swiss/de/Lenzerheide/Winter/Langlaufen/Langlaufkarte",
+      "webcamUrl": "",
+      "displayOrder": 2
+    },
+    {
       "id": "rotbuehl",
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
-      "displayOrder": 2,
+      "displayOrder": 3,
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise gespurt / offen",
@@ -47,7 +67,7 @@
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
-      "displayOrder": 3,
+      "displayOrder": 4,
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise gespurt / offen",
@@ -80,14 +100,14 @@
       "sourceName": "Arosa",
       "sourceUrl": "https://arosalenzerheide.swiss/de/Arosa/Winter/Langlaufen",
       "webcamUrl": "",
-      "displayOrder": 4
+      "displayOrder": 5
     },
     {
       "id": "nordic-surselva-sedrun",
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
-      "displayOrder": 5,
+      "displayOrder": 6,
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise gespurt / offen",
@@ -101,26 +121,6 @@
       "sourceName": "Nordic Surselva",
       "sourceUrl": "https://www.nordic-surselva.ch",
       "webcamUrl": ""
-    },
-    {
-      "id": "biathlon-arena-lenzerheide",
-      "availability": "closed",
-      "markerColor": "#dc2626",
-      "markerRadius": 6,
-      "ampel": "red",
-      "sourceTier": 1,
-      "status": "Geschlossen",
-      "details": "0/57 km klassisch gespurt; 0/57 km skating gespurt",
-      "updated": "11.12.2026, 12:18 Uhr",
-      "updatedDisplay": "11.12.2026, 12:18 Uhr",
-      "updatedCompact": "11.12., 12:18",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
-      "freshnessClass": "freshness-current",
-      "lastSnowfall": "",
-      "sourceName": "Lenzerheide",
-      "sourceUrl": "https://arosalenzerheide.swiss/de/Lenzerheide/Winter/Langlaufen",
-      "webcamUrl": "",
-      "displayOrder": 6
     },
     {
       "id": "kaiserwinkl",
