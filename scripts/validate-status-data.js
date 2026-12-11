@@ -121,6 +121,17 @@ for (let index = 0; index < data.loipen.length; index += 1) {
     }
   }
 
+  if (item.sourceTier !== null && item.freshnessClass === 'freshness-none') {
+    report(item.sourceTier === 1, `${label}: unknown source timestamp is allowed only for Tier 1 live status`);
+    report(item.availability === 'open' || item.availability === 'partial', `${label}: undated live status may only show open or partial availability`);
+    report(item.ampel === 'unknown', `${label}: an unknown source timestamp requires unknown ampel`);
+    report(item.updated === '', `${label}: unknown source timestamp must leave updated empty`);
+    report(item.updatedDisplay === 'Update-Datum unbekannt', `${label}: unknown source timestamp needs the explicit display label`);
+    report(item.updatedCompact === '–', `${label}: unknown source timestamp needs an em dash in the compact label`);
+    report(item.freshnessLabel === 'Update-Datum unbekannt', `${label}: unknown source timestamp needs the matching freshness label`);
+    report(typeof item.checkedAt === 'string' && !Number.isNaN(Date.parse(item.checkedAt)), `${label}: undated live status needs an ISO checkedAt`);
+    report(typeof item.checkedAtDisplay === 'string' && item.checkedAtDisplay.length > 0, `${label}: undated live status needs checkedAtDisplay`);
+  }
   if (item.availability === 'closed') {
     report(item.sourceTier === 1, `${label}: only a Tier 1 source may set closed availability`);
     report(item.ampel === 'red', `${label}: Tier 1 closure must have red ampel`);

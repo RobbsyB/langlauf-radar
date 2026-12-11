@@ -157,6 +157,7 @@ function main() {
       seen.add(item.id);
       const checkedAt = parseIsoDateTime(item.checkedAt);
       if (!Number.isFinite(checkedAt)) fail(item.id + ': checkedAt must be an ISO date-time with an explicit timezone for this resort check');
+      if (typeof item.reportTimestampKnown !== 'boolean') fail(item.id + ': reportTimestampKnown must be a boolean');
       if (!['reportable', 'omit'].includes(item.decision)) fail(item.id + ': decision must be reportable or omit');
       if (item.decision === 'omit') {
         if (!item.reason || !item.reason.trim()) fail(item.id + ': omit decision requires a reason');
@@ -169,9 +170,15 @@ function main() {
       if (![1, 2].includes(item.sourceTier)) fail(item.id + ': sourceTier must be 1 or 2');
       if (!sourceAllowed(feature, item.sourceTier, item.sourceUrl)) fail(item.id + ': source URL path/tier is not registered or a related status deep link');
       if (!item.evidenceQuote || item.evidenceQuote.trim().length < 8) fail(item.id + ': evidenceQuote must include the relevant source statement');
-      const evidenceDate = parseGermanDate(item.evidenceDate);
-      if (!evidenceDate || evidenceDate.dayNumber < Date.UTC(2026, 10, 1)) fail(item.id + ': evidenceDate must be a valid date from 01.11.2026 onward');
-      if (evidenceDate && Number.isFinite(checkedAt) && evidenceDate.timestamp > checkedAt) fail(item.id + ': evidenceDate cannot be in the future relative to checkedAt');
+      let evidenceDate = null;
+      if (item.reportTimestampKnown) {
+        evidenceDate = parseGermanDate(item.evidenceDate);
+        if (!evidenceDate || evidenceDate.dayNumber < Date.UTC(2026, 10, 1)) fail(item.id + ': evidenceDate must be a valid date from 01.11.2026 onward');
+        if (evidenceDate && Number.isFinite(checkedAt) && evidenceDate.timestamp > checkedAt) fail(item.id + ': evidenceDate cannot be in the future relative to checkedAt');
+      } else {
+        if (item.sourceTier !== 1) fail(item.id + ': an unknown source timestamp is allowed only for a Tier 1 live report');
+        if (item.evidenceDate !== '' || item.updated !== '') fail(item.id + ': unknown source timestamp requires empty evidenceDate and updated');
+      }
       if (!item.record || typeof item.record !== 'object') { fail(item.id + ': reportable result needs a complete record'); continue; }
       const required = ['id','availability','markerColor','markerRadius','displayOrder','ampel','sourceTier','status','details','updated','updatedDisplay','updatedCompact','freshnessLabel','freshnessClass','lastSnowfall','sourceName','sourceUrl','webcamUrl'];
       for (const key of required) if (!Object.hasOwn(item.record, key)) fail(item.id + ': record missing ' + key);
@@ -182,12 +189,19 @@ function main() {
       if (!['open', 'partial', 'closed'].includes(record.availability)) fail(item.id + ': invalid record availability');
       if (record.availability === 'closed' && (record.sourceTier !== 1 || record.ampel !== 'red')) fail(item.id + ': closure requires Tier 1 and red ampel');
       if (record.sourceTier === 2 && (record.availability === 'closed' || record.ampel === 'red' || record.ampel === 'green')) fail(item.id + ': Tier 2 cannot establish closure or green/red ampel');
-      if (!['green','orange','red'].includes(record.ampel)) fail(item.id + ': invalid ampel');
-      const updatedDate = parseGermanDate(record.updated);
-      if (!updatedDate || (evidenceDate && updatedDate.dayNumber !== evidenceDate.dayNumber)) fail(item.id + ': record.updated must match evidenceDate and use DD.MM.YYYY with optional time');
+      const allowedAmpel = item.reportTimestampKnown ? ['green','orange','red'] : ['unknown'];
+      if (!allowedAmpel.includes(record.ampel)) fail(item.id + ': invalid ampel for the source timestamp state');
+      const updatedDate = item.reportTimestampKnown ? parseGermanDate(record.updated) : null;
+      if (item.reportTimestampKnown && (!updatedDate || (evidenceDate && updatedDate.dayNumber !== evidenceDate.dayNumber))) fail(item.id + ': record.updated must match evidenceDate and use DD.MM.YYYY with optional time');
+      if (!item.reportTimestampKnown) {
+        if (!['open', 'partial'].includes(record.availability)) fail(item.id + ': a Tier 1 report without a timestamp may only establish open or partial availability');
+        if (record.updated !== '' || record.updatedDisplay !== 'Update-Datum unbekannt' || record.updatedCompact !== '–') fail(item.id + ': unknown source timestamp requires the exact unknown-date display values');
+        if (record.ampel !== 'unknown' || record.freshnessClass !== 'freshness-none' || record.freshnessLabel !== 'Update-Datum unbekannt') fail(item.id + ': unknown source timestamp requires unknown freshness classification');
+        if (record.checkedAt !== item.checkedAt || !Number.isFinite(parseIsoDateTime(record.checkedAt)) || typeof record.checkedAtDisplay !== 'string' || !record.checkedAtDisplay.trim()) fail(item.id + ': unknown-date record must preserve the separate checkedAt and checkedAtDisplay values');
+      }
       if (typeof record.sourceName !== 'string' || record.sourceName.length > 21) fail(item.id + ': sourceName must be concise (max 21 characters)');
       if (item.sourceName !== record.sourceName || item.updated !== record.updated) fail(item.id + ': finding metadata must match its proposed record');
-      if (updatedDate && Number.isFinite(checkedAt)) {
+      if (item.reportTimestampKnown && updatedDate && Number.isFinite(checkedAt)) {
         const ageMs = checkedAt - updatedDate.timestamp;
         const isRecent = ageMs >= 0 && ageMs < 48 * 60 * 60 * 1000;
         if (item.sourceTier === 1 && record.availability !== 'closed') {

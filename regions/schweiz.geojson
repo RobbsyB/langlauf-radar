@@ -44,8 +44,13 @@
         "featureType": "resort",
         "name": "Langlaufzentrum Davos Klosters",
         "sortOrder": 2,
-        "defaultUrl": "https://www.davos.ch/aktivitaeten/schneesport/langlauf",
+        "defaultUrl": "https://www.davos.ch/entdecken/berge-in-davos-klosters/wintersportbericht/anlagen-und-pistenbericht?tab=crossCountry",
         "sources": [
+          {
+            "url": "https://www.davos.ch/entdecken/berge-in-davos-klosters/wintersportbericht/anlagen-und-pistenbericht?tab=crossCountry",
+            "tier": 1,
+            "label": "Davos Livebericht"
+          },
           {
             "url": "https://www.davos.ch/aktivitaeten/schneesport/langlauf",
             "tier": 1,

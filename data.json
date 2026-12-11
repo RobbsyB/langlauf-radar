@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "11.12.2026, 14:36 Uhr",
-  "changesSummary": "Lenzerheide teilweise geöffnet: 12/57 km klassisch und 29/57 km skating offen; Detailkarte weist weitere Loipen als geschlossen aus. Quelle aktualisiert 11.12., 14:25 Uhr.",
+  "lastUpdated": "11.12.2026, 14:50 Uhr",
+  "changesSummary": "Davos–Klosters: Langlaufbetrieb möglich; Davos 9,5 km je Stil und Klosters 12,9 km je Stil offen. Bünda- und Flüela-Loipe vom 10.–13.12. wegen Davos Nordic gesperrt; Quell-Update-Datum unbekannt.",
   "loipen": [
     {
       "id": "olympiaregion-seefeld",
@@ -23,6 +23,28 @@
       "webcamUrl": ""
     },
     {
+      "id": "davos-klosters",
+      "availability": "partial",
+      "markerColor": "#16a34a",
+      "markerRadius": 9,
+      "displayOrder": 2,
+      "ampel": "unknown",
+      "sourceTier": 1,
+      "status": "Langlaufbetrieb möglich",
+      "details": "Davos: Skating 9,5/56,6 km und klassisch 9,5/79,4 km offen; Klosters: 12,9/28,5 km in beiden Stilen offen; Bünda- und Flüela-Loipe 10.–13.12. wegen Davos Nordic gesperrt",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "Davos Livebericht",
+      "sourceUrl": "https://www.davos.ch/entdecken/berge-in-davos-klosters/wintersportbericht/anlagen-und-pistenbericht?tab=crossCountry",
+      "webcamUrl": "",
+      "checkedAt": "2026-12-11T13:50:45Z",
+      "checkedAtDisplay": "11.12.2026, 14:50 Uhr"
+    },
+    {
       "id": "biathlon-arena-lenzerheide",
       "availability": "partial",
       "markerColor": "#16a34a",
@@ -40,14 +62,14 @@
       "sourceName": "Lenzerheide",
       "sourceUrl": "https://arosalenzerheide.swiss/de/Lenzerheide/Winter/Langlaufen/Langlaufkarte",
       "webcamUrl": "",
-      "displayOrder": 2
+      "displayOrder": 3
     },
     {
       "id": "rotbuehl",
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
-      "displayOrder": 3,
+      "displayOrder": 4,
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise gespurt / offen",
@@ -67,7 +89,7 @@
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
-      "displayOrder": 4,
+      "displayOrder": 5,
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise gespurt / offen",
@@ -100,14 +122,14 @@
       "sourceName": "Arosa",
       "sourceUrl": "https://arosalenzerheide.swiss/de/Arosa/Winter/Langlaufen",
       "webcamUrl": "",
-      "displayOrder": 5
+      "displayOrder": 6
     },
     {
       "id": "nordic-surselva-sedrun",
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
-      "displayOrder": 6,
+      "displayOrder": 7,
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise gespurt / offen",
@@ -127,7 +149,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 7,
+      "displayOrder": 8,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -147,7 +169,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 8,
+      "displayOrder": 9,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -167,7 +189,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 9,
+      "displayOrder": 10,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -200,14 +222,14 @@
       "sourceName": "Kammloipe",
       "sourceUrl": "https://kammloipe.com/die-kammloipe/loipenbericht",
       "webcamUrl": "",
-      "displayOrder": 10
+      "displayOrder": 11
     },
     {
       "id": "bayrischzell",
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 11,
+      "displayOrder": 12,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -240,7 +262,7 @@
       "sourceName": "Notschrei",
       "sourceUrl": "https://www.notschrei-loipe.de/",
       "webcamUrl": "",
-      "displayOrder": 12
+      "displayOrder": 13
     },
     {
       "id": "bernau_schwarzwald",
@@ -260,7 +282,7 @@
       "sourceName": "Loipenzentrum",
       "sourceUrl": "https://www.loipenzentrum.de/schneebericht/",
       "webcamUrl": "",
-      "displayOrder": 13
+      "displayOrder": 14
     }
   ]
 }
