@@ -15,12 +15,12 @@
         "featureType": "resort",
         "name": "Nordic Arena Toblach Drei Zinnen",
         "sortOrder": 1,
-        "defaultUrl": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen",
+        "defaultUrl": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen/alle-touren",
         "sources": [
           {
-            "url": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen",
+            "url": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen/alle-touren",
             "tier": 1,
-            "label": "3 Zinnen"
+            "label": "3 Zinnen Loipen"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.7187283&mlon=12.2233072#map=16/46.7187283/12.2233072",
@@ -44,12 +44,12 @@
         "featureType": "resort",
         "name": "Langlaufgebiet Gsiesertal",
         "sortOrder": 2,
-        "defaultUrl": "https://www.gsieser-tal.com/de/aktiv-erleben/langlaufen.html",
+        "defaultUrl": "https://www.gsieser-tal.com/de/aktiv-erleben/langlaufen/loipen.html",
         "sources": [
           {
-            "url": "https://www.gsieser-tal.com/de/aktiv-erleben/langlaufen.html",
+            "url": "https://www.gsieser-tal.com/de/aktiv-erleben/langlaufen/loipen.html",
             "tier": 1,
-            "label": "Gsiesertal"
+            "label": "Gsiesertal Loipen"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.8415824&mlon=12.2478481#map=16/46.8415824/12.2478481",
@@ -102,12 +102,12 @@
         "featureType": "resort",
         "name": "Langlaufgebiet Seiser Alm",
         "sortOrder": 4,
-        "defaultUrl": "https://www.seiseralm.it/de/aktiv/winter/langlaufen.html",
+        "defaultUrl": "https://www.seiseralm.it/de/aktiv/winter/langlaufen/langlaufloipen.html",
         "sources": [
           {
-            "url": "https://www.seiseralm.it/de/aktiv/winter/langlaufen.html",
+            "url": "https://www.seiseralm.it/de/aktiv/winter/langlaufen/langlaufloipen.html",
             "tier": 1,
-            "label": "Seiser Alm"
+            "label": "Seiser Alm Loipen"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.5423625&mlon=11.6170037#map=16/46.5423625/11.6170037",
@@ -160,12 +160,12 @@
         "featureType": "resort",
         "name": "Biathlonzentrum Martelltal",
         "sortOrder": 6,
-        "defaultUrl": "https://www.vinschgau.net/de/aktivurlaub/ski-wintersport/langlauf-biathlon.html",
+        "defaultUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
         "sources": [
           {
-            "url": "https://www.vinschgau.net/de/aktivurlaub/ski-wintersport/langlauf-biathlon.html",
+            "url": "https://www.nordic-drei.com/de/loipenbericht.html",
             "tier": 1,
-            "label": "Vinschgau"
+            "label": "nordic³ Loipenbericht"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.5167411&mlon=10.7264435#map=16/46.5167411/10.7264435",
@@ -189,12 +189,12 @@
         "featureType": "resort",
         "name": "Nordisches Skizentrum Schlinig",
         "sortOrder": 7,
-        "defaultUrl": "https://www.vinschgau.net/de/aktivurlaub/ski-wintersport/langlauf-biathlon.html",
+        "defaultUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
         "sources": [
           {
-            "url": "https://www.vinschgau.net/de/aktivurlaub/ski-wintersport/langlauf-biathlon.html",
+            "url": "https://www.nordic-drei.com/de/loipenbericht.html",
             "tier": 1,
-            "label": "Vinschgau"
+            "label": "nordic³ Loipenbericht"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.7063501&mlon=10.4679685#map=16/46.7063501/10.4679685",
@@ -218,12 +218,12 @@
         "featureType": "resort",
         "name": "Langlaufgebiet Langtaufers",
         "sortOrder": 8,
-        "defaultUrl": "https://www.vinschgau.net/de/aktivurlaub/ski-wintersport/langlauf-biathlon.html",
+        "defaultUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
         "sources": [
           {
-            "url": "https://www.vinschgau.net/de/aktivurlaub/ski-wintersport/langlauf-biathlon.html",
+            "url": "https://www.nordic-drei.com/de/loipenbericht.html",
             "tier": 1,
-            "label": "Vinschgau"
+            "label": "nordic³ Loipenbericht"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.8371480&mlon=10.6553485#map=16/46.8371480/10.6553485",
@@ -363,10 +363,10 @@
         "featureType": "resort",
         "name": "Langlaufgebiet Gröden Wolkenstein",
         "sortOrder": 13,
-        "defaultUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/",
+        "defaultUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
         "sources": [
           {
-            "url": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/",
+            "url": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
             "tier": 1,
             "label": "Val Gardena"
           },
@@ -392,12 +392,12 @@
         "featureType": "resort",
         "name": "Hochplateau Plätzwiese Prags",
         "sortOrder": 14,
-        "defaultUrl": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen",
+        "defaultUrl": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen/alle-touren",
         "sources": [
           {
-            "url": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen",
+            "url": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen/alle-touren",
             "tier": 1,
-            "label": "3 Zinnen"
+            "label": "3 Zinnen Loipen"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.6775360&mlon=12.1494203#map=16/46.6775360/12.1494203",
@@ -479,10 +479,10 @@
         "featureType": "resort",
         "name": "Centro La Fonte Santa Caterina Valfurva",
         "sortOrder": 17,
-        "defaultUrl": "https://www.bormio.eu/it/sci-di-fondo",
+        "defaultUrl": "https://www.bormio.eu/it/cosa-fare/ski/sci-fondo",
         "sources": [
           {
-            "url": "https://www.bormio.eu/it/sci-di-fondo",
+            "url": "https://www.bormio.eu/it/cosa-fare/ski/sci-fondo",
             "tier": 1,
             "label": "Bormio"
           },
@@ -566,12 +566,12 @@
         "featureType": "resort",
         "name": "Arena Paruzzi Tarvisio",
         "sortOrder": 20,
-        "defaultUrl": "https://www.tarvisiano.org/it/Winter-World/Outdoor-Relax-World/Fondo",
+        "defaultUrl": "https://www.turismofvg.it/montagna/infoneve?hub=tarvisio&day=today&type=2",
         "sources": [
           {
-            "url": "https://www.tarvisiano.org/it/Winter-World/Outdoor-Relax-World/Fondo",
+            "url": "https://www.turismofvg.it/montagna/infoneve?hub=tarvisio&day=today&type=2",
             "tier": 1,
-            "label": "Tarvisiano"
+            "label": "Turismo FVG Infoneve"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.5052624&mlon=13.5783734#map=16/46.5052624/13.5783734",
