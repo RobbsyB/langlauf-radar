@@ -1,0 +1,585 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1772333,
+          47.3263849
+        ]
+      },
+      "properties": {
+        "id": "olympiaregion-seefeld",
+        "featureType": "resort",
+        "name": "Olympiaregion Seefeld",
+        "sortOrder": 1,
+        "defaultUrl": "https://www.seefeld.com/de/langlaufen.html",
+        "sources": [
+          {
+            "url": "https://www.seefeld.com/de/langlaufen.html",
+            "tier": 1,
+            "label": "Olympiaregion Seefeld"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.3263849&mlon=11.1772333#map=16/47.3263849/11.1772333",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.6548793,
+          47.4215145
+        ]
+      },
+      "properties": {
+        "id": "ramsau-am-dachstein",
+        "featureType": "resort",
+        "name": "Langlaufregion Ramsau am Dachstein",
+        "sortOrder": 2,
+        "defaultUrl": "https://www.ramsau.com/de/langlaufen.html",
+        "sources": [
+          {
+            "url": "https://www.ramsau.com/de/langlaufen.html",
+            "tier": 1,
+            "label": "Ramsau am Dachstein"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.4215145&mlon=13.6548793#map=16/47.4215145/13.6548793",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6881811,
+          47.4395848
+        ]
+      },
+      "properties": {
+        "id": "achensee",
+        "featureType": "resort",
+        "name": "Langlaufregion Achensee",
+        "sortOrder": 3,
+        "defaultUrl": "https://www.achensee.com/de/winterurlaub/langlaufen-tirol-oesterreich/",
+        "sources": [
+          {
+            "url": "https://www.achensee.com/de/winterurlaub/langlaufen-tirol-oesterreich/",
+            "tier": 1,
+            "label": "Achensee"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.4395848&mlon=11.6881811#map=16/47.4395848/11.6881811",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.516194,
+          47.499369
+        ]
+      },
+      "properties": {
+        "id": "tannheimer-tal",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Tannheimer Tal",
+        "sortOrder": 4,
+        "defaultUrl": "https://www.tannheimertal.com/de/erleben/winter/langlaufen",
+        "sources": [
+          {
+            "url": "https://www.tannheimertal.com/de/erleben/winter/langlaufen",
+            "tier": 1,
+            "label": "Tannheimer Tal"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.499369&mlon=10.516194#map=16/47.499369/10.516194",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4216239,
+          47.5264771
+        ]
+      },
+      "properties": {
+        "id": "koasalauf-st-johann-tirol",
+        "featureType": "resort",
+        "name": "Koasalauf-Region St. Johann in Tirol",
+        "sortOrder": 5,
+        "defaultUrl": "https://www.kitzalps.cc/de/stjo/aktuelles/loipen-status.html",
+        "sources": [
+          {
+            "url": "https://www.kitzalps.cc/de/stjo/aktuelles/loipen-status.html",
+            "tier": 1,
+            "label": "St. Johann in Tirol"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.5264771&mlon=12.4216239#map=16/47.5264771/12.4216239",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.6221827,
+          47.4702484
+        ]
+      },
+      "properties": {
+        "id": "pillerseetal",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Pillerseetal",
+        "sortOrder": 6,
+        "defaultUrl": "https://www.pillerseetal.at/de/pital/aktuelles/loipen-status.html",
+        "sources": [
+          {
+            "url": "https://www.pillerseetal.at/de/pital/aktuelles/loipen-status.html",
+            "tier": 1,
+            "label": "Pillerseetal"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.4702484&mlon=12.6221827#map=16/47.4702484/12.6221827",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4055164,
+          47.6703019
+        ]
+      },
+      "properties": {
+        "id": "kaiserwinkl",
+        "featureType": "resort",
+        "name": "Langlaufregion Kaiserwinkl",
+        "sortOrder": 7,
+        "defaultUrl": "https://www.kaiserwinkl.com/de/langlaufen-tirol/geoeffnete-loipen.html",
+        "sources": [
+          {
+            "url": "https://www.kaiserwinkl.com/de/langlaufen-tirol/geoeffnete-loipen.html",
+            "tier": 1,
+            "label": "Kaiserwinkl"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.6703019&mlon=12.4055164#map=16/47.6703019/12.4055164",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.9645888,
+          47.1207392
+        ]
+      },
+      "properties": {
+        "id": "niederthai",
+        "featureType": "resort",
+        "name": "Langlaufzentrum Niederthai",
+        "sortOrder": 8,
+        "defaultUrl": "https://www.oetztal.com/de/live-infos/loipenstatus",
+        "sources": [
+          {
+            "url": "https://www.oetztal.com/de/live-infos/loipenstatus",
+            "tier": 1,
+            "label": "Ötztal"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.1207392&mlon=10.9645888#map=16/47.1207392/10.9645888",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.1899473,
+          46.9665299
+        ]
+      },
+      "properties": {
+        "id": "galtuer-paznaun",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Galtür-Paznaun",
+        "sortOrder": 9,
+        "defaultUrl": "https://www.galtuer.com/de/winter/langlaufen",
+        "sources": [
+          {
+            "url": "https://www.galtuer.com/de/winter/langlaufen",
+            "tier": 1,
+            "label": "Galtür"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.9665299&mlon=10.1899473#map=16/46.9665299/10.1899473",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5010535,
+          46.8880049
+        ]
+      },
+      "properties": {
+        "id": "nauders-reschenpass",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Nauders am Reschenpass",
+        "sortOrder": 10,
+        "defaultUrl": "https://www.nauders.com/en/Your-Nauders/In-Winter/Cross-Country-Skiing",
+        "sources": [
+          {
+            "url": "https://www.nauders.com/en/Your-Nauders/In-Winter/Cross-Country-Skiing",
+            "tier": 1,
+            "label": "Nauders"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.8880049&mlon=10.5010535#map=16/46.8880049/10.5010535",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5920112,
+          46.7095624
+        ]
+      },
+      "properties": {
+        "id": "obertilliach",
+        "featureType": "resort",
+        "name": "Langlauf- und Biathlonzentrum Obertilliach",
+        "sortOrder": 11,
+        "defaultUrl": "https://www.osttirol.com/aktiv-outdoor/langlaufen-und-biathlon/alle-loipen",
+        "sources": [
+          {
+            "url": "https://www.osttirol.com/aktiv-outdoor/langlaufen-und-biathlon/alle-loipen",
+            "tier": 1,
+            "label": "Osttirol Loipenbericht"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.7095624&mlon=12.5920112#map=16/46.7095624/12.5920112",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.40769,
+          47.01504
+        ]
+      },
+      "properties": {
+        "id": "virgental",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Virgental",
+        "sortOrder": 12,
+        "defaultUrl": "https://www.osttirol.com/aktiv-outdoor/langlaufen-und-biathlon/alle-loipen",
+        "sources": [
+          {
+            "url": "https://www.osttirol.com/aktiv-outdoor/langlaufen-und-biathlon/alle-loipen",
+            "tier": 1,
+            "label": "Osttirol Loipenbericht"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.01504&mlon=12.40769#map=16/47.01504/12.40769",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.7742678,
+          47.287859
+        ]
+      },
+      "properties": {
+        "id": "pinzga-loipe-zell-am-see-kaprun",
+        "featureType": "resort",
+        "name": "Pinzga-Loipe Zell am See-Kaprun",
+        "sortOrder": 13,
+        "defaultUrl": "https://www.zellamsee-kaprun.com/de/sport/winter/langlaufen",
+        "sources": [
+          {
+            "url": "https://www.zellamsee-kaprun.com/de/sport/winter/langlaufen",
+            "tier": 1,
+            "label": "Zell am See-Kaprun"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.287859&mlon=12.7742678#map=16/47.287859/12.7742678",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.8469426,
+          47.4199574
+        ]
+      },
+      "properties": {
+        "id": "saalfelden-leogang",
+        "featureType": "resort",
+        "name": "Langlaufregion Saalfelden Leogang",
+        "sortOrder": 14,
+        "defaultUrl": "https://www.saalfelden-leogang.com/de/region-erleben/abseits-der-piste/langlaufen",
+        "sources": [
+          {
+            "url": "https://www.saalfelden-leogang.com/de/region-erleben/abseits-der-piste/langlaufen",
+            "tier": 1,
+            "label": "Saalfelden Leogang"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.4199574&mlon=12.8469426#map=16/47.4199574/12.8469426",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.0587159,
+          47.0621707
+        ]
+      },
+      "properties": {
+        "id": "sportgastein",
+        "featureType": "resort",
+        "name": "Höhenloipe Sportgastein",
+        "sortOrder": 15,
+        "defaultUrl": "https://www.gastein.com/ski-berge/langlaufen/",
+        "sources": [
+          {
+            "url": "https://www.gastein.com/ski-berge/langlaufen/",
+            "tier": 1,
+            "label": "Gastein"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.0621707&mlon=13.0587159#map=16/47.0621707/13.0587159",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.456578,
+          47.2937052
+        ]
+      },
+      "properties": {
+        "id": "altenmarkt-zauchensee",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Altenmarkt-Zauchensee",
+        "sortOrder": 16,
+        "defaultUrl": "https://www.altenmarkt-zauchensee.at/de/aktivitaeten/langlaufloipen.html",
+        "sources": [
+          {
+            "url": "https://www.altenmarkt-zauchensee.at/de/aktivitaeten/langlaufloipen.html",
+            "tier": 1,
+            "label": "Altenmarkt-Zauchensee"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.2937052&mlon=13.456578#map=16/47.2937052/13.456578",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.2319444,
+          47.7688889
+        ]
+      },
+      "properties": {
+        "id": "faistenau",
+        "featureType": "resort",
+        "name": "Langlaufdorf Faistenau",
+        "sortOrder": 17,
+        "defaultUrl": "https://www.fuschlseeregion.com/de/winter/langlaufen/faistenau",
+        "sources": [
+          {
+            "url": "https://www.fuschlseeregion.com/de/winter/langlaufen/faistenau",
+            "tier": 1,
+            "label": "Fuschlseeregion"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.7688889&mlon=13.2319444#map=16/47.7688889/13.2319444",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.959,
+          47.4579
+        ]
+      },
+      "properties": {
+        "id": "bregenzerwald",
+        "featureType": "resort",
+        "name": "Langlaufregion Bregenzerwald",
+        "sortOrder": 18,
+        "defaultUrl": "https://www.bregenzerwald.at/aktivitaet/langlaufen/",
+        "sources": [
+          {
+            "url": "https://www.bregenzerwald.at/aktivitaet/langlaufen/",
+            "tier": 1,
+            "label": "Bregenzerwald"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.4579&mlon=9.959#map=16/47.4579/9.959",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.9293052,
+          47.5452136
+        ]
+      },
+      "properties": {
+        "id": "bad-mitterndorf-tauplitzalm",
+        "featureType": "resort",
+        "name": "Langlaufregion Bad Mitterndorf-Tauplitzalm",
+        "sortOrder": 19,
+        "defaultUrl": "https://www.schladming-dachstein.at/en/activities/cross-country-skiing",
+        "sources": [
+          {
+            "url": "https://www.schladming-dachstein.at/en/activities/cross-country-skiing",
+            "tier": 1,
+            "label": "Schladming-Dachstein"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.5452136&mlon=13.9293052#map=16/47.5452136/13.9293052",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7505141,
+          47.4795735
+        ]
+      },
+      "properties": {
+        "id": "joglland-st-jakob-im-walde",
+        "featureType": "resort",
+        "name": "Jogllandloipe St. Jakob im Walde",
+        "sortOrder": 20,
+        "defaultUrl": "https://www.joglland-waldheimat.at/aktivitaeten/langlaufen/",
+        "sources": [
+          {
+            "url": "https://www.joglland-waldheimat.at/aktivitaeten/langlaufen/",
+            "tier": 1,
+            "label": "Joglland-Waldheimat"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.4795735&mlon=15.7505141#map=16/47.4795735/15.7505141",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    }
+  ]
+}
