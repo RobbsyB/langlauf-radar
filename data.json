@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "11.12.2026, 12:11 Uhr",
-  "changesSummary": "Batch 4 (10 Gebiete): Kaiserwinkl mit 23 geschlossenen Loipen; 9 unbestätigte Alt-Einträge entfernt.",
+  "lastUpdated": "11.12.2026, 12:15 Uhr",
+  "changesSummary": "Batch 5 (10 Gebiete): keine weiteren datierten Loipenberichte bestätigt; 10 unbestätigte Alt-Einträge entfernt.",
   "loipen": [
     {
       "id": "olympiaregion-seefeld",
@@ -183,7 +183,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "engadin-st-moritz",
+      "id": "davos-klosters",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -203,7 +203,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "davos-klosters",
+      "id": "nordisches-zentrum-goms",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -223,7 +223,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "nordisches-zentrum-goms",
+      "id": "biathlon-arena-lenzerheide",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -243,7 +243,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "biathlon-arena-lenzerheide",
+      "id": "val-muestair",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -263,7 +263,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "val-muestair",
+      "id": "engstligenalp",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -283,7 +283,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "engstligenalp",
+      "id": "kandersteg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -303,7 +303,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "kandersteg",
+      "id": "gstaad-saanenland",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -323,7 +323,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "gstaad-saanenland",
+      "id": "lenk-im-simmental",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -343,7 +343,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "lenk-im-simmental",
+      "id": "realp-andermatt",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -363,7 +363,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "realp-andermatt",
+      "id": "schwedentritt-einsiedeln",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -383,7 +383,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "schwedentritt-einsiedeln",
+      "id": "studen-ybrig",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -403,7 +403,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "virgental",
+      "id": "centro-nordico-campra",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -423,7 +423,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "studen-ybrig",
+      "id": "espace-nordique-vallee-de-joux",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -443,7 +443,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "pinzga-loipe-zell-am-see-kaprun",
+      "id": "espace-nordique-col-des-mosses",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -463,7 +463,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "centro-nordico-campra",
+      "id": "crans-montana",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -483,7 +483,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "saalfelden-leogang",
+      "id": "flumserberg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -503,7 +503,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "espace-nordique-vallee-de-joux",
+      "id": "arosa",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -523,27 +523,27 @@
       "webcamUrl": ""
     },
     {
-      "id": "sportgastein",
+      "id": "klingenthal",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
       "displayOrder": 27,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "Keine Meldung aus aktueller Saison vorhanden.",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Kein Saison-Update",
-      "freshnessClass": "freshness-none",
+      "ampel": "green",
+      "sourceTier": 1,
+      "status": "Unbekannt",
+      "details": "Kammloipe: Wintersport eingeschränkt möglich; Mühlleithen: 5 cm Schnee, kein Wintersport",
+      "updated": "10.12.2026, 11:52 Uhr",
+      "updatedDisplay": "10.12.2026, 11:52 Uhr",
+      "updatedCompact": "10.12., 11:52",
+      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
+      "sourceName": "Kammloipe",
+      "sourceUrl": "https://kammloipe.com/die-kammloipe/loipenbericht",
       "webcamUrl": ""
     },
     {
-      "id": "espace-nordique-col-des-mosses",
+      "id": "nordic-surselva-sedrun",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -563,7 +563,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "altenmarkt-zauchensee",
+      "id": "gais",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -583,7 +583,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "crans-montana",
+      "id": "notschrei",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -603,7 +603,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "faistenau",
+      "id": "schonach_schoenwald",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -623,7 +623,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "flumserberg",
+      "id": "hinterzarten_titisee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -643,7 +643,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "bregenzerwald",
+      "id": "bernau_schwarzwald",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -663,7 +663,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "arosa",
+      "id": "lenzkirch_schluchsee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -683,211 +683,11 @@
       "webcamUrl": ""
     },
     {
-      "id": "klingenthal",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 35,
-      "ampel": "green",
-      "sourceTier": 1,
-      "status": "Unbekannt",
-      "details": "Kammloipe: Wintersport eingeschränkt möglich; Mühlleithen: 5 cm Schnee, kein Wintersport",
-      "updated": "10.12.2026, 11:52 Uhr",
-      "updatedDisplay": "10.12.2026, 11:52 Uhr",
-      "updatedCompact": "10.12., 11:52",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
-      "freshnessClass": "freshness-current",
-      "lastSnowfall": "",
-      "sourceName": "Kammloipe",
-      "sourceUrl": "https://kammloipe.com/die-kammloipe/loipenbericht",
-      "webcamUrl": ""
-    },
-    {
-      "id": "bad-mitterndorf-tauplitzalm",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 36,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "Keine Meldung aus aktueller Saison vorhanden.",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Kein Saison-Update",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
-      "webcamUrl": ""
-    },
-    {
-      "id": "nordic-surselva-sedrun",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 37,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "Keine Meldung aus aktueller Saison vorhanden.",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Kein Saison-Update",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
-      "webcamUrl": ""
-    },
-    {
-      "id": "joglland-st-jakob-im-walde",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 38,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "Keine Meldung aus aktueller Saison vorhanden.",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Kein Saison-Update",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
-      "webcamUrl": ""
-    },
-    {
-      "id": "gais",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 39,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "Keine Meldung aus aktueller Saison vorhanden.",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Kein Saison-Update",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
-      "webcamUrl": ""
-    },
-    {
-      "id": "notschrei",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 40,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "Keine Meldung aus aktueller Saison vorhanden.",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Kein Saison-Update",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
-      "webcamUrl": ""
-    },
-    {
-      "id": "schonach_schoenwald",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 41,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "Keine Meldung aus aktueller Saison vorhanden.",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Kein Saison-Update",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
-      "webcamUrl": ""
-    },
-    {
-      "id": "hinterzarten_titisee",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 42,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "Keine Meldung aus aktueller Saison vorhanden.",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Kein Saison-Update",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
-      "webcamUrl": ""
-    },
-    {
-      "id": "bernau_schwarzwald",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 43,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "Keine Meldung aus aktueller Saison vorhanden.",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Kein Saison-Update",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
-      "webcamUrl": ""
-    },
-    {
-      "id": "lenzkirch_schluchsee",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 44,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "Keine Meldung aus aktueller Saison vorhanden.",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Kein Saison-Update",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
-      "webcamUrl": ""
-    },
-    {
       "id": "torfhaus_oderbrueck",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
-      "displayOrder": 45,
+      "displayOrder": 35,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",
@@ -907,7 +707,7 @@
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
-      "displayOrder": 46,
+      "displayOrder": 36,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",
@@ -927,7 +727,7 @@
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
-      "displayOrder": 47,
+      "displayOrder": 37,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",
@@ -947,7 +747,7 @@
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
-      "displayOrder": 48,
+      "displayOrder": 38,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",
@@ -967,7 +767,7 @@
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
-      "displayOrder": 49,
+      "displayOrder": 39,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",
