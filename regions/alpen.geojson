@@ -208,17 +208,17 @@
         "featureType": "resort",
         "name": "Biathlonzentrum Kaltenbrunn",
         "sortOrder": 29,
-        "defaultUrl": "https://gapa-tourismus.de/de/Winter/Langlaufen%20-%20Loipen",
+        "defaultUrl": "https://www.alpenwelt-karwendel.de/loipen-pistenbericht-bayern",
         "sources": [
+          {
+            "url": "https://www.alpenwelt-karwendel.de/loipen-pistenbericht-bayern",
+            "tier": 1,
+            "label": "Alpenwelt"
+          },
           {
             "url": "https://gapa-tourismus.de/de/Winter/Langlaufen%20-%20Loipen",
             "tier": 1,
             "label": "Garmisch"
-          },
-          {
-            "url": "https://www.alpenwelt-karwendel.de/a-langlaufen-auf-dem-rundkurs-klaiskaltenbrunn",
-            "tier": 1,
-            "label": "Alpenwelt"
           }
         ]
       }
