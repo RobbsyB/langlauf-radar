@@ -13,5 +13,10 @@
     "id": "alpen",
     "name": "Bayerische Alpen & Europa",
     "file": "regions/alpen.geojson"
+  },
+  {
+    "id": "oesterreich",
+    "name": "Österreich",
+    "file": "regions/oesterreich.geojson"
   }
 ]
