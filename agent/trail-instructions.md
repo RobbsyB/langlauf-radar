@@ -21,9 +21,8 @@ You are the specialized Geodata Agent for `RobbsyB/langlauf-radar`. Your job is 
   * `Accept: application/json`
   * `User-Agent: LanglaufRadarBot/1.0 (https://github.com)`
 * Try these endpoints in order if one fails or times out:
-  1. `https://overpass-api.de`
-  2. `https://kumi.systems`
-  3. `https://mail.ru`
+  1. `https://overpass-api.de/api/interpreter`
+  2. `https://overpass.kumi.systems/api/interpreter`
 * Use this compact Overpass QL `data=` payload (replace `LAT` and `LNG` with the resort's coordinates, and wait **3 seconds** between requests):
   ```overpass
   [out:json][timeout:25];
@@ -35,6 +34,7 @@ You are the specialized Geodata Agent for `RobbsyB/langlauf-radar`. Your job is 
   >;
   out skel qt;
   ```
+* Accept a response only when HTTP status is 200, its Content-Type is `application/json`, its body parses as JSON with an `elements` array, and it has no Overpass `remark` or error. Treat HTML, missing `elements`, or any error remark as a failed endpoint and try the next endpoint. Never interpret an invalid response as zero trails.
 * Convert all retrieved ways into a valid **GeoJSON `FeatureCollection`** and save it as `trails/[id].geojson`.
 * If **0 trails** are found in OSM for a resort, save an empty `FeatureCollection` (`{ "type": "FeatureCollection", "features": [] }`) so it is marked as checked and skipped in future default runs.
 * Set these `properties` on every `LineString` feature:
