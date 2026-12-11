@@ -104,6 +104,47 @@
     .floodlit-trail { filter: drop-shadow(0 0 4px #fde047); }
     .groomer-marker { display: flex; align-items: center; justify-content: center; border: 0; background: transparent; font-size: 24px; line-height: 1; }
     .mobile-tabs, .mobile-info-panel { display: none; }
+    .desktop-filter-toolbar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 0 10px; background: #fff; }
+    .desktop-filter-control { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .filter-empty-state { display: grid; justify-items: center; gap: 8px; padding: 28px 16px; color: #64748b; text-align: center; }
+    .filter-empty-state[hidden] { display: none; }
+    .filter-empty-state strong { color: #334155; font-size: 0.94rem; }
+    .filter-empty-state span { font-size: 0.8rem; }
+    .filter-empty-state button { min-height: 36px; padding: 6px 11px; border: 0; border-radius: 8px; background: #eff6ff; color: #1d4ed8; font-size: 0.8rem; font-weight: 700; cursor: pointer; }
+    .filter-trigger { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 38px; padding: 7px 12px; border: 1px solid #cbd5e1; border-radius: 9px; background: #fff; color: #0f172a; font-size: 0.84rem; font-weight: 700; cursor: pointer; }
+    .filter-trigger:hover, .filter-trigger[aria-expanded="true"] { border-color: #94a3b8; background: #f8fafc; }
+    .filter-trigger:focus-visible, .filter-panel button:focus-visible, .filter-panel select:focus-visible, .mobile-filter-toolbar input:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
+    .filter-count { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 999px; background: #dbeafe; color: #1d4ed8; font-size: 0.72rem; }
+    .filter-count[hidden] { display: none; }
+    .filter-result-count { color: #64748b; font-size: 0.78rem; white-space: nowrap; }
+    .mobile-filter-toolbar, .active-filter-chips { display: none; }
+    .filter-backdrop { display: none; position: fixed; z-index: 2100; inset: 0; background: rgba(15,23,42,0.42); }
+    .filter-backdrop[hidden], .filter-panel[hidden] { display: none !important; }
+    .filter-panel { position: fixed; z-index: 2101; display: flex; flex-direction: column; width: min(420px, calc(100vw - 24px)); max-height: min(72vh, 640px); overflow: hidden; border: 1px solid #cbd5e1; border-radius: 14px; background: #fff; color: #1e293b; box-shadow: 0 16px 42px rgba(15,23,42,0.22); }
+    .filter-panel-header { display: flex; flex: 0 0 auto; align-items: center; justify-content: space-between; padding: 12px 14px; border-bottom: 1px solid #e2e8f0; background: #fff; color: #1e293b; }
+    .filter-panel-title { margin: 0; font-size: 0.98rem; }
+    .filter-panel-close { display: grid; place-items: center; width: 34px; height: 34px; border: 0; border-radius: 8px; background: transparent; color: #475569; font-size: 1.2rem; cursor: pointer; }
+    .filter-panel-close:hover { background: #f1f5f9; }
+    .filter-panel-body { display: grid; gap: 14px; min-height: 0; overflow: auto; padding: 14px; }
+    .filter-region-wrap { display: block; }
+    .filter-panel-body fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+    .filter-panel-body legend, .filter-section-label { display: block; margin-bottom: 7px; color: #334155; font-size: 0.78rem; font-weight: 700; }
+    .filter-search-label { display: block; margin-bottom: 6px; color: #334155; font-size: 0.78rem; font-weight: 700; }
+    .filter-desktop-search, .mobile-search-input { width: 100%; min-width: 0; height: 40px; padding: 8px 11px; border: 1px solid #cbd5e1; border-radius: 9px; background: #fff; color: #0f172a; font: inherit; font-size: 0.84rem; }
+    .filter-region-select { width: 100%; min-height: 40px; padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 9px; background: #fff; color: #1e293b; font: inherit; font-size: 0.84rem; }
+    .filter-choice-group { display: flex; flex-wrap: wrap; gap: 7px; }
+    .filter-choice { min-height: 34px; padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 999px; background: #fff; color: #334155; font: inherit; font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+    .filter-choice:hover { border-color: #94a3b8; background: #f8fafc; }
+    .filter-choice[aria-pressed="true"] { border-color: #93c5fd; background: #eff6ff; color: #1d4ed8; }
+    .filter-switch { display: flex; align-items: center; gap: 9px; padding: 10px 11px; border: 1px solid #e2e8f0; border-radius: 10px; background: #f8fafc; font-size: 0.82rem; }
+    .filter-switch input { width: 18px; height: 18px; accent-color: #0284c7; }
+    .filter-panel-footer { display: flex; flex: 0 0 auto; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 14px; border-top: 1px solid #e2e8f0; background: #fff; }
+    .filter-reset { min-height: 40px; padding: 8px 10px; border: 0; border-radius: 8px; background: transparent; color: #475569; font-size: 0.82rem; font-weight: 700; cursor: pointer; }
+    .filter-reset:hover { background: #f1f5f9; }
+    .filter-apply { min-height: 42px; padding: 9px 14px; border: 0; border-radius: 9px; background: #0f172a; color: #fff; font-size: 0.82rem; font-weight: 700; cursor: pointer; }
+    .filter-apply:hover { background: #1e293b; }
+    .active-filter-chip { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 6px; min-height: 32px; padding: 5px 9px; border: 1px solid #bfdbfe; border-radius: 999px; background: #eff6ff; color: #1e40af; font-size: 0.72rem; font-weight: 600; white-space: nowrap; cursor: pointer; }
+    .active-filter-chip:hover { background: #dbeafe; }
     .card-footer { display: block; }
     .card-footer .snowfall-note { display: block; margin-top: 3px; }
     .source-links { display: inline; }
@@ -117,6 +158,25 @@
       .mobile-tabs { display: flex; flex: 0 0 auto; gap: 4px; padding: 4px 6px; background: #e2e8f0; border-bottom: 1px solid #cbd5e1; }
       .mobile-tab { flex: 1 1 0; min-height: 36px; border: 0; border-radius: 8px; background: transparent; color: #334155; font-size: 0.88rem; font-weight: 700; cursor: pointer; }
       .mobile-tab[aria-pressed="true"] { background: #fff; color: #0f172a; box-shadow: 0 1px 4px rgba(15,23,42,0.18); }
+      .desktop-filter-toolbar { display: none; }
+      .mobile-filter-toolbar { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; padding: 8px 12px 4px; background: #fff; }
+      .mobile-search-wrap { display: flex; flex: 1 1 auto; align-items: center; min-width: 0; min-height: 42px; padding: 0 10px; border: 1px solid #cbd5e1; border-radius: 10px; background: #f8fafc; color: #64748b; }
+      .mobile-search-wrap > span { flex: 0 0 auto; margin-right: 7px; font-size: 1rem; }
+      .mobile-search-input { height: 40px; padding: 7px 0; border: 0; outline: 0; background: transparent; font-size: 0.82rem; }
+      .mobile-search-input:focus-visible { outline: 0; }
+      .mobile-filter-trigger { flex: 0 0 auto; min-height: 42px; padding: 7px 12px; }
+      .active-filter-chips:not(:empty) { display: flex; flex: 0 0 auto; gap: 6px; overflow-x: auto; padding: 2px 12px 8px; background: #fff; scrollbar-width: none; }
+      .active-filter-chips:not(:empty)::-webkit-scrollbar { display: none; }
+      .filter-backdrop:not([hidden]) { display: block; }
+      .filter-panel:not([hidden]) { inset: auto 0 0; width: 100%; max-width: none; max-height: min(86vh, 86dvh); border-right: 0; border-bottom: 0; border-left: 0; border-radius: 18px 18px 0 0; padding-bottom: env(safe-area-inset-bottom); }
+      .filter-panel-header { padding: 10px 16px; }
+      .filter-panel-body { gap: 16px; padding: 14px 16px 18px; }
+      .filter-panel-body legend, .filter-section-label { margin-bottom: 9px; font-size: 0.8rem; }
+      .filter-choice-group { gap: 8px; }
+      .filter-choice { min-height: 38px; padding: 8px 12px; font-size: 0.8rem; }
+      .filter-panel-footer { padding: 10px 16px 12px; }
+      .filter-reset, .filter-apply { min-height: 44px; }
+      .filter-desktop-search-wrap { display: none; }
       #changes-panel { flex: 0 0 auto; padding: 10px 16px; }
       .container { flex: 1 1 auto; min-height: 0; overflow: hidden; }
       .container[data-mobile-view="list"] .table-pane { display: block; flex: 1 1 100%; width: 100%; height: 100%; min-height: 0; overflow: auto; padding: 12px; border: 0; }
@@ -217,8 +277,79 @@
   <strong>Änderungen zum letzten Check:</strong> <span id="changes-text">Lade...</span>
 </section>
 
+<div class="mobile-filter-toolbar" role="search">
+  <label class="mobile-search-wrap">
+    <span aria-hidden="true">⌕</span>
+    <input id="mobile-filter-search" class="mobile-search-input" type="search" placeholder="Gebiete suchen" aria-label="Gebiet oder Region suchen" autocomplete="off">
+  </label>
+  <button id="mobile-filter-toggle" class="filter-trigger mobile-filter-trigger" type="button" aria-expanded="false" aria-controls="resort-filter-panel">
+    Filter <span id="mobile-filter-count" class="filter-count" hidden>0</span>
+  </button>
+</div>
+<div id="active-filter-chips" class="active-filter-chips" aria-label="Aktive Filter"></div>
+
+<div id="filter-backdrop" class="filter-backdrop" hidden></div>
+<section id="resort-filter-panel" class="filter-panel" role="dialog" aria-labelledby="filter-panel-title" hidden>
+  <header class="filter-panel-header">
+    <h2 id="filter-panel-title" class="filter-panel-title">Filter</h2>
+    <button id="filter-panel-close" class="filter-panel-close" type="button" aria-label="Filter schließen">×</button>
+  </header>
+  <div class="filter-panel-body">
+    <div class="filter-desktop-search-wrap">
+      <label class="filter-search-label" for="desktop-filter-search">Gebiet suchen</label>
+      <input id="desktop-filter-search" class="filter-desktop-search" type="search" placeholder="Name oder Region" autocomplete="off">
+    </div>
+    <label class="filter-region-wrap">
+      <span class="filter-section-label">Region</span>
+      <select id="filter-region" class="filter-region-select" aria-label="Nach Region filtern">
+        <option value="">Alle Regionen</option>
+      </select>
+    </label>
+    <fieldset>
+      <legend>Status</legend>
+      <div class="filter-choice-group" role="group" aria-label="Loipenstatus">
+        <button class="filter-choice" type="button" data-filter-group="availability" data-filter-value="all" aria-pressed="true">Alle</button>
+        <button class="filter-choice" type="button" data-filter-group="availability" data-filter-value="open" aria-pressed="false">Offen</button>
+        <button class="filter-choice" type="button" data-filter-group="availability" data-filter-value="partial" aria-pressed="false">Teilweise</button>
+        <button class="filter-choice" type="button" data-filter-group="availability" data-filter-value="closed" aria-pressed="false">Geschlossen</button>
+        <button class="filter-choice" type="button" data-filter-group="availability" data-filter-value="unknown" aria-pressed="false">Ohne Meldung</button>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Datenstand</legend>
+      <div class="filter-choice-group" role="group" aria-label="Datenaktualität">
+        <button class="filter-choice" type="button" data-filter-group="freshness" data-filter-value="all" aria-pressed="true">Alle</button>
+        <button class="filter-choice" type="button" data-filter-group="freshness" data-filter-value="freshness-current" aria-pressed="false">Aktuell</button>
+        <button class="filter-choice" type="button" data-filter-group="freshness" data-filter-value="freshness-older" aria-pressed="false">Älter</button>
+        <button class="filter-choice" type="button" data-filter-group="freshness" data-filter-value="freshness-none" aria-pressed="false">Ohne Datenstand</button>
+      </div>
+    </fieldset>
+    <label class="filter-switch">
+      <input id="filter-trails-only" type="checkbox">
+      <span>Nur Gebiete mit OSM-Loipen</span>
+    </label>
+  </div>
+  <footer class="filter-panel-footer">
+    <button id="filter-reset" class="filter-reset" type="button">Zurücksetzen</button>
+    <button id="filter-apply" class="filter-apply" type="button">Ergebnisse anzeigen (0)</button>
+  </footer>
+</section>
+
 <div class="container" data-mobile-view="list">
   <div class="table-pane">
+    <div class="desktop-filter-toolbar">
+      <div class="desktop-filter-control">
+        <button id="desktop-filter-toggle" class="filter-trigger" type="button" aria-expanded="false" aria-controls="resort-filter-panel">
+          Filter <span id="desktop-filter-count" class="filter-count" hidden>0</span><span aria-hidden="true">⌄</span>
+        </button>
+        <span id="desktop-filter-result-count" class="filter-result-count" role="status" aria-live="polite">Lade Gebiete …</span>
+      </div>
+    </div>
+    <div id="filter-empty-state" class="filter-empty-state" hidden>
+      <strong>Keine Gebiete gefunden</strong>
+      <span>Ändere die Filter oder setze sie zurück.</span>
+      <button id="filter-empty-reset" type="button">Filter zurücksetzen</button>
+    </div>
     <table>
       <thead>
         <tr>
@@ -405,6 +536,39 @@
     const resortTrailLayers = new Map();
     const trailLayerGroup = L.layerGroup();
     const availableTrailIds = new Set(availableTrails);
+    let visibleResortIds = new Set(merged.map(item => item.id));
+    const filterState = {
+      query: '',
+      regionId: '',
+      availability: new Set(),
+      freshness: new Set(),
+      trailsOnly: false
+    };
+    let pendingFilteredMapFit = false;
+    const filterPanel = document.getElementById('resort-filter-panel');
+    const filterBackdrop = document.getElementById('filter-backdrop');
+    const desktopFilterToggle = document.getElementById('desktop-filter-toggle');
+    const mobileFilterToggle = document.getElementById('mobile-filter-toggle');
+    const desktopFilterSearch = document.getElementById('desktop-filter-search');
+    const mobileFilterSearch = document.getElementById('mobile-filter-search');
+    const filterRegion = document.getElementById('filter-region');
+    const filterTrailsOnly = document.getElementById('filter-trails-only');
+    const activeFilterChips = document.getElementById('active-filter-chips');
+    const filterEmptyState = document.getElementById('filter-empty-state');
+    const availabilityValues = ['open', 'partial', 'closed', 'unknown'];
+    const freshnessValues = ['freshness-current', 'freshness-older', 'freshness-none'];
+    const availabilityLabels = {
+      open: 'Offen',
+      partial: 'Teilweise',
+      closed: 'Geschlossen',
+      unknown: 'Ohne Meldung'
+    };
+    const freshnessLabels = {
+      'freshness-current': 'Aktuell',
+      'freshness-older': 'Älter',
+      'freshness-none': 'Ohne Datenstand'
+    };
+    let activeFilterTrigger = null;
     const mapsHost = 'www.google.com';
     function updateTrailLayerVisibility() {
       const visible = map.getZoom() >= 11;
@@ -489,7 +653,15 @@
         map.invalidateSize();
         if (window.innerWidth <= 768) {
           if (options.restoreView === false) {
+            pendingFilteredMapFit = false;
             options.afterMapShown?.();
+          } else if (pendingFilteredMapFit) {
+            pendingFilteredMapFit = false;
+            fitFilteredResortBounds(merged.filter(matchesFilters));
+            if (mobileInfo.selectedItem) {
+              loadResortTrails(mobileInfo.selectedItem.id);
+              mobileInfo.show(mobileInfo.selectedItem);
+            }
           } else {
             map.setView(savedCenter, savedZoom, { animate: false });
             if (mobileInfo.selectedItem) {
@@ -713,7 +885,7 @@
           cacheEntry.layer = layer;
           resortTrailLayers.set(resortId, layer);
           const item = resortById[resortId];
-          if (item) trailLayerGroup.addLayer(layer);
+          if (item && visibleResortIds.has(resortId)) trailLayerGroup.addLayer(layer);
           return data;
         })
         .catch(error => {
@@ -738,6 +910,284 @@
       if (selectedAreaId === resortId && window.innerWidth > 768) clearSelectedArea();
     }
     map.on('click', clearMapSelection);
+
+    function updateFilterChoiceButtons() {
+      filterPanel.querySelectorAll('[data-filter-group][data-filter-value]').forEach(button => {
+        const group = button.dataset.filterGroup;
+        const value = button.dataset.filterValue;
+        const selected = filterState[group];
+        const pressed = value === 'all' ? selected.size === 0 : selected.has(value);
+        button.setAttribute('aria-pressed', String(pressed));
+      });
+    }
+
+    function getActiveFilterCount() {
+      return Number(Boolean(filterState.query)) + Number(Boolean(filterState.regionId)) +
+        Number(filterState.availability.size > 0) + Number(filterState.freshness.size > 0) +
+        Number(filterState.trailsOnly);
+    }
+
+    function renderActiveFilterChips() {
+      activeFilterChips.replaceChildren();
+      const chips = [];
+      if (filterState.query) chips.push({
+        label: `Suche: ${filterState.query}`,
+        clear: () => { filterState.query = ''; }
+      });
+      if (filterState.regionId) {
+        const region = regions.find(item => item.id === filterState.regionId);
+        chips.push({ label: `Region: ${region?.name || filterState.regionId}`, clear: () => { filterState.regionId = ''; }, fitMap: true });
+      }
+      if (filterState.availability.size) chips.push({
+        label: `Status: ${availabilityValues.filter(value => filterState.availability.has(value)).map(value => availabilityLabels[value]).join(' + ')}`,
+        clear: () => filterState.availability.clear()
+      });
+      if (filterState.freshness.size) chips.push({
+        label: `Datenstand: ${freshnessValues.filter(value => filterState.freshness.has(value)).map(value => freshnessLabels[value]).join(' + ')}`,
+        clear: () => filterState.freshness.clear()
+      });
+      if (filterState.trailsOnly) chips.push({
+        label: 'Mit OSM-Loipen',
+        clear: () => { filterState.trailsOnly = false; }
+      });
+
+      chips.forEach(({ label, clear, fitMap = false }) => {
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        chip.className = 'active-filter-chip';
+        chip.setAttribute('aria-label', `Filter entfernen: ${label}`);
+        chip.append(document.createTextNode(label));
+        const removeIcon = document.createElement('span');
+        removeIcon.setAttribute('aria-hidden', 'true');
+        removeIcon.textContent = '×';
+        chip.append(removeIcon);
+        chip.addEventListener('click', () => {
+          clear();
+          syncFilterControls();
+          applyFilters({ fitMap });
+        });
+        activeFilterChips.append(chip);
+      });
+    }
+
+    function syncFilterControls() {
+      desktopFilterSearch.value = filterState.query;
+      mobileFilterSearch.value = filterState.query;
+      filterRegion.value = filterState.regionId;
+      filterTrailsOnly.checked = filterState.trailsOnly;
+      updateFilterChoiceButtons();
+    }
+
+    function matchesFilters(item) {
+      const query = filterState.query.toLocaleLowerCase('de-DE');
+      const searchableName = `${item.name || ''} ${item.regionName || ''}`.toLocaleLowerCase('de-DE');
+      if (query && !searchableName.includes(query)) return false;
+      if (filterState.regionId && item.regionId !== filterState.regionId) return false;
+      if (filterState.availability.size && !filterState.availability.has(item.availability)) return false;
+      if (filterState.freshness.size && !filterState.freshness.has(item.freshnessClass)) return false;
+      if (filterState.trailsOnly && !availableTrailIds.has(item.id)) return false;
+      return true;
+    }
+
+    function updateFilterCounts(filteredItems) {
+      const activeCount = getActiveFilterCount();
+      const desktopCount = document.getElementById('desktop-filter-count');
+      const mobileCount = document.getElementById('mobile-filter-count');
+      desktopCount.textContent = String(activeCount);
+      mobileCount.textContent = String(activeCount);
+      desktopCount.hidden = activeCount === 0;
+      mobileCount.hidden = activeCount === 0;
+
+      const totalWord = merged.length === 1 ? 'Gebiet' : 'Gebieten';
+      document.getElementById('desktop-filter-result-count').textContent = `${filteredItems.length} von ${merged.length} ${totalWord}`;
+      document.getElementById('filter-apply').textContent = `Ergebnisse anzeigen (${filteredItems.length})`;
+      renderActiveFilterChips();
+    }
+
+    function fitFilteredResortBounds(filteredItems) {
+      if (locationState.hasFix || !mapPane.clientWidth || !mapPane.clientHeight || !filteredItems.length) return;
+      const bounds = L.latLngBounds([]);
+      filteredItems.forEach(item => bounds.extend([item.lat, item.lng]));
+      if (bounds.isValid()) map.fitBounds(bounds.pad(0.1), { maxZoom: 10 });
+    }
+
+    function applyFilters({ fitMap = false } = {}) {
+      const filteredItems = merged.filter(matchesFilters);
+      const nextVisibleIds = new Set(filteredItems.map(item => item.id));
+
+      merged.forEach(item => {
+        const visible = nextVisibleIds.has(item.id);
+        const row = rows[item.id];
+        const detailRow = detailRows[item.id];
+        const marker = markers[item.id];
+        if (!visible) {
+          if (expandedRowId === item.id) closeAccordion(item.id);
+          if (selectedAreaId === item.id) clearSelectedArea();
+          if (mobileInfo.selectedItem?.id === item.id) {
+            mobileInfo.selectedItem = null;
+            mobileInfo.hide();
+          }
+        }
+        if (row) row.hidden = !visible;
+        if (detailRow) detailRow.hidden = !visible || expandedRowId !== item.id;
+        if (marker && visible && !map.hasLayer(marker)) marker.addTo(map);
+        else if (marker && !visible && map.hasLayer(marker)) map.removeLayer(marker);
+      });
+
+      visibleResortIds = nextVisibleIds;
+      resortTrailLayers.forEach((layer, resortId) => {
+        if (visibleResortIds.has(resortId)) trailLayerGroup.addLayer(layer);
+        else trailLayerGroup.removeLayer(layer);
+      });
+      trailLayers.forEach(({ regionId, layer }) => {
+        const regionVisible = !filterState.regionId || filterState.regionId === regionId;
+        if (regionVisible && !map.hasLayer(layer)) layer.addTo(map);
+        else if (!regionVisible && map.hasLayer(layer)) map.removeLayer(layer);
+      });
+      updateTrailLayerVisibility();
+      updateFilterCounts(filteredItems);
+      filterEmptyState.hidden = filteredItems.length > 0;
+      if (fitMap) {
+        if (mapPane.clientWidth && mapPane.clientHeight) fitFilteredResortBounds(filteredItems);
+        else pendingFilteredMapFit = true;
+      }
+    }
+
+    function positionDesktopFilterPanel() {
+      if (filterPanel.hidden || window.innerWidth <= 768) return;
+      const anchor = desktopFilterToggle.getBoundingClientRect();
+      const panelWidth = filterPanel.getBoundingClientRect().width;
+      const left = Math.max(12, Math.min(anchor.left, window.innerWidth - panelWidth - 12));
+      const top = Math.max(12, Math.min(anchor.bottom + 8, window.innerHeight - filterPanel.offsetHeight - 12));
+      filterPanel.style.left = `${left}px`;
+      filterPanel.style.top = `${top}px`;
+    }
+
+    function closeFilterPanel(restoreFocus = true) {
+      filterPanel.hidden = true;
+      filterBackdrop.hidden = true;
+      desktopFilterToggle.setAttribute('aria-expanded', 'false');
+      mobileFilterToggle.setAttribute('aria-expanded', 'false');
+      const trigger = activeFilterTrigger;
+      activeFilterTrigger = null;
+      if (restoreFocus && trigger) trigger.focus();
+    }
+
+    function openFilterPanel(trigger) {
+      activeFilterTrigger = trigger;
+      const mobile = window.innerWidth <= 768;
+      filterPanel.hidden = false;
+      filterBackdrop.hidden = !mobile;
+      filterPanel.dataset.openedForMobile = String(mobile);
+      filterPanel.setAttribute('aria-modal', String(mobile));
+      desktopFilterToggle.setAttribute('aria-expanded', String(trigger === desktopFilterToggle));
+      mobileFilterToggle.setAttribute('aria-expanded', String(trigger === mobileFilterToggle));
+      if (mobile) {
+        requestAnimationFrame(() => filterRegion.focus());
+      } else {
+        requestAnimationFrame(() => {
+          positionDesktopFilterPanel();
+          desktopFilterSearch.focus();
+        });
+      }
+    }
+
+    function setupFilterControls() {
+      regions.forEach(region => {
+        const option = document.createElement('option');
+        option.value = region.id;
+        option.textContent = region.name;
+        filterRegion.append(option);
+      });
+
+      const setSearchQuery = (value, source) => {
+        filterState.query = value.trim();
+        if (source !== desktopFilterSearch) desktopFilterSearch.value = filterState.query;
+        if (source !== mobileFilterSearch) mobileFilterSearch.value = filterState.query;
+        applyFilters();
+      };
+      desktopFilterSearch.addEventListener('input', () => setSearchQuery(desktopFilterSearch.value, desktopFilterSearch));
+      mobileFilterSearch.addEventListener('input', () => setSearchQuery(mobileFilterSearch.value, mobileFilterSearch));
+      filterRegion.addEventListener('change', () => {
+        filterState.regionId = filterRegion.value;
+        applyFilters({ fitMap: true });
+      });
+      filterTrailsOnly.addEventListener('change', () => {
+        filterState.trailsOnly = filterTrailsOnly.checked;
+        applyFilters();
+      });
+      filterPanel.addEventListener('click', event => {
+        const button = event.target.closest('[data-filter-group][data-filter-value]');
+        if (!button) return;
+        const group = button.dataset.filterGroup;
+        const value = button.dataset.filterValue;
+        const values = group === 'availability' ? availabilityValues : freshnessValues;
+        const selected = filterState[group];
+        if (value === 'all') selected.clear();
+        else if (selected.has(value)) selected.delete(value);
+        else selected.add(value);
+        if (selected.size === values.length) selected.clear();
+        updateFilterChoiceButtons();
+        applyFilters();
+      });
+      [desktopFilterToggle, mobileFilterToggle].forEach(trigger => trigger.addEventListener('click', () => {
+        if (filterPanel.hidden) openFilterPanel(trigger);
+        else closeFilterPanel(false);
+      }));
+      document.getElementById('filter-panel-close').addEventListener('click', () => closeFilterPanel());
+      filterBackdrop.addEventListener('click', () => closeFilterPanel());
+      document.getElementById('filter-apply').addEventListener('click', () => closeFilterPanel());
+      const resetFilters = () => {
+        filterState.query = '';
+        filterState.regionId = '';
+        filterState.availability.clear();
+        filterState.freshness.clear();
+        filterState.trailsOnly = false;
+        syncFilterControls();
+        applyFilters({ fitMap: true });
+      };
+      document.getElementById('filter-reset').addEventListener('click', resetFilters);
+      document.getElementById('filter-empty-reset').addEventListener('click', resetFilters);
+      document.addEventListener('pointerdown', event => {
+        if (window.innerWidth > 768 && !filterPanel.hidden &&
+            !filterPanel.contains(event.target) && !desktopFilterToggle.contains(event.target)) {
+          closeFilterPanel(false);
+        }
+      });
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && !filterPanel.hidden) {
+          event.stopImmediatePropagation();
+          closeFilterPanel();
+          return;
+        }
+        if (event.key === 'Tab' && !filterPanel.hidden && window.innerWidth <= 768) {
+          const focusable = Array.from(filterPanel.querySelectorAll('button:not([disabled]), input:not([disabled]), select:not([disabled])'));
+          const first = focusable[0];
+          const last = focusable[focusable.length - 1];
+          if (event.shiftKey && document.activeElement === first) {
+            event.preventDefault();
+            last?.focus();
+          } else if (!event.shiftKey && document.activeElement === last) {
+            event.preventDefault();
+            first?.focus();
+          }
+        }
+      });
+      window.addEventListener('resize', () => {
+        if (filterPanel.hidden) return;
+        const isMobile = window.innerWidth <= 768;
+        const openedForMobile = filterPanel.dataset.openedForMobile === 'true';
+        if (openedForMobile !== isMobile) {
+          closeFilterPanel(false);
+          return;
+        }
+        if (!isMobile) positionDesktopFilterPanel();
+      });
+      window.addEventListener('scroll', positionDesktopFilterPanel, true);
+      syncFilterControls();
+      updateFilterChoiceButtons();
+      applyFilters();
+    }
 
     function openAccordion(item, { focusMap = true } = {}) {
       if (expandedRowId && expandedRowId !== item.id) closeAccordion(expandedRowId);
@@ -918,6 +1368,8 @@
       rows[item.id] = tr;
       detailRows[item.id] = detailRow;
     });
+
+    setupFilterControls();
 
     function fitVisibleBounds() {
       if (locationState.hasFix) return;
