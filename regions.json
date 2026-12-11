@@ -6,12 +6,12 @@
   },
   {
     "id": "mittelgebirge",
-    "name": "Fichtelgebirge, Erzgebirge & Thüringen",
+    "name": "Deutsche Mittelgebirge & Erzgebirge",
     "file": "regions/mittelgebirge.geojson"
   },
   {
     "id": "alpen",
-    "name": "Bayerische Alpen & Europa",
+    "name": "Bayerische Alpen",
     "file": "regions/alpen.geojson"
   },
   {
