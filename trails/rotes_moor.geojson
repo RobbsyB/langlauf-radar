@@ -1,0 +1,9721 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0455983,
+            50.4792675
+          ],
+          [
+            10.0458964,
+            50.479215
+          ],
+          [
+            10.0468306,
+            50.4790421
+          ],
+          [
+            10.0495038,
+            50.4785569
+          ],
+          [
+            10.0515827,
+            50.4781727
+          ],
+          [
+            10.0520224,
+            50.4781
+          ],
+          [
+            10.0524385,
+            50.4780835
+          ],
+          [
+            10.0536373,
+            50.4781895
+          ],
+          [
+            10.0569334,
+            50.4784779
+          ],
+          [
+            10.0597511,
+            50.4787291
+          ],
+          [
+            10.0606379,
+            50.4788104
+          ],
+          [
+            10.0610253,
+            50.4788723
+          ],
+          [
+            10.0615085,
+            50.4790026
+          ],
+          [
+            10.0622952,
+            50.4792669
+          ],
+          [
+            10.0637289,
+            50.4797638
+          ],
+          [
+            10.0651831,
+            50.480252
+          ],
+          [
+            10.0663493,
+            50.4805812
+          ],
+          [
+            10.0667399,
+            50.4806824
+          ],
+          [
+            10.0676697,
+            50.4808103
+          ],
+          [
+            10.0685589,
+            50.480919
+          ],
+          [
+            10.0691874,
+            50.4809718
+          ],
+          [
+            10.0712787,
+            50.4811103
+          ],
+          [
+            10.0724379,
+            50.4811748
+          ],
+          [
+            10.072621,
+            50.481185
+          ],
+          [
+            10.0743738,
+            50.4812827
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9845017,
+            50.4605571
+          ],
+          [
+            9.9841594,
+            50.4606836
+          ],
+          [
+            9.9806909,
+            50.461822
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9730101,
+            50.4695499
+          ],
+          [
+            9.9732234,
+            50.4678719
+          ],
+          [
+            9.9732489,
+            50.4676135
+          ],
+          [
+            9.9733587,
+            50.4669936
+          ],
+          [
+            9.9735396,
+            50.4660829
+          ],
+          [
+            9.9737229,
+            50.465248
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9730101,
+            50.4695499
+          ],
+          [
+            9.9729194,
+            50.4701977
+          ],
+          [
+            9.972872,
+            50.4705071
+          ],
+          [
+            9.9725286,
+            50.4727797
+          ],
+          [
+            9.97245,
+            50.4735158
+          ],
+          [
+            9.9723972,
+            50.4737107
+          ],
+          [
+            9.9723103,
+            50.4739491
+          ],
+          [
+            9.9721655,
+            50.4741683
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9925254,
+            50.4659883
+          ],
+          [
+            9.9929234,
+            50.4647871
+          ],
+          [
+            9.9933988,
+            50.4633884
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9965138,
+            50.459973
+          ],
+          [
+            9.9967725,
+            50.4600497
+          ],
+          [
+            9.9969074,
+            50.4600788
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9686084,
+            50.4370869
+          ],
+          [
+            9.9689407,
+            50.4372121
+          ],
+          [
+            9.9728909,
+            50.4385076
+          ],
+          [
+            9.9731562,
+            50.4386014
+          ],
+          [
+            9.973275,
+            50.4386695
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9732578,
+            50.4388723
+          ],
+          [
+            9.9732782,
+            50.4401555
+          ],
+          [
+            9.9735214,
+            50.4432515
+          ],
+          [
+            9.973543,
+            50.4440569
+          ],
+          [
+            9.9735343,
+            50.4444308
+          ],
+          [
+            9.9734792,
+            50.4447923
+          ],
+          [
+            9.9732224,
+            50.4455544
+          ],
+          [
+            9.9729148,
+            50.4465219
+          ],
+          [
+            9.9724581,
+            50.4479899
+          ],
+          [
+            9.9722251,
+            50.4487172
+          ],
+          [
+            9.9719167,
+            50.4496987
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9631482,
+            50.483859
+          ],
+          [
+            9.9631185,
+            50.483739
+          ],
+          [
+            9.9630155,
+            50.483466
+          ],
+          [
+            9.9629475,
+            50.4831584
+          ],
+          [
+            9.9629542,
+            50.4829598
+          ],
+          [
+            9.9630328,
+            50.4827157
+          ],
+          [
+            9.9631488,
+            50.4824865
+          ],
+          [
+            9.9635865,
+            50.4818112
+          ],
+          [
+            9.9637196,
+            50.4816727
+          ],
+          [
+            9.9640095,
+            50.4815334
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0412949,
+            50.4952214
+          ],
+          [
+            10.0413521,
+            50.4953326
+          ],
+          [
+            10.0413858,
+            50.4954092
+          ],
+          [
+            10.0414736,
+            50.4955004
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0306309,
+            50.4854267
+          ],
+          [
+            10.0306184,
+            50.484928
+          ],
+          [
+            10.0305537,
+            50.4847894
+          ],
+          [
+            10.0302582,
+            50.484234
+          ],
+          [
+            10.029799,
+            50.483738
+          ],
+          [
+            10.0282756,
+            50.4829545
+          ],
+          [
+            10.0281151,
+            50.4829129
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9828111,
+            50.4510548
+          ],
+          [
+            9.9839045,
+            50.4523085
+          ],
+          [
+            9.9849416,
+            50.4534825
+          ],
+          [
+            9.9850986,
+            50.4535811
+          ],
+          [
+            9.9855576,
+            50.4537592
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9964062,
+            50.4470015
+          ],
+          [
+            9.9951461,
+            50.4470813
+          ],
+          [
+            9.9947785,
+            50.4471231
+          ],
+          [
+            9.9942494,
+            50.447206
+          ],
+          [
+            9.9939214,
+            50.4473142
+          ],
+          [
+            9.9936477,
+            50.4476319
+          ],
+          [
+            9.9934004,
+            50.4480274
+          ],
+          [
+            9.9933574,
+            50.4483646
+          ],
+          [
+            9.9931859,
+            50.4486239
+          ],
+          [
+            9.9927065,
+            50.4490775
+          ],
+          [
+            9.9925131,
+            50.4491848
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9905451,
+            50.4600722
+          ],
+          [
+            9.9911631,
+            50.4607919
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9978251,
+            50.4655758
+          ],
+          [
+            9.9978834,
+            50.4655426
+          ],
+          [
+            9.9979742,
+            50.4654922
+          ],
+          [
+            9.9980971,
+            50.4654417
+          ],
+          [
+            9.9982442,
+            50.4654119
+          ],
+          [
+            9.9984788,
+            50.4654
+          ],
+          [
+            9.9985088,
+            50.4653998
+          ],
+          [
+            9.9986186,
+            50.465399
+          ],
+          [
+            9.9986704,
+            50.4653986
+          ],
+          [
+            9.9989002,
+            50.4653999
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9966096,
+            50.4679292
+          ],
+          [
+            9.9963125,
+            50.4679936
+          ],
+          [
+            9.9961291,
+            50.4680292
+          ],
+          [
+            9.9954563,
+            50.4680363
+          ],
+          [
+            9.9952989,
+            50.4680333
+          ],
+          [
+            9.9951717,
+            50.4680525
+          ],
+          [
+            9.9950649,
+            50.4680936
+          ],
+          [
+            9.9948916,
+            50.468292
+          ],
+          [
+            9.9947066,
+            50.4684783
+          ],
+          [
+            9.9947616,
+            50.4688159
+          ],
+          [
+            9.9946508,
+            50.4689894
+          ],
+          [
+            9.9945791,
+            50.4692087
+          ],
+          [
+            9.9945117,
+            50.4693774
+          ],
+          [
+            9.9944104,
+            50.469563
+          ],
+          [
+            9.9942797,
+            50.4697401
+          ],
+          [
+            9.9941996,
+            50.4698202
+          ],
+          [
+            9.9940773,
+            50.4698962
+          ],
+          [
+            9.9933646,
+            50.4702884
+          ],
+          [
+            9.9927151,
+            50.4705119
+          ],
+          [
+            9.9926097,
+            50.4705119
+          ],
+          [
+            9.9918674,
+            50.4701365
+          ],
+          [
+            9.9916018,
+            50.469951
+          ],
+          [
+            9.9914457,
+            50.4698243
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9912666,
+            50.4668585
+          ],
+          [
+            9.9913644,
+            50.4670051
+          ],
+          [
+            9.9916104,
+            50.4671467
+          ],
+          [
+            9.9919979,
+            50.4673106
+          ],
+          [
+            9.9926016,
+            50.4675417
+          ],
+          [
+            9.9927324,
+            50.467643
+          ],
+          [
+            9.9927462,
+            50.4677372
+          ],
+          [
+            9.9926985,
+            50.4678472
+          ],
+          [
+            9.9925127,
+            50.4682026
+          ],
+          [
+            9.9924005,
+            50.4683894
+          ],
+          [
+            9.9922806,
+            50.4686447
+          ],
+          [
+            9.9921544,
+            50.4688401
+          ],
+          [
+            9.9920378,
+            50.4690648
+          ],
+          [
+            9.9918391,
+            50.4694017
+          ],
+          [
+            9.9917288,
+            50.4695546
+          ],
+          [
+            9.9915172,
+            50.4697622
+          ],
+          [
+            9.9914457,
+            50.4698243
+          ],
+          [
+            9.9912746,
+            50.4699622
+          ],
+          [
+            9.991142,
+            50.4700694
+          ],
+          [
+            9.991059,
+            50.4701674
+          ],
+          [
+            9.9909506,
+            50.4702754
+          ],
+          [
+            9.9908758,
+            50.470374
+          ],
+          [
+            9.9907725,
+            50.4704711
+          ],
+          [
+            9.9907156,
+            50.4705551
+          ],
+          [
+            9.990644,
+            50.470645
+          ],
+          [
+            9.9905623,
+            50.470744
+          ],
+          [
+            9.9904872,
+            50.4708321
+          ],
+          [
+            9.9903946,
+            50.4709032
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0444845,
+            50.4953521
+          ],
+          [
+            10.0443428,
+            50.4953311
+          ],
+          [
+            10.0440119,
+            50.4953632
+          ],
+          [
+            10.0424174,
+            50.4955935
+          ],
+          [
+            10.0418448,
+            50.4955783
+          ],
+          [
+            10.0414736,
+            50.4955004
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9748562,
+            50.4505089
+          ],
+          [
+            9.9753067,
+            50.4506303
+          ],
+          [
+            9.9770454,
+            50.4511326
+          ],
+          [
+            9.9774778,
+            50.451253
+          ],
+          [
+            9.9781928,
+            50.4514521
+          ],
+          [
+            9.9785309,
+            50.4515215
+          ],
+          [
+            9.9787112,
+            50.4515121
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0237462,
+            50.4685922
+          ],
+          [
+            10.0238544,
+            50.4687373
+          ],
+          [
+            10.0238933,
+            50.4687894
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0025907,
+            50.436495
+          ],
+          [
+            10.0025109,
+            50.4365134
+          ],
+          [
+            10.0021725,
+            50.4365422
+          ],
+          [
+            9.9998927,
+            50.4366461
+          ],
+          [
+            9.9977934,
+            50.4368509
+          ],
+          [
+            9.9966686,
+            50.4368532
+          ],
+          [
+            9.9963376,
+            50.4368764
+          ],
+          [
+            9.9959746,
+            50.4369314
+          ],
+          [
+            9.9957093,
+            50.4370214
+          ],
+          [
+            9.9954179,
+            50.4371809
+          ],
+          [
+            9.9950077,
+            50.4375574
+          ],
+          [
+            9.9939197,
+            50.4386661
+          ],
+          [
+            9.9934852,
+            50.4390492
+          ],
+          [
+            9.9925016,
+            50.4398601
+          ],
+          [
+            9.991576,
+            50.4404413
+          ],
+          [
+            9.9910941,
+            50.4408177
+          ],
+          [
+            9.9898837,
+            50.4418108
+          ],
+          [
+            9.9896693,
+            50.4420444
+          ],
+          [
+            9.9895345,
+            50.4423378
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9613291,
+            50.5012925
+          ],
+          [
+            9.961175,
+            50.5012724
+          ],
+          [
+            9.9593426,
+            50.5008492
+          ],
+          [
+            9.9586446,
+            50.5006758
+          ],
+          [
+            9.9582927,
+            50.5006009
+          ],
+          [
+            9.9580366,
+            50.5005496
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9659735,
+            50.5001382
+          ],
+          [
+            9.9657938,
+            50.5001884
+          ],
+          [
+            9.9642054,
+            50.5006241
+          ],
+          [
+            9.963337,
+            50.5008725
+          ],
+          [
+            9.9628,
+            50.5010128
+          ],
+          [
+            9.9617518,
+            50.5012489
+          ],
+          [
+            9.961549,
+            50.5012869
+          ],
+          [
+            9.9613291,
+            50.5012925
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0236959,
+            50.4685288
+          ],
+          [
+            10.0237462,
+            50.4685922
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9663929,
+            50.4784073
+          ],
+          [
+            9.9664001,
+            50.4785375
+          ],
+          [
+            9.9663089,
+            50.4801642
+          ],
+          [
+            9.9662879,
+            50.4803999
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9737229,
+            50.465248
+          ],
+          [
+            9.974166,
+            50.4631782
+          ],
+          [
+            9.9742865,
+            50.4626555
+          ],
+          [
+            9.9743773,
+            50.4623286
+          ],
+          [
+            9.9744632,
+            50.4622081
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9806909,
+            50.461822
+          ],
+          [
+            9.980219,
+            50.4619786
+          ],
+          [
+            9.979874,
+            50.4620808
+          ],
+          [
+            9.9797424,
+            50.4621079
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9744632,
+            50.4622081
+          ],
+          [
+            9.9748166,
+            50.4621908
+          ],
+          [
+            9.9784585,
+            50.4622044
+          ],
+          [
+            9.9787335,
+            50.4621974
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9797424,
+            50.4621079
+          ],
+          [
+            9.9794738,
+            50.4621502
+          ],
+          [
+            9.9792218,
+            50.4621788
+          ],
+          [
+            9.9787335,
+            50.4621974
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9828111,
+            50.4510548
+          ],
+          [
+            9.9789922,
+            50.4514723
+          ],
+          [
+            9.9787112,
+            50.4515121
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9982668,
+            50.4603189
+          ],
+          [
+            9.9983977,
+            50.4603959
+          ],
+          [
+            9.9986073,
+            50.460598
+          ],
+          [
+            9.9988113,
+            50.4607932
+          ],
+          [
+            9.9988696,
+            50.4608691
+          ],
+          [
+            9.9989178,
+            50.461014
+          ],
+          [
+            9.9989879,
+            50.4611058
+          ],
+          [
+            9.9990788,
+            50.4611661
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9925254,
+            50.4659883
+          ],
+          [
+            9.9923454,
+            50.465815
+          ],
+          [
+            9.9913153,
+            50.4646092
+          ],
+          [
+            9.9909128,
+            50.4641228
+          ],
+          [
+            9.9908809,
+            50.4640579
+          ],
+          [
+            9.9909443,
+            50.4640195
+          ],
+          [
+            9.9924196,
+            50.4634895
+          ],
+          [
+            9.9932306,
+            50.4631896
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9854841,
+            50.4567197
+          ],
+          [
+            9.985458,
+            50.4567842
+          ],
+          [
+            9.9856449,
+            50.4571262
+          ],
+          [
+            9.986045,
+            50.45752
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9925131,
+            50.4491848
+          ],
+          [
+            9.9927376,
+            50.4492189
+          ],
+          [
+            9.992963,
+            50.449367
+          ],
+          [
+            9.9932238,
+            50.4497862
+          ],
+          [
+            9.9934381,
+            50.4501589
+          ],
+          [
+            9.9939411,
+            50.4506247
+          ],
+          [
+            9.9943604,
+            50.4509601
+          ],
+          [
+            9.9944909,
+            50.4512519
+          ],
+          [
+            9.9946752,
+            50.4518233
+          ],
+          [
+            9.9948064,
+            50.4522282
+          ],
+          [
+            9.9948023,
+            50.4525044
+          ],
+          [
+            9.9947524,
+            50.4528921
+          ],
+          [
+            9.9947125,
+            50.4533655
+          ],
+          [
+            9.9946781,
+            50.4536509
+          ],
+          [
+            9.9947052,
+            50.4538021
+          ],
+          [
+            9.9941834,
+            50.4539691
+          ],
+          [
+            9.9939318,
+            50.4541182
+          ],
+          [
+            9.9935685,
+            50.4545001
+          ],
+          [
+            9.9931772,
+            50.4550405
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9931772,
+            50.4550405
+          ],
+          [
+            9.9931213,
+            50.4552175
+          ],
+          [
+            9.9931213,
+            50.4554224
+          ],
+          [
+            9.9934847,
+            50.4557671
+          ],
+          [
+            9.9938946,
+            50.4561211
+          ],
+          [
+            9.9939013,
+            50.4561267
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9941475,
+            50.4563319
+          ],
+          [
+            9.9943697,
+            50.4560746
+          ],
+          [
+            9.9945746,
+            50.4558976
+          ],
+          [
+            9.9947237,
+            50.4558323
+          ],
+          [
+            9.9948541,
+            50.4558044
+          ],
+          [
+            9.9949914,
+            50.4558467
+          ],
+          [
+            9.9951305,
+            50.4561025
+          ],
+          [
+            9.9952334,
+            50.4561841
+          ],
+          [
+            9.9953632,
+            50.4562589
+          ],
+          [
+            9.995818,
+            50.4564473
+          ],
+          [
+            9.9961318,
+            50.4566476
+          ],
+          [
+            9.9963233,
+            50.4567965
+          ],
+          [
+            9.9964259,
+            50.4570023
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9990788,
+            50.4611661
+          ],
+          [
+            9.9992635,
+            50.4612384
+          ],
+          [
+            9.9994433,
+            50.4612892
+          ],
+          [
+            9.9996277,
+            50.4613662
+          ],
+          [
+            9.9997468,
+            50.461478
+          ],
+          [
+            9.9998315,
+            50.4616444
+          ],
+          [
+            10.000155,
+            50.4618197
+          ],
+          [
+            10.0001822,
+            50.461847
+          ],
+          [
+            10.0001734,
+            50.461878
+          ],
+          [
+            10.0001503,
+            50.461898
+          ],
+          [
+            10.0000971,
+            50.4619066
+          ],
+          [
+            10.0000103,
+            50.4618953
+          ],
+          [
+            9.999836,
+            50.4618536
+          ],
+          [
+            9.9996129,
+            50.4617922
+          ],
+          [
+            9.9991247,
+            50.461609
+          ],
+          [
+            9.9988354,
+            50.4615027
+          ],
+          [
+            9.9982726,
+            50.4613554
+          ],
+          [
+            9.9977864,
+            50.4612848
+          ],
+          [
+            9.9974217,
+            50.4612227
+          ],
+          [
+            9.9971562,
+            50.4611699
+          ],
+          [
+            9.996962,
+            50.4610558
+          ],
+          [
+            9.9968501,
+            50.4609425
+          ],
+          [
+            9.9966391,
+            50.4607144
+          ],
+          [
+            9.9964726,
+            50.4606065
+          ],
+          [
+            9.9962491,
+            50.4605306
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9913513,
+            50.4570155
+          ],
+          [
+            9.9907923,
+            50.4572577
+          ],
+          [
+            9.9898607,
+            50.4575931
+          ],
+          [
+            9.9894322,
+            50.4577421
+          ],
+          [
+            9.988809,
+            50.4577983
+          ],
+          [
+            9.9886014,
+            50.4577828
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9911631,
+            50.4607919
+          ],
+          [
+            9.990621,
+            50.4607546
+          ],
+          [
+            9.9902808,
+            50.4607423
+          ],
+          [
+            9.9900126,
+            50.4607827
+          ],
+          [
+            9.9883383,
+            50.4611201
+          ],
+          [
+            9.9876811,
+            50.4612147
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9890573,
+            50.4523956
+          ],
+          [
+            9.9891538,
+            50.4523119
+          ],
+          [
+            9.9892593,
+            50.4521991
+          ],
+          [
+            9.9892897,
+            50.452064
+          ],
+          [
+            9.989148,
+            50.4519144
+          ],
+          [
+            9.9887987,
+            50.4516588
+          ],
+          [
+            9.9887601,
+            50.4515223
+          ],
+          [
+            9.9888585,
+            50.4513699
+          ],
+          [
+            9.9892086,
+            50.4510532
+          ],
+          [
+            9.9894729,
+            50.4506872
+          ],
+          [
+            9.9896567,
+            50.4504777
+          ],
+          [
+            9.9897567,
+            50.4502963
+          ],
+          [
+            9.9896744,
+            50.4499632
+          ],
+          [
+            9.9897396,
+            50.4498049
+          ],
+          [
+            9.9900344,
+            50.4496271
+          ],
+          [
+            9.990058,
+            50.4495349
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0025907,
+            50.436495
+          ],
+          [
+            10.0028073,
+            50.4366174
+          ],
+          [
+            10.0031907,
+            50.4368254
+          ],
+          [
+            10.0040375,
+            50.4374284
+          ],
+          [
+            10.0046897,
+            50.4379653
+          ],
+          [
+            10.0050215,
+            50.4381857
+          ],
+          [
+            10.0053055,
+            50.4383914
+          ],
+          [
+            10.0056989,
+            50.4385423
+          ],
+          [
+            10.0058077,
+            50.4386095
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0034975,
+            50.4412131
+          ],
+          [
+            10.0029945,
+            50.4406434
+          ],
+          [
+            10.0023373,
+            50.4402155
+          ],
+          [
+            10.0012657,
+            50.4395598
+          ],
+          [
+            10.0003911,
+            50.4392376
+          ],
+          [
+            9.9997593,
+            50.4391384
+          ],
+          [
+            9.9991114,
+            50.4390478
+          ],
+          [
+            9.9985775,
+            50.4389845
+          ],
+          [
+            9.9980522,
+            50.4388403
+          ],
+          [
+            9.9969623,
+            50.4387217
+          ],
+          [
+            9.9965019,
+            50.4386913
+          ],
+          [
+            9.9962849,
+            50.4387436
+          ],
+          [
+            9.9960883,
+            50.4388357
+          ],
+          [
+            9.995912,
+            50.4391116
+          ],
+          [
+            9.9958666,
+            50.439404
+          ],
+          [
+            9.9952011,
+            50.4402467
+          ],
+          [
+            9.9947004,
+            50.4407764
+          ],
+          [
+            9.9947922,
+            50.4410057
+          ],
+          [
+            9.9951339,
+            50.4418254
+          ],
+          [
+            9.995563,
+            50.4430348
+          ],
+          [
+            9.9957937,
+            50.4436975
+          ],
+          [
+            9.9959922,
+            50.4440972
+          ],
+          [
+            9.996475,
+            50.4444184
+          ],
+          [
+            9.9970796,
+            50.4446631
+          ],
+          [
+            9.9974781,
+            50.4453031
+          ],
+          [
+            9.9981862,
+            50.4460718
+          ],
+          [
+            9.9984395,
+            50.4463978
+          ],
+          [
+            9.9984594,
+            50.4465598
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0306309,
+            50.4854267
+          ],
+          [
+            10.0306363,
+            50.4855223
+          ],
+          [
+            10.0303502,
+            50.48611
+          ],
+          [
+            10.0302288,
+            50.4864328
+          ],
+          [
+            10.0302027,
+            50.4864655
+          ],
+          [
+            10.030149,
+            50.4865328
+          ],
+          [
+            10.0296201,
+            50.4868722
+          ],
+          [
+            10.0293588,
+            50.4871348
+          ],
+          [
+            10.0291944,
+            50.487339
+          ],
+          [
+            10.0290629,
+            50.4875577
+          ],
+          [
+            10.0289785,
+            50.4877711
+          ],
+          [
+            10.0289454,
+            50.4879185
+          ],
+          [
+            10.028847,
+            50.4891704
+          ],
+          [
+            10.028887,
+            50.489345
+          ],
+          [
+            10.0291453,
+            50.4899106
+          ],
+          [
+            10.029616,
+            50.490761
+          ],
+          [
+            10.0302343,
+            50.4916055
+          ],
+          [
+            10.031183,
+            50.492756
+          ],
+          [
+            10.0324863,
+            50.4941578
+          ],
+          [
+            10.0329036,
+            50.4945555
+          ],
+          [
+            10.0341708,
+            50.4959792
+          ],
+          [
+            10.034312,
+            50.496078
+          ],
+          [
+            10.0352743,
+            50.4963851
+          ],
+          [
+            10.0362539,
+            50.4967066
+          ],
+          [
+            10.0366496,
+            50.4967655
+          ],
+          [
+            10.0369106,
+            50.4967576
+          ],
+          [
+            10.037328,
+            50.4966793
+          ],
+          [
+            10.0378086,
+            50.4965234
+          ],
+          [
+            10.0381154,
+            50.4965177
+          ],
+          [
+            10.0384131,
+            50.4966529
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0414736,
+            50.4955004
+          ],
+          [
+            10.0422508,
+            50.4963016
+          ],
+          [
+            10.0424976,
+            50.4967933
+          ],
+          [
+            10.0425466,
+            50.4979267
+          ],
+          [
+            10.0425255,
+            50.4991321
+          ],
+          [
+            10.0426817,
+            50.4999267
+          ],
+          [
+            10.0427124,
+            50.5000406
+          ],
+          [
+            10.0428785,
+            50.5003086
+          ],
+          [
+            10.0435823,
+            50.5010658
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9719167,
+            50.4496987
+          ],
+          [
+            9.97215,
+            50.4505698
+          ],
+          [
+            9.9727033,
+            50.4523469
+          ],
+          [
+            9.9728255,
+            50.4527215
+          ],
+          [
+            9.9729968,
+            50.453285
+          ],
+          [
+            9.9739086,
+            50.4562014
+          ],
+          [
+            9.9739937,
+            50.4565251
+          ],
+          [
+            9.9743193,
+            50.4575945
+          ],
+          [
+            9.9746255,
+            50.4586765
+          ],
+          [
+            9.9745503,
+            50.4587797
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9978251,
+            50.4655758
+          ],
+          [
+            9.9973716,
+            50.4655118
+          ],
+          [
+            9.9971054,
+            50.4654419
+          ],
+          [
+            9.9969468,
+            50.4654129
+          ],
+          [
+            9.9967531,
+            50.4653944
+          ],
+          [
+            9.9964974,
+            50.4653756
+          ],
+          [
+            9.9962175,
+            50.4653851
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0384131,
+            50.4966529
+          ],
+          [
+            10.0386148,
+            50.4965807
+          ],
+          [
+            10.0389625,
+            50.4962732
+          ],
+          [
+            10.0393799,
+            50.4955963
+          ],
+          [
+            10.0394969,
+            50.4953653
+          ],
+          [
+            10.0396312,
+            50.4952737
+          ],
+          [
+            10.0397855,
+            50.4952174
+          ],
+          [
+            10.0399099,
+            50.4951837
+          ],
+          [
+            10.0400803,
+            50.4951548
+          ],
+          [
+            10.0402183,
+            50.4951355
+          ],
+          [
+            10.0404498,
+            50.4951202
+          ],
+          [
+            10.0409192,
+            50.4951082
+          ],
+          [
+            10.0411767,
+            50.4951167
+          ],
+          [
+            10.0412537,
+            50.4951613
+          ],
+          [
+            10.0412949,
+            50.4952214
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9562392,
+            50.4909019
+          ],
+          [
+            9.9563689,
+            50.4909471
+          ],
+          [
+            9.9564129,
+            50.4909763
+          ],
+          [
+            9.9566191,
+            50.4911065
+          ],
+          [
+            9.9568369,
+            50.491278
+          ],
+          [
+            9.9570136,
+            50.4914793
+          ],
+          [
+            9.9571741,
+            50.4917234
+          ],
+          [
+            9.9581426,
+            50.4932446
+          ],
+          [
+            9.9582913,
+            50.4935308
+          ],
+          [
+            9.9584713,
+            50.4940263
+          ],
+          [
+            9.9586195,
+            50.4945386
+          ],
+          [
+            9.9587551,
+            50.4955084
+          ],
+          [
+            9.9589021,
+            50.4965125
+          ],
+          [
+            9.9589439,
+            50.4968297
+          ],
+          [
+            9.9590491,
+            50.4969871
+          ],
+          [
+            9.9590995,
+            50.4970315
+          ],
+          [
+            9.9596373,
+            50.4973185
+          ],
+          [
+            9.9601799,
+            50.4975831
+          ],
+          [
+            9.9607001,
+            50.4978056
+          ],
+          [
+            9.9616304,
+            50.4982601
+          ],
+          [
+            9.9622055,
+            50.4984801
+          ],
+          [
+            9.9626448,
+            50.498627
+          ],
+          [
+            9.9630046,
+            50.4987285
+          ],
+          [
+            9.963733,
+            50.4988596
+          ],
+          [
+            9.9642114,
+            50.4989174
+          ],
+          [
+            9.9647271,
+            50.4989619
+          ],
+          [
+            9.9652295,
+            50.4989994
+          ],
+          [
+            9.9656799,
+            50.4990612
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9656799,
+            50.4990612
+          ],
+          [
+            9.9657297,
+            50.4990816
+          ],
+          [
+            9.9657786,
+            50.4991276
+          ],
+          [
+            9.9658745,
+            50.4992618
+          ],
+          [
+            9.9659992,
+            50.4995104
+          ],
+          [
+            9.9660936,
+            50.499838
+          ],
+          [
+            9.9661022,
+            50.4999635
+          ],
+          [
+            9.9661549,
+            50.5000715
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9939013,
+            50.4561267
+          ],
+          [
+            9.9941475,
+            50.4563319
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9912666,
+            50.4668585
+          ],
+          [
+            9.9925254,
+            50.4659883
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.990058,
+            50.4495349
+          ],
+          [
+            9.9887363,
+            50.4499075
+          ],
+          [
+            9.9875299,
+            50.4502504
+          ],
+          [
+            9.9863071,
+            50.4505842
+          ],
+          [
+            9.9858486,
+            50.4507145
+          ],
+          [
+            9.9857,
+            50.4507412
+          ],
+          [
+            9.9828111,
+            50.4510548
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9925131,
+            50.4491848
+          ],
+          [
+            9.9921518,
+            50.4492263
+          ],
+          [
+            9.9917178,
+            50.4492396
+          ],
+          [
+            9.9914069,
+            50.4492169
+          ],
+          [
+            9.9911624,
+            50.4492432
+          ],
+          [
+            9.990058,
+            50.4495349
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9865519,
+            50.4602397
+          ],
+          [
+            9.9867557,
+            50.4602129
+          ],
+          [
+            9.9873804,
+            50.4601358
+          ],
+          [
+            9.9879111,
+            50.4601251
+          ],
+          [
+            9.9885306,
+            50.4601208
+          ],
+          [
+            9.9890031,
+            50.4601169
+          ],
+          [
+            9.9894832,
+            50.4601082
+          ],
+          [
+            9.9905451,
+            50.4600722
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9966096,
+            50.4679292
+          ],
+          [
+            9.9969802,
+            50.4672009
+          ],
+          [
+            9.9974563,
+            50.4661071
+          ],
+          [
+            9.9976307,
+            50.4658143
+          ],
+          [
+            9.9978251,
+            50.4655758
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9962175,
+            50.4653851
+          ],
+          [
+            9.9958807,
+            50.4654629
+          ],
+          [
+            9.995736,
+            50.4655149
+          ],
+          [
+            9.9955796,
+            50.4655841
+          ],
+          [
+            9.995427,
+            50.4656835
+          ],
+          [
+            9.9952979,
+            50.4657713
+          ],
+          [
+            9.9949843,
+            50.4659378
+          ],
+          [
+            9.9945769,
+            50.4660755
+          ],
+          [
+            9.9942888,
+            50.4661457
+          ],
+          [
+            9.9938087,
+            50.466226
+          ],
+          [
+            9.9935596,
+            50.4662361
+          ],
+          [
+            9.9933334,
+            50.4662134
+          ],
+          [
+            9.9930591,
+            50.4661342
+          ],
+          [
+            9.9925254,
+            50.4659883
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9855576,
+            50.4537592
+          ],
+          [
+            9.9857422,
+            50.4538381
+          ],
+          [
+            9.9858409,
+            50.453918
+          ],
+          [
+            9.9859134,
+            50.4540477
+          ],
+          [
+            9.9860609,
+            50.4546233
+          ],
+          [
+            9.9861574,
+            50.454876
+          ],
+          [
+            9.9863741,
+            50.4551444
+          ],
+          [
+            9.9872073,
+            50.4560982
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9876811,
+            50.4612147
+          ],
+          [
+            9.9875377,
+            50.4611982
+          ],
+          [
+            9.9874889,
+            50.4611706
+          ],
+          [
+            9.9873549,
+            50.4610622
+          ],
+          [
+            9.9869147,
+            50.4606594
+          ],
+          [
+            9.986836,
+            50.4605644
+          ],
+          [
+            9.9867775,
+            50.4604938
+          ],
+          [
+            9.9866833,
+            50.4603521
+          ],
+          [
+            9.9865519,
+            50.4602397
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9872073,
+            50.4560982
+          ],
+          [
+            9.9886014,
+            50.4577828
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9962491,
+            50.4605306
+          ],
+          [
+            9.9966246,
+            50.4601009
+          ],
+          [
+            9.9965138,
+            50.459973
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9941475,
+            50.4563319
+          ],
+          [
+            9.9942299,
+            50.4564006
+          ],
+          [
+            9.9951243,
+            50.4571366
+          ],
+          [
+            9.9954751,
+            50.4575266
+          ],
+          [
+            9.9956331,
+            50.4577192
+          ],
+          [
+            9.9956992,
+            50.4577951
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9956992,
+            50.4577951
+          ],
+          [
+            9.9959782,
+            50.4581973
+          ],
+          [
+            9.9961477,
+            50.4585659
+          ],
+          [
+            9.9962516,
+            50.4589346
+          ],
+          [
+            9.9965138,
+            50.459973
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9911631,
+            50.4607919
+          ],
+          [
+            9.992155,
+            50.4619882
+          ],
+          [
+            9.9932306,
+            50.4631896
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9550139,
+            50.491687
+          ],
+          [
+            9.9551201,
+            50.491612
+          ],
+          [
+            9.9553115,
+            50.4914788
+          ],
+          [
+            9.9554103,
+            50.4913981
+          ],
+          [
+            9.9555021,
+            50.4913305
+          ],
+          [
+            9.9556024,
+            50.4912623
+          ],
+          [
+            9.9556584,
+            50.4912139
+          ],
+          [
+            9.9557759,
+            50.4911299
+          ],
+          [
+            9.9558813,
+            50.4910856
+          ],
+          [
+            9.9560997,
+            50.4909892
+          ],
+          [
+            9.9562392,
+            50.4909019
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9886014,
+            50.4577828
+          ],
+          [
+            9.9905451,
+            50.4600722
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9913513,
+            50.4570155
+          ],
+          [
+            9.9917519,
+            50.4568664
+          ],
+          [
+            9.9921618,
+            50.4564286
+          ],
+          [
+            9.9927114,
+            50.4561677
+          ],
+          [
+            9.9934753,
+            50.4559534
+          ],
+          [
+            9.9938852,
+            50.4561211
+          ],
+          [
+            9.9939013,
+            50.4561267
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9580366,
+            50.5005496
+          ],
+          [
+            9.9580693,
+            50.5003718
+          ],
+          [
+            9.9582441,
+            50.5001494
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9582441,
+            50.5001494
+          ],
+          [
+            9.9577132,
+            50.4999971
+          ],
+          [
+            9.9565932,
+            50.4997335
+          ],
+          [
+            9.9554408,
+            50.4994576
+          ],
+          [
+            9.9544697,
+            50.4992929
+          ],
+          [
+            9.953492,
+            50.4990952
+          ],
+          [
+            9.9522231,
+            50.4989675
+          ],
+          [
+            9.9513944,
+            50.4989799
+          ],
+          [
+            9.9508765,
+            50.4990622
+          ],
+          [
+            9.9505851,
+            50.4991775
+          ],
+          [
+            9.9503844,
+            50.4992146
+          ],
+          [
+            9.9500413,
+            50.4991858
+          ],
+          [
+            9.9491155,
+            50.499054
+          ],
+          [
+            9.9486429,
+            50.4989305
+          ],
+          [
+            9.9483969,
+            50.4987946
+          ],
+          [
+            9.9483062,
+            50.4986381
+          ],
+          [
+            9.9482868,
+            50.4983498
+          ],
+          [
+            9.948358,
+            50.4979956
+          ],
+          [
+            9.9484098,
+            50.4977979
+          ],
+          [
+            9.9485069,
+            50.4976291
+          ],
+          [
+            9.9487076,
+            50.4974396
+          ],
+          [
+            9.9491932,
+            50.497069
+          ],
+          [
+            9.9496399,
+            50.4966942
+          ],
+          [
+            9.9501319,
+            50.4962783
+          ],
+          [
+            9.9509412,
+            50.4956852
+          ],
+          [
+            9.951375,
+            50.4952239
+          ],
+          [
+            9.9518088,
+            50.4946556
+          ],
+          [
+            9.9522231,
+            50.494219
+          ],
+          [
+            9.9528382,
+            50.4940172
+          ],
+          [
+            9.9536798,
+            50.4939431
+          ],
+          [
+            9.9540877,
+            50.4939719
+          ],
+          [
+            9.9544697,
+            50.4941325
+          ],
+          [
+            9.9547221,
+            50.4943343
+          ],
+          [
+            9.9550459,
+            50.4947091
+          ],
+          [
+            9.9553825,
+            50.4951745
+          ],
+          [
+            9.9555897,
+            50.4954958
+          ],
+          [
+            9.9556544,
+            50.4956481
+          ],
+          [
+            9.9556544,
+            50.4958458
+          ],
+          [
+            9.9555832,
+            50.4961012
+          ],
+          [
+            9.9554991,
+            50.4965583
+          ],
+          [
+            9.9553955,
+            50.4969743
+          ],
+          [
+            9.9552595,
+            50.4973985
+          ],
+          [
+            9.9551753,
+            50.4975632
+          ],
+          [
+            9.955007,
+            50.4977773
+          ],
+          [
+            9.9549293,
+            50.4979421
+          ],
+          [
+            9.9549293,
+            50.4980656
+          ],
+          [
+            9.9549941,
+            50.4981974
+          ],
+          [
+            9.95513,
+            50.498288
+          ],
+          [
+            9.9553372,
+            50.4983827
+          ],
+          [
+            9.9560753,
+            50.4986587
+          ],
+          [
+            9.9566709,
+            50.4988687
+          ],
+          [
+            9.9575643,
+            50.4991199
+          ],
+          [
+            9.9580823,
+            50.4993011
+          ],
+          [
+            9.9586455,
+            50.4995029
+          ],
+          [
+            9.9591764,
+            50.4996635
+          ],
+          [
+            9.9597332,
+            50.4998364
+          ],
+          [
+            9.9598497,
+            50.4999353
+          ],
+          [
+            9.9598821,
+            50.5000424
+          ],
+          [
+            9.9598562,
+            50.5001494
+          ],
+          [
+            9.9597526,
+            50.5002647
+          ],
+          [
+            9.9596231,
+            50.5003677
+          ],
+          [
+            9.9594872,
+            50.5004459
+          ],
+          [
+            9.9593124,
+            50.5004665
+          ],
+          [
+            9.9591764,
+            50.5004706
+          ],
+          [
+            9.9589886,
+            50.5004171
+          ],
+          [
+            9.9586131,
+            50.5002936
+          ],
+          [
+            9.9582441,
+            50.5001494
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0470575,
+            50.5023406
+          ],
+          [
+            10.0468004,
+            50.5018418
+          ],
+          [
+            10.0464552,
+            50.5014106
+          ],
+          [
+            10.0455553,
+            50.500467
+          ],
+          [
+            10.0446525,
+            50.4996589
+          ],
+          [
+            10.044582,
+            50.4995617
+          ],
+          [
+            10.044637,
+            50.4994848
+          ],
+          [
+            10.0450474,
+            50.4992662
+          ],
+          [
+            10.045684,
+            50.4989656
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0247264,
+            50.4701727
+          ],
+          [
+            10.0247009,
+            50.4702597
+          ],
+          [
+            10.0246018,
+            50.4709858
+          ],
+          [
+            10.0245926,
+            50.4712944
+          ],
+          [
+            10.0246149,
+            50.4716974
+          ],
+          [
+            10.0246778,
+            50.4723938
+          ],
+          [
+            10.0247076,
+            50.4725233
+          ],
+          [
+            10.0247644,
+            50.4726808
+          ],
+          [
+            10.024823,
+            50.4727808
+          ],
+          [
+            10.0249774,
+            50.4729492
+          ],
+          [
+            10.0253835,
+            50.4733348
+          ],
+          [
+            10.0256369,
+            50.4737323
+          ],
+          [
+            10.0257174,
+            50.4738906
+          ],
+          [
+            10.0257493,
+            50.4740663
+          ],
+          [
+            10.0257366,
+            50.4742039
+          ],
+          [
+            10.0256201,
+            50.474524
+          ],
+          [
+            10.0255696,
+            50.4747232
+          ],
+          [
+            10.0255569,
+            50.474869
+          ],
+          [
+            10.0255667,
+            50.4749656
+          ],
+          [
+            10.0255965,
+            50.4750562
+          ],
+          [
+            10.025654,
+            50.47516
+          ],
+          [
+            10.0257295,
+            50.4752611
+          ],
+          [
+            10.0258583,
+            50.4753707
+          ],
+          [
+            10.0259815,
+            50.475457
+          ],
+          [
+            10.0263944,
+            50.4757095
+          ],
+          [
+            10.0266612,
+            50.4758324
+          ],
+          [
+            10.0269864,
+            50.4759817
+          ],
+          [
+            10.0271681,
+            50.4760487
+          ],
+          [
+            10.0273409,
+            50.476097
+          ],
+          [
+            10.0276014,
+            50.4761484
+          ],
+          [
+            10.0282377,
+            50.4762391
+          ],
+          [
+            10.0293675,
+            50.476379
+          ],
+          [
+            10.0294911,
+            50.4763993
+          ],
+          [
+            10.0295746,
+            50.4764221
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0073691,
+            50.4453488
+          ],
+          [
+            10.0073317,
+            50.445372
+          ],
+          [
+            10.0072319,
+            50.4454524
+          ],
+          [
+            10.0070185,
+            50.4456832
+          ],
+          [
+            10.0068272,
+            50.4458866
+          ],
+          [
+            10.0067127,
+            50.4459635
+          ],
+          [
+            10.0065282,
+            50.4460527
+          ],
+          [
+            10.0061219,
+            50.4461983
+          ],
+          [
+            10.0056529,
+            50.4463358
+          ],
+          [
+            10.0051087,
+            50.446507
+          ],
+          [
+            10.003652,
+            50.4466707
+          ],
+          [
+            10.0023453,
+            50.4467669
+          ],
+          [
+            10.0016606,
+            50.4467576
+          ],
+          [
+            10.0012257,
+            50.4467165
+          ],
+          [
+            10.0009145,
+            50.4466721
+          ],
+          [
+            10.0005083,
+            50.4466118
+          ],
+          [
+            10.0006464,
+            50.4457505
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9748562,
+            50.4505089
+          ],
+          [
+            9.9768563,
+            50.441147
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9661549,
+            50.5000715
+          ],
+          [
+            9.9659735,
+            50.5001382
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0824605,
+            50.4693444
+          ],
+          [
+            10.0820626,
+            50.4693755
+          ],
+          [
+            10.0818205,
+            50.4694412
+          ],
+          [
+            10.0816549,
+            50.4695583
+          ],
+          [
+            10.0813987,
+            50.4697446
+          ],
+          [
+            10.0812117,
+            50.4699232
+          ],
+          [
+            10.0809068,
+            50.4700655
+          ],
+          [
+            10.0806263,
+            50.4701612
+          ],
+          [
+            10.0803864,
+            50.4702621
+          ],
+          [
+            10.0801425,
+            50.4702259
+          ],
+          [
+            10.0798783,
+            50.4702311
+          ],
+          [
+            10.0794826,
+            50.4702525
+          ],
+          [
+            10.0786936,
+            50.4703113
+          ],
+          [
+            10.0780886,
+            50.4704111
+          ],
+          [
+            10.0772078,
+            50.4703974
+          ],
+          [
+            10.0762111,
+            50.4704289
+          ],
+          [
+            10.075074,
+            50.4707072
+          ],
+          [
+            10.0743532,
+            50.4708844
+          ],
+          [
+            10.0738796,
+            50.4709291
+          ],
+          [
+            10.0731197,
+            50.4709672
+          ],
+          [
+            10.0723261,
+            50.4710848
+          ],
+          [
+            10.0716027,
+            50.4710649
+          ],
+          [
+            10.0709703,
+            50.4707419
+          ],
+          [
+            10.0703796,
+            50.4703047
+          ],
+          [
+            10.0699685,
+            50.4700364
+          ],
+          [
+            10.0698644,
+            50.4699403
+          ],
+          [
+            10.0699659,
+            50.4698674
+          ],
+          [
+            10.0702938,
+            50.4699138
+          ],
+          [
+            10.0709807,
+            50.4700745
+          ],
+          [
+            10.0715246,
+            50.4701507
+          ],
+          [
+            10.0721491,
+            50.4702732
+          ],
+          [
+            10.0725551,
+            50.4702749
+          ],
+          [
+            10.0732134,
+            50.4702003
+          ],
+          [
+            10.073942,
+            50.4700281
+          ],
+          [
+            10.0744599,
+            50.4699022
+          ],
+          [
+            10.0752119,
+            50.4697598
+          ],
+          [
+            10.076349,
+            50.4692993
+          ],
+          [
+            10.0770256,
+            50.4689151
+          ],
+          [
+            10.0773194,
+            50.4686805
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9933988,
+            50.4633884
+          ],
+          [
+            9.9937065,
+            50.462745
+          ],
+          [
+            9.9940292,
+            50.4624208
+          ],
+          [
+            9.994744,
+            50.4619178
+          ],
+          [
+            9.9955985,
+            50.4610777
+          ],
+          [
+            9.9959818,
+            50.4608218
+          ],
+          [
+            9.9962491,
+            50.4605306
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0073691,
+            50.4453488
+          ],
+          [
+            10.007342,
+            50.4452788
+          ],
+          [
+            10.0071191,
+            50.4449753
+          ],
+          [
+            10.0070443,
+            50.4448551
+          ],
+          [
+            10.0069325,
+            50.444707
+          ],
+          [
+            10.0067117,
+            50.4444419
+          ],
+          [
+            10.0065803,
+            50.4442365
+          ],
+          [
+            10.0064789,
+            50.4437811
+          ],
+          [
+            10.0064652,
+            50.4432285
+          ],
+          [
+            10.0064604,
+            50.4429647
+          ],
+          [
+            10.0064862,
+            50.4424612
+          ],
+          [
+            10.0064133,
+            50.4422494
+          ],
+          [
+            10.006124,
+            50.4417459
+          ],
+          [
+            10.0060583,
+            50.4415546
+          ],
+          [
+            10.006039,
+            50.4411729
+          ],
+          [
+            10.0060597,
+            50.4404359
+          ],
+          [
+            10.0060304,
+            50.4399446
+          ],
+          [
+            10.0060138,
+            50.439664
+          ],
+          [
+            10.0059881,
+            50.4394953
+          ],
+          [
+            10.0059683,
+            50.439344
+          ],
+          [
+            10.0059346,
+            50.4392181
+          ],
+          [
+            10.0057666,
+            50.4388173
+          ],
+          [
+            10.0057585,
+            50.4387547
+          ],
+          [
+            10.0057726,
+            50.4386835
+          ],
+          [
+            10.0057817,
+            50.4386643
+          ],
+          [
+            10.0057904,
+            50.4386459
+          ],
+          [
+            10.0058077,
+            50.4386095
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.045684,
+            50.4989656
+          ],
+          [
+            10.0451922,
+            50.4980145
+          ],
+          [
+            10.045032,
+            50.4976135
+          ],
+          [
+            10.0448873,
+            50.4969044
+          ],
+          [
+            10.0444942,
+            50.4953834
+          ],
+          [
+            10.0444845,
+            50.4953521
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0295746,
+            50.4764221
+          ],
+          [
+            10.0296419,
+            50.476463
+          ],
+          [
+            10.0297051,
+            50.4765144
+          ],
+          [
+            10.0300708,
+            50.4769015
+          ],
+          [
+            10.0302992,
+            50.4771593
+          ],
+          [
+            10.0305223,
+            50.4774649
+          ],
+          [
+            10.0306692,
+            50.4777028
+          ],
+          [
+            10.0307313,
+            50.4779138
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9872073,
+            50.4560982
+          ],
+          [
+            9.9854841,
+            50.4567197
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.986045,
+            50.45752
+          ],
+          [
+            9.9863542,
+            50.4575498
+          ],
+          [
+            9.9874572,
+            50.457649
+          ],
+          [
+            9.9886014,
+            50.4577828
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9855576,
+            50.4537592
+          ],
+          [
+            9.98556,
+            50.4536887
+          ],
+          [
+            9.9855895,
+            50.4536101
+          ],
+          [
+            9.9856685,
+            50.4535685
+          ],
+          [
+            9.986738,
+            50.453233
+          ],
+          [
+            9.9878448,
+            50.4528438
+          ],
+          [
+            9.9886665,
+            50.4525459
+          ],
+          [
+            9.9890573,
+            50.4523956
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9705196,
+            50.4755614
+          ],
+          [
+            9.9704716,
+            50.4755856
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9712238,
+            50.4751619
+          ],
+          [
+            9.971181,
+            50.4751971
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9701073,
+            50.4757719
+          ],
+          [
+            9.9696761,
+            50.4759457
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9717905,
+            50.4746685
+          ],
+          [
+            9.9717573,
+            50.4747033
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9696761,
+            50.4759457
+          ],
+          [
+            9.9690278,
+            50.4762793
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9719317,
+            50.4745176
+          ],
+          [
+            9.9717905,
+            50.4746685
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9704716,
+            50.4755856
+          ],
+          [
+            9.9701073,
+            50.4757719
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9717573,
+            50.4747033
+          ],
+          [
+            9.9712238,
+            50.4751619
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.971181,
+            50.4751971
+          ],
+          [
+            9.9710483,
+            50.4752962
+          ],
+          [
+            9.9709729,
+            50.4753434
+          ],
+          [
+            9.9705196,
+            50.4755614
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9690278,
+            50.4762793
+          ],
+          [
+            9.9682099,
+            50.4766691
+          ],
+          [
+            9.9674397,
+            50.4770576
+          ],
+          [
+            9.9672563,
+            50.4771616
+          ],
+          [
+            9.9671316,
+            50.4772418
+          ],
+          [
+            9.9670333,
+            50.4773123
+          ],
+          [
+            9.9669372,
+            50.4773997
+          ],
+          [
+            9.9668507,
+            50.477488
+          ],
+          [
+            9.9667531,
+            50.4775993
+          ],
+          [
+            9.9667004,
+            50.4776664
+          ],
+          [
+            9.9666515,
+            50.4777389
+          ],
+          [
+            9.9666066,
+            50.4778155
+          ],
+          [
+            9.9665616,
+            50.4779015
+          ],
+          [
+            9.9665214,
+            50.4779907
+          ],
+          [
+            9.9664859,
+            50.4780773
+          ],
+          [
+            9.9664628,
+            50.4781414
+          ],
+          [
+            9.9663929,
+            50.4784073
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9721451,
+            50.4742027
+          ],
+          [
+            9.9719317,
+            50.4745176
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9721655,
+            50.4741683
+          ],
+          [
+            9.9721451,
+            50.4742027
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.962251,
+            50.4842647
+          ],
+          [
+            9.9624162,
+            50.4841764
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9989002,
+            50.4653999
+          ],
+          [
+            9.9996029,
+            50.465402
+          ],
+          [
+            10.0000529,
+            50.465368
+          ],
+          [
+            10.0008798,
+            50.4653656
+          ],
+          [
+            10.0011743,
+            50.4653778
+          ],
+          [
+            10.0012075,
+            50.4653762
+          ],
+          [
+            10.0015139,
+            50.4653962
+          ],
+          [
+            10.00212,
+            50.4655054
+          ],
+          [
+            10.0036167,
+            50.4657661
+          ],
+          [
+            10.0051841,
+            50.4661665
+          ],
+          [
+            10.0057838,
+            50.4662262
+          ],
+          [
+            10.0063865,
+            50.4663389
+          ],
+          [
+            10.0075672,
+            50.4665827
+          ],
+          [
+            10.0080003,
+            50.4666934
+          ],
+          [
+            10.0084965,
+            50.4668735
+          ],
+          [
+            10.0087016,
+            50.4669303
+          ],
+          [
+            10.0092247,
+            50.4669762
+          ],
+          [
+            10.0095231,
+            50.4669665
+          ],
+          [
+            10.009648,
+            50.466913
+          ],
+          [
+            10.0097383,
+            50.4668184
+          ],
+          [
+            10.0098312,
+            50.4667444
+          ],
+          [
+            10.009915,
+            50.4667263
+          ],
+          [
+            10.0099915,
+            50.4667398
+          ],
+          [
+            10.0100831,
+            50.4667831
+          ],
+          [
+            10.0101281,
+            50.4668912
+          ],
+          [
+            10.0108325,
+            50.4673516
+          ],
+          [
+            10.0117888,
+            50.4677621
+          ],
+          [
+            10.0123,
+            50.4679337
+          ],
+          [
+            10.0139625,
+            50.468332
+          ],
+          [
+            10.014959,
+            50.4684429
+          ],
+          [
+            10.0153749,
+            50.4684895
+          ],
+          [
+            10.0158555,
+            50.4685109
+          ],
+          [
+            10.0160898,
+            50.4685552
+          ],
+          [
+            10.0162451,
+            50.4686109
+          ],
+          [
+            10.0164483,
+            50.4687062
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9766103,
+            50.4409553
+          ],
+          [
+            9.9761537,
+            50.4406446
+          ],
+          [
+            9.975612,
+            50.4403091
+          ],
+          [
+            9.9751837,
+            50.4400442
+          ],
+          [
+            9.9748696,
+            50.4398084
+          ],
+          [
+            9.9743337,
+            50.4393506
+          ],
+          [
+            9.9740318,
+            50.4391184
+          ],
+          [
+            9.9735958,
+            50.4388253
+          ],
+          [
+            9.9734176,
+            50.4387309
+          ],
+          [
+            9.973275,
+            50.4386695
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9624162,
+            50.4841764
+          ],
+          [
+            9.9626404,
+            50.4841022
+          ],
+          [
+            9.9630184,
+            50.4839507
+          ],
+          [
+            9.9631482,
+            50.483859
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9640095,
+            50.4815334
+          ],
+          [
+            9.9662216,
+            50.4804799
+          ],
+          [
+            9.9662879,
+            50.4803999
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9964259,
+            50.4570023
+          ],
+          [
+            9.9964233,
+            50.4571152
+          ],
+          [
+            9.9963171,
+            50.457241
+          ],
+          [
+            9.9960571,
+            50.4574686
+          ],
+          [
+            9.9958502,
+            50.4576644
+          ],
+          [
+            9.9956992,
+            50.4577951
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9745503,
+            50.4587797
+          ],
+          [
+            9.9746086,
+            50.4590749
+          ],
+          [
+            9.9745816,
+            50.4595278
+          ],
+          [
+            9.9744126,
+            50.4619441
+          ],
+          [
+            9.9744378,
+            50.4621163
+          ],
+          [
+            9.9744632,
+            50.4622081
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0320766,
+            50.478258
+          ],
+          [
+            10.0333661,
+            50.4778204
+          ],
+          [
+            10.0338489,
+            50.4777249
+          ],
+          [
+            10.0341707,
+            50.4778375
+          ],
+          [
+            10.0349539,
+            50.4784998
+          ],
+          [
+            10.0354797,
+            50.4786193
+          ],
+          [
+            10.0395244,
+            50.4785988
+          ],
+          [
+            10.0405812,
+            50.4787763
+          ],
+          [
+            10.0409764,
+            50.4788823
+          ],
+          [
+            10.0416595,
+            50.4792201
+          ],
+          [
+            10.0422603,
+            50.4796912
+          ],
+          [
+            10.0428235,
+            50.480152
+          ],
+          [
+            10.0435638,
+            50.4803363
+          ],
+          [
+            10.0442177,
+            50.4803448
+          ],
+          [
+            10.0447386,
+            50.4802783
+          ],
+          [
+            10.0452,
+            50.4800257
+          ],
+          [
+            10.045554,
+            50.4796912
+          ],
+          [
+            10.0455983,
+            50.4792675
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0303784,
+            50.4787253
+          ],
+          [
+            10.029874,
+            50.47941
+          ],
+          [
+            10.0297074,
+            50.4803497
+          ],
+          [
+            10.0296216,
+            50.4805715
+          ],
+          [
+            10.0288641,
+            50.481744
+          ],
+          [
+            10.0284838,
+            50.4822756
+          ],
+          [
+            10.0282566,
+            50.4828016
+          ],
+          [
+            10.0281151,
+            50.4829129
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9719167,
+            50.4496987
+          ],
+          [
+            9.9748562,
+            50.4505089
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9768563,
+            50.441147
+          ],
+          [
+            9.9766103,
+            50.4409553
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9984594,
+            50.4465598
+          ],
+          [
+            9.997737,
+            50.4468267
+          ],
+          [
+            9.9970114,
+            50.4469036
+          ],
+          [
+            9.9964062,
+            50.4470015
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0006464,
+            50.4457505
+          ],
+          [
+            10.000682,
+            50.4455819
+          ],
+          [
+            10.000718,
+            50.4453491
+          ],
+          [
+            10.0008478,
+            50.4450861
+          ],
+          [
+            10.0015219,
+            50.4438514
+          ],
+          [
+            10.0021946,
+            50.4432176
+          ],
+          [
+            10.002422,
+            50.4429677
+          ],
+          [
+            10.0027732,
+            50.4424609
+          ],
+          [
+            10.0033582,
+            50.4414521
+          ],
+          [
+            10.0034975,
+            50.4412131
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9562392,
+            50.4909019
+          ],
+          [
+            9.9563867,
+            50.4906477
+          ],
+          [
+            9.9566871,
+            50.4899174
+          ],
+          [
+            9.9570894,
+            50.4890129
+          ],
+          [
+            9.9575293,
+            50.4883952
+          ],
+          [
+            9.9581838,
+            50.4875522
+          ],
+          [
+            9.9588811,
+            50.4868866
+          ],
+          [
+            9.9597824,
+            50.4858012
+          ],
+          [
+            9.9606568,
+            50.4852346
+          ],
+          [
+            9.9619335,
+            50.4846066
+          ],
+          [
+            9.9619818,
+            50.4845486
+          ],
+          [
+            9.9619447,
+            50.4844837
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.048317,
+            50.5067033
+          ],
+          [
+            10.0463533,
+            50.5062556
+          ],
+          [
+            10.0459188,
+            50.5061055
+          ],
+          [
+            10.0435156,
+            50.5042802
+          ],
+          [
+            10.0433707,
+            50.5039049
+          ],
+          [
+            10.0434107,
+            50.5036899
+          ],
+          [
+            10.0435638,
+            50.5034238
+          ],
+          [
+            10.0436872,
+            50.5032907
+          ],
+          [
+            10.0439501,
+            50.5027755
+          ],
+          [
+            10.044052,
+            50.5022535
+          ],
+          [
+            10.0439769,
+            50.5019822
+          ],
+          [
+            10.0437516,
+            50.5014687
+          ],
+          [
+            10.0435823,
+            50.5010658
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9931772,
+            50.4550405
+          ],
+          [
+            9.9926527,
+            50.4552059
+          ],
+          [
+            9.9915913,
+            50.4555835
+          ],
+          [
+            9.9907683,
+            50.4559396
+          ],
+          [
+            9.9906712,
+            50.4560559
+          ],
+          [
+            9.9906619,
+            50.4561863
+          ],
+          [
+            9.9910252,
+            50.4566708
+          ],
+          [
+            9.9913513,
+            50.4570155
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.016664,
+            50.4688189
+          ],
+          [
+            10.0167431,
+            50.4688234
+          ],
+          [
+            10.0182518,
+            50.4685169
+          ],
+          [
+            10.018748,
+            50.4685118
+          ],
+          [
+            10.0192308,
+            50.4686433
+          ],
+          [
+            10.0195688,
+            50.4687577
+          ],
+          [
+            10.020116,
+            50.4691657
+          ],
+          [
+            10.0202554,
+            50.4692323
+          ],
+          [
+            10.0204727,
+            50.469263
+          ],
+          [
+            10.0205505,
+            50.4692528
+          ],
+          [
+            10.0231039,
+            50.4685835
+          ],
+          [
+            10.0235787,
+            50.4684948
+          ],
+          [
+            10.0236959,
+            50.4685288
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0312683,
+            50.4785324
+          ],
+          [
+            10.0320766,
+            50.478258
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9895345,
+            50.4423378
+          ],
+          [
+            9.9897106,
+            50.4424284
+          ],
+          [
+            9.9898979,
+            50.4429179
+          ],
+          [
+            9.9909226,
+            50.4444762
+          ],
+          [
+            9.9916983,
+            50.4454243
+          ],
+          [
+            9.9927805,
+            50.4459798
+          ],
+          [
+            9.9938148,
+            50.4463149
+          ],
+          [
+            9.9953306,
+            50.4466031
+          ],
+          [
+            9.9957424,
+            50.4466793
+          ],
+          [
+            9.9960778,
+            50.4467707
+          ],
+          [
+            9.9964062,
+            50.4470015
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0312683,
+            50.4785324
+          ],
+          [
+            10.0308764,
+            50.4786233
+          ],
+          [
+            10.0303784,
+            50.4787253
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9876811,
+            50.4612147
+          ],
+          [
+            9.9873607,
+            50.4612326
+          ],
+          [
+            9.9870318,
+            50.4612361
+          ],
+          [
+            9.9866873,
+            50.4611725
+          ],
+          [
+            9.9863596,
+            50.4610597
+          ],
+          [
+            9.9861563,
+            50.4609224
+          ],
+          [
+            9.9861081,
+            50.460861
+          ],
+          [
+            9.9861081,
+            50.4608125
+          ],
+          [
+            9.9861982,
+            50.4607471
+          ],
+          [
+            9.9863695,
+            50.4606897
+          ],
+          [
+            9.9865687,
+            50.4606308
+          ],
+          [
+            9.9867805,
+            50.460588
+          ],
+          [
+            9.986836,
+            50.4605644
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9969074,
+            50.4600788
+          ],
+          [
+            9.9974182,
+            50.4601587
+          ],
+          [
+            9.9979787,
+            50.4602762
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9979787,
+            50.4602762
+          ],
+          [
+            9.9982668,
+            50.4603189
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9623124,
+            50.4843501
+          ],
+          [
+            9.9619447,
+            50.4844837
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.9623124,
+            50.4843501
+          ],
+          [
+            9.962251,
+            50.4842647
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0164483,
+            50.4687062
+          ],
+          [
+            10.016664,
+            50.4688189
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0238933,
+            50.4687894
+          ],
+          [
+            10.0245189,
+            50.4697831
+          ],
+          [
+            10.0246953,
+            50.4700653
+          ],
+          [
+            10.0247156,
+            50.4701083
+          ],
+          [
+            10.0247264,
+            50.4701727
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.049441,
+            50.5074693
+          ],
+          [
+            10.0494596,
+            50.5073197
+          ],
+          [
+            10.0491635,
+            50.5059628
+          ],
+          [
+            10.048888,
+            50.5054522
+          ],
+          [
+            10.0483877,
+            50.5043157
+          ],
+          [
+            10.0481334,
+            50.5037587
+          ],
+          [
+            10.0479807,
+            50.5035383
+          ],
+          [
+            10.0476741,
+            50.5032743
+          ],
+          [
+            10.0472555,
+            50.5027415
+          ],
+          [
+            10.0470575,
+            50.5023406
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0503641,
+            50.5100206
+          ],
+          [
+            10.050384,
+            50.5098821
+          ],
+          [
+            10.0503912,
+            50.5098227
+          ],
+          [
+            10.0503817,
+            50.5097835
+          ],
+          [
+            10.0503692,
+            50.509732
+          ],
+          [
+            10.0503173,
+            50.5096426
+          ],
+          [
+            10.0501894,
+            50.5094689
+          ],
+          [
+            10.0496729,
+            50.5089528
+          ],
+          [
+            10.0494759,
+            50.5086678
+          ],
+          [
+            10.0493851,
+            50.5084206
+          ],
+          [
+            10.0493604,
+            50.5081364
+          ],
+          [
+            10.0493708,
+            50.5078517
+          ],
+          [
+            10.049441,
+            50.5074693
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.048317,
+            50.5067033
+          ],
+          [
+            10.048671,
+            50.506876
+          ],
+          [
+            10.0490126,
+            50.5070715
+          ],
+          [
+            10.049441,
+            50.5074693
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0503641,
+            50.5100206
+          ],
+          [
+            10.0503391,
+            50.5101081
+          ],
+          [
+            10.0503747,
+            50.5101718
+          ],
+          [
+            10.0504705,
+            50.5102868
+          ],
+          [
+            10.0513454,
+            50.5109573
+          ],
+          [
+            10.051696,
+            50.5112811
+          ],
+          [
+            10.0517768,
+            50.5113849
+          ],
+          [
+            10.0518653,
+            50.5115375
+          ],
+          [
+            10.0522273,
+            50.5120195
+          ],
+          [
+            10.0524883,
+            50.512333
+          ],
+          [
+            10.052767,
+            50.5126918
+          ],
+          [
+            10.0538197,
+            50.5137776
+          ],
+          [
+            10.05455,
+            50.514386
+          ],
+          [
+            10.0556738,
+            50.5149721
+          ],
+          [
+            10.0574089,
+            50.5162934
+          ],
+          [
+            10.0574704,
+            50.5163661
+          ],
+          [
+            10.0575585,
+            50.5164073
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0606099,
+            50.5181791
+          ],
+          [
+            10.061138,
+            50.518506
+          ],
+          [
+            10.0620048,
+            50.5189007
+          ],
+          [
+            10.0628328,
+            50.5191366
+          ],
+          [
+            10.0632499,
+            50.5192747
+          ],
+          [
+            10.063661,
+            50.5193663
+          ],
+          [
+            10.0645099,
+            50.5197662
+          ],
+          [
+            10.065454,
+            50.5201328
+          ],
+          [
+            10.0663957,
+            50.5205603
+          ],
+          [
+            10.06721,
+            50.52093
+          ],
+          [
+            10.0676064,
+            50.5212112
+          ],
+          [
+            10.0677681,
+            50.5214149
+          ],
+          [
+            10.0682133,
+            50.5217083
+          ],
+          [
+            10.0701499,
+            50.5228849
+          ],
+          [
+            10.0708419,
+            50.5233078
+          ],
+          [
+            10.0714231,
+            50.5238179
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0575585,
+            50.5164073
+          ],
+          [
+            10.057764,
+            50.51654
+          ],
+          [
+            10.0583446,
+            50.5168603
+          ],
+          [
+            10.0592733,
+            50.5172914
+          ],
+          [
+            10.0596953,
+            50.5175367
+          ],
+          [
+            10.0606099,
+            50.5181791
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0807481,
+            50.4785105
+          ],
+          [
+            10.0800818,
+            50.478129
+          ],
+          [
+            10.0800786,
+            50.4781297
+          ],
+          [
+            10.079988,
+            50.4780741
+          ],
+          [
+            10.0797219,
+            50.4776132
+          ],
+          [
+            10.0796946,
+            50.4770621
+          ],
+          [
+            10.0794332,
+            50.4766485
+          ],
+          [
+            10.079342,
+            50.4763198
+          ],
+          [
+            10.0793713,
+            50.4759255
+          ],
+          [
+            10.0790837,
+            50.4754649
+          ],
+          [
+            10.078868,
+            50.4750321
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0811328,
+            50.4790986
+          ],
+          [
+            10.0810644,
+            50.4792822
+          ],
+          [
+            10.0810496,
+            50.4794925
+          ],
+          [
+            10.0809872,
+            50.4798106
+          ],
+          [
+            10.0809334,
+            50.4799166
+          ],
+          [
+            10.0808773,
+            50.4799964
+          ],
+          [
+            10.0807226,
+            50.4801055
+          ],
+          [
+            10.0805581,
+            50.480186
+          ],
+          [
+            10.0797241,
+            50.4805686
+          ],
+          [
+            10.0791481,
+            50.4808314
+          ],
+          [
+            10.0786947,
+            50.4809808
+          ],
+          [
+            10.0780528,
+            50.4811201
+          ],
+          [
+            10.0777593,
+            50.4811709
+          ],
+          [
+            10.0774599,
+            50.4812031
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.078868,
+            50.4750321
+          ],
+          [
+            10.0787779,
+            50.4748962
+          ],
+          [
+            10.0787903,
+            50.4745244
+          ],
+          [
+            10.0794049,
+            50.4737067
+          ],
+          [
+            10.0803665,
+            50.4726711
+          ],
+          [
+            10.0814889,
+            50.4713052
+          ],
+          [
+            10.0820425,
+            50.4706567
+          ],
+          [
+            10.0821216,
+            50.4704519
+          ],
+          [
+            10.0824582,
+            50.4701559
+          ],
+          [
+            10.0830619,
+            50.4695
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0773194,
+            50.4686805
+          ],
+          [
+            10.0774671,
+            50.4687974
+          ],
+          [
+            10.0776239,
+            50.4688336
+          ],
+          [
+            10.0777705,
+            50.468853
+          ],
+          [
+            10.0780737,
+            50.4688439
+          ],
+          [
+            10.0784256,
+            50.4687932
+          ],
+          [
+            10.078942,
+            50.468646
+          ],
+          [
+            10.0792781,
+            50.4685783
+          ],
+          [
+            10.0796222,
+            50.4685337
+          ],
+          [
+            10.0799369,
+            50.4684964
+          ],
+          [
+            10.0802421,
+            50.4684149
+          ],
+          [
+            10.0805013,
+            50.4683276
+          ],
+          [
+            10.0808451,
+            50.4682141
+          ],
+          [
+            10.0810366,
+            50.4681581
+          ],
+          [
+            10.0811673,
+            50.4681398
+          ],
+          [
+            10.0812798,
+            50.4681549
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0835559,
+            50.4719829
+          ],
+          [
+            10.0834769,
+            50.4721271
+          ],
+          [
+            10.0834079,
+            50.4721975
+          ],
+          [
+            10.0833228,
+            50.4722702
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0812798,
+            50.4681549
+          ],
+          [
+            10.0813611,
+            50.4682263
+          ],
+          [
+            10.0814155,
+            50.468361
+          ],
+          [
+            10.0815084,
+            50.4686262
+          ],
+          [
+            10.0815847,
+            50.4687673
+          ],
+          [
+            10.0817164,
+            50.4689153
+          ],
+          [
+            10.0818295,
+            50.468983
+          ],
+          [
+            10.0823106,
+            50.4692387
+          ],
+          [
+            10.0824605,
+            50.4693444
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0830619,
+            50.4695
+          ],
+          [
+            10.0833043,
+            50.4695703
+          ],
+          [
+            10.0835672,
+            50.469655
+          ],
+          [
+            10.0837885,
+            50.4697045
+          ],
+          [
+            10.0838757,
+            50.4697699
+          ],
+          [
+            10.083944,
+            50.4698691
+          ],
+          [
+            10.0840145,
+            50.4700721
+          ],
+          [
+            10.0840844,
+            50.4704361
+          ],
+          [
+            10.084078,
+            50.470662
+          ],
+          [
+            10.0840399,
+            50.4707883
+          ],
+          [
+            10.0839768,
+            50.4709217
+          ],
+          [
+            10.0838503,
+            50.4711588
+          ],
+          [
+            10.0836942,
+            50.4714578
+          ],
+          [
+            10.0835645,
+            50.4718053
+          ],
+          [
+            10.0835559,
+            50.4719829
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0824605,
+            50.4693444
+          ],
+          [
+            10.0828964,
+            50.4694384
+          ],
+          [
+            10.0830619,
+            50.4695
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0818311,
+            50.4790896
+          ],
+          [
+            10.0818577,
+            50.479206
+          ],
+          [
+            10.0826657,
+            50.4794528
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0813924,
+            50.4740568
+          ],
+          [
+            10.0814755,
+            50.4738831
+          ],
+          [
+            10.0816257,
+            50.4736202
+          ],
+          [
+            10.0817211,
+            50.4734257
+          ],
+          [
+            10.0818129,
+            50.4731971
+          ],
+          [
+            10.0819088,
+            50.4730606
+          ],
+          [
+            10.0821026,
+            50.4729057
+          ],
+          [
+            10.0824569,
+            50.4727089
+          ],
+          [
+            10.0833228,
+            50.4722702
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0811328,
+            50.4790986
+          ],
+          [
+            10.0809708,
+            50.4790552
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0809708,
+            50.4790552
+          ],
+          [
+            10.0808533,
+            50.478839
+          ],
+          [
+            10.0807481,
+            50.4785105
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0807481,
+            50.4785105
+          ],
+          [
+            10.0808688,
+            50.4780478
+          ],
+          [
+            10.0808821,
+            50.4772329
+          ],
+          [
+            10.0808216,
+            50.4758571
+          ],
+          [
+            10.0807266,
+            50.4748915
+          ],
+          [
+            10.0806486,
+            50.4744898
+          ],
+          [
+            10.0806943,
+            50.4743169
+          ],
+          [
+            10.0808031,
+            50.4741892
+          ],
+          [
+            10.0809986,
+            50.4741412
+          ],
+          [
+            10.081161,
+            50.4741054
+          ],
+          [
+            10.0813924,
+            50.4740568
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0818311,
+            50.4790896
+          ],
+          [
+            10.0816846,
+            50.4790547
+          ],
+          [
+            10.0815145,
+            50.4790142
+          ],
+          [
+            10.0813961,
+            50.4790071
+          ],
+          [
+            10.0812912,
+            50.479021
+          ],
+          [
+            10.0811328,
+            50.4790986
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0743738,
+            50.4812827
+          ],
+          [
+            10.0747128,
+            50.4813013
+          ],
+          [
+            10.075013,
+            50.4812944
+          ],
+          [
+            10.075704,
+            50.4811485
+          ],
+          [
+            10.0760571,
+            50.4811134
+          ],
+          [
+            10.0764817,
+            50.4811297
+          ],
+          [
+            10.0771422,
+            50.481186
+          ],
+          [
+            10.0774599,
+            50.4812031
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0826657,
+            50.4794528
+          ],
+          [
+            10.0829221,
+            50.479606
+          ],
+          [
+            10.0831005,
+            50.4796384
+          ],
+          [
+            10.0833144,
+            50.4796447
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0916251,
+            50.4817716
+          ],
+          [
+            10.0914898,
+            50.4818095
+          ],
+          [
+            10.0913158,
+            50.4818414
+          ],
+          [
+            10.0910436,
+            50.4819334
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0910436,
+            50.4819334
+          ],
+          [
+            10.090537,
+            50.4820014
+          ],
+          [
+            10.0900602,
+            50.4820654
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0863077,
+            50.4968781
+          ],
+          [
+            10.0860932,
+            50.4966252
+          ],
+          [
+            10.0858113,
+            50.4960251
+          ],
+          [
+            10.0856552,
+            50.4958126
+          ],
+          [
+            10.0854701,
+            50.4956916
+          ],
+          [
+            10.0852501,
+            50.4956038
+          ],
+          [
+            10.0850198,
+            50.4955388
+          ],
+          [
+            10.0846967,
+            50.4954611
+          ],
+          [
+            10.0844505,
+            50.4954211
+          ],
+          [
+            10.0841851,
+            50.4954089
+          ],
+          [
+            10.0836054,
+            50.4953256
+          ],
+          [
+            10.0824479,
+            50.4951057
+          ],
+          [
+            10.0818595,
+            50.4949868
+          ],
+          [
+            10.0815469,
+            50.494938
+          ],
+          [
+            10.0813968,
+            50.4949146
+          ],
+          [
+            10.0812526,
+            50.4948732
+          ],
+          [
+            10.0810738,
+            50.4948158
+          ],
+          [
+            10.0808782,
+            50.4947258
+          ],
+          [
+            10.0804441,
+            50.4944943
+          ],
+          [
+            10.0801711,
+            50.4943504
+          ],
+          [
+            10.0799436,
+            50.4942236
+          ],
+          [
+            10.0798656,
+            50.4941816
+          ],
+          [
+            10.0797923,
+            50.4941327
+          ],
+          [
+            10.0797666,
+            50.4940787
+          ],
+          [
+            10.0797661,
+            50.4940472
+          ],
+          [
+            10.0797923,
+            50.4940083
+          ],
+          [
+            10.0799075,
+            50.4939694
+          ],
+          [
+            10.0800419,
+            50.4939661
+          ],
+          [
+            10.0803063,
+            50.493995
+          ],
+          [
+            10.0807717,
+            50.4939983
+          ],
+          [
+            10.0810947,
+            50.4940127
+          ],
+          [
+            10.0814771,
+            50.4940661
+          ],
+          [
+            10.0820939,
+            50.4941166
+          ],
+          [
+            10.0824234,
+            50.4940972
+          ],
+          [
+            10.0829856,
+            50.4939894
+          ],
+          [
+            10.0833139,
+            50.4939239
+          ],
+          [
+            10.08377,
+            50.4938697
+          ],
+          [
+            10.0840734,
+            50.4938095
+          ],
+          [
+            10.0843689,
+            50.4936858
+          ],
+          [
+            10.084756,
+            50.4934807
+          ],
+          [
+            10.0849935,
+            50.4932219
+          ],
+          [
+            10.0857151,
+            50.4926465
+          ],
+          [
+            10.0862698,
+            50.4920351
+          ],
+          [
+            10.086619,
+            50.4917382
+          ],
+          [
+            10.0874692,
+            50.491172
+          ],
+          [
+            10.0877713,
+            50.4909143
+          ],
+          [
+            10.0880386,
+            50.4907867
+          ],
+          [
+            10.0882388,
+            50.490329
+          ],
+          [
+            10.088732,
+            50.489795
+          ],
+          [
+            10.0892278,
+            50.4892552
+          ],
+          [
+            10.0893053,
+            50.4889427
+          ],
+          [
+            10.0892782,
+            50.4886864
+          ],
+          [
+            10.0892613,
+            50.4884943
+          ],
+          [
+            10.0893203,
+            50.4883425
+          ],
+          [
+            10.0895041,
+            50.4882152
+          ],
+          [
+            10.089779,
+            50.4881053
+          ],
+          [
+            10.0900593,
+            50.4879565
+          ],
+          [
+            10.0902765,
+            50.487782
+          ],
+          [
+            10.0904611,
+            50.4875263
+          ],
+          [
+            10.0908398,
+            50.4873545
+          ],
+          [
+            10.0912351,
+            50.487114
+          ],
+          [
+            10.091656,
+            50.4867722
+          ],
+          [
+            10.0919043,
+            50.4864705
+          ],
+          [
+            10.0919293,
+            50.4863008
+          ],
+          [
+            10.0918195,
+            50.4861804
+          ],
+          [
+            10.0918244,
+            50.4861095
+          ],
+          [
+            10.0918289,
+            50.4860455
+          ],
+          [
+            10.0919263,
+            50.4858791
+          ],
+          [
+            10.0920646,
+            50.4857478
+          ],
+          [
+            10.0922645,
+            50.4856637
+          ],
+          [
+            10.0923892,
+            50.4856335
+          ],
+          [
+            10.0925133,
+            50.4856034
+          ],
+          [
+            10.0927649,
+            50.4855703
+          ],
+          [
+            10.0934833,
+            50.4855792
+          ],
+          [
+            10.0941625,
+            50.4855187
+          ],
+          [
+            10.0947611,
+            50.4853887
+          ],
+          [
+            10.0959123,
+            50.484962
+          ],
+          [
+            10.0966363,
+            50.4845316
+          ],
+          [
+            10.0969044,
+            50.4844019
+          ],
+          [
+            10.0973227,
+            50.4842193
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0900602,
+            50.4820654
+          ],
+          [
+            10.089989,
+            50.4821133
+          ],
+          [
+            10.0898961,
+            50.4821759
+          ],
+          [
+            10.0897627,
+            50.4822734
+          ],
+          [
+            10.089685,
+            50.4823213
+          ],
+          [
+            10.089603,
+            50.4823448
+          ],
+          [
+            10.0895004,
+            50.4823557
+          ],
+          [
+            10.0893514,
+            50.4823322
+          ],
+          [
+            10.0891623,
+            50.4822847
+          ],
+          [
+            10.0889348,
+            50.482234
+          ],
+          [
+            10.0886434,
+            50.4821887
+          ],
+          [
+            10.0884357,
+            50.4821617
+          ],
+          [
+            10.0878666,
+            50.4821103
+          ],
+          [
+            10.0875531,
+            50.4820977
+          ],
+          [
+            10.0873699,
+            50.4820952
+          ],
+          [
+            10.0872051,
+            50.4820801
+          ],
+          [
+            10.0870759,
+            50.4820658
+          ],
+          [
+            10.0869216,
+            50.482049
+          ],
+          [
+            10.0867977,
+            50.482044
+          ],
+          [
+            10.0866447,
+            50.4820549
+          ],
+          [
+            10.0865501,
+            50.4820507
+          ],
+          [
+            10.0864443,
+            50.4820352
+          ],
+          [
+            10.0862052,
+            50.4819562
+          ],
+          [
+            10.0859091,
+            50.4818548
+          ],
+          [
+            10.0857416,
+            50.4817911
+          ],
+          [
+            10.0855884,
+            50.4817236
+          ],
+          [
+            10.0854207,
+            50.4816436
+          ],
+          [
+            10.0853131,
+            50.4815476
+          ],
+          [
+            10.0852124,
+            50.4813602
+          ],
+          [
+            10.0851194,
+            50.4811514
+          ],
+          [
+            10.0850117,
+            50.4808679
+          ],
+          [
+            10.0849941,
+            50.4806908
+          ],
+          [
+            10.0849335,
+            50.4805201
+          ],
+          [
+            10.0848684,
+            50.4804102
+          ],
+          [
+            10.084795,
+            50.4803179
+          ],
+          [
+            10.0846077,
+            50.4801759
+          ],
+          [
+            10.0841205,
+            50.4798657
+          ],
+          [
+            10.0839209,
+            50.4797684
+          ],
+          [
+            10.0837245,
+            50.4797005
+          ],
+          [
+            10.0835577,
+            50.4796663
+          ],
+          [
+            10.0833989,
+            50.4796551
+          ],
+          [
+            10.0833144,
+            50.4796447
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.093891,
+            50.4801708
+          ],
+          [
+            10.0931319,
+            50.4807537
+          ],
+          [
+            10.0926789,
+            50.4811282
+          ],
+          [
+            10.0923025,
+            50.4813122
+          ],
+          [
+            10.0919957,
+            50.4814565
+          ],
+          [
+            10.0918463,
+            50.4815349
+          ],
+          [
+            10.0917466,
+            50.4815935
+          ],
+          [
+            10.0916785,
+            50.4816471
+          ],
+          [
+            10.0916688,
+            50.4816837
+          ],
+          [
+            10.0916485,
+            50.4817383
+          ],
+          [
+            10.0916251,
+            50.4817716
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0933135,
+            50.5007598
+          ],
+          [
+            10.0931337,
+            50.5007206
+          ],
+          [
+            10.0928185,
+            50.5007902
+          ],
+          [
+            10.0925894,
+            50.5008125
+          ],
+          [
+            10.0923343,
+            50.500783
+          ],
+          [
+            10.0916694,
+            50.5007596
+          ],
+          [
+            10.0914103,
+            50.5007337
+          ],
+          [
+            10.0912079,
+            50.5007061
+          ],
+          [
+            10.0910553,
+            50.5006136
+          ],
+          [
+            10.0910631,
+            50.5005457
+          ],
+          [
+            10.0911437,
+            50.5005251
+          ],
+          [
+            10.0914578,
+            50.5005293
+          ],
+          [
+            10.0918945,
+            50.5005222
+          ],
+          [
+            10.0920938,
+            50.5004805
+          ],
+          [
+            10.092271,
+            50.5004179
+          ],
+          [
+            10.0923865,
+            50.5002771
+          ],
+          [
+            10.0924103,
+            50.5001897
+          ],
+          [
+            10.092451,
+            50.5001397
+          ],
+          [
+            10.0925955,
+            50.5000933
+          ],
+          [
+            10.0929462,
+            50.5000505
+          ],
+          [
+            10.0931594,
+            50.4999586
+          ],
+          [
+            10.0933222,
+            50.4999068
+          ],
+          [
+            10.0937669,
+            50.4998773
+          ],
+          [
+            10.0940783,
+            50.4998345
+          ],
+          [
+            10.0942849,
+            50.4997653
+          ],
+          [
+            10.0945158,
+            50.499648
+          ],
+          [
+            10.0947886,
+            50.4994777
+          ],
+          [
+            10.0950627,
+            50.4993801
+          ],
+          [
+            10.095376,
+            50.4993652
+          ],
+          [
+            10.0956579,
+            50.4993643
+          ],
+          [
+            10.0959076,
+            50.4993643
+          ],
+          [
+            10.096333,
+            50.4992926
+          ],
+          [
+            10.0966549,
+            50.4991646
+          ],
+          [
+            10.0968593,
+            50.4990537
+          ],
+          [
+            10.0970685,
+            50.4988396
+          ],
+          [
+            10.0971355,
+            50.4986838
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0926782,
+            50.4992084
+          ],
+          [
+            10.0924575,
+            50.4991195
+          ],
+          [
+            10.0922235,
+            50.4990584
+          ],
+          [
+            10.0918953,
+            50.4990151
+          ],
+          [
+            10.0915391,
+            50.4989207
+          ],
+          [
+            10.0910904,
+            50.4987808
+          ],
+          [
+            10.0908477,
+            50.4986697
+          ],
+          [
+            10.0904339,
+            50.4984515
+          ],
+          [
+            10.0899894,
+            50.4982424
+          ],
+          [
+            10.089746,
+            50.4981383
+          ],
+          [
+            10.0893601,
+            50.4979984
+          ],
+          [
+            10.0884906,
+            50.4977296
+          ],
+          [
+            10.0878359,
+            50.4975697
+          ],
+          [
+            10.0874204,
+            50.4974741
+          ],
+          [
+            10.0871567,
+            50.4973886
+          ],
+          [
+            10.0869559,
+            50.4973053
+          ],
+          [
+            10.086524,
+            50.4970438
+          ],
+          [
+            10.0863077,
+            50.4968781
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0973227,
+            50.4842193
+          ],
+          [
+            10.0974812,
+            50.484177
+          ],
+          [
+            10.098038,
+            50.4839113
+          ],
+          [
+            10.098398,
+            50.4837211
+          ],
+          [
+            10.0984706,
+            50.4836089
+          ],
+          [
+            10.0984461,
+            50.4835643
+          ],
+          [
+            10.0984548,
+            50.4834498
+          ],
+          [
+            10.0984165,
+            50.4832732
+          ],
+          [
+            10.0981991,
+            50.4828518
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0961939,
+            50.4803833
+          ],
+          [
+            10.0965428,
+            50.4804968
+          ],
+          [
+            10.0973046,
+            50.4809201
+          ],
+          [
+            10.0976908,
+            50.481398
+          ],
+          [
+            10.0978571,
+            50.4818076
+          ],
+          [
+            10.0978571,
+            50.4821797
+          ],
+          [
+            10.0980607,
+            50.4825799
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.093891,
+            50.4801708
+          ],
+          [
+            10.0945779,
+            50.4802877
+          ],
+          [
+            10.0950911,
+            50.4803141
+          ],
+          [
+            10.0954835,
+            50.4803347
+          ],
+          [
+            10.0957501,
+            50.4803501
+          ],
+          [
+            10.0961939,
+            50.4803833
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0980607,
+            50.4825799
+          ],
+          [
+            10.0981991,
+            50.4828518
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0926782,
+            50.4992084
+          ],
+          [
+            10.0931122,
+            50.4991784
+          ],
+          [
+            10.0935452,
+            50.4991151
+          ],
+          [
+            10.0945363,
+            50.4989268
+          ],
+          [
+            10.095045,
+            50.4988502
+          ],
+          [
+            10.0956421,
+            50.4987869
+          ],
+          [
+            10.0971355,
+            50.4986838
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0999176,
+            50.510065
+          ],
+          [
+            10.0982391,
+            50.5096319
+          ],
+          [
+            10.096743,
+            50.5090724
+          ],
+          [
+            10.0960316,
+            50.5086855
+          ],
+          [
+            10.0949807,
+            50.5082775
+          ],
+          [
+            10.0945532,
+            50.5079087
+          ],
+          [
+            10.0944277,
+            50.5071387
+          ],
+          [
+            10.09486,
+            50.5063097
+          ],
+          [
+            10.09519,
+            50.5056188
+          ],
+          [
+            10.0954458,
+            50.5051565
+          ],
+          [
+            10.0960778,
+            50.5048017
+          ],
+          [
+            10.0972161,
+            50.5043738
+          ],
+          [
+            10.0979612,
+            50.5039511
+          ],
+          [
+            10.0981554,
+            50.5034335
+          ],
+          [
+            10.0979784,
+            50.5028456
+          ],
+          [
+            10.0977461,
+            50.5026504
+          ],
+          [
+            10.0973556,
+            50.5020175
+          ],
+          [
+            10.0971593,
+            50.5015735
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0933872,
+            50.500805
+          ],
+          [
+            10.0933135,
+            50.5007598
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0934047,
+            50.5009375
+          ],
+          [
+            10.0933872,
+            50.500805
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0933924,
+            50.5009887
+          ],
+          [
+            10.0934047,
+            50.5009375
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0933924,
+            50.5009887
+          ],
+          [
+            10.0945388,
+            50.5009368
+          ],
+          [
+            10.0957209,
+            50.5011534
+          ],
+          [
+            10.0968644,
+            50.5014747
+          ],
+          [
+            10.0971593,
+            50.5015735
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0895932,
+            50.5162049
+          ],
+          [
+            10.0895637,
+            50.5162612
+          ],
+          [
+            10.0893787,
+            50.5173339
+          ],
+          [
+            10.0891668,
+            50.5188876
+          ],
+          [
+            10.0890434,
+            50.5195015
+          ],
+          [
+            10.0888556,
+            50.5200745
+          ],
+          [
+            10.0888395,
+            50.5204634
+          ],
+          [
+            10.0889785,
+            50.5211996
+          ],
+          [
+            10.0889146,
+            50.521299
+          ],
+          [
+            10.0887939,
+            50.5213672
+          ],
+          [
+            10.0885794,
+            50.5213996
+          ],
+          [
+            10.0865221,
+            50.5211216
+          ],
+          [
+            10.0860554,
+            50.5211046
+          ],
+          [
+            10.0842047,
+            50.5212512
+          ],
+          [
+            10.0835609,
+            50.5213672
+          ],
+          [
+            10.0829065,
+            50.5216673
+          ],
+          [
+            10.0823593,
+            50.521831
+          ],
+          [
+            10.0818336,
+            50.5218958
+          ],
+          [
+            10.0809699,
+            50.521889
+          ],
+          [
+            10.0806802,
+            50.5219606
+          ],
+          [
+            10.0800526,
+            50.5224449
+          ],
+          [
+            10.0797415,
+            50.5224961
+          ],
+          [
+            10.0793606,
+            50.5224415
+          ],
+          [
+            10.0770539,
+            50.5214866
+          ],
+          [
+            10.0767106,
+            50.5214763
+          ],
+          [
+            10.0763957,
+            50.5215799
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0812348,
+            50.524565
+          ],
+          [
+            10.0812187,
+            50.5244026
+          ],
+          [
+            10.0812516,
+            50.5242951
+          ],
+          [
+            10.0813119,
+            50.5241033
+          ],
+          [
+            10.0814071,
+            50.5240069
+          ],
+          [
+            10.0816137,
+            50.5239456
+          ],
+          [
+            10.0830567,
+            50.5237409
+          ],
+          [
+            10.0837809,
+            50.5235772
+          ],
+          [
+            10.0848833,
+            50.5232745
+          ],
+          [
+            10.0858086,
+            50.5229974
+          ],
+          [
+            10.0860232,
+            50.5228201
+          ],
+          [
+            10.0862539,
+            50.5227178
+          ],
+          [
+            10.086506,
+            50.5224688
+          ],
+          [
+            10.0871658,
+            50.5222028
+          ],
+          [
+            10.0878149,
+            50.5219436
+          ],
+          [
+            10.0885606,
+            50.5217935
+          ],
+          [
+            10.089215,
+            50.5217492
+          ],
+          [
+            10.0904784,
+            50.5216076
+          ],
+          [
+            10.0920421,
+            50.5213024
+          ],
+          [
+            10.0922459,
+            50.5211932
+          ],
+          [
+            10.0926107,
+            50.521108
+          ],
+          [
+            10.0929326,
+            50.5210534
+          ],
+          [
+            10.0930345,
+            50.5209477
+          ],
+          [
+            10.0930399,
+            50.5206305
+          ],
+          [
+            10.0929004,
+            50.5204054
+          ],
+          [
+            10.0926268,
+            50.5201973
+          ],
+          [
+            10.0911355,
+            50.5193276
+          ],
+          [
+            10.0910282,
+            50.519198
+          ],
+          [
+            10.0910068,
+            50.5189797
+          ],
+          [
+            10.0912535,
+            50.5182873
+          ],
+          [
+            10.0917792,
+            50.5178336
+          ],
+          [
+            10.0925195,
+            50.5173424
+          ],
+          [
+            10.0931257,
+            50.5170457
+          ],
+          [
+            10.0932437,
+            50.5169229
+          ],
+          [
+            10.0932652,
+            50.5164658
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0933993,
+            50.5158757
+          ],
+          [
+            10.0922529,
+            50.5163718
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0922529,
+            50.5163718
+          ],
+          [
+            10.0897609,
+            50.5161648
+          ],
+          [
+            10.0896844,
+            50.5161742
+          ],
+          [
+            10.0895932,
+            50.5162049
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0723685,
+            50.5245121
+          ],
+          [
+            10.0727435,
+            50.5245098
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0719333,
+            50.5241728
+          ],
+          [
+            10.0719508,
+            50.5241866
+          ],
+          [
+            10.0723522,
+            50.5245027
+          ],
+          [
+            10.0723685,
+            50.5245121
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0714231,
+            50.5238179
+          ],
+          [
+            10.071618,
+            50.5239555
+          ],
+          [
+            10.0719643,
+            50.5241361
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0719643,
+            50.5241361
+          ],
+          [
+            10.0719333,
+            50.5241728
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0758889,
+            50.5245287
+          ],
+          [
+            10.0759532,
+            50.5241124
+          ],
+          [
+            10.0761143,
+            50.5232058
+          ],
+          [
+            10.076247,
+            50.5225662
+          ],
+          [
+            10.0763259,
+            50.5220802
+          ],
+          [
+            10.0763957,
+            50.5215799
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0727435,
+            50.5245098
+          ],
+          [
+            10.0731422,
+            50.5245149
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0758889,
+            50.5245287
+          ],
+          [
+            10.0759327,
+            50.5246413
+          ],
+          [
+            10.076158,
+            50.5247504
+          ],
+          [
+            10.0765336,
+            50.524805
+          ],
+          [
+            10.0769412,
+            50.5247675
+          ],
+          [
+            10.079205,
+            50.5241775
+          ],
+          [
+            10.0801331,
+            50.5238262
+          ],
+          [
+            10.0805408,
+            50.5237955
+          ],
+          [
+            10.0808841,
+            50.5239421
+          ],
+          [
+            10.0810491,
+            50.5241655
+          ],
+          [
+            10.0811671,
+            50.5243706
+          ],
+          [
+            10.0812348,
+            50.524565
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0731422,
+            50.5245149
+          ],
+          [
+            10.0733165,
+            50.5245788
+          ],
+          [
+            10.0735372,
+            50.5246854
+          ],
+          [
+            10.0739169,
+            50.5248819
+          ],
+          [
+            10.074376,
+            50.5250727
+          ],
+          [
+            10.0745116,
+            50.5250986
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0809011,
+            50.5259257
+          ],
+          [
+            10.080817,
+            50.5259457
+          ],
+          [
+            10.0807285,
+            50.5259406
+          ],
+          [
+            10.0806186,
+            50.5259645
+          ],
+          [
+            10.0801063,
+            50.5261998
+          ],
+          [
+            10.0798729,
+            50.5262595
+          ],
+          [
+            10.0796986,
+            50.5262697
+          ],
+          [
+            10.0795215,
+            50.526239
+          ],
+          [
+            10.0793794,
+            50.5261589
+          ],
+          [
+            10.0790468,
+            50.5257224
+          ],
+          [
+            10.078851,
+            50.5256081
+          ],
+          [
+            10.078682,
+            50.5255604
+          ],
+          [
+            10.0784272,
+            50.525557
+          ],
+          [
+            10.0781885,
+            50.5255894
+          ],
+          [
+            10.0779337,
+            50.5256678
+          ],
+          [
+            10.0777218,
+            50.5257701
+          ],
+          [
+            10.0776011,
+            50.5258639
+          ],
+          [
+            10.0773865,
+            50.5261214
+          ],
+          [
+            10.0772229,
+            50.5261862
+          ],
+          [
+            10.0770888,
+            50.5261862
+          ],
+          [
+            10.0769819,
+            50.5261654
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0755504,
+            50.5257307
+          ],
+          [
+            10.0751537,
+            50.5254834
+          ],
+          [
+            10.0748866,
+            50.5253213
+          ],
+          [
+            10.0745116,
+            50.5250986
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0769819,
+            50.5261654
+          ],
+          [
+            10.0767937,
+            50.5261231
+          ],
+          [
+            10.0762653,
+            50.5260361
+          ],
+          [
+            10.0758576,
+            50.5259253
+          ],
+          [
+            10.0755504,
+            50.5257307
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0816576,
+            50.5245898
+          ],
+          [
+            10.0817464,
+            50.524564
+          ],
+          [
+            10.0820988,
+            50.5244884
+          ],
+          [
+            10.0824847,
+            50.5244348
+          ],
+          [
+            10.0826941,
+            50.5244343
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0812407,
+            50.5246871
+          ],
+          [
+            10.0816576,
+            50.5245898
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0812363,
+            50.5246078
+          ],
+          [
+            10.0812407,
+            50.5246871
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0812348,
+            50.524565
+          ],
+          [
+            10.0812363,
+            50.5246078
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0818066,
+            50.5251269
+          ],
+          [
+            10.0818547,
+            50.5250892
+          ],
+          [
+            10.0826941,
+            50.5244343
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0809011,
+            50.5259257
+          ],
+          [
+            10.0811077,
+            50.5257011
+          ],
+          [
+            10.0816103,
+            50.5252807
+          ],
+          [
+            10.0818066,
+            50.5251269
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0999176,
+            50.510065
+          ],
+          [
+            10.0999895,
+            50.5101789
+          ],
+          [
+            10.1000538,
+            50.5104041
+          ],
+          [
+            10.1000297,
+            50.5107214
+          ],
+          [
+            10.1000266,
+            50.5110613
+          ],
+          [
+            10.1000538,
+            50.5111614
+          ],
+          [
+            10.1002121,
+            50.5113098
+          ],
+          [
+            10.1002362,
+            50.5114241
+          ],
+          [
+            10.1001504,
+            50.5115418
+          ],
+          [
+            10.099909,
+            50.5116203
+          ],
+          [
+            10.0992706,
+            50.5116049
+          ],
+          [
+            10.0986779,
+            50.5115691
+          ],
+          [
+            10.0977659,
+            50.5114889
+          ],
+          [
+            10.0972803,
+            50.5115215
+          ],
+          [
+            10.096685,
+            50.5115896
+          ],
+          [
+            10.0964248,
+            50.5115776
+          ],
+          [
+            10.0957006,
+            50.5113235
+          ],
+          [
+            10.0953251,
+            50.5112535
+          ],
+          [
+            10.0951293,
+            50.511303
+          ],
+          [
+            10.0949818,
+            50.5114923
+          ],
+          [
+            10.0949898,
+            50.5117482
+          ],
+          [
+            10.0954995,
+            50.5123417
+          ],
+          [
+            10.0957704,
+            50.5125225
+          ],
+          [
+            10.0958562,
+            50.5126846
+          ],
+          [
+            10.0957838,
+            50.5128654
+          ],
+          [
+            10.0949389,
+            50.5133515
+          ],
+          [
+            10.0947613,
+            50.5135268
+          ],
+          [
+            10.0933993,
+            50.5158757
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.0932652,
+            50.5164658
+          ],
+          [
+            10.0933993,
+            50.5158757
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rotes_moor",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    }
+  ]
+}

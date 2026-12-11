@@ -23,9 +23,9 @@ You are the specialized Geodata Agent for `RobbsyB/langlauf-radar`. Your job is 
 * Try these endpoints in order if one fails or times out:
   1. `https://overpass-api.de/api/interpreter`
   2. `https://overpass.kumi.systems/api/interpreter`
-* Use this compact Overpass QL `data=` payload (replace `LAT` and `LNG` with the resort's coordinates, and wait **3 seconds** between requests):
+* Use this compact Overpass QL `data=` payload (replace `LAT` and `LNG` with the resort's coordinates, wait **3 seconds** between requests; use exponential backoff (such as 30, 60, then 120 seconds) after capacity or HTTP 502 errors):
   ```overpass
-  [out:json][timeout:25];
+  [out:json][timeout:120];
   (
     way["piste:type"="nordic"](around:7000,LAT,LNG);
     relation["piste:type"="nordic"](around:7000,LAT,LNG);
