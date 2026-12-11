@@ -23,5 +23,10 @@
     "id": "schweiz",
     "name": "Schweiz",
     "file": "regions/schweiz.geojson"
+  },
+  {
+    "id": "italien",
+    "name": "Italien (Südtirol & Dolomiten)",
+    "file": "regions/italien.geojson"
   }
 ]
