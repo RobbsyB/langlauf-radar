@@ -1321,6 +1321,9 @@
       const webcamHtml = item.webcamUrl
         ? `<a href="${escapeHtml(item.webcamUrl)}" target="_blank" rel="noopener noreferrer">Webcam</a>`
         : '';
+      const sourceHtml = item.sourceName && item.sourceUrl
+        ? `<span><strong>Quelle:</strong> <a class="accordion-source" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.sourceName)}</a></span>`
+        : '';
 
       tr.innerHTML = `
         <td class="area-cell"><span class="summary-area"><span class="status-dot-small" style="background:${escapeHtml(item.markerColor)}" role="img" aria-label="${escapeHtml(item.status)}"></span><strong class="area-name">${escapeHtml(item.name)}</strong></span></td>
@@ -1333,7 +1336,7 @@
             <div class="accordion-panels">
               <section class="accordion-section"><div class="accordion-heading"><h3>Alle Details &amp; Schneeinfo</h3><a class="nav-link mobile-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div>${detailList}</section>
               <section class="accordion-section accordion-weather"><h3>3-Tage-Wetter</h3><div id="weather-full-${item.id}">${item.liveWeatherHtml || 'Live-Wetter wird geladen …'}</div></section>
-              <section class="accordion-section"><div class="accordion-heading"><h3>Datenstatus &amp; Links</h3><a class="nav-link desktop-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div><div class="accordion-data"><span><strong>Status:</strong> ${escapeHtml(item.status)}</span><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(item.freshnessLabel)}</span><span><strong>Update:</strong> ${escapeHtml(updatedFull)}</span>${checkedAtDisplay ? `<span><strong>Geprüft:</strong> ${escapeHtml(checkedAtDisplay)}</span>` : ''}${snowfall ? `<span>❄️ Schneefall: ${escapeHtml(snowfall)}</span>` : ''}<span><strong>Quelle:</strong> <a class="accordion-source" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.sourceName)}</a></span>${webcamHtml ? `<span>${webcamHtml}</span>` : ''}</div></section>
+              <section class="accordion-section"><div class="accordion-heading"><h3>Datenstatus &amp; Links</h3><a class="nav-link desktop-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div><div class="accordion-data"><span><strong>Status:</strong> ${escapeHtml(item.status)}</span><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(item.freshnessLabel)}</span><span><strong>Update:</strong> ${escapeHtml(updatedFull)}</span>${checkedAtDisplay ? `<span><strong>Geprüft:</strong> ${escapeHtml(checkedAtDisplay)}</span>` : ''}${snowfall ? `<span>❄️ Schneefall: ${escapeHtml(snowfall)}</span>` : ''}${sourceHtml}${webcamHtml ? `<span>${webcamHtml}</span>` : ''}</div></section>
             </div>
             <button class="show-on-map-mobile" type="button" data-show-on-map="${escapeHtml(item.id)}">🗺️ Auf Karte zeigen</button>
           </div>
@@ -1423,6 +1426,12 @@
 
   function loadLiveWeather(items, markers, mobileInfo) {
     if (!items.length) return;
+    if (items.length > 100) {
+      for (let start = 0; start < items.length; start += 100) {
+        loadLiveWeather(items.slice(start, start + 100), markers, mobileInfo);
+      }
+      return;
+    }
 
     const params = new URLSearchParams({
       latitude: items.map(item => item.lat).join(','),

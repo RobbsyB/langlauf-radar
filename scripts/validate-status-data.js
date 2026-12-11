@@ -44,7 +44,7 @@ for (const region of regions) {
 report(Array.isArray(data.loipen), 'data.json loipen must be an array');
 if (!Array.isArray(data.loipen)) process.exit(1);
 
-// Status snapshots are intentionally sparse: resorts without verified current-season updates are omitted.
+// Every active resort must have an explicit report record or a no-update placeholder.
 const seen = new Set();
 const availabilityRank = { open: 0, partial: 0, closed: 1, unknown: 2 };
 const colorByAvailability = {
@@ -99,6 +99,10 @@ for (let index = 0; index < data.loipen.length; index += 1) {
     report(item.ampel === 'unknown', `${label}: missing source must have unknown ampel`);
     report(!item.sourceName && !item.sourceUrl, `${label}: missing source must not name a source`);
     report(!item.updated, `${label}: missing source must not have an update time`);
+    report(item.status === 'Kein Saison-Update', `${label}: unknown placeholder status must be "Kein Saison-Update"`);
+    report(item.freshnessClass === 'freshness-none', `${label}: unknown placeholder must use freshness-none`);
+    report(item.freshnessLabel === 'Ohne Datenstand', `${label}: unknown placeholder must use the "Ohne Datenstand" badge`);
+    report(item.updatedDisplay === '–' && item.updatedCompact === '–', `${label}: unknown placeholder must not display an update timestamp`);
   } else {
     report(typeof item.sourceName === 'string' && item.sourceName.length > 0, `${label}: sourceName is required`);
     report(typeof item.sourceUrl === 'string' && item.sourceUrl.length > 0, `${label}: sourceUrl is required`);
@@ -154,6 +158,7 @@ for (let index = 0; index < data.loipen.length; index += 1) {
 }
 
 for (const item of data.loipen) report(resorts.has(item.id), `Unexpected data id: ${item.id}`);
+for (const id of resorts.keys()) report(seen.has(id), `Missing data record for resort: ${id}`);
 
 if (errors.length) {
   console.error(`Status data validation failed (${errors.length} issue${errors.length === 1 ? '' : 's'}):`);
@@ -161,4 +166,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`Status data valid: ${data.loipen.length} reported resort records for ${resorts.size} known resort features, ordered for display.`);
+console.log(`Status data valid: ${data.loipen.length} resort records for ${resorts.size} known resort features, ordered for display.`);
