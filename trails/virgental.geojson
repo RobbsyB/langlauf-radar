@@ -1,0 +1,8405 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3328373,
+            47.0139752
+          ],
+          [
+            12.3326839,
+            47.014083
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3415725,
+            47.0163679
+          ],
+          [
+            12.341478,
+            47.0164694
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3474895,
+            47.016059
+          ],
+          [
+            12.3474093,
+            47.0160738
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3539704,
+            47.0163851
+          ],
+          [
+            12.3537388,
+            47.0164237
+          ],
+          [
+            12.3535242,
+            47.016463
+          ],
+          [
+            12.3530292,
+            47.0165162
+          ],
+          [
+            12.352322,
+            47.0165877
+          ],
+          [
+            12.3521389,
+            47.0166003
+          ],
+          [
+            12.351952,
+            47.0166029
+          ],
+          [
+            12.3516125,
+            47.0165909
+          ],
+          [
+            12.3514415,
+            47.0165901
+          ],
+          [
+            12.3513313,
+            47.0165718
+          ],
+          [
+            12.3512286,
+            47.0165332
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3592387,
+            47.0164441
+          ],
+          [
+            12.3592224,
+            47.0165192
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3476297,
+            47.0163041
+          ],
+          [
+            12.3475866,
+            47.016224
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3592563,
+            47.0162649
+          ],
+          [
+            12.3592387,
+            47.0164441
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3474093,
+            47.0160738
+          ],
+          [
+            12.347221,
+            47.0161135
+          ],
+          [
+            12.3470605,
+            47.0161656
+          ],
+          [
+            12.3468035,
+            47.0162149
+          ],
+          [
+            12.345931,
+            47.0163076
+          ],
+          [
+            12.3454744,
+            47.0162997
+          ],
+          [
+            12.3449676,
+            47.016259
+          ],
+          [
+            12.3447346,
+            47.0162534
+          ],
+          [
+            12.3445053,
+            47.0162983
+          ],
+          [
+            12.3443138,
+            47.0163723
+          ],
+          [
+            12.3442171,
+            47.0163987
+          ],
+          [
+            12.3438664,
+            47.0164821
+          ],
+          [
+            12.3436935,
+            47.0165423
+          ],
+          [
+            12.3436039,
+            47.0165962
+          ],
+          [
+            12.343452,
+            47.0166909
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3592524,
+            47.016236
+          ],
+          [
+            12.3592563,
+            47.0162649
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.343452,
+            47.0166909
+          ],
+          [
+            12.3433326,
+            47.0167549
+          ],
+          [
+            12.3432257,
+            47.0167866
+          ],
+          [
+            12.3431482,
+            47.0167966
+          ],
+          [
+            12.3430833,
+            47.0167938
+          ],
+          [
+            12.3428255,
+            47.0167879
+          ],
+          [
+            12.342743,
+            47.0167985
+          ],
+          [
+            12.3425136,
+            47.0168517
+          ],
+          [
+            12.3424288,
+            47.0168622
+          ],
+          [
+            12.3423817,
+            47.0168347
+          ],
+          [
+            12.3421325,
+            47.0166698
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3475069,
+            47.01609
+          ],
+          [
+            12.3474895,
+            47.016059
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3475866,
+            47.016224
+          ],
+          [
+            12.3475069,
+            47.01609
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3421325,
+            47.0166698
+          ],
+          [
+            12.3418887,
+            47.0164715
+          ],
+          [
+            12.341617,
+            47.0163531
+          ],
+          [
+            12.3415725,
+            47.0163679
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.341478,
+            47.0164694
+          ],
+          [
+            12.3414443,
+            47.0165416
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3669589,
+            47.0152535
+          ],
+          [
+            12.3669642,
+            47.0152132
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3903324,
+            47.0152267
+          ],
+          [
+            12.3902994,
+            47.0151768
+          ],
+          [
+            12.3902283,
+            47.0151336
+          ],
+          [
+            12.3901158,
+            47.0151089
+          ],
+          [
+            12.3900214,
+            47.0150961
+          ],
+          [
+            12.3895661,
+            47.0150344
+          ],
+          [
+            12.3894475,
+            47.0150253
+          ],
+          [
+            12.3893496,
+            47.0150263
+          ],
+          [
+            12.3892584,
+            47.0150428
+          ],
+          [
+            12.3891536,
+            47.0150909
+          ],
+          [
+            12.3889817,
+            47.0152053
+          ],
+          [
+            12.3888183,
+            47.0153222
+          ],
+          [
+            12.3886974,
+            47.0153897
+          ],
+          [
+            12.3884996,
+            47.015453
+          ],
+          [
+            12.3882285,
+            47.0155131
+          ],
+          [
+            12.3880383,
+            47.0155286
+          ],
+          [
+            12.3878909,
+            47.0155357
+          ],
+          [
+            12.3877312,
+            47.0155338
+          ],
+          [
+            12.3876002,
+            47.0155302
+          ],
+          [
+            12.3873461,
+            47.0154851
+          ],
+          [
+            12.3870253,
+            47.0154121
+          ],
+          [
+            12.3868138,
+            47.0153356
+          ],
+          [
+            12.38666,
+            47.0152624
+          ],
+          [
+            12.3864927,
+            47.01517
+          ],
+          [
+            12.386369,
+            47.0150905
+          ],
+          [
+            12.3861443,
+            47.0148871
+          ],
+          [
+            12.3860614,
+            47.0148246
+          ],
+          [
+            12.3859761,
+            47.0147901
+          ],
+          [
+            12.3859116,
+            47.014776
+          ],
+          [
+            12.3858641,
+            47.0147744
+          ],
+          [
+            12.3858033,
+            47.0147738
+          ],
+          [
+            12.38571,
+            47.0147797
+          ],
+          [
+            12.3852282,
+            47.0148275
+          ],
+          [
+            12.3847443,
+            47.0148671
+          ],
+          [
+            12.3846212,
+            47.0148838
+          ],
+          [
+            12.3845183,
+            47.0149045
+          ],
+          [
+            12.3843693,
+            47.0149448
+          ],
+          [
+            12.384212,
+            47.0149896
+          ],
+          [
+            12.3833236,
+            47.0153085
+          ],
+          [
+            12.3830665,
+            47.0153744
+          ],
+          [
+            12.382767,
+            47.0154257
+          ],
+          [
+            12.3825442,
+            47.0154525
+          ],
+          [
+            12.3822721,
+            47.015473
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3822815,
+            47.0152575
+          ],
+          [
+            12.3822589,
+            47.015404
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.39292,
+            47.0143543
+          ],
+          [
+            12.3928104,
+            47.0144518
+          ],
+          [
+            12.3927339,
+            47.0145866
+          ],
+          [
+            12.3926258,
+            47.0147179
+          ],
+          [
+            12.3925242,
+            47.0148042
+          ],
+          [
+            12.3923723,
+            47.0148627
+          ],
+          [
+            12.3921674,
+            47.0148977
+          ],
+          [
+            12.3920115,
+            47.0148995
+          ],
+          [
+            12.3919773,
+            47.0148937
+          ],
+          [
+            12.3918111,
+            47.0148653
+          ],
+          [
+            12.3916002,
+            47.0148168
+          ],
+          [
+            12.391318,
+            47.0147736
+          ],
+          [
+            12.391115,
+            47.0147628
+          ],
+          [
+            12.3909483,
+            47.0147464
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3822589,
+            47.015404
+          ],
+          [
+            12.3822721,
+            47.015473
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3983196,
+            47.0129277
+          ],
+          [
+            12.398243,
+            47.0128057
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3669752,
+            47.0150626
+          ],
+          [
+            12.3669793,
+            47.0150331
+          ],
+          [
+            12.3669841,
+            47.0149988
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4562122,
+            46.9966184
+          ],
+          [
+            12.4561714,
+            46.9965867
+          ],
+          [
+            12.4561537,
+            46.9965729
+          ],
+          [
+            12.4561297,
+            46.9965543
+          ],
+          [
+            12.4561143,
+            46.9965423
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3263729,
+            47.014542
+          ],
+          [
+            12.3265802,
+            47.0145022
+          ],
+          [
+            12.3267875,
+            47.0144982
+          ],
+          [
+            12.3270728,
+            47.0145172
+          ],
+          [
+            12.3271269,
+            47.0145248
+          ],
+          [
+            12.3272085,
+            47.0145341
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3198093,
+            47.0151256
+          ],
+          [
+            12.3199343,
+            47.0151256
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3272085,
+            47.0145341
+          ],
+          [
+            12.3273279,
+            47.0145499
+          ],
+          [
+            12.3275039,
+            47.0145887
+          ],
+          [
+            12.3276075,
+            47.0145923
+          ],
+          [
+            12.3277032,
+            47.0145587
+          ],
+          [
+            12.3278455,
+            47.0144864
+          ],
+          [
+            12.3280146,
+            47.0144502
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3574482,
+            47.0158026
+          ],
+          [
+            12.3574087,
+            47.0156909
+          ],
+          [
+            12.3573744,
+            47.0155334
+          ],
+          [
+            12.357286,
+            47.0154389
+          ],
+          [
+            12.3571555,
+            47.015354
+          ],
+          [
+            12.3570611,
+            47.0153277
+          ],
+          [
+            12.3570205,
+            47.0153164
+          ],
+          [
+            12.3568716,
+            47.0152707
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4032693,
+            47.012545
+          ],
+          [
+            12.4033949,
+            47.0126119
+          ],
+          [
+            12.4035525,
+            47.012676
+          ],
+          [
+            12.4036321,
+            47.0126948
+          ],
+          [
+            12.4036723,
+            47.0126932
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3889373,
+            47.013204
+          ],
+          [
+            12.3889462,
+            47.0131708
+          ],
+          [
+            12.3889414,
+            47.0130839
+          ],
+          [
+            12.3889492,
+            47.013027
+          ],
+          [
+            12.3889919,
+            47.0129849
+          ],
+          [
+            12.3890704,
+            47.0129362
+          ],
+          [
+            12.389217,
+            47.0128791
+          ],
+          [
+            12.3894213,
+            47.0128127
+          ],
+          [
+            12.3895865,
+            47.0127709
+          ],
+          [
+            12.3897395,
+            47.0127484
+          ],
+          [
+            12.3899186,
+            47.0127567
+          ],
+          [
+            12.3900875,
+            47.012772
+          ],
+          [
+            12.3904485,
+            47.0128717
+          ],
+          [
+            12.390992,
+            47.0130338
+          ],
+          [
+            12.3914562,
+            47.0130724
+          ],
+          [
+            12.3917958,
+            47.0129875
+          ],
+          [
+            12.3920902,
+            47.0129258
+          ],
+          [
+            12.3934489,
+            47.0129644
+          ],
+          [
+            12.3939357,
+            47.0129566
+          ],
+          [
+            12.3945924,
+            47.0128177
+          ],
+          [
+            12.3949434,
+            47.0127637
+          ],
+          [
+            12.3952717,
+            47.0127868
+          ],
+          [
+            12.395634,
+            47.0129026
+          ],
+          [
+            12.3959829,
+            47.0130357
+          ],
+          [
+            12.3961104,
+            47.0130458
+          ],
+          [
+            12.3962474,
+            47.0130605
+          ],
+          [
+            12.3962817,
+            47.0130789
+          ],
+          [
+            12.3962855,
+            47.0131208
+          ],
+          [
+            12.396237,
+            47.0131617
+          ],
+          [
+            12.3961373,
+            47.0131896
+          ],
+          [
+            12.3959596,
+            47.0132428
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.406606,
+            47.012733
+          ],
+          [
+            12.4065622,
+            47.0126962
+          ],
+          [
+            12.4064203,
+            47.0126666
+          ],
+          [
+            12.4062315,
+            47.012626
+          ],
+          [
+            12.4059182,
+            47.0126017
+          ],
+          [
+            12.4054888,
+            47.0126014
+          ],
+          [
+            12.4052253,
+            47.0125948
+          ],
+          [
+            12.4051183,
+            47.0125774
+          ],
+          [
+            12.404968,
+            47.0125479
+          ],
+          [
+            12.4048636,
+            47.0125409
+          ],
+          [
+            12.404754,
+            47.0125236
+          ],
+          [
+            12.4046383,
+            47.0124871
+          ],
+          [
+            12.404512,
+            47.0124767
+          ],
+          [
+            12.4042943,
+            47.0124893
+          ],
+          [
+            12.4037596,
+            47.0125219
+          ],
+          [
+            12.4034097,
+            47.0125128
+          ],
+          [
+            12.4033178,
+            47.012527
+          ],
+          [
+            12.4032693,
+            47.012545
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3528718,
+            47.0167309
+          ],
+          [
+            12.3531979,
+            47.0167026
+          ],
+          [
+            12.3534984,
+            47.0166969
+          ],
+          [
+            12.3540029,
+            47.016679
+          ],
+          [
+            12.3542575,
+            47.0166527
+          ],
+          [
+            12.3545736,
+            47.0165901
+          ],
+          [
+            12.3550008,
+            47.0163911
+          ],
+          [
+            12.3558131,
+            47.0160151
+          ],
+          [
+            12.3560206,
+            47.0159244
+          ],
+          [
+            12.3561924,
+            47.0158708
+          ],
+          [
+            12.3562972,
+            47.0158575
+          ],
+          [
+            12.3564217,
+            47.015865
+          ],
+          [
+            12.3567096,
+            47.0159105
+          ],
+          [
+            12.3570531,
+            47.016029
+          ],
+          [
+            12.357621,
+            47.0162892
+          ],
+          [
+            12.357799,
+            47.0163329
+          ],
+          [
+            12.3581906,
+            47.0164154
+          ],
+          [
+            12.3584113,
+            47.0164348
+          ],
+          [
+            12.3592224,
+            47.0165192
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4393019,
+            46.9954349
+          ],
+          [
+            12.4390387,
+            46.9954342
+          ],
+          [
+            12.4388302,
+            46.9954533
+          ],
+          [
+            12.4380488,
+            46.9955708
+          ],
+          [
+            12.4375673,
+            46.995645
+          ],
+          [
+            12.4370893,
+            46.9957444
+          ],
+          [
+            12.4368422,
+            46.9958228
+          ],
+          [
+            12.43657,
+            46.9959098
+          ],
+          [
+            12.4363036,
+            46.9960245
+          ],
+          [
+            12.4360804,
+            46.9961388
+          ],
+          [
+            12.4359207,
+            46.9962428
+          ],
+          [
+            12.435795,
+            46.9963398
+          ],
+          [
+            12.435541,
+            46.9965667
+          ],
+          [
+            12.4353321,
+            46.9967617
+          ],
+          [
+            12.4351474,
+            46.9969352
+          ],
+          [
+            12.4349813,
+            46.9971378
+          ],
+          [
+            12.4348013,
+            46.9973228
+          ],
+          [
+            12.4346191,
+            46.9974672
+          ],
+          [
+            12.4344523,
+            46.9975954
+          ],
+          [
+            12.4341998,
+            46.9977683
+          ],
+          [
+            12.4340833,
+            46.9978428
+          ],
+          [
+            12.4339572,
+            46.9979123
+          ],
+          [
+            12.4337583,
+            46.9979978
+          ],
+          [
+            12.4335488,
+            46.9980618
+          ],
+          [
+            12.4333883,
+            46.9981016
+          ],
+          [
+            12.4332368,
+            46.9981288
+          ],
+          [
+            12.4330876,
+            46.9981459
+          ],
+          [
+            12.4329525,
+            46.998161
+          ],
+          [
+            12.4328453,
+            46.9981678
+          ],
+          [
+            12.4327304,
+            46.998164
+          ],
+          [
+            12.432511,
+            46.9981478
+          ],
+          [
+            12.4323029,
+            46.9981343
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3822815,
+            47.0152575
+          ],
+          [
+            12.3822883,
+            47.0151925
+          ],
+          [
+            12.3823429,
+            47.0151405
+          ],
+          [
+            12.3824338,
+            47.0150778
+          ],
+          [
+            12.3825665,
+            47.0149969
+          ],
+          [
+            12.3826633,
+            47.0149399
+          ],
+          [
+            12.3827659,
+            47.0148961
+          ],
+          [
+            12.3828853,
+            47.0148524
+          ],
+          [
+            12.3829132,
+            47.014825
+          ],
+          [
+            12.3829125,
+            47.0147968
+          ],
+          [
+            12.3828856,
+            47.0147668
+          ],
+          [
+            12.3828391,
+            47.014755
+          ],
+          [
+            12.3827682,
+            47.0147519
+          ],
+          [
+            12.382672,
+            47.0147612
+          ],
+          [
+            12.3825604,
+            47.0147687
+          ],
+          [
+            12.3824247,
+            47.0147849
+          ],
+          [
+            12.3822675,
+            47.0147997
+          ],
+          [
+            12.3821715,
+            47.0147965
+          ],
+          [
+            12.3821259,
+            47.0147833
+          ],
+          [
+            12.382083,
+            47.0147499
+          ],
+          [
+            12.3820569,
+            47.0147152
+          ],
+          [
+            12.3820475,
+            47.0146699
+          ],
+          [
+            12.3820461,
+            47.0145844
+          ],
+          [
+            12.3820683,
+            47.0144564
+          ],
+          [
+            12.3820911,
+            47.0143357
+          ],
+          [
+            12.3821219,
+            47.0142447
+          ],
+          [
+            12.3821514,
+            47.0141638
+          ],
+          [
+            12.3821769,
+            47.0140874
+          ],
+          [
+            12.3821749,
+            47.0140513
+          ],
+          [
+            12.3821615,
+            47.0140317
+          ],
+          [
+            12.3821496,
+            47.0140172
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4468122,
+            46.9972353
+          ],
+          [
+            12.4468982,
+            46.9972168
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4463886,
+            46.9973275
+          ],
+          [
+            12.4465355,
+            46.9972841
+          ],
+          [
+            12.4467789,
+            46.9972415
+          ],
+          [
+            12.4468122,
+            46.9972353
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4468982,
+            46.9972168
+          ],
+          [
+            12.4469442,
+            46.99721
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4420193,
+            46.9963997
+          ],
+          [
+            12.4421951,
+            46.996515
+          ],
+          [
+            12.4423502,
+            46.9966045
+          ],
+          [
+            12.4424523,
+            46.9966762
+          ],
+          [
+            12.4425283,
+            46.9967408
+          ],
+          [
+            12.4426022,
+            46.9968118
+          ],
+          [
+            12.4429007,
+            46.9970674
+          ],
+          [
+            12.4431376,
+            46.9972665
+          ],
+          [
+            12.4432448,
+            46.9973566
+          ],
+          [
+            12.443436,
+            46.9974964
+          ],
+          [
+            12.4437592,
+            46.9976576
+          ],
+          [
+            12.4441068,
+            46.9977643
+          ],
+          [
+            12.4444717,
+            46.9978188
+          ],
+          [
+            12.4448123,
+            46.997852
+          ],
+          [
+            12.445504,
+            46.9978568
+          ],
+          [
+            12.4462687,
+            46.9977738
+          ],
+          [
+            12.4465572,
+            46.9977145
+          ],
+          [
+            12.4472037,
+            46.9975201
+          ],
+          [
+            12.4474942,
+            46.9974157
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4419496,
+            46.9963621
+          ],
+          [
+            12.4420193,
+            46.9963997
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4392083,
+            46.9962226
+          ],
+          [
+            12.4392258,
+            46.9962601
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4391823,
+            46.9961546
+          ],
+          [
+            12.4392083,
+            46.9962226
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4270618,
+            46.99875
+          ],
+          [
+            12.4270564,
+            46.9987253
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4270955,
+            46.9988962
+          ],
+          [
+            12.4270618,
+            46.99875
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4271063,
+            46.9989425
+          ],
+          [
+            12.4270955,
+            46.9988962
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3218091,
+            47.0131566
+          ],
+          [
+            12.3219964,
+            47.0131802
+          ],
+          [
+            12.3222513,
+            47.013317
+          ],
+          [
+            12.3223302,
+            47.0133707
+          ],
+          [
+            12.3225425,
+            47.0134203
+          ],
+          [
+            12.3227547,
+            47.013532
+          ],
+          [
+            12.3229367,
+            47.0136726
+          ],
+          [
+            12.3231186,
+            47.0138587
+          ],
+          [
+            12.323337,
+            47.0140324
+          ],
+          [
+            12.3234825,
+            47.0141192
+          ],
+          [
+            12.3236463,
+            47.0142391
+          ],
+          [
+            12.3238464,
+            47.0143549
+          ],
+          [
+            12.3240466,
+            47.0144169
+          ],
+          [
+            12.3243741,
+            47.0144542
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3821496,
+            47.0140172
+          ],
+          [
+            12.3823475,
+            47.0140258
+          ],
+          [
+            12.3825488,
+            47.0140501
+          ],
+          [
+            12.3826855,
+            47.0140456
+          ],
+          [
+            12.3828148,
+            47.0140265
+          ],
+          [
+            12.383075,
+            47.0139282
+          ],
+          [
+            12.3831911,
+            47.0139146
+          ],
+          [
+            12.3834153,
+            47.0139664
+          ],
+          [
+            12.3836915,
+            47.0140292
+          ],
+          [
+            12.383862,
+            47.0140691
+          ],
+          [
+            12.3840071,
+            47.0140973
+          ],
+          [
+            12.3841014,
+            47.014092
+          ],
+          [
+            12.3841922,
+            47.0140585
+          ],
+          [
+            12.3842271,
+            47.0140283
+          ],
+          [
+            12.3842812,
+            47.0140036
+          ],
+          [
+            12.3843028,
+            47.0140027
+          ],
+          [
+            12.3843592,
+            47.0140447
+          ],
+          [
+            12.384392,
+            47.014112
+          ],
+          [
+            12.3844403,
+            47.0141595
+          ],
+          [
+            12.3845422,
+            47.0141632
+          ],
+          [
+            12.3846334,
+            47.0141412
+          ],
+          [
+            12.384797,
+            47.0141046
+          ],
+          [
+            12.3849499,
+            47.0140297
+          ],
+          [
+            12.3852906,
+            47.0138651
+          ],
+          [
+            12.3855293,
+            47.0136822
+          ],
+          [
+            12.3856419,
+            47.0135469
+          ],
+          [
+            12.3856929,
+            47.0134993
+          ],
+          [
+            12.3857412,
+            47.0134902
+          ],
+          [
+            12.3858243,
+            47.0134682
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3889373,
+            47.013204
+          ],
+          [
+            12.3888684,
+            47.0131871
+          ],
+          [
+            12.3887788,
+            47.0131862
+          ],
+          [
+            12.3882969,
+            47.013202
+          ],
+          [
+            12.3879952,
+            47.0132037
+          ],
+          [
+            12.3877688,
+            47.0131844
+          ],
+          [
+            12.3877063,
+            47.0131707
+          ],
+          [
+            12.3876543,
+            47.0131507
+          ],
+          [
+            12.3876309,
+            47.0131256
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.398243,
+            47.0128057
+          ],
+          [
+            12.398234,
+            47.0127961
+          ],
+          [
+            12.3982158,
+            47.0127482
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4469442,
+            46.99721
+          ],
+          [
+            12.4472646,
+            46.9969192
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3489439,
+            47.0163654
+          ],
+          [
+            12.3486985,
+            47.0163682
+          ],
+          [
+            12.3484739,
+            47.0163558
+          ],
+          [
+            12.3481353,
+            47.0163128
+          ],
+          [
+            12.3477765,
+            47.0163028
+          ],
+          [
+            12.3476297,
+            47.0163041
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4323029,
+            46.9981343
+          ],
+          [
+            12.4322369,
+            46.9981588
+          ],
+          [
+            12.4321477,
+            46.998167
+          ],
+          [
+            12.4319784,
+            46.9981732
+          ],
+          [
+            12.4317369,
+            46.9981698
+          ],
+          [
+            12.4312298,
+            46.9981923
+          ],
+          [
+            12.4308901,
+            46.9982238
+          ],
+          [
+            12.4305594,
+            46.9982894
+          ],
+          [
+            12.4304011,
+            46.9983195
+          ],
+          [
+            12.4301646,
+            46.9983878
+          ],
+          [
+            12.4299882,
+            46.9984548
+          ],
+          [
+            12.4298439,
+            46.9984917
+          ],
+          [
+            12.4296122,
+            46.9985224
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3690531,
+            47.0155506
+          ],
+          [
+            12.3692978,
+            47.0155416
+          ],
+          [
+            12.3695247,
+            47.015491
+          ],
+          [
+            12.3697145,
+            47.0154094
+          ],
+          [
+            12.3698878,
+            47.0153208
+          ],
+          [
+            12.3699827,
+            47.0152041
+          ],
+          [
+            12.370127,
+            47.0149186
+          ],
+          [
+            12.3702116,
+            47.0148131
+          ],
+          [
+            12.3703581,
+            47.014709
+          ],
+          [
+            12.3705313,
+            47.0146528
+          ],
+          [
+            12.3708015,
+            47.0146106
+          ],
+          [
+            12.3712946,
+            47.0145163
+          ],
+          [
+            12.3715427,
+            47.014446
+          ],
+          [
+            12.3719166,
+            47.0143647
+          ],
+          [
+            12.372168,
+            47.0143384
+          ],
+          [
+            12.3724903,
+            47.0143406
+          ],
+          [
+            12.3727352,
+            47.0143186
+          ],
+          [
+            12.3729963,
+            47.0142373
+          ],
+          [
+            12.3733423,
+            47.014128
+          ],
+          [
+            12.3734765,
+            47.0140856
+          ],
+          [
+            12.3736925,
+            47.0140109
+          ],
+          [
+            12.3738794,
+            47.0139736
+          ],
+          [
+            12.3740889,
+            47.0139582
+          ],
+          [
+            12.374279,
+            47.0139648
+          ],
+          [
+            12.3746271,
+            47.0140263
+          ],
+          [
+            12.3748624,
+            47.0140637
+          ],
+          [
+            12.3754006,
+            47.0141164
+          ],
+          [
+            12.3756101,
+            47.0141186
+          ],
+          [
+            12.375868,
+            47.0141296
+          ],
+          [
+            12.3760227,
+            47.0141648
+          ],
+          [
+            12.3762193,
+            47.0142263
+          ],
+          [
+            12.3765706,
+            47.0143098
+          ],
+          [
+            12.37688,
+            47.0143999
+          ],
+          [
+            12.3771443,
+            47.0145076
+          ],
+          [
+            12.3773924,
+            47.0145889
+          ],
+          [
+            12.3776922,
+            47.0146504
+          ],
+          [
+            12.3779365,
+            47.0146719
+          ],
+          [
+            12.3780706,
+            47.0147106
+          ],
+          [
+            12.3783181,
+            47.0147862
+          ],
+          [
+            12.3788674,
+            47.0148715
+          ],
+          [
+            12.3792621,
+            47.0149467
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3318115,
+            47.0126815
+          ],
+          [
+            12.3319083,
+            47.0126772
+          ],
+          [
+            12.3322304,
+            47.0127229
+          ],
+          [
+            12.3325032,
+            47.0127895
+          ],
+          [
+            12.3326001,
+            47.0128274
+          ],
+          [
+            12.3327098,
+            47.0128911
+          ],
+          [
+            12.3328484,
+            47.0131246
+          ],
+          [
+            12.3328942,
+            47.0132729
+          ],
+          [
+            12.3329033,
+            47.0133023
+          ],
+          [
+            12.3329077,
+            47.0133189
+          ],
+          [
+            12.3329064,
+            47.0133499
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3326839,
+            47.014083
+          ],
+          [
+            12.3326142,
+            47.0141517
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3669642,
+            47.0152132
+          ],
+          [
+            12.3669752,
+            47.0150626
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3178003,
+            47.020107
+          ],
+          [
+            12.3179284,
+            47.0201512
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3180324,
+            47.0201925
+          ],
+          [
+            12.3179284,
+            47.0201512
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3316774,
+            47.0127046
+          ],
+          [
+            12.331733,
+            47.0126947
+          ],
+          [
+            12.3318115,
+            47.0126815
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3858243,
+            47.0134682
+          ],
+          [
+            12.3860201,
+            47.0133969
+          ],
+          [
+            12.3863929,
+            47.0133274
+          ],
+          [
+            12.3868972,
+            47.013278
+          ],
+          [
+            12.3871627,
+            47.0132323
+          ],
+          [
+            12.3874068,
+            47.0131774
+          ],
+          [
+            12.3875865,
+            47.0131409
+          ],
+          [
+            12.3876309,
+            47.0131256
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3682366,
+            47.0144712
+          ],
+          [
+            12.3683662,
+            47.0144595
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3662521,
+            47.0149012
+          ],
+          [
+            12.3663527,
+            47.014891
+          ],
+          [
+            12.3667597,
+            47.0149159
+          ],
+          [
+            12.3668638,
+            47.0149103
+          ],
+          [
+            12.3669247,
+            47.0148974
+          ],
+          [
+            12.3669517,
+            47.0148688
+          ],
+          [
+            12.3669693,
+            47.0148357
+          ],
+          [
+            12.366995,
+            47.0147259
+          ],
+          [
+            12.3670331,
+            47.0146872
+          ],
+          [
+            12.3670721,
+            47.0146476
+          ],
+          [
+            12.3671803,
+            47.0146024
+          ],
+          [
+            12.3673141,
+            47.0145839
+          ],
+          [
+            12.3675305,
+            47.0145756
+          ],
+          [
+            12.3678037,
+            47.0145397
+          ],
+          [
+            12.3682366,
+            47.0144712
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3683662,
+            47.0144595
+          ],
+          [
+            12.3685249,
+            47.0144542
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3959596,
+            47.0132428
+          ],
+          [
+            12.3957323,
+            47.0133451
+          ],
+          [
+            12.3955578,
+            47.0134877
+          ],
+          [
+            12.3948372,
+            47.0136413
+          ],
+          [
+            12.394143,
+            47.0138724
+          ],
+          [
+            12.3939746,
+            47.0139817
+          ],
+          [
+            12.3937242,
+            47.0140532
+          ],
+          [
+            12.3936924,
+            47.0140777
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3982158,
+            47.0127482
+          ],
+          [
+            12.3980845,
+            47.0127547
+          ],
+          [
+            12.3979407,
+            47.0127748
+          ],
+          [
+            12.3977732,
+            47.012817
+          ],
+          [
+            12.3977169,
+            47.0128465
+          ],
+          [
+            12.397678,
+            47.012867
+          ],
+          [
+            12.3975048,
+            47.0129578
+          ],
+          [
+            12.397308,
+            47.0130972
+          ],
+          [
+            12.397078,
+            47.013329
+          ],
+          [
+            12.396934,
+            47.0134374
+          ],
+          [
+            12.3967763,
+            47.0134894
+          ],
+          [
+            12.3962472,
+            47.0136427
+          ],
+          [
+            12.3957668,
+            47.0137711
+          ],
+          [
+            12.39543,
+            47.0138417
+          ],
+          [
+            12.3951195,
+            47.0139159
+          ],
+          [
+            12.3947668,
+            47.0139609
+          ],
+          [
+            12.3942164,
+            47.0140125
+          ],
+          [
+            12.3939659,
+            47.014053
+          ],
+          [
+            12.3936924,
+            47.0140777
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4041812,
+            47.0127512
+          ],
+          [
+            12.4042826,
+            47.012757
+          ],
+          [
+            12.4045477,
+            47.0127667
+          ],
+          [
+            12.4050582,
+            47.0127644
+          ],
+          [
+            12.4054706,
+            47.012767
+          ],
+          [
+            12.4057363,
+            47.0127639
+          ],
+          [
+            12.4060512,
+            47.0127539
+          ],
+          [
+            12.4062471,
+            47.0127398
+          ],
+          [
+            12.4063895,
+            47.0127323
+          ],
+          [
+            12.4065068,
+            47.0127297
+          ],
+          [
+            12.406606,
+            47.012733
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3733423,
+            47.014128
+          ],
+          [
+            12.3735303,
+            47.0141357
+          ],
+          [
+            12.373685,
+            47.0141736
+          ],
+          [
+            12.373743,
+            47.0141972
+          ],
+          [
+            12.3740734,
+            47.0143314
+          ],
+          [
+            12.3741699,
+            47.0144005
+          ],
+          [
+            12.3742169,
+            47.0144747
+          ],
+          [
+            12.3742169,
+            47.0145591
+          ],
+          [
+            12.3741588,
+            47.0146333
+          ],
+          [
+            12.3739683,
+            47.0147573
+          ],
+          [
+            12.3738681,
+            47.0148265
+          ],
+          [
+            12.3738532,
+            47.0149083
+          ],
+          [
+            12.3738928,
+            47.014953
+          ],
+          [
+            12.373967,
+            47.0149791
+          ],
+          [
+            12.3740598,
+            47.0149724
+          ],
+          [
+            12.3743468,
+            47.0148771
+          ],
+          [
+            12.374452,
+            47.0148568
+          ],
+          [
+            12.374546,
+            47.0148729
+          ],
+          [
+            12.3746338,
+            47.0149235
+          ],
+          [
+            12.3746771,
+            47.0150416
+          ],
+          [
+            12.3746672,
+            47.0151217
+          ],
+          [
+            12.3745881,
+            47.0152431
+          ],
+          [
+            12.3744392,
+            47.0153366
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3728153,
+            47.0154399
+          ],
+          [
+            12.373107,
+            47.0154173
+          ],
+          [
+            12.3733969,
+            47.0153959
+          ],
+          [
+            12.3739368,
+            47.0153761
+          ],
+          [
+            12.3740997,
+            47.0153701
+          ],
+          [
+            12.3743108,
+            47.0153679
+          ],
+          [
+            12.3744392,
+            47.0153366
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3739368,
+            47.0153761
+          ],
+          [
+            12.373776,
+            47.0155698
+          ],
+          [
+            12.3736043,
+            47.0159197
+          ],
+          [
+            12.37351,
+            47.0160283
+          ],
+          [
+            12.3732586,
+            47.0162468
+          ],
+          [
+            12.3728753,
+            47.0164782
+          ],
+          [
+            12.3726826,
+            47.0165167
+          ],
+          [
+            12.3725715,
+            47.0165196
+          ],
+          [
+            12.3724919,
+            47.0164896
+          ],
+          [
+            12.3724417,
+            47.0164296
+          ],
+          [
+            12.3722531,
+            47.0159197
+          ],
+          [
+            12.3722531,
+            47.0158398
+          ],
+          [
+            12.372295,
+            47.0157569
+          ],
+          [
+            12.3723872,
+            47.0156512
+          ],
+          [
+            12.3725234,
+            47.0155484
+          ],
+          [
+            12.3726449,
+            47.015487
+          ],
+          [
+            12.3728153,
+            47.0154399
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3738794,
+            47.0139736
+          ],
+          [
+            12.3737693,
+            47.0140364
+          ],
+          [
+            12.373704,
+            47.0140954
+          ],
+          [
+            12.373704,
+            47.0141471
+          ],
+          [
+            12.373743,
+            47.0141972
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3821496,
+            47.0140172
+          ],
+          [
+            12.3820924,
+            47.0139997
+          ],
+          [
+            12.3819791,
+            47.0139837
+          ],
+          [
+            12.3818651,
+            47.0139736
+          ],
+          [
+            12.3817269,
+            47.013964
+          ],
+          [
+            12.3816002,
+            47.0139645
+          ],
+          [
+            12.3815144,
+            47.0139722
+          ],
+          [
+            12.3813897,
+            47.0139946
+          ],
+          [
+            12.3812589,
+            47.0140244
+          ],
+          [
+            12.3811489,
+            47.0140477
+          ],
+          [
+            12.3810463,
+            47.01406
+          ],
+          [
+            12.3809297,
+            47.0140463
+          ],
+          [
+            12.3807949,
+            47.0140189
+          ],
+          [
+            12.3806272,
+            47.0139832
+          ],
+          [
+            12.3803677,
+            47.0139311
+          ],
+          [
+            12.3800559,
+            47.0138785
+          ],
+          [
+            12.3797368,
+            47.0138136
+          ],
+          [
+            12.3796744,
+            47.0138044
+          ],
+          [
+            12.3796194,
+            47.0138067
+          ],
+          [
+            12.3795705,
+            47.0138154
+          ],
+          [
+            12.3795094,
+            47.0138287
+          ],
+          [
+            12.3794149,
+            47.0138648
+          ],
+          [
+            12.3792754,
+            47.0139142
+          ],
+          [
+            12.3791654,
+            47.0139448
+          ],
+          [
+            12.3790696,
+            47.0139585
+          ],
+          [
+            12.3789562,
+            47.0139617
+          ],
+          [
+            12.3788268,
+            47.0139567
+          ],
+          [
+            12.3787155,
+            47.0139407
+          ],
+          [
+            12.3786176,
+            47.0139197
+          ],
+          [
+            12.37846,
+            47.0138762
+          ],
+          [
+            12.3781006,
+            47.0137683
+          ],
+          [
+            12.3775957,
+            47.0136412
+          ],
+          [
+            12.377424,
+            47.0136138
+          ],
+          [
+            12.377129,
+            47.0135571
+          ],
+          [
+            12.3770083,
+            47.0135292
+          ],
+          [
+            12.3768929,
+            47.0134958
+          ],
+          [
+            12.3767856,
+            47.0134483
+          ],
+          [
+            12.3766643,
+            47.0134007
+          ],
+          [
+            12.3765094,
+            47.0133541
+          ],
+          [
+            12.3763934,
+            47.0133258
+          ],
+          [
+            12.3762874,
+            47.0133125
+          ],
+          [
+            12.3760849,
+            47.0132947
+          ],
+          [
+            12.3758925,
+            47.0132755
+          ],
+          [
+            12.3757228,
+            47.0132796
+          ],
+          [
+            12.3755713,
+            47.013291
+          ],
+          [
+            12.3753708,
+            47.0133472
+          ],
+          [
+            12.3752494,
+            47.0133683
+          ],
+          [
+            12.3751254,
+            47.0133724
+          ],
+          [
+            12.3749155,
+            47.0133728
+          ],
+          [
+            12.3747009,
+            47.0133677
+          ],
+          [
+            12.3745789,
+            47.0133838
+          ],
+          [
+            12.374202,
+            47.0133966
+          ],
+          [
+            12.3738587,
+            47.013409
+          ],
+          [
+            12.3736206,
+            47.0134205
+          ],
+          [
+            12.3735047,
+            47.0134262
+          ],
+          [
+            12.3734046,
+            47.013438
+          ],
+          [
+            12.3733202,
+            47.0134526
+          ],
+          [
+            12.3732297,
+            47.0134698
+          ],
+          [
+            12.3730788,
+            47.0135018
+          ],
+          [
+            12.3727905,
+            47.013563
+          ],
+          [
+            12.3724532,
+            47.0136325
+          ],
+          [
+            12.3719034,
+            47.0137395
+          ],
+          [
+            12.3715922,
+            47.0137798
+          ],
+          [
+            12.3712643,
+            47.0138447
+          ],
+          [
+            12.3710256,
+            47.0139027
+          ],
+          [
+            12.3708278,
+            47.0139425
+          ],
+          [
+            12.3706058,
+            47.0139901
+          ],
+          [
+            12.3703718,
+            47.0140545
+          ],
+          [
+            12.3699635,
+            47.0141816
+          ],
+          [
+            12.3698957,
+            47.0141963
+          ],
+          [
+            12.369773,
+            47.0142077
+          ],
+          [
+            12.3695846,
+            47.0142155
+          ],
+          [
+            12.3693895,
+            47.0142392
+          ],
+          [
+            12.3691199,
+            47.014285
+          ],
+          [
+            12.3689549,
+            47.0143215
+          ],
+          [
+            12.3687256,
+            47.0143869
+          ],
+          [
+            12.3685653,
+            47.0144345
+          ],
+          [
+            12.3685249,
+            47.0144542
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3936924,
+            47.0140777
+          ],
+          [
+            12.393561,
+            47.0141021
+          ],
+          [
+            12.3930085,
+            47.0143195
+          ],
+          [
+            12.39292,
+            47.0143543
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3592224,
+            47.0165192
+          ],
+          [
+            12.359484,
+            47.0165316
+          ],
+          [
+            12.3596482,
+            47.0165066
+          ],
+          [
+            12.3598224,
+            47.0164304
+          ],
+          [
+            12.3599051,
+            47.0163446
+          ],
+          [
+            12.3599607,
+            47.0162631
+          ],
+          [
+            12.3600355,
+            47.0161405
+          ],
+          [
+            12.3600881,
+            47.0160078
+          ],
+          [
+            12.3601147,
+            47.0159013
+          ],
+          [
+            12.3601536,
+            47.0158084
+          ],
+          [
+            12.3602236,
+            47.0157568
+          ],
+          [
+            12.3603072,
+            47.0157264
+          ],
+          [
+            12.3604282,
+            47.0157087
+          ],
+          [
+            12.3605831,
+            47.0157081
+          ],
+          [
+            12.3610879,
+            47.0157215
+          ],
+          [
+            12.3612404,
+            47.0157169
+          ],
+          [
+            12.3613952,
+            47.0157003
+          ],
+          [
+            12.3615685,
+            47.0156732
+          ],
+          [
+            12.3617199,
+            47.0156458
+          ],
+          [
+            12.3626801,
+            47.015391
+          ],
+          [
+            12.3630631,
+            47.0152668
+          ],
+          [
+            12.3634191,
+            47.0151514
+          ],
+          [
+            12.3638252,
+            47.014975
+          ],
+          [
+            12.3643864,
+            47.0148609
+          ],
+          [
+            12.3644684,
+            47.0148496
+          ],
+          [
+            12.3647596,
+            47.0148096
+          ],
+          [
+            12.364824,
+            47.014808
+          ],
+          [
+            12.3649058,
+            47.0148233
+          ],
+          [
+            12.3649926,
+            47.0148497
+          ],
+          [
+            12.3652397,
+            47.0149812
+          ],
+          [
+            12.3655937,
+            47.0150983
+          ],
+          [
+            12.3662383,
+            47.015195
+          ],
+          [
+            12.3669589,
+            47.0152535
+          ],
+          [
+            12.3671989,
+            47.0152569
+          ],
+          [
+            12.3675134,
+            47.0152587
+          ],
+          [
+            12.3677614,
+            47.0152874
+          ],
+          [
+            12.3681944,
+            47.0154074
+          ],
+          [
+            12.3685423,
+            47.015492
+          ],
+          [
+            12.3690837,
+            47.0156057
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3669793,
+            47.0150331
+          ],
+          [
+            12.3664664,
+            47.0149895
+          ],
+          [
+            12.3662852,
+            47.0149471
+          ],
+          [
+            12.3661253,
+            47.0148769
+          ],
+          [
+            12.365944,
+            47.0147691
+          ],
+          [
+            12.3656224,
+            47.014614
+          ],
+          [
+            12.3654027,
+            47.0145344
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3654027,
+            47.0145344
+          ],
+          [
+            12.3652397,
+            47.014526
+          ],
+          [
+            12.3650672,
+            47.0145256
+          ],
+          [
+            12.3649392,
+            47.0145312
+          ],
+          [
+            12.3648048,
+            47.0145415
+          ],
+          [
+            12.3644719,
+            47.0146043
+          ],
+          [
+            12.364236,
+            47.0146348
+          ],
+          [
+            12.3639498,
+            47.0146765
+          ],
+          [
+            12.3629586,
+            47.0150048
+          ],
+          [
+            12.3626799,
+            47.0151106
+          ],
+          [
+            12.362362,
+            47.0151975
+          ],
+          [
+            12.3621684,
+            47.0152468
+          ],
+          [
+            12.3619976,
+            47.0152955
+          ],
+          [
+            12.3618657,
+            47.0153244
+          ],
+          [
+            12.3617229,
+            47.0153454
+          ],
+          [
+            12.3613349,
+            47.0153869
+          ],
+          [
+            12.360934,
+            47.0154451
+          ],
+          [
+            12.3608095,
+            47.0154577
+          ],
+          [
+            12.3606646,
+            47.015451
+          ],
+          [
+            12.3605189,
+            47.0154442
+          ],
+          [
+            12.3603571,
+            47.0154361
+          ],
+          [
+            12.3602008,
+            47.015435
+          ],
+          [
+            12.3600479,
+            47.0154711
+          ],
+          [
+            12.3599676,
+            47.0155112
+          ],
+          [
+            12.3599024,
+            47.0155521
+          ],
+          [
+            12.3597849,
+            47.0157024
+          ],
+          [
+            12.35974,
+            47.0158338
+          ],
+          [
+            12.3596884,
+            47.0159176
+          ],
+          [
+            12.3596042,
+            47.0160031
+          ],
+          [
+            12.3595261,
+            47.0160778
+          ],
+          [
+            12.3594152,
+            47.0161666
+          ],
+          [
+            12.3593335,
+            47.0162208
+          ],
+          [
+            12.3592959,
+            47.0162351
+          ],
+          [
+            12.3592524,
+            47.016236
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3512286,
+            47.0165332
+          ],
+          [
+            12.3514989,
+            47.0165052
+          ],
+          [
+            12.3520028,
+            47.0164555
+          ],
+          [
+            12.3523973,
+            47.0164397
+          ],
+          [
+            12.3533378,
+            47.0163676
+          ],
+          [
+            12.3539704,
+            47.0163851
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3568716,
+            47.0152707
+          ],
+          [
+            12.3566755,
+            47.0152466
+          ],
+          [
+            12.3565039,
+            47.0152554
+          ],
+          [
+            12.3563801,
+            47.0152768
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3563801,
+            47.0152768
+          ],
+          [
+            12.3562401,
+            47.0153455
+          ],
+          [
+            12.3560871,
+            47.0154033
+          ],
+          [
+            12.3559926,
+            47.0154638
+          ],
+          [
+            12.3558811,
+            47.0155095
+          ],
+          [
+            12.3556943,
+            47.0155725
+          ],
+          [
+            12.3555142,
+            47.0156602
+          ],
+          [
+            12.3551297,
+            47.0158968
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3551297,
+            47.0158968
+          ],
+          [
+            12.354885,
+            47.0160056
+          ],
+          [
+            12.3546195,
+            47.0161373
+          ],
+          [
+            12.3543969,
+            47.0162507
+          ],
+          [
+            12.3539704,
+            47.0163851
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3574482,
+            47.0158026
+          ],
+          [
+            12.3573371,
+            47.0157426
+          ],
+          [
+            12.3571462,
+            47.0156404
+          ],
+          [
+            12.3569606,
+            47.0155959
+          ],
+          [
+            12.3567313,
+            47.0155832
+          ],
+          [
+            12.3564371,
+            47.0156051
+          ],
+          [
+            12.3557586,
+            47.0157853
+          ],
+          [
+            12.3553341,
+            47.0158477
+          ],
+          [
+            12.3551297,
+            47.0158968
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3512286,
+            47.0165332
+          ],
+          [
+            12.3510879,
+            47.0164803
+          ],
+          [
+            12.3505868,
+            47.0162773
+          ],
+          [
+            12.3503272,
+            47.0161748
+          ],
+          [
+            12.3501076,
+            47.0161006
+          ],
+          [
+            12.349956,
+            47.0160626
+          ],
+          [
+            12.3497704,
+            47.0160339
+          ],
+          [
+            12.3494826,
+            47.0160232
+          ],
+          [
+            12.3491911,
+            47.0159705
+          ],
+          [
+            12.3487519,
+            47.0159223
+          ],
+          [
+            12.3483767,
+            47.0159302
+          ],
+          [
+            12.3480471,
+            47.0159363
+          ],
+          [
+            12.3479542,
+            47.0159363
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3474895,
+            47.016059
+          ],
+          [
+            12.3476896,
+            47.0159878
+          ],
+          [
+            12.3478376,
+            47.0159534
+          ],
+          [
+            12.3479542,
+            47.0159363
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3655937,
+            47.0150983
+          ],
+          [
+            12.3651844,
+            47.0151062
+          ],
+          [
+            12.364786,
+            47.0150047
+          ],
+          [
+            12.3644886,
+            47.014984
+          ],
+          [
+            12.3644604,
+            47.0149273
+          ],
+          [
+            12.3644684,
+            47.0148496
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3644886,
+            47.014984
+          ],
+          [
+            12.364299,
+            47.0149937
+          ],
+          [
+            12.3635626,
+            47.0152023
+          ],
+          [
+            12.3627013,
+            47.0154492
+          ],
+          [
+            12.3625323,
+            47.0155343
+          ],
+          [
+            12.3625122,
+            47.0156084
+          ],
+          [
+            12.3625565,
+            47.015666
+          ],
+          [
+            12.3626732,
+            47.015677
+          ],
+          [
+            12.3629307,
+            47.0155946
+          ],
+          [
+            12.3634901,
+            47.0153422
+          ],
+          [
+            12.3642346,
+            47.0151913
+          ],
+          [
+            12.3643916,
+            47.0151501
+          ],
+          [
+            12.3644801,
+            47.0150788
+          ],
+          [
+            12.3644886,
+            47.014984
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3644684,
+            47.0148496
+          ],
+          [
+            12.3642905,
+            47.0149349
+          ],
+          [
+            12.3637794,
+            47.0150501
+          ],
+          [
+            12.3635339,
+            47.0151407
+          ],
+          [
+            12.3632038,
+            47.0152641
+          ],
+          [
+            12.3630631,
+            47.0152668
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3528718,
+            47.0167309
+          ],
+          [
+            12.352651,
+            47.0167862
+          ],
+          [
+            12.3524153,
+            47.0168288
+          ],
+          [
+            12.3520119,
+            47.016858
+          ],
+          [
+            12.3517102,
+            47.0168434
+          ],
+          [
+            12.35128,
+            47.0168215
+          ],
+          [
+            12.3509497,
+            47.0167424
+          ],
+          [
+            12.3505695,
+            47.0166328
+          ],
+          [
+            12.3503017,
+            47.0165075
+          ],
+          [
+            12.3500411,
+            47.0164223
+          ],
+          [
+            12.3496751,
+            47.0163784
+          ],
+          [
+            12.3494752,
+            47.0163614
+          ],
+          [
+            12.3491628,
+            47.0163517
+          ],
+          [
+            12.3489439,
+            47.0163654
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3414443,
+            47.0165416
+          ],
+          [
+            12.3412746,
+            47.0165461
+          ],
+          [
+            12.3410468,
+            47.0165188
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3410468,
+            47.0165188
+          ],
+          [
+            12.3412337,
+            47.0166403
+          ],
+          [
+            12.3413476,
+            47.0167487
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3326142,
+            47.0141517
+          ],
+          [
+            12.3325665,
+            47.0142193
+          ],
+          [
+            12.3325266,
+            47.0143094
+          ],
+          [
+            12.3324989,
+            47.0143717
+          ],
+          [
+            12.3324283,
+            47.0145148
+          ],
+          [
+            12.3323939,
+            47.0145605
+          ],
+          [
+            12.3323492,
+            47.0145984
+          ],
+          [
+            12.3322477,
+            47.014662
+          ],
+          [
+            12.3320964,
+            47.0147408
+          ],
+          [
+            12.3320545,
+            47.0147669
+          ],
+          [
+            12.3320192,
+            47.0148096
+          ],
+          [
+            12.3319984,
+            47.014868
+          ],
+          [
+            12.3320009,
+            47.0149561
+          ],
+          [
+            12.3320229,
+            47.0151003
+          ],
+          [
+            12.3320545,
+            47.0152369
+          ],
+          [
+            12.3320789,
+            47.0152997
+          ],
+          [
+            12.3321004,
+            47.0153454
+          ],
+          [
+            12.3321356,
+            47.0154086
+          ],
+          [
+            12.3321491,
+            47.0154569
+          ],
+          [
+            12.3321351,
+            47.0154911
+          ],
+          [
+            12.3321034,
+            47.0155148
+          ],
+          [
+            12.3320616,
+            47.0155254
+          ],
+          [
+            12.3319875,
+            47.0155364
+          ],
+          [
+            12.3319089,
+            47.0155352
+          ],
+          [
+            12.3316438,
+            47.0155129
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3316774,
+            47.0127046
+          ],
+          [
+            12.3314483,
+            47.012712
+          ],
+          [
+            12.3311766,
+            47.0126967
+          ],
+          [
+            12.3307802,
+            47.0127335
+          ],
+          [
+            12.3307076,
+            47.0127627
+          ],
+          [
+            12.3306853,
+            47.0128135
+          ],
+          [
+            12.3306927,
+            47.0128756
+          ],
+          [
+            12.3307504,
+            47.0129695
+          ],
+          [
+            12.3308304,
+            47.0130241
+          ],
+          [
+            12.3309291,
+            47.013052
+          ],
+          [
+            12.3310538,
+            47.0130482
+          ],
+          [
+            12.3312957,
+            47.0130025
+          ],
+          [
+            12.3314014,
+            47.0129258
+          ],
+          [
+            12.3314948,
+            47.0128515
+          ],
+          [
+            12.3316774,
+            47.0127046
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3325266,
+            47.0143094
+          ],
+          [
+            12.3325003,
+            47.014231
+          ],
+          [
+            12.3324418,
+            47.0140952
+          ],
+          [
+            12.3324437,
+            47.0140446
+          ],
+          [
+            12.3324808,
+            47.0140193
+          ],
+          [
+            12.3325374,
+            47.014006
+          ],
+          [
+            12.3325824,
+            47.0140193
+          ],
+          [
+            12.3326097,
+            47.0140446
+          ],
+          [
+            12.3326237,
+            47.0140875
+          ],
+          [
+            12.3326142,
+            47.0141517
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3316438,
+            47.0155129
+          ],
+          [
+            12.3314516,
+            47.0154859
+          ],
+          [
+            12.3313054,
+            47.0154523
+          ],
+          [
+            12.3312561,
+            47.0154412
+          ],
+          [
+            12.3310052,
+            47.0153817
+          ],
+          [
+            12.3309079,
+            47.0153673
+          ],
+          [
+            12.330797,
+            47.0153663
+          ],
+          [
+            12.3307295,
+            47.0153796
+          ],
+          [
+            12.3306652,
+            47.0154027
+          ],
+          [
+            12.3306232,
+            47.0154371
+          ],
+          [
+            12.3305879,
+            47.0154863
+          ],
+          [
+            12.3305775,
+            47.0155355
+          ],
+          [
+            12.3305797,
+            47.0155816
+          ],
+          [
+            12.3305987,
+            47.0156238
+          ],
+          [
+            12.3306317,
+            47.0156604
+          ],
+          [
+            12.3306921,
+            47.0156923
+          ],
+          [
+            12.3307724,
+            47.0157193
+          ],
+          [
+            12.3308983,
+            47.0157476
+          ],
+          [
+            12.3309962,
+            47.0157738
+          ],
+          [
+            12.3310934,
+            47.0158042
+          ],
+          [
+            12.3312021,
+            47.015853
+          ],
+          [
+            12.3313889,
+            47.0159496
+          ],
+          [
+            12.3314237,
+            47.0159904
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3316438,
+            47.0155129
+          ],
+          [
+            12.3312896,
+            47.0154187
+          ],
+          [
+            12.3310377,
+            47.0153028
+          ],
+          [
+            12.3309381,
+            47.0151843
+          ],
+          [
+            12.3308913,
+            47.0150885
+          ],
+          [
+            12.3308991,
+            47.0150219
+          ],
+          [
+            12.3309479,
+            47.0149527
+          ],
+          [
+            12.3309752,
+            47.0148728
+          ],
+          [
+            12.3308795,
+            47.0147889
+          ],
+          [
+            12.3305691,
+            47.014713
+          ],
+          [
+            12.3302332,
+            47.0146052
+          ],
+          [
+            12.330073,
+            47.0144627
+          ],
+          [
+            12.3299656,
+            47.0144507
+          ],
+          [
+            12.3294814,
+            47.0144254
+          ],
+          [
+            12.3290361,
+            47.0144454
+          ],
+          [
+            12.328505,
+            47.0144374
+          ],
+          [
+            12.3280146,
+            47.0144502
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3207192,
+            47.0145649
+          ],
+          [
+            12.3209761,
+            47.0147434
+          ],
+          [
+            12.3214118,
+            47.0149528
+          ],
+          [
+            12.321636,
+            47.0151004
+          ],
+          [
+            12.3217373,
+            47.01524
+          ],
+          [
+            12.3217987,
+            47.0154285
+          ],
+          [
+            12.3217528,
+            47.0156092
+          ],
+          [
+            12.3216254,
+            47.0157403
+          ],
+          [
+            12.3214474,
+            47.0158327
+          ],
+          [
+            12.3212374,
+            47.0158963
+          ],
+          [
+            12.3210703,
+            47.0159366
+          ],
+          [
+            12.3209313,
+            47.0159902
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3210251,
+            47.0158013
+          ],
+          [
+            12.3210627,
+            47.0158442
+          ],
+          [
+            12.3211289,
+            47.0158774
+          ],
+          [
+            12.3212374,
+            47.0158963
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.320875,
+            47.0160955
+          ],
+          [
+            12.3209072,
+            47.016151
+          ],
+          [
+            12.3209152,
+            47.0162095
+          ],
+          [
+            12.3208588,
+            47.0163029
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3208588,
+            47.0163029
+          ],
+          [
+            12.3206304,
+            47.0164541
+          ],
+          [
+            12.3203745,
+            47.0165871
+          ],
+          [
+            12.3201024,
+            47.016687
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3201024,
+            47.016687
+          ],
+          [
+            12.3196256,
+            47.0167743
+          ],
+          [
+            12.3195782,
+            47.0167927
+          ],
+          [
+            12.3194648,
+            47.0168365
+          ],
+          [
+            12.3191109,
+            47.0170613
+          ],
+          [
+            12.318983,
+            47.0172093
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.318983,
+            47.0172093
+          ],
+          [
+            12.3189882,
+            47.0173391
+          ],
+          [
+            12.3188407,
+            47.0177872
+          ],
+          [
+            12.3186529,
+            47.0180249
+          ],
+          [
+            12.3184679,
+            47.0182974
+          ],
+          [
+            12.3182318,
+            47.0185918
+          ],
+          [
+            12.3181996,
+            47.0187966
+          ],
+          [
+            12.3182426,
+            47.0190599
+          ],
+          [
+            12.3181809,
+            47.0192556
+          ],
+          [
+            12.318205,
+            47.0195006
+          ],
+          [
+            12.3181862,
+            47.019667
+          ],
+          [
+            12.3180736,
+            47.0199486
+          ],
+          [
+            12.3180602,
+            47.0201315
+          ],
+          [
+            12.3180324,
+            47.0201925
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3181908,
+            47.0167999
+          ],
+          [
+            12.3182911,
+            47.0166782
+          ],
+          [
+            12.3185677,
+            47.0165258
+          ],
+          [
+            12.3187638,
+            47.0162814
+          ],
+          [
+            12.3188944,
+            47.0158729
+          ],
+          [
+            12.3190932,
+            47.0155814
+          ],
+          [
+            12.3191673,
+            47.0153356
+          ],
+          [
+            12.3190936,
+            47.0151937
+          ],
+          [
+            12.3189675,
+            47.0150514
+          ],
+          [
+            12.3185265,
+            47.0147136
+          ],
+          [
+            12.3180639,
+            47.0144317
+          ],
+          [
+            12.3177862,
+            47.0142314
+          ],
+          [
+            12.3176566,
+            47.0140964
+          ],
+          [
+            12.3176122,
+            47.013979
+          ],
+          [
+            12.3176284,
+            47.013846
+          ],
+          [
+            12.3177644,
+            47.013745
+          ],
+          [
+            12.3180455,
+            47.0136832
+          ],
+          [
+            12.3184207,
+            47.0136991
+          ],
+          [
+            12.3186739,
+            47.0137526
+          ],
+          [
+            12.3189671,
+            47.0138937
+          ],
+          [
+            12.3192648,
+            47.0143532
+          ],
+          [
+            12.3195577,
+            47.0147522
+          ],
+          [
+            12.3196134,
+            47.0148764
+          ],
+          [
+            12.319568,
+            47.0149898
+          ],
+          [
+            12.3195862,
+            47.0150936
+          ],
+          [
+            12.3196557,
+            47.0151208
+          ],
+          [
+            12.3198093,
+            47.0151256
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3199343,
+            47.0151256
+          ],
+          [
+            12.3200814,
+            47.0151171
+          ],
+          [
+            12.320175,
+            47.0150766
+          ],
+          [
+            12.3202388,
+            47.0149884
+          ],
+          [
+            12.3201949,
+            47.0148535
+          ],
+          [
+            12.3199711,
+            47.0146431
+          ],
+          [
+            12.3197446,
+            47.0143319
+          ],
+          [
+            12.3196565,
+            47.0140778
+          ],
+          [
+            12.3196609,
+            47.014011
+          ],
+          [
+            12.3196904,
+            47.013959
+          ],
+          [
+            12.3197966,
+            47.0139277
+          ],
+          [
+            12.3198969,
+            47.013984
+          ],
+          [
+            12.3199629,
+            47.0140663
+          ],
+          [
+            12.3200508,
+            47.0142513
+          ],
+          [
+            12.3201774,
+            47.0143533
+          ],
+          [
+            12.320363,
+            47.0145004
+          ],
+          [
+            12.3204828,
+            47.0146013
+          ],
+          [
+            12.3206788,
+            47.0147402
+          ],
+          [
+            12.3209411,
+            47.014969
+          ],
+          [
+            12.3210354,
+            47.0151931
+          ],
+          [
+            12.321059,
+            47.015471
+          ],
+          [
+            12.3210251,
+            47.0158013
+          ],
+          [
+            12.3209803,
+            47.0158874
+          ],
+          [
+            12.3209313,
+            47.0159902
+          ],
+          [
+            12.320875,
+            47.0160955
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4563922,
+            46.9967826
+          ],
+          [
+            12.4568457,
+            46.9968911
+          ],
+          [
+            12.4572763,
+            46.9969113
+          ],
+          [
+            12.457848,
+            46.9969366
+          ],
+          [
+            12.4581152,
+            46.9968455
+          ],
+          [
+            12.4581682,
+            46.9968396
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4581682,
+            46.9968396
+          ],
+          [
+            12.4582721,
+            46.9968321
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4582721,
+            46.9968321
+          ],
+          [
+            12.4583209,
+            46.9968336
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4624828,
+            46.9961019
+          ],
+          [
+            12.4636023,
+            46.995879
+          ],
+          [
+            12.4645851,
+            46.9957585
+          ],
+          [
+            12.4652074,
+            46.9956495
+          ],
+          [
+            12.4656404,
+            46.99566
+          ],
+          [
+            12.4658608,
+            46.9956915
+          ],
+          [
+            12.466012,
+            46.9957771
+          ],
+          [
+            12.4661145,
+            46.9959029
+          ],
+          [
+            12.4661093,
+            46.99602
+          ],
+          [
+            12.4659735,
+            46.9961599
+          ],
+          [
+            12.4658198,
+            46.9962298
+          ],
+          [
+            12.4656199,
+            46.9962228
+          ],
+          [
+            12.4652279,
+            46.9961179
+          ],
+          [
+            12.4650152,
+            46.9960742
+          ],
+          [
+            12.4645744,
+            46.9960865
+          ],
+          [
+            12.4639697,
+            46.9962105
+          ],
+          [
+            12.4631395,
+            46.9961581
+          ],
+          [
+            12.4627277,
+            46.9961397
+          ],
+          [
+            12.4624828,
+            46.9961019
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4613323,
+            46.9963002
+          ],
+          [
+            12.4616274,
+            46.9962654
+          ],
+          [
+            12.4624828,
+            46.9961019
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4613323,
+            46.9963002
+          ],
+          [
+            12.4612003,
+            46.9964769
+          ],
+          [
+            12.4612348,
+            46.9968439
+          ],
+          [
+            12.4612865,
+            46.9969921
+          ],
+          [
+            12.4612348,
+            46.9970956
+          ],
+          [
+            12.4611555,
+            46.9971638
+          ],
+          [
+            12.4609796,
+            46.9972321
+          ],
+          [
+            12.4607795,
+            46.9971944
+          ],
+          [
+            12.4605243,
+            46.9971191
+          ],
+          [
+            12.4603208,
+            46.9970674
+          ],
+          [
+            12.4602069,
+            46.9970886
+          ],
+          [
+            12.4600586,
+            46.9971191
+          ],
+          [
+            12.4599417,
+            46.997114
+          ],
+          [
+            12.4597525,
+            46.9970332
+          ],
+          [
+            12.4592512,
+            46.9968902
+          ],
+          [
+            12.4589361,
+            46.9968495
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4589361,
+            46.9968495
+          ],
+          [
+            12.4591383,
+            46.9968157
+          ],
+          [
+            12.4596577,
+            46.9965898
+          ],
+          [
+            12.4600881,
+            46.9964449
+          ],
+          [
+            12.4607979,
+            46.9963359
+          ],
+          [
+            12.4613323,
+            46.9963002
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4561143,
+            46.9965423
+          ],
+          [
+            12.4555519,
+            46.996747
+          ],
+          [
+            12.4550913,
+            46.9968358
+          ],
+          [
+            12.4548369,
+            46.9969068
+          ],
+          [
+            12.4546527,
+            46.9969055
+          ],
+          [
+            12.4544605,
+            46.9968672
+          ],
+          [
+            12.45413,
+            46.9967661
+          ],
+          [
+            12.4537575,
+            46.9966036
+          ],
+          [
+            12.4529805,
+            46.996243
+          ],
+          [
+            12.4525098,
+            46.9960641
+          ],
+          [
+            12.4516817,
+            46.9959602
+          ],
+          [
+            12.4512912,
+            46.9959772
+          ],
+          [
+            12.450921,
+            46.9960488
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4472646,
+            46.9969192
+          ],
+          [
+            12.4476706,
+            46.996681
+          ],
+          [
+            12.4480244,
+            46.9965346
+          ],
+          [
+            12.4485637,
+            46.9963752
+          ],
+          [
+            12.4488966,
+            46.9962721
+          ],
+          [
+            12.4497934,
+            46.9961588
+          ],
+          [
+            12.450921,
+            46.9960488
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.441412,
+            46.9957313
+          ],
+          [
+            12.4419189,
+            46.9959459
+          ],
+          [
+            12.4423531,
+            46.9961784
+          ],
+          [
+            12.442758,
+            46.9964824
+          ],
+          [
+            12.4432679,
+            46.9967805
+          ],
+          [
+            12.4435301,
+            46.9969136
+          ],
+          [
+            12.4437545,
+            46.9969713
+          ],
+          [
+            12.4444974,
+            46.9974482
+          ],
+          [
+            12.44485,
+            46.9975277
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.44485,
+            46.9975277
+          ],
+          [
+            12.4451239,
+            46.9975734
+          ],
+          [
+            12.4454647,
+            46.9975316
+          ],
+          [
+            12.4459892,
+            46.9974382
+          ],
+          [
+            12.4463886,
+            46.9973275
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.44485,
+            46.9975277
+          ],
+          [
+            12.4449838,
+            46.9974413
+          ],
+          [
+            12.4450532,
+            46.9972733
+          ],
+          [
+            12.4452405,
+            46.9971857
+          ],
+          [
+            12.4455112,
+            46.9971739
+          ],
+          [
+            12.4459554,
+            46.9972709
+          ],
+          [
+            12.4463886,
+            46.9973275
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.441412,
+            46.9957313
+          ],
+          [
+            12.4414905,
+            46.9956306
+          ],
+          [
+            12.4417148,
+            46.995607
+          ],
+          [
+            12.4422735,
+            46.9957206
+          ],
+          [
+            12.4428808,
+            46.9957585
+          ],
+          [
+            12.4437761,
+            46.9957088
+          ],
+          [
+            12.4444667,
+            46.995607
+          ],
+          [
+            12.4448588,
+            46.9955242
+          ],
+          [
+            12.4451987,
+            46.9953989
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4467616,
+            46.9952148
+          ],
+          [
+            12.4465103,
+            46.9951324
+          ],
+          [
+            12.44623,
+            46.9951387
+          ],
+          [
+            12.4458187,
+            46.9952383
+          ],
+          [
+            12.4453818,
+            46.9953548
+          ],
+          [
+            12.4451987,
+            46.9953989
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4467616,
+            46.9952148
+          ],
+          [
+            12.4472359,
+            46.9953301
+          ],
+          [
+            12.4476246,
+            46.9955479
+          ],
+          [
+            12.4478606,
+            46.9956307
+          ],
+          [
+            12.4484401,
+            46.995697
+          ],
+          [
+            12.4487594,
+            46.995697
+          ],
+          [
+            12.4490543,
+            46.9956662
+          ],
+          [
+            12.4492626,
+            46.9957159
+          ],
+          [
+            12.4493285,
+            46.9957846
+          ],
+          [
+            12.4493007,
+            46.9958792
+          ],
+          [
+            12.4491793,
+            46.995955
+          ],
+          [
+            12.4489502,
+            46.9959857
+          ],
+          [
+            12.4486414,
+            46.9960165
+          ],
+          [
+            12.4480514,
+            46.9962556
+          ],
+          [
+            12.4477842,
+            46.9963384
+          ],
+          [
+            12.4474997,
+            46.9963526
+          ],
+          [
+            12.4471631,
+            46.9963005
+          ],
+          [
+            12.4470694,
+            46.996213
+          ],
+          [
+            12.4470485,
+            46.9961514
+          ],
+          [
+            12.4470694,
+            46.9961088
+          ],
+          [
+            12.44717,
+            46.9960567
+          ],
+          [
+            12.4473782,
+            46.995981
+          ],
+          [
+            12.4477599,
+            46.9959313
+          ],
+          [
+            12.4480029,
+            46.9959195
+          ],
+          [
+            12.4481139,
+            46.9959005
+          ],
+          [
+            12.4481764,
+            46.9958721
+          ],
+          [
+            12.4482145,
+            46.9958319
+          ],
+          [
+            12.4482145,
+            46.9957964
+          ],
+          [
+            12.4482041,
+            46.9957656
+          ],
+          [
+            12.4481451,
+            46.9957396
+          ],
+          [
+            12.4478953,
+            46.9957064
+          ],
+          [
+            12.4473296,
+            46.9956662
+          ],
+          [
+            12.4470347,
+            46.9955479
+          ],
+          [
+            12.4467616,
+            46.9952148
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4393,
+            46.9954745
+          ],
+          [
+            12.4400966,
+            46.9955294
+          ],
+          [
+            12.4408676,
+            46.995628
+          ],
+          [
+            12.441412,
+            46.9957313
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4392589,
+            46.9958033
+          ],
+          [
+            12.4392837,
+            46.9958028
+          ],
+          [
+            12.43948,
+            46.9957984
+          ],
+          [
+            12.4396926,
+            46.9958109
+          ],
+          [
+            12.4399408,
+            46.9958317
+          ],
+          [
+            12.440187,
+            46.9958665
+          ],
+          [
+            12.4406658,
+            46.9959318
+          ],
+          [
+            12.4408504,
+            46.9959653
+          ],
+          [
+            12.441062,
+            46.9960172
+          ],
+          [
+            12.4413331,
+            46.9961049
+          ],
+          [
+            12.4416772,
+            46.9962495
+          ],
+          [
+            12.4419496,
+            46.9963621
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4319831,
+            46.9984593
+          ],
+          [
+            12.4323866,
+            46.9984575
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4323866,
+            46.9984575
+          ],
+          [
+            12.4320638,
+            46.9984166
+          ],
+          [
+            12.4319964,
+            46.9984113
+          ],
+          [
+            12.4319335,
+            46.9984142
+          ],
+          [
+            12.43177,
+            46.9984358
+          ],
+          [
+            12.4316893,
+            46.9984573
+          ],
+          [
+            12.431281,
+            46.9986219
+          ],
+          [
+            12.4309941,
+            46.9987375
+          ],
+          [
+            12.4296074,
+            46.9991183
+          ],
+          [
+            12.4290123,
+            46.9992355
+          ],
+          [
+            12.4284417,
+            46.9993275
+          ],
+          [
+            12.4278895,
+            46.9993275
+          ],
+          [
+            12.4272852,
+            46.9991371
+          ],
+          [
+            12.4271539,
+            46.9990375
+          ],
+          [
+            12.4271063,
+            46.9989425
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4323029,
+            46.9981343
+          ],
+          [
+            12.4319028,
+            46.9981192
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4323866,
+            46.9984575
+          ],
+          [
+            12.4325525,
+            46.9984567
+          ],
+          [
+            12.4329296,
+            46.9984468
+          ],
+          [
+            12.4332764,
+            46.9984136
+          ],
+          [
+            12.4337672,
+            46.9983196
+          ],
+          [
+            12.433925,
+            46.9982783
+          ],
+          [
+            12.4340552,
+            46.9982398
+          ],
+          [
+            12.4342442,
+            46.9981617
+          ],
+          [
+            12.43446,
+            46.9980634
+          ],
+          [
+            12.4346271,
+            46.9979769
+          ],
+          [
+            12.4347373,
+            46.9979104
+          ],
+          [
+            12.4348868,
+            46.9977897
+          ],
+          [
+            12.4350053,
+            46.9976646
+          ],
+          [
+            12.4350898,
+            46.9975699
+          ],
+          [
+            12.4351628,
+            46.997461
+          ],
+          [
+            12.4352688,
+            46.9973284
+          ],
+          [
+            12.4353051,
+            46.9972848
+          ],
+          [
+            12.4354365,
+            46.9971533
+          ],
+          [
+            12.4355801,
+            46.9970161
+          ],
+          [
+            12.4358923,
+            46.9967505
+          ],
+          [
+            12.43604,
+            46.9966356
+          ],
+          [
+            12.436227,
+            46.9964978
+          ],
+          [
+            12.4363793,
+            46.9964023
+          ],
+          [
+            12.4365234,
+            46.9963277
+          ],
+          [
+            12.4367896,
+            46.9962144
+          ],
+          [
+            12.4371022,
+            46.9960939
+          ],
+          [
+            12.4375965,
+            46.9959745
+          ],
+          [
+            12.4379282,
+            46.9959088
+          ],
+          [
+            12.4382084,
+            46.9958588
+          ],
+          [
+            12.4384314,
+            46.9958311
+          ],
+          [
+            12.4387396,
+            46.9958133
+          ],
+          [
+            12.4391178,
+            46.9958024
+          ],
+          [
+            12.4392589,
+            46.9958033
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4392837,
+            46.9958028
+          ],
+          [
+            12.4392552,
+            46.9959433
+          ],
+          [
+            12.4392003,
+            46.9960726
+          ],
+          [
+            12.4391823,
+            46.9961546
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4392258,
+            46.9962601
+          ],
+          [
+            12.4393177,
+            46.9963534
+          ],
+          [
+            12.4396743,
+            46.9965678
+          ],
+          [
+            12.4402602,
+            46.9968578
+          ],
+          [
+            12.4407373,
+            46.9970028
+          ],
+          [
+            12.4411749,
+            46.9970432
+          ],
+          [
+            12.4417262,
+            46.9970213
+          ],
+          [
+            12.4419413,
+            46.99705
+          ],
+          [
+            12.4423913,
+            46.9972742
+          ],
+          [
+            12.4424951,
+            46.9973518
+          ],
+          [
+            12.4425767,
+            46.9974901
+          ],
+          [
+            12.4425717,
+            46.9975609
+          ],
+          [
+            12.4425074,
+            46.9976182
+          ],
+          [
+            12.4423987,
+            46.997657
+          ],
+          [
+            12.4422825,
+            46.997657
+          ],
+          [
+            12.4421193,
+            46.9976165
+          ],
+          [
+            12.4417411,
+            46.9974648
+          ],
+          [
+            12.4415433,
+            46.9974159
+          ],
+          [
+            12.4413974,
+            46.9974496
+          ],
+          [
+            12.4411811,
+            46.9975541
+          ],
+          [
+            12.4410167,
+            46.9976334
+          ],
+          [
+            12.4407398,
+            46.9978981
+          ],
+          [
+            12.4405247,
+            46.9980026
+          ],
+          [
+            12.4402726,
+            46.9980617
+          ],
+          [
+            12.4400254,
+            46.998092
+          ],
+          [
+            12.4398523,
+            46.9980903
+          ],
+          [
+            12.439746,
+            46.9980145
+          ],
+          [
+            12.4395828,
+            46.9976587
+          ],
+          [
+            12.4393752,
+            46.9970466
+          ],
+          [
+            12.4392911,
+            46.996787
+          ],
+          [
+            12.4392318,
+            46.9964582
+          ],
+          [
+            12.4392258,
+            46.9962601
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Habererfeldloipe",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4411811,
+            46.9975541
+          ],
+          [
+            12.441558,
+            46.997579
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4415955,
+            46.9986145
+          ],
+          [
+            12.4417056,
+            46.9985541
+          ],
+          [
+            12.4418131,
+            46.9984696
+          ],
+          [
+            12.441874,
+            46.9983196
+          ],
+          [
+            12.4419348,
+            46.998149
+          ],
+          [
+            12.4420618,
+            46.9979926
+          ],
+          [
+            12.4420915,
+            46.997956
+          ],
+          [
+            12.4421374,
+            46.9978974
+          ],
+          [
+            12.442124,
+            46.9978187
+          ],
+          [
+            12.4420218,
+            46.9977512
+          ],
+          [
+            12.4417941,
+            46.9976559
+          ],
+          [
+            12.4416436,
+            46.9975939
+          ],
+          [
+            12.441558,
+            46.997579
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4474942,
+            46.9974157
+          ],
+          [
+            12.4478397,
+            46.9972594
+          ],
+          [
+            12.4482881,
+            46.9971053
+          ],
+          [
+            12.4487712,
+            46.9969844
+          ],
+          [
+            12.4500329,
+            46.9966786
+          ],
+          [
+            12.4502623,
+            46.9966122
+          ],
+          [
+            12.4510305,
+            46.9963799
+          ],
+          [
+            12.4511869,
+            46.9963514
+          ],
+          [
+            12.4513155,
+            46.9963396
+          ],
+          [
+            12.4519481,
+            46.9963017
+          ],
+          [
+            12.4521844,
+            46.9963088
+          ],
+          [
+            12.4524555,
+            46.9963586
+          ],
+          [
+            12.4526502,
+            46.9964249
+          ],
+          [
+            12.4530221,
+            46.9965885
+          ],
+          [
+            12.4537172,
+            46.9969536
+          ],
+          [
+            12.4540266,
+            46.9970697
+          ],
+          [
+            12.4543637,
+            46.9971409
+          ],
+          [
+            12.4546661,
+            46.9971717
+          ],
+          [
+            12.4549164,
+            46.9971575
+          ],
+          [
+            12.4551754,
+            46.9971164
+          ],
+          [
+            12.4554874,
+            46.9970533
+          ],
+          [
+            12.4557912,
+            46.9969721
+          ],
+          [
+            12.4561135,
+            46.9968792
+          ],
+          [
+            12.4563922,
+            46.9967826
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4474942,
+            46.9974157
+          ],
+          [
+            12.4477026,
+            46.9974404
+          ],
+          [
+            12.4480241,
+            46.9973178
+          ],
+          [
+            12.4486881,
+            46.9971908
+          ],
+          [
+            12.4493151,
+            46.997043
+          ],
+          [
+            12.4500311,
+            46.9969843
+          ],
+          [
+            12.4506231,
+            46.9968364
+          ],
+          [
+            12.451136,
+            46.9968294
+          ],
+          [
+            12.4515525,
+            46.9968763
+          ],
+          [
+            12.4516799,
+            46.9969186
+          ],
+          [
+            12.4518347,
+            46.9971299
+          ],
+          [
+            12.4518382,
+            46.9974491
+          ],
+          [
+            12.4517487,
+            46.9978435
+          ],
+          [
+            12.4516764,
+            46.9979461
+          ],
+          [
+            12.4515559,
+            46.9979351
+          ],
+          [
+            12.4512427,
+            46.9978459
+          ],
+          [
+            12.450544,
+            46.9976416
+          ],
+          [
+            12.4500345,
+            46.9975337
+          ],
+          [
+            12.448878,
+            46.9975548
+          ],
+          [
+            12.4482722,
+            46.9975055
+          ],
+          [
+            12.4478281,
+            46.9974797
+          ],
+          [
+            12.4477026,
+            46.9974404
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Übungsloipe",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4524555,
+            46.9963586
+          ],
+          [
+            12.4523365,
+            46.996583
+          ],
+          [
+            12.4522865,
+            46.996943
+          ],
+          [
+            12.4522364,
+            46.997701
+          ],
+          [
+            12.4521253,
+            46.9978943
+          ],
+          [
+            12.4520086,
+            46.9979701
+          ],
+          [
+            12.4518252,
+            46.9979739
+          ],
+          [
+            12.4516764,
+            46.9979461
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4469442,
+            46.99721
+          ],
+          [
+            12.4470938,
+            46.9971859
+          ],
+          [
+            12.4475002,
+            46.9970524
+          ],
+          [
+            12.4480822,
+            46.9968612
+          ],
+          [
+            12.4485715,
+            46.9967225
+          ],
+          [
+            12.4490133,
+            46.9965902
+          ],
+          [
+            12.4493608,
+            46.9964548
+          ],
+          [
+            12.4499014,
+            46.9962963
+          ],
+          [
+            12.4505263,
+            46.9961378
+          ],
+          [
+            12.450921,
+            46.9960488
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3410468,
+            47.0165188
+          ],
+          [
+            12.3407605,
+            47.0164527
+          ],
+          [
+            12.340291,
+            47.0162932
+          ],
+          [
+            12.3399384,
+            47.0162197
+          ],
+          [
+            12.3394643,
+            47.0161525
+          ],
+          [
+            12.3390672,
+            47.0161189
+          ],
+          [
+            12.3387655,
+            47.0161043
+          ],
+          [
+            12.3384453,
+            47.0159899
+          ],
+          [
+            12.3377264,
+            47.0156477
+          ],
+          [
+            12.3373446,
+            47.0155071
+          ],
+          [
+            12.3371876,
+            47.0154546
+          ],
+          [
+            12.337026,
+            47.0154525
+          ],
+          [
+            12.3368875,
+            47.0154714
+          ],
+          [
+            12.3366873,
+            47.0155742
+          ],
+          [
+            12.336458,
+            47.0156813
+          ],
+          [
+            12.3362594,
+            47.0157537
+          ],
+          [
+            12.3359762,
+            47.0157946
+          ],
+          [
+            12.3357175,
+            47.0158125
+          ],
+          [
+            12.3353204,
+            47.0157967
+          ],
+          [
+            12.3349727,
+            47.0157263
+          ],
+          [
+            12.334717,
+            47.015676
+          ],
+          [
+            12.3343337,
+            47.0155795
+          ],
+          [
+            12.334189,
+            47.0155711
+          ],
+          [
+            12.3339442,
+            47.0156099
+          ],
+          [
+            12.3335532,
+            47.0157023
+          ],
+          [
+            12.3333362,
+            47.0157674
+          ],
+          [
+            12.3331237,
+            47.0158093
+          ],
+          [
+            12.3329683,
+            47.015802
+          ],
+          [
+            12.3328343,
+            47.0157611
+          ],
+          [
+            12.3326943,
+            47.0156897
+          ],
+          [
+            12.3325403,
+            47.0155438
+          ],
+          [
+            12.3323787,
+            47.0152541
+          ],
+          [
+            12.3324095,
+            47.0150516
+          ],
+          [
+            12.3325665,
+            47.0147378
+          ],
+          [
+            12.3326296,
+            47.0145814
+          ],
+          [
+            12.3326558,
+            47.0144481
+          ],
+          [
+            12.3326435,
+            47.0143106
+          ],
+          [
+            12.3326142,
+            47.0141517
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3413476,
+            47.0167487
+          ],
+          [
+            12.3413364,
+            47.0168964
+          ],
+          [
+            12.34115,
+            47.0171685
+          ],
+          [
+            12.3411205,
+            47.0172711
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3414443,
+            47.0165416
+          ],
+          [
+            12.3413476,
+            47.0167487
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3592524,
+            47.016236
+          ],
+          [
+            12.3591239,
+            47.0162269
+          ],
+          [
+            12.3588028,
+            47.0161895
+          ],
+          [
+            12.3584348,
+            47.0161437
+          ],
+          [
+            12.3581911,
+            47.016104
+          ],
+          [
+            12.3579895,
+            47.0160696
+          ],
+          [
+            12.3578586,
+            47.0160257
+          ],
+          [
+            12.357715,
+            47.0159582
+          ],
+          [
+            12.3574482,
+            47.0158026
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3207192,
+            47.0145649
+          ],
+          [
+            12.3205341,
+            47.0143576
+          ],
+          [
+            12.3204287,
+            47.014178
+          ],
+          [
+            12.3204104,
+            47.0140011
+          ],
+          [
+            12.3204984,
+            47.0137106
+          ],
+          [
+            12.3205228,
+            47.0135858
+          ],
+          [
+            12.3205978,
+            47.0134604
+          ],
+          [
+            12.3207465,
+            47.0133627
+          ],
+          [
+            12.3211335,
+            47.01331
+          ],
+          [
+            12.321381,
+            47.0132317
+          ],
+          [
+            12.3215768,
+            47.0131813
+          ],
+          [
+            12.3218091,
+            47.0131566
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3243741,
+            47.0144542
+          ],
+          [
+            12.3249078,
+            47.0144831
+          ],
+          [
+            12.3251019,
+            47.0145079
+          ],
+          [
+            12.325393,
+            47.0145162
+          ],
+          [
+            12.3257266,
+            47.0145658
+          ],
+          [
+            12.3259874,
+            47.0145906
+          ],
+          [
+            12.3261693,
+            47.0145741
+          ],
+          [
+            12.3263729,
+            47.014542
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4296122,
+            46.9985224
+          ],
+          [
+            12.429442,
+            46.998536
+          ],
+          [
+            12.4292647,
+            46.9985341
+          ],
+          [
+            12.4290823,
+            46.9985108
+          ],
+          [
+            12.4288719,
+            46.9984972
+          ],
+          [
+            12.4286695,
+            46.9985204
+          ],
+          [
+            12.4285893,
+            46.9985395
+          ],
+          [
+            12.428453,
+            46.9985751
+          ],
+          [
+            12.4282887,
+            46.998612
+          ],
+          [
+            12.4281764,
+            46.998627
+          ],
+          [
+            12.427978,
+            46.9986325
+          ],
+          [
+            12.4277355,
+            46.9986283
+          ],
+          [
+            12.4275701,
+            46.9986375
+          ],
+          [
+            12.4273688,
+            46.998653
+          ],
+          [
+            12.4272525,
+            46.9986666
+          ],
+          [
+            12.4271523,
+            46.9986803
+          ],
+          [
+            12.4271022,
+            46.9986885
+          ],
+          [
+            12.4270601,
+            46.9987036
+          ],
+          [
+            12.4270564,
+            46.9987253
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4032693,
+            47.012545
+          ],
+          [
+            12.4029894,
+            47.0125568
+          ],
+          [
+            12.4024232,
+            47.0125479
+          ],
+          [
+            12.4018984,
+            47.0125131
+          ],
+          [
+            12.4017187,
+            47.0125346
+          ],
+          [
+            12.4015618,
+            47.0125786
+          ],
+          [
+            12.4008362,
+            47.0128536
+          ],
+          [
+            12.4005509,
+            47.0129335
+          ],
+          [
+            12.4003388,
+            47.0129701
+          ],
+          [
+            12.400021,
+            47.0129804
+          ],
+          [
+            12.3995574,
+            47.0129543
+          ],
+          [
+            12.3990683,
+            47.0129387
+          ],
+          [
+            12.3988027,
+            47.0129591
+          ],
+          [
+            12.3985426,
+            47.0130234
+          ],
+          [
+            12.3984967,
+            47.013038
+          ],
+          [
+            12.3984506,
+            47.0130284
+          ],
+          [
+            12.3984142,
+            47.013017
+          ],
+          [
+            12.3983795,
+            47.0129913
+          ],
+          [
+            12.3983535,
+            47.0129635
+          ],
+          [
+            12.3983196,
+            47.0129277
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4037725,
+            47.0126892
+          ],
+          [
+            12.4039145,
+            47.0126589
+          ],
+          [
+            12.4039977,
+            47.01265
+          ],
+          [
+            12.4040582,
+            47.0126585
+          ],
+          [
+            12.4041169,
+            47.0126776
+          ],
+          [
+            12.4041478,
+            47.0127042
+          ],
+          [
+            12.4041812,
+            47.0127512
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4036723,
+            47.0126932
+          ],
+          [
+            12.4037725,
+            47.0126892
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3329064,
+            47.0133499
+          ],
+          [
+            12.3328155,
+            47.0135974
+          ],
+          [
+            12.3328062,
+            47.0136741
+          ],
+          [
+            12.3328128,
+            47.0137285
+          ],
+          [
+            12.3328281,
+            47.0137953
+          ],
+          [
+            12.332855,
+            47.0138598
+          ],
+          [
+            12.3328373,
+            47.0139752
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3178003,
+            47.020107
+          ],
+          [
+            12.3177621,
+            47.0200516
+          ],
+          [
+            12.3177443,
+            47.019976
+          ],
+          [
+            12.3177664,
+            47.0198026
+          ],
+          [
+            12.3178483,
+            47.0195386
+          ],
+          [
+            12.317808,
+            47.0192986
+          ],
+          [
+            12.3177485,
+            47.0191249
+          ],
+          [
+            12.3177463,
+            47.01892
+          ],
+          [
+            12.3177764,
+            47.0186132
+          ],
+          [
+            12.3178168,
+            47.0183416
+          ],
+          [
+            12.3178675,
+            47.0179446
+          ],
+          [
+            12.3179593,
+            47.0176556
+          ],
+          [
+            12.3180367,
+            47.0172437
+          ],
+          [
+            12.3181595,
+            47.0169561
+          ],
+          [
+            12.3181908,
+            47.0167999
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4583209,
+            46.9968336
+          ],
+          [
+            12.4589361,
+            46.9968495
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4392982,
+            46.9955104
+          ],
+          [
+            12.4393,
+            46.9954745
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4392758,
+            46.9957665
+          ],
+          [
+            12.4392982,
+            46.9955104
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4392589,
+            46.9958033
+          ],
+          [
+            12.439271,
+            46.9957858
+          ],
+          [
+            12.4392758,
+            46.9957665
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4393,
+            46.9954745
+          ],
+          [
+            12.4393019,
+            46.9954349
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4563601,
+            46.9967485
+          ],
+          [
+            12.4562122,
+            46.9966184
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4563922,
+            46.9967826
+          ],
+          [
+            12.4563601,
+            46.9967485
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "virgental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    }
+  ]
+}
