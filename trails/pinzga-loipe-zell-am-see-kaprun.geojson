@@ -1,0 +1,6521 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.8115848,
+            47.2992475
+          ],
+          [
+            12.8117985,
+            47.2992303
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Otto Wittschier Weg",
+        "grooming": "classic",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.8055872,
+            47.3021887
+          ],
+          [
+            12.8053773,
+            47.3022991
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Thomas-Bernhard-Weg",
+        "grooming": "classic",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.8118815,
+            47.2931153
+          ],
+          [
+            12.8117581,
+            47.2931344
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.8099173,
+            47.2931689
+          ],
+          [
+            12.8102148,
+            47.2931337
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.8117581,
+            47.2931344
+          ],
+          [
+            12.8102148,
+            47.2931337
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.8067983,
+            47.2921933
+          ],
+          [
+            12.8091927,
+            47.2930961
+          ],
+          [
+            12.8099173,
+            47.2931689
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.8053773,
+            47.3022991
+          ],
+          [
+            12.8053267,
+            47.3024781
+          ],
+          [
+            12.8046904,
+            47.3026874
+          ],
+          [
+            12.8036618,
+            47.3031177
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.8013401,
+            47.2991848
+          ],
+          [
+            12.8013039,
+            47.2990334
+          ],
+          [
+            12.801638,
+            47.2986749
+          ],
+          [
+            12.801212,
+            47.2982955
+          ],
+          [
+            12.8008351,
+            47.2977097
+          ],
+          [
+            12.8006219,
+            47.2972229
+          ],
+          [
+            12.800625,
+            47.2970024
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.800625,
+            47.2970024
+          ],
+          [
+            12.7988949,
+            47.2957351
+          ],
+          [
+            12.7987441,
+            47.2953747
+          ],
+          [
+            12.7989095,
+            47.2950543
+          ],
+          [
+            12.7997726,
+            47.2946284
+          ],
+          [
+            12.80113,
+            47.2942345
+          ],
+          [
+            12.8026838,
+            47.2936851
+          ],
+          [
+            12.8034042,
+            47.2933331
+          ],
+          [
+            12.8045466,
+            47.2925138
+          ],
+          [
+            12.8052284,
+            47.2920967
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.8115848,
+            47.2992475
+          ],
+          [
+            12.8114692,
+            47.2993596
+          ],
+          [
+            12.8113287,
+            47.2994549
+          ],
+          [
+            12.8100931,
+            47.2999977
+          ],
+          [
+            12.808357,
+            47.3007705
+          ],
+          [
+            12.8080537,
+            47.3009321
+          ],
+          [
+            12.8058104,
+            47.3021291
+          ],
+          [
+            12.8055872,
+            47.3021887
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.8067983,
+            47.2921933
+          ],
+          [
+            12.8070741,
+            47.2926463
+          ],
+          [
+            12.8069025,
+            47.2929455
+          ],
+          [
+            12.806063,
+            47.2938058
+          ],
+          [
+            12.8055361,
+            47.2943045
+          ],
+          [
+            12.8041941,
+            47.2946245
+          ],
+          [
+            12.8024049,
+            47.2947243
+          ],
+          [
+            12.8010813,
+            47.2956469
+          ],
+          [
+            12.800625,
+            47.2970024
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.8053773,
+            47.3022991
+          ],
+          [
+            12.8055761,
+            47.3017262
+          ],
+          [
+            12.8054453,
+            47.3016044
+          ],
+          [
+            12.8049309,
+            47.3014641
+          ],
+          [
+            12.8032328,
+            47.3007925
+          ],
+          [
+            12.8027481,
+            47.3004709
+          ],
+          [
+            12.8023297,
+            47.3000169
+          ],
+          [
+            12.8018904,
+            47.2995795
+          ],
+          [
+            12.8013401,
+            47.2991848
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.770768,
+            47.276685
+          ],
+          [
+            12.771165,
+            47.276729
+          ],
+          [
+            12.771626,
+            47.276685
+          ],
+          [
+            12.772238,
+            47.276692
+          ],
+          [
+            12.77257,
+            47.276772
+          ],
+          [
+            12.772796,
+            47.276925
+          ],
+          [
+            12.772828,
+            47.277246
+          ],
+          [
+            12.772764,
+            47.277566
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.763299,
+            47.2773434
+          ],
+          [
+            12.7632426,
+            47.2772882
+          ],
+          [
+            12.763212,
+            47.277229
+          ],
+          [
+            12.7630524,
+            47.2767429
+          ],
+          [
+            12.7629406,
+            47.2765148
+          ],
+          [
+            12.7627284,
+            47.2763188
+          ],
+          [
+            12.7625549,
+            47.2761834
+          ],
+          [
+            12.7623597,
+            47.2760683
+          ],
+          [
+            12.7618531,
+            47.2757816
+          ],
+          [
+            12.7614019,
+            47.2754938
+          ],
+          [
+            12.7610869,
+            47.2752547
+          ],
+          [
+            12.7610561,
+            47.2751412
+          ],
+          [
+            12.7611308,
+            47.2750657
+          ],
+          [
+            12.7612848,
+            47.2750271
+          ],
+          [
+            12.7619164,
+            47.2751379
+          ],
+          [
+            12.7625278,
+            47.275294
+          ],
+          [
+            12.7630341,
+            47.2754383
+          ],
+          [
+            12.7633876,
+            47.2755611
+          ],
+          [
+            12.7636416,
+            47.2756264
+          ],
+          [
+            12.7639028,
+            47.2756882
+          ],
+          [
+            12.7641636,
+            47.2757221
+          ],
+          [
+            12.7647832,
+            47.2757887
+          ],
+          [
+            12.7653651,
+            47.2758433
+          ],
+          [
+            12.765721,
+            47.2758593
+          ],
+          [
+            12.7661514,
+            47.2758705
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.772581,
+            47.278039
+          ],
+          [
+            12.77301,
+            47.278272
+          ],
+          [
+            12.773665,
+            47.278614
+          ],
+          [
+            12.774328,
+            47.278872
+          ],
+          [
+            12.775165,
+            47.279032
+          ],
+          [
+            12.776474,
+            47.279178
+          ],
+          [
+            12.777804,
+            47.279193
+          ],
+          [
+            12.779285,
+            47.279222
+          ],
+          [
+            12.779845,
+            47.279262
+          ],
+          [
+            12.780424,
+            47.279429
+          ],
+          [
+            12.780885,
+            47.279655
+          ],
+          [
+            12.781454,
+            47.279873
+          ],
+          [
+            12.782033,
+            47.280084
+          ],
+          [
+            12.782623,
+            47.280259
+          ],
+          [
+            12.783192,
+            47.280332
+          ],
+          [
+            12.7842,
+            47.280397
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Schlossloipe No. 1",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7661514,
+            47.2758705
+          ],
+          [
+            12.766239,
+            47.2753814
+          ],
+          [
+            12.7662842,
+            47.2749863
+          ],
+          [
+            12.7663024,
+            47.2743855
+          ],
+          [
+            12.7662549,
+            47.2735646
+          ],
+          [
+            12.7662776,
+            47.2734797
+          ],
+          [
+            12.7663454,
+            47.2734094
+          ],
+          [
+            12.766453,
+            47.2733622
+          ],
+          [
+            12.766566,
+            47.2733405
+          ],
+          [
+            12.7666811,
+            47.2733524
+          ],
+          [
+            12.766781,
+            47.2733989
+          ],
+          [
+            12.7669126,
+            47.2735561
+          ],
+          [
+            12.7671574,
+            47.2740679
+          ],
+          [
+            12.767239,
+            47.2741906
+          ],
+          [
+            12.7673261,
+            47.2742418
+          ],
+          [
+            12.7674414,
+            47.2742646
+          ],
+          [
+            12.7675575,
+            47.2742681
+          ],
+          [
+            12.767765,
+            47.2742382
+          ],
+          [
+            12.76783,
+            47.2742384
+          ],
+          [
+            12.7678998,
+            47.274281
+          ],
+          [
+            12.7679721,
+            47.2743784
+          ],
+          [
+            12.7681063,
+            47.2746172
+          ],
+          [
+            12.7683159,
+            47.2750138
+          ],
+          [
+            12.768444,
+            47.2751805
+          ],
+          [
+            12.7685524,
+            47.2752764
+          ],
+          [
+            12.7686842,
+            47.2753471
+          ],
+          [
+            12.7688306,
+            47.2753801
+          ],
+          [
+            12.7690526,
+            47.2753916
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7696633,
+            47.278772
+          ],
+          [
+            12.7694943,
+            47.2788314
+          ],
+          [
+            12.7693409,
+            47.2788473
+          ],
+          [
+            12.7686705,
+            47.2788072
+          ],
+          [
+            12.7676405,
+            47.2787425
+          ],
+          [
+            12.7666322,
+            47.2786934
+          ],
+          [
+            12.7661522,
+            47.2786834
+          ],
+          [
+            12.7657861,
+            47.2786802
+          ],
+          [
+            12.7656668,
+            47.2786516
+          ],
+          [
+            12.7655532,
+            47.2786002
+          ],
+          [
+            12.7653527,
+            47.2784327
+          ],
+          [
+            12.7650654,
+            47.278209
+          ],
+          [
+            12.7646286,
+            47.2779335
+          ],
+          [
+            12.7641057,
+            47.2776938
+          ],
+          [
+            12.7633948,
+            47.2773942
+          ],
+          [
+            12.763299,
+            47.2773434
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7842,
+            47.280397
+          ],
+          [
+            12.784115,
+            47.280907
+          ],
+          [
+            12.783904,
+            47.2816372
+          ],
+          [
+            12.783053,
+            47.281766
+          ],
+          [
+            12.7829985,
+            47.2817725
+          ],
+          [
+            12.782421,
+            47.2818413
+          ],
+          [
+            12.781711,
+            47.281926
+          ],
+          [
+            12.780606,
+            47.282079
+          ],
+          [
+            12.77992,
+            47.282275
+          ],
+          [
+            12.779297,
+            47.282435
+          ],
+          [
+            12.778589,
+            47.282581
+          ],
+          [
+            12.777978,
+            47.28269
+          ],
+          [
+            12.777119,
+            47.282792
+          ],
+          [
+            12.776132,
+            47.282923
+          ],
+          [
+            12.77536,
+            47.282988
+          ],
+          [
+            12.775102,
+            47.282988
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Schlossloipe No. 1",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.775102,
+            47.282988
+          ],
+          [
+            12.774673,
+            47.282785
+          ],
+          [
+            12.774212,
+            47.282624
+          ],
+          [
+            12.773665,
+            47.28253
+          ],
+          [
+            12.77286,
+            47.282413
+          ],
+          [
+            12.772045,
+            47.282304
+          ],
+          [
+            12.77138,
+            47.282261
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Schlossloipe No. 1",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7690526,
+            47.2753916
+          ],
+          [
+            12.7694384,
+            47.2753808
+          ],
+          [
+            12.7704562,
+            47.2754119
+          ],
+          [
+            12.7706511,
+            47.2754404
+          ],
+          [
+            12.7707769,
+            47.275506
+          ],
+          [
+            12.7708503,
+            47.2755997
+          ],
+          [
+            12.770875,
+            47.275848
+          ],
+          [
+            12.770854,
+            47.276212
+          ],
+          [
+            12.770768,
+            47.276685
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.77138,
+            47.282261
+          ],
+          [
+            12.771133,
+            47.282115
+          ],
+          [
+            12.770918,
+            47.281795
+          ],
+          [
+            12.770596,
+            47.281307
+          ],
+          [
+            12.770264,
+            47.280557
+          ],
+          [
+            12.769996,
+            47.279764
+          ],
+          [
+            12.769877,
+            47.279284
+          ],
+          [
+            12.769867,
+            47.278956
+          ],
+          [
+            12.7696633,
+            47.278772
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Schlossloipe No. 1",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7706749,
+            47.2772067
+          ],
+          [
+            12.7700084,
+            47.2785682
+          ],
+          [
+            12.7699234,
+            47.2786384
+          ],
+          [
+            12.7696633,
+            47.278772
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7661514,
+            47.2758705
+          ],
+          [
+            12.7666843,
+            47.2759396
+          ],
+          [
+            12.7673538,
+            47.2760638
+          ],
+          [
+            12.7675547,
+            47.2761271
+          ],
+          [
+            12.7677438,
+            47.2762427
+          ],
+          [
+            12.7679668,
+            47.2764344
+          ],
+          [
+            12.7682651,
+            47.2767711
+          ],
+          [
+            12.7684096,
+            47.2769742
+          ],
+          [
+            12.768462,
+            47.2770036
+          ],
+          [
+            12.7685192,
+            47.277014
+          ],
+          [
+            12.7691401,
+            47.2769778
+          ],
+          [
+            12.7702481,
+            47.2770031
+          ],
+          [
+            12.7703765,
+            47.2770207
+          ],
+          [
+            12.7704765,
+            47.277066
+          ],
+          [
+            12.7706749,
+            47.2772067
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Schlossloipe No. 1",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.785125,
+            47.291383
+          ],
+          [
+            12.784138,
+            47.291572
+          ],
+          [
+            12.783022,
+            47.291732
+          ],
+          [
+            12.782485,
+            47.291718
+          ],
+          [
+            12.782121,
+            47.2915
+          ],
+          [
+            12.781863,
+            47.290932
+          ],
+          [
+            12.781692,
+            47.290626
+          ],
+          [
+            12.78138,
+            47.290364
+          ],
+          [
+            12.781037,
+            47.28992
+          ],
+          [
+            12.780865,
+            47.289768
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Golf course track No. 4",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.775201,
+            47.292555
+          ],
+          [
+            12.774814,
+            47.292351
+          ],
+          [
+            12.774493,
+            47.292082
+          ],
+          [
+            12.773956,
+            47.291769
+          ],
+          [
+            12.773334,
+            47.291718
+          ],
+          [
+            12.77299,
+            47.29155
+          ],
+          [
+            12.773044,
+            47.291179
+          ],
+          [
+            12.773033,
+            47.290946
+          ],
+          [
+            12.772937,
+            47.290801
+          ],
+          [
+            12.77283,
+            47.290175
+          ],
+          [
+            12.772733,
+            47.289928
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Golf course track No. 4",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.780865,
+            47.289768
+          ],
+          [
+            12.780544,
+            47.289768
+          ],
+          [
+            12.78005,
+            47.289833
+          ],
+          [
+            12.77946,
+            47.290182
+          ],
+          [
+            12.778891,
+            47.290546
+          ],
+          [
+            12.778666,
+            47.290794
+          ],
+          [
+            12.778344,
+            47.290917
+          ],
+          [
+            12.777904,
+            47.291048
+          ],
+          [
+            12.777303,
+            47.291245
+          ],
+          [
+            12.776982,
+            47.291441
+          ],
+          [
+            12.776413,
+            47.29163
+          ],
+          [
+            12.775941,
+            47.291943
+          ],
+          [
+            12.77563,
+            47.29214
+          ],
+          [
+            12.775201,
+            47.292555
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Golf course track No. 4",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7839322,
+            47.2824913
+          ],
+          [
+            12.783848,
+            47.282664
+          ],
+          [
+            12.783666,
+            47.282854
+          ],
+          [
+            12.783548,
+            47.283094
+          ],
+          [
+            12.78344,
+            47.283443
+          ],
+          [
+            12.783451,
+            47.283894
+          ],
+          [
+            12.783505,
+            47.284397
+          ],
+          [
+            12.783569,
+            47.285015
+          ],
+          [
+            12.783591,
+            47.285605
+          ],
+          [
+            12.783687,
+            47.286245
+          ],
+          [
+            12.783923,
+            47.287046
+          ],
+          [
+            12.784331,
+            47.288516
+          ],
+          [
+            12.784696,
+            47.289768
+          ],
+          [
+            12.784803,
+            47.290088
+          ],
+          [
+            12.785125,
+            47.291383
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Golf course track No. 4",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7712986,
+            47.2848662
+          ],
+          [
+            12.771467,
+            47.284848
+          ],
+          [
+            12.771735,
+            47.284979
+          ],
+          [
+            12.772079,
+            47.285139
+          ],
+          [
+            12.77269,
+            47.285175
+          ],
+          [
+            12.773055,
+            47.285204
+          ],
+          [
+            12.774128,
+            47.285335
+          ],
+          [
+            12.774568,
+            47.28527
+          ],
+          [
+            12.775072,
+            47.28519
+          ],
+          [
+            12.77549,
+            47.285212
+          ],
+          [
+            12.775866,
+            47.285343
+          ],
+          [
+            12.776284,
+            47.285568
+          ],
+          [
+            12.776735,
+            47.285714
+          ],
+          [
+            12.777336,
+            47.285787
+          ],
+          [
+            12.778054,
+            47.285845
+          ],
+          [
+            12.778312,
+            47.285867
+          ],
+          [
+            12.778527,
+            47.286085
+          ],
+          [
+            12.778677,
+            47.286253
+          ],
+          [
+            12.778891,
+            47.286369
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Golf course track No. 4",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.766789,
+            47.288821
+          ],
+          [
+            12.766263,
+            47.287337
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Golf course track No. 4",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.778891,
+            47.286369
+          ],
+          [
+            12.779138,
+            47.28634
+          ],
+          [
+            12.779514,
+            47.286041
+          ],
+          [
+            12.779868,
+            47.285881
+          ],
+          [
+            12.780286,
+            47.285634
+          ],
+          [
+            12.78049,
+            47.285365
+          ],
+          [
+            12.780737,
+            47.284899
+          ],
+          [
+            12.780747,
+            47.284586
+          ],
+          [
+            12.781005,
+            47.284397
+          ],
+          [
+            12.781316,
+            47.284368
+          ],
+          [
+            12.781713,
+            47.284171
+          ],
+          [
+            12.781852,
+            47.283945
+          ],
+          [
+            12.781949,
+            47.283603
+          ],
+          [
+            12.782013,
+            47.283087
+          ],
+          [
+            12.782024,
+            47.282708
+          ],
+          [
+            12.782153,
+            47.282563
+          ],
+          [
+            12.782539,
+            47.282482
+          ],
+          [
+            12.782958,
+            47.282439
+          ],
+          [
+            12.783333,
+            47.282424
+          ],
+          [
+            12.7838269,
+            47.282402
+          ],
+          [
+            12.7838808,
+            47.2824377
+          ],
+          [
+            12.7839322,
+            47.2824913
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Golf course track No. 4",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.772733,
+            47.289928
+          ],
+          [
+            12.772969,
+            47.289615
+          ],
+          [
+            12.773473,
+            47.288952
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Golf course track No. 4",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.769697,
+            47.288298
+          ],
+          [
+            12.769225,
+            47.288429
+          ],
+          [
+            12.768731,
+            47.28853
+          ],
+          [
+            12.767808,
+            47.28869
+          ],
+          [
+            12.766789,
+            47.288821
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Golf course track No. 4",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.773473,
+            47.288952
+          ],
+          [
+            12.773452,
+            47.288647
+          ],
+          [
+            12.773559,
+            47.288305
+          ],
+          [
+            12.773559,
+            47.287992
+          ],
+          [
+            12.77343,
+            47.287512
+          ],
+          [
+            12.773216,
+            47.287206
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Golf course track No. 4",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.766263,
+            47.287337
+          ],
+          [
+            12.766993,
+            47.287017
+          ],
+          [
+            12.7695661,
+            47.2858912
+          ],
+          [
+            12.7700259,
+            47.2856511
+          ],
+          [
+            12.7702918,
+            47.2854916
+          ],
+          [
+            12.7707021,
+            47.2852104
+          ],
+          [
+            12.7712986,
+            47.2848662
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Golf course track No. 4",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.773216,
+            47.287206
+          ],
+          [
+            12.772851,
+            47.28722
+          ],
+          [
+            12.772186,
+            47.287271
+          ],
+          [
+            12.771349,
+            47.28722
+          ],
+          [
+            12.770877,
+            47.28722
+          ],
+          [
+            12.770255,
+            47.287373
+          ],
+          [
+            12.769783,
+            47.287643
+          ],
+          [
+            12.769654,
+            47.288021
+          ],
+          [
+            12.769697,
+            47.288298
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Golf course track No. 4",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7633394,
+            47.2784092
+          ],
+          [
+            12.763284,
+            47.2784942
+          ],
+          [
+            12.763063,
+            47.2787321
+          ],
+          [
+            12.762878,
+            47.2789026
+          ],
+          [
+            12.7628504,
+            47.2789888
+          ],
+          [
+            12.7629084,
+            47.2791612
+          ],
+          [
+            12.7630078,
+            47.2800137
+          ],
+          [
+            12.7630133,
+            47.2805028
+          ],
+          [
+            12.7630547,
+            47.2809299
+          ],
+          [
+            12.7630492,
+            47.2814133
+          ],
+          [
+            12.7630188,
+            47.2818836
+          ],
+          [
+            12.7629746,
+            47.2821103
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7633876,
+            47.2755611
+          ],
+          [
+            12.7634423,
+            47.2757259
+          ],
+          [
+            12.7634493,
+            47.2758685
+          ],
+          [
+            12.7633699,
+            47.2763279
+          ],
+          [
+            12.7633326,
+            47.2765862
+          ],
+          [
+            12.7632789,
+            47.2766337
+          ],
+          [
+            12.7632228,
+            47.2766464
+          ],
+          [
+            12.7631575,
+            47.2766448
+          ],
+          [
+            12.7631014,
+            47.2766179
+          ],
+          [
+            12.7629406,
+            47.2765148
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.772764,
+            47.277566
+          ],
+          [
+            12.772646,
+            47.277857
+          ],
+          [
+            12.772581,
+            47.278039
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Schlossloipe No. 1",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7629746,
+            47.2821103
+          ],
+          [
+            12.7629187,
+            47.2822112
+          ],
+          [
+            12.7627617,
+            47.2824076
+          ],
+          [
+            12.7623038,
+            47.2829252
+          ],
+          [
+            12.7613055,
+            47.2834528
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.763299,
+            47.2773434
+          ],
+          [
+            12.7630891,
+            47.2776704
+          ],
+          [
+            12.7630609,
+            47.2777643
+          ],
+          [
+            12.7630965,
+            47.2778781
+          ],
+          [
+            12.7633495,
+            47.2782419
+          ],
+          [
+            12.7633625,
+            47.2783088
+          ],
+          [
+            12.7633394,
+            47.2784092
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.772764,
+            47.277566
+          ],
+          [
+            12.772665,
+            47.277639
+          ],
+          [
+            12.7725268,
+            47.2777362
+          ],
+          [
+            12.7721176,
+            47.2778195
+          ],
+          [
+            12.7717903,
+            47.2777639
+          ],
+          [
+            12.7712941,
+            47.2776112
+          ],
+          [
+            12.7710905,
+            47.2774991
+          ],
+          [
+            12.7709338,
+            47.2773923
+          ],
+          [
+            12.7706749,
+            47.2772067
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.8052284,
+            47.2920967
+          ],
+          [
+            12.8059874,
+            47.2920591
+          ],
+          [
+            12.8067983,
+            47.2921933
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.8052284,
+            47.2920967
+          ],
+          [
+            12.8057666,
+            47.2918011
+          ],
+          [
+            12.8062442,
+            47.2914041
+          ],
+          [
+            12.806703,
+            47.2911437
+          ],
+          [
+            12.8077799,
+            47.2907912
+          ],
+          [
+            12.8081872,
+            47.2907182
+          ],
+          [
+            12.8090614,
+            47.2906774
+          ],
+          [
+            12.8094233,
+            47.2905751
+          ],
+          [
+            12.8099477,
+            47.2905465
+          ],
+          [
+            12.8097581,
+            47.2907514
+          ],
+          [
+            12.8096808,
+            47.2909435
+          ],
+          [
+            12.809847,
+            47.2911356
+          ],
+          [
+            12.8101397,
+            47.291161
+          ],
+          [
+            12.8104393,
+            47.2909864
+          ],
+          [
+            12.8108162,
+            47.2904783
+          ],
+          [
+            12.811474,
+            47.2902925
+          ],
+          [
+            12.8123291,
+            47.2902399
+          ],
+          [
+            12.8130746,
+            47.2906562
+          ],
+          [
+            12.8141893,
+            47.2917776
+          ],
+          [
+            12.8142253,
+            47.2917992
+          ],
+          [
+            12.8146594,
+            47.2920662
+          ],
+          [
+            12.8149215,
+            47.2924425
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.8149215,
+            47.2924425
+          ],
+          [
+            12.8151924,
+            47.2928386
+          ],
+          [
+            12.8153579,
+            47.2933057
+          ],
+          [
+            12.8156612,
+            47.29385
+          ],
+          [
+            12.8159829,
+            47.2952426
+          ],
+          [
+            12.8159696,
+            47.29586
+          ],
+          [
+            12.8157975,
+            47.2974026
+          ],
+          [
+            12.8156882,
+            47.2984219
+          ],
+          [
+            12.8156915,
+            47.298752
+          ],
+          [
+            12.815579,
+            47.2991157
+          ],
+          [
+            12.8152711,
+            47.2994098
+          ],
+          [
+            12.815089,
+            47.2995176
+          ],
+          [
+            12.8146453,
+            47.2995019
+          ],
+          [
+            12.8137382,
+            47.2993447
+          ],
+          [
+            12.8124371,
+            47.2991875
+          ],
+          [
+            12.8117985,
+            47.2992303
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.8118815,
+            47.2931153
+          ],
+          [
+            12.8121551,
+            47.2930802
+          ],
+          [
+            12.8124678,
+            47.2929388
+          ],
+          [
+            12.8127392,
+            47.2928303
+          ],
+          [
+            12.8132264,
+            47.2926856
+          ],
+          [
+            12.8134275,
+            47.2926659
+          ],
+          [
+            12.8145983,
+            47.2924976
+          ],
+          [
+            12.8149215,
+            47.2924425
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.78198,
+            47.31305
+          ],
+          [
+            12.78202,
+            47.31309
+          ],
+          [
+            12.7821414,
+            47.3133859
+          ],
+          [
+            12.7821849,
+            47.3136947
+          ],
+          [
+            12.7821892,
+            47.3139697
+          ],
+          [
+            12.782067,
+            47.3141926
+          ],
+          [
+            12.7818761,
+            47.3143767
+          ],
+          [
+            12.7815918,
+            47.3145638
+          ],
+          [
+            12.78133,
+            47.31469
+          ],
+          [
+            12.7809582,
+            47.3147612
+          ],
+          [
+            12.7806025,
+            47.3147515
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7791362,
+            47.313532
+          ],
+          [
+            12.77918,
+            47.3135
+          ],
+          [
+            12.77949,
+            47.31328
+          ],
+          [
+            12.7798,
+            47.31306
+          ],
+          [
+            12.78006,
+            47.31298
+          ],
+          [
+            12.7802539,
+            47.3129168
+          ],
+          [
+            12.7807582,
+            47.3127071
+          ],
+          [
+            12.7809808,
+            47.3126706
+          ],
+          [
+            12.7812448,
+            47.3126771
+          ],
+          [
+            12.7815918,
+            47.3128036
+          ],
+          [
+            12.7817905,
+            47.3129115
+          ],
+          [
+            12.78198,
+            47.31305
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.777711,
+            47.314294
+          ],
+          [
+            12.776024,
+            47.314395
+          ],
+          [
+            12.775594,
+            47.314395
+          ],
+          [
+            12.775122,
+            47.314512
+          ],
+          [
+            12.774641,
+            47.314494
+          ],
+          [
+            12.774169,
+            47.314399
+          ],
+          [
+            12.773772,
+            47.314326
+          ],
+          [
+            12.773482,
+            47.31437
+          ],
+          [
+            12.773,
+            47.31461
+          ],
+          [
+            12.772528,
+            47.314799
+          ],
+          [
+            12.77212,
+            47.314945
+          ],
+          [
+            12.7717536,
+            47.3151586
+          ],
+          [
+            12.7715271,
+            47.3151282
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.77399,
+            47.31425
+          ],
+          [
+            12.77423,
+            47.31428
+          ],
+          [
+            12.77462,
+            47.31437
+          ],
+          [
+            12.7749,
+            47.31439
+          ],
+          [
+            12.77507,
+            47.31439
+          ],
+          [
+            12.77529,
+            47.31436
+          ],
+          [
+            12.77549,
+            47.3143
+          ],
+          [
+            12.77562,
+            47.31427
+          ],
+          [
+            12.77578,
+            47.31427
+          ],
+          [
+            12.77642,
+            47.31427
+          ],
+          [
+            12.77679,
+            47.31427
+          ],
+          [
+            12.77717,
+            47.31428
+          ],
+          [
+            12.77753,
+            47.31425
+          ],
+          [
+            12.77793,
+            47.31413
+          ],
+          [
+            12.7782996,
+            47.3139764
+          ],
+          [
+            12.7786,
+            47.31386
+          ],
+          [
+            12.77886,
+            47.31372
+          ],
+          [
+            12.7791362,
+            47.313532
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7795394,
+            47.3143523
+          ],
+          [
+            12.7794154,
+            47.3141933
+          ],
+          [
+            12.7793603,
+            47.3141103
+          ],
+          [
+            12.7793392,
+            47.3140235
+          ],
+          [
+            12.7793446,
+            47.3139268
+          ],
+          [
+            12.7793737,
+            47.313823
+          ],
+          [
+            12.7794339,
+            47.313717
+          ],
+          [
+            12.7795799,
+            47.3135576
+          ],
+          [
+            12.7797379,
+            47.3134328
+          ],
+          [
+            12.7799221,
+            47.3133054
+          ],
+          [
+            12.7802961,
+            47.3131574
+          ],
+          [
+            12.7807349,
+            47.312935
+          ],
+          [
+            12.7809203,
+            47.3128913
+          ],
+          [
+            12.7810672,
+            47.3128894
+          ],
+          [
+            12.7813047,
+            47.3129422
+          ],
+          [
+            12.7814276,
+            47.3129975
+          ],
+          [
+            12.7815373,
+            47.3130723
+          ],
+          [
+            12.7816929,
+            47.313237
+          ],
+          [
+            12.7817891,
+            47.3133587
+          ],
+          [
+            12.7818493,
+            47.3135297
+          ],
+          [
+            12.781891,
+            47.3137077
+          ],
+          [
+            12.7819077,
+            47.3138804
+          ],
+          [
+            12.7818914,
+            47.314005
+          ],
+          [
+            12.7818129,
+            47.3141646
+          ],
+          [
+            12.7816545,
+            47.3143258
+          ],
+          [
+            12.7813989,
+            47.3144832
+          ],
+          [
+            12.7811883,
+            47.3145729
+          ],
+          [
+            12.7810861,
+            47.3145983
+          ],
+          [
+            12.7809825,
+            47.3146241
+          ],
+          [
+            12.7805309,
+            47.3146529
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7806025,
+            47.3147515
+          ],
+          [
+            12.7801436,
+            47.3145845
+          ],
+          [
+            12.7795394,
+            47.3143523
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.77564,
+            47.31646
+          ],
+          [
+            12.7755116,
+            47.3164189
+          ],
+          [
+            12.7756208,
+            47.3163537
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7805309,
+            47.3146529
+          ],
+          [
+            12.7799888,
+            47.3148199
+          ],
+          [
+            12.7793747,
+            47.3148978
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.778441,
+            47.315014
+          ],
+          [
+            12.778291,
+            47.314548
+          ],
+          [
+            12.777711,
+            47.314294
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.77727,
+            47.31587
+          ],
+          [
+            12.77697,
+            47.31607
+          ],
+          [
+            12.77661,
+            47.31626
+          ],
+          [
+            12.77617,
+            47.31635
+          ],
+          [
+            12.77564,
+            47.31646
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7756208,
+            47.3163537
+          ],
+          [
+            12.776102,
+            47.316265
+          ],
+          [
+            12.77651,
+            47.316185
+          ],
+          [
+            12.776971,
+            47.315879
+          ],
+          [
+            12.777647,
+            47.315472
+          ],
+          [
+            12.778441,
+            47.315014
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7793747,
+            47.3148978
+          ],
+          [
+            12.77913,
+            47.31494
+          ],
+          [
+            12.77875,
+            47.31506
+          ],
+          [
+            12.77841,
+            47.31517
+          ],
+          [
+            12.77813,
+            47.31534
+          ],
+          [
+            12.77784,
+            47.31551
+          ],
+          [
+            12.77758,
+            47.31567
+          ],
+          [
+            12.77727,
+            47.31587
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.7715271,
+            47.3151282
+          ],
+          [
+            12.7719426,
+            47.3149636
+          ],
+          [
+            12.7721228,
+            47.3148688
+          ],
+          [
+            12.77254,
+            47.31469
+          ],
+          [
+            12.77297,
+            47.31451
+          ],
+          [
+            12.77342,
+            47.31428
+          ],
+          [
+            12.77359,
+            47.31421
+          ],
+          [
+            12.77369,
+            47.3142
+          ],
+          [
+            12.77399,
+            47.31425
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.6502657,
+            47.278772
+          ],
+          [
+            12.6529058,
+            47.2796082
+          ],
+          [
+            12.6541417,
+            47.2797145
+          ],
+          [
+            12.6549194,
+            47.2798178
+          ],
+          [
+            12.655442,
+            47.2801193
+          ],
+          [
+            12.655587,
+            47.2801738
+          ],
+          [
+            12.6557371,
+            47.2801958
+          ],
+          [
+            12.6559337,
+            47.2802056
+          ],
+          [
+            12.6578035,
+            47.2801359
+          ],
+          [
+            12.6603355,
+            47.2798812
+          ],
+          [
+            12.6620414,
+            47.2791096
+          ],
+          [
+            12.6641765,
+            47.2790987
+          ],
+          [
+            12.6642996,
+            47.2790867
+          ],
+          [
+            12.6643359,
+            47.2790697
+          ],
+          [
+            12.6643862,
+            47.2790528
+          ],
+          [
+            12.6645237,
+            47.2790112
+          ],
+          [
+            12.664556,
+            47.2789946
+          ],
+          [
+            12.6645814,
+            47.2789766
+          ],
+          [
+            12.6646076,
+            47.2789526
+          ],
+          [
+            12.6646673,
+            47.2789033
+          ],
+          [
+            12.6647124,
+            47.278873
+          ],
+          [
+            12.6648524,
+            47.2788772
+          ],
+          [
+            12.6649461,
+            47.2788762
+          ],
+          [
+            12.6652715,
+            47.2789066
+          ],
+          [
+            12.6657177,
+            47.2790226
+          ],
+          [
+            12.6661823,
+            47.2791309
+          ],
+          [
+            12.6662929,
+            47.2791479
+          ],
+          [
+            12.666446,
+            47.2791575
+          ],
+          [
+            12.6683124,
+            47.2789786
+          ],
+          [
+            12.6720139,
+            47.2786438
+          ],
+          [
+            12.6741114,
+            47.2784363
+          ],
+          [
+            12.6748892,
+            47.2785383
+          ],
+          [
+            12.6772028,
+            47.2779869
+          ],
+          [
+            12.6774212,
+            47.2779232
+          ],
+          [
+            12.6809885,
+            47.2781816
+          ],
+          [
+            12.6815464,
+            47.2780433
+          ],
+          [
+            12.6823726,
+            47.2780651
+          ],
+          [
+            12.6846685,
+            47.2786074
+          ],
+          [
+            12.6866641,
+            47.2791861
+          ],
+          [
+            12.6871308,
+            47.2787166
+          ],
+          [
+            12.6881769,
+            47.277774
+          ],
+          [
+            12.6897057,
+            47.2777958
+          ],
+          [
+            12.6916852,
+            47.2781416
+          ],
+          [
+            12.6941957,
+            47.2789422
+          ],
+          [
+            12.6949307,
+            47.2795609
+          ],
+          [
+            12.69551,
+            47.2795973
+          ],
+          [
+            12.696143,
+            47.2792516
+          ],
+          [
+            12.6973232,
+            47.2794372
+          ],
+          [
+            12.6989432,
+            47.2801468
+          ],
+          [
+            12.6995809,
+            47.2803309
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Pinzga Loipe",
+        "grooming": "classic;skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1750223,
+            47.2163424
+          ],
+          [
+            12.1751721,
+            47.2163354
+          ],
+          [
+            12.1755411,
+            47.2163471
+          ],
+          [
+            12.1757643,
+            47.2163471
+          ],
+          [
+            12.1758992,
+            47.2161932
+          ],
+          [
+            12.1758047,
+            47.2159716
+          ],
+          [
+            12.175058,
+            47.2155635
+          ],
+          [
+            12.1745939,
+            47.2151097
+          ],
+          [
+            12.1744915,
+            47.2148523
+          ],
+          [
+            12.1744192,
+            47.2146372
+          ],
+          [
+            12.1743199,
+            47.2144617
+          ],
+          [
+            12.1741482,
+            47.214337
+          ],
+          [
+            12.1738336,
+            47.2142364
+          ],
+          [
+            12.1732864,
+            47.2140089
+          ],
+          [
+            12.1729581,
+            47.2138155
+          ],
+          [
+            12.1728079,
+            47.2135914
+          ],
+          [
+            12.1726891,
+            47.2133423
+          ],
+          [
+            12.1721569,
+            47.2127651
+          ],
+          [
+            12.1719274,
+            47.2127997
+          ],
+          [
+            12.1717948,
+            47.212783
+          ],
+          [
+            12.1715462,
+            47.2127516
+          ],
+          [
+            12.1714693,
+            47.2127371
+          ],
+          [
+            12.17096,
+            47.21245
+          ],
+          [
+            12.1707737,
+            47.212382
+          ],
+          [
+            12.1706533,
+            47.2123673
+          ],
+          [
+            12.170528,
+            47.2123742
+          ],
+          [
+            12.1702389,
+            47.2122377
+          ],
+          [
+            12.1700758,
+            47.2119986
+          ],
+          [
+            12.1700326,
+            47.2118669
+          ],
+          [
+            12.1700423,
+            47.2116945
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.261143,
+            47.2424045
+          ],
+          [
+            12.2569656,
+            47.2436042
+          ],
+          [
+            12.2531419,
+            47.2443787
+          ],
+          [
+            12.2523705,
+            47.2444097
+          ],
+          [
+            12.2516287,
+            47.2442766
+          ],
+          [
+            12.2504381,
+            47.2437396
+          ],
+          [
+            12.2495273,
+            47.2434295
+          ],
+          [
+            12.2483072,
+            47.2433272
+          ],
+          [
+            12.2477957,
+            47.2433309
+          ],
+          [
+            12.2464217,
+            47.243833
+          ],
+          [
+            12.2441855,
+            47.2441941
+          ],
+          [
+            12.2428703,
+            47.2442018
+          ],
+          [
+            12.24264,
+            47.2440532
+          ],
+          [
+            12.2420212,
+            47.2440783
+          ],
+          [
+            12.2413637,
+            47.2440127
+          ],
+          [
+            12.2402129,
+            47.2437506
+          ],
+          [
+            12.2394154,
+            47.2437359
+          ],
+          [
+            12.2386397,
+            47.2438209
+          ],
+          [
+            12.2376482,
+            47.2438636
+          ],
+          [
+            12.2349251,
+            47.2437105
+          ],
+          [
+            12.2340865,
+            47.2438513
+          ],
+          [
+            12.2319225,
+            47.2451919
+          ],
+          [
+            12.2316339,
+            47.2451796
+          ],
+          [
+            12.230558,
+            47.2449268
+          ],
+          [
+            12.2295453,
+            47.2447506
+          ],
+          [
+            12.2286779,
+            47.2446616
+          ],
+          [
+            12.2279866,
+            47.2447676
+          ],
+          [
+            12.2270594,
+            47.2448624
+          ],
+          [
+            12.2256038,
+            47.2449616
+          ],
+          [
+            12.2219455,
+            47.2435195
+          ],
+          [
+            12.2215544,
+            47.2434347
+          ],
+          [
+            12.2210981,
+            47.2434469
+          ],
+          [
+            12.2205973,
+            47.2434544
+          ],
+          [
+            12.2201203,
+            47.2433999
+          ],
+          [
+            12.2196362,
+            47.2432693
+          ],
+          [
+            12.2184791,
+            47.2426808
+          ],
+          [
+            12.2180422,
+            47.2426804
+          ],
+          [
+            12.2178102,
+            47.2428238
+          ],
+          [
+            12.2176046,
+            47.2430422
+          ],
+          [
+            12.2172361,
+            47.2431007
+          ],
+          [
+            12.2157033,
+            47.2423723
+          ],
+          [
+            12.2141704,
+            47.2422682
+          ],
+          [
+            12.213431,
+            47.2420784
+          ],
+          [
+            12.2117989,
+            47.2421458
+          ],
+          [
+            12.2104103,
+            47.2417295
+          ],
+          [
+            12.2102366,
+            47.2417245
+          ],
+          [
+            12.2099865,
+            47.2417173
+          ],
+          [
+            12.2094365,
+            47.2413745
+          ],
+          [
+            12.2084845,
+            47.2408328
+          ],
+          [
+            12.2074889,
+            47.2402664
+          ],
+          [
+            12.2069458,
+            47.2400049
+          ],
+          [
+            12.2065233,
+            47.2398656
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4160662,
+            47.2777387
+          ],
+          [
+            12.4152642,
+            47.2778842
+          ],
+          [
+            12.4145883,
+            47.277897
+          ],
+          [
+            12.412346,
+            47.2777514
+          ],
+          [
+            12.4108225,
+            47.2776713
+          ],
+          [
+            12.4096155,
+            47.2779188
+          ],
+          [
+            12.4065417,
+            47.278159
+          ],
+          [
+            12.4047178,
+            47.2785302
+          ],
+          [
+            12.40394,
+            47.2785848
+          ],
+          [
+            12.4029851,
+            47.2786285
+          ],
+          [
+            12.4022663,
+            47.2786467
+          ],
+          [
+            12.4003619,
+            47.27821
+          ],
+          [
+            12.3986345,
+            47.2775185
+          ],
+          [
+            12.3964217,
+            47.2775112
+          ],
+          [
+            12.3951477,
+            47.27722
+          ],
+          [
+            12.3949814,
+            47.2769653
+          ],
+          [
+            12.3950511,
+            47.2763917
+          ],
+          [
+            12.3948579,
+            47.2762758
+          ],
+          [
+            12.3937203,
+            47.2763933
+          ],
+          [
+            12.3919644,
+            47.2762577
+          ],
+          [
+            12.3912494,
+            47.2768213
+          ],
+          [
+            12.3902821,
+            47.2770852
+          ],
+          [
+            12.3884526,
+            47.2768498
+          ],
+          [
+            12.3816538,
+            47.2744202
+          ],
+          [
+            12.3783596,
+            47.2734521
+          ],
+          [
+            12.3770652,
+            47.2733433
+          ],
+          [
+            12.3759511,
+            47.2732972
+          ],
+          [
+            12.3748787,
+            47.2728335
+          ],
+          [
+            12.3745317,
+            47.2723555
+          ],
+          [
+            12.3734183,
+            47.271945
+          ],
+          [
+            12.372555,
+            47.2717634
+          ],
+          [
+            12.3710725,
+            47.271635
+          ],
+          [
+            12.3692746,
+            47.2717277
+          ],
+          [
+            12.3680444,
+            47.271528
+          ],
+          [
+            12.3675818,
+            47.2715851
+          ],
+          [
+            12.3667511,
+            47.2714352
+          ],
+          [
+            12.365889,
+            47.2716564
+          ],
+          [
+            12.3655104,
+            47.2719846
+          ],
+          [
+            12.3649322,
+            47.2722699
+          ],
+          [
+            12.3630798,
+            47.2724017
+          ],
+          [
+            12.3618159,
+            47.2726875
+          ],
+          [
+            12.3604308,
+            47.2727958
+          ],
+          [
+            12.3597031,
+            47.2730167
+          ],
+          [
+            12.3587054,
+            47.2732397
+          ],
+          [
+            12.3586371,
+            47.2732289
+          ],
+          [
+            12.3584777,
+            47.2729741
+          ],
+          [
+            12.3584097,
+            47.2728998
+          ],
+          [
+            12.3580613,
+            47.2728767
+          ],
+          [
+            12.3578379,
+            47.2729115
+          ],
+          [
+            12.3576959,
+            47.2729556
+          ],
+          [
+            12.3569024,
+            47.2726552
+          ],
+          [
+            12.3564325,
+            47.2722849
+          ],
+          [
+            12.3552722,
+            47.2719525
+          ],
+          [
+            12.3546534,
+            47.2719467
+          ],
+          [
+            12.3500553,
+            47.2695324
+          ],
+          [
+            12.347477,
+            47.2675495
+          ],
+          [
+            12.3465058,
+            47.2673454
+          ],
+          [
+            12.3433344,
+            47.267118
+          ],
+          [
+            12.3429047,
+            47.2668497
+          ],
+          [
+            12.3397075,
+            47.2667622
+          ],
+          [
+            12.3392258,
+            47.266834
+          ],
+          [
+            12.3385644,
+            47.2668555
+          ],
+          [
+            12.3380917,
+            47.2667447
+          ],
+          [
+            12.3378941,
+            47.2666164
+          ],
+          [
+            12.3371034,
+            47.2656599
+          ],
+          [
+            12.3353071,
+            47.2656074
+          ],
+          [
+            12.3343703,
+            47.2649017
+          ],
+          [
+            12.333932,
+            47.2642368
+          ],
+          [
+            12.333889,
+            47.2637936
+          ],
+          [
+            12.3327803,
+            47.2636886
+          ],
+          [
+            12.3299957,
+            47.2603873
+          ],
+          [
+            12.3285518,
+            47.2592732
+          ],
+          [
+            12.3271251,
+            47.2584682
+          ],
+          [
+            12.3255437,
+            47.2570041
+          ],
+          [
+            12.3225012,
+            47.2561933
+          ],
+          [
+            12.3223465,
+            47.2558958
+          ],
+          [
+            12.3226387,
+            47.2549858
+          ],
+          [
+            12.3224669,
+            47.2542391
+          ],
+          [
+            12.3226817,
+            47.2538483
+          ],
+          [
+            12.322931,
+            47.2537666
+          ],
+          [
+            12.3230255,
+            47.2535916
+          ],
+          [
+            12.3219598,
+            47.2530491
+          ],
+          [
+            12.3214699,
+            47.252664
+          ],
+          [
+            12.3211777,
+            47.252139
+          ],
+          [
+            12.3194674,
+            47.250488
+          ],
+          [
+            12.3196822,
+            47.2492221
+          ],
+          [
+            12.3193384,
+            47.248802
+          ],
+          [
+            12.3180609,
+            47.2483563
+          ],
+          [
+            12.3172367,
+            47.2495798
+          ],
+          [
+            12.3160333,
+            47.2502717
+          ],
+          [
+            12.3147592,
+            47.250608
+          ],
+          [
+            12.3131878,
+            47.2522128
+          ],
+          [
+            12.311673,
+            47.2548937
+          ],
+          [
+            12.3096769,
+            47.2547399
+          ],
+          [
+            12.3070013,
+            47.2538463
+          ],
+          [
+            12.306251,
+            47.2529719
+          ],
+          [
+            12.3053733,
+            47.2527125
+          ],
+          [
+            12.3043398,
+            47.2516074
+          ],
+          [
+            12.3026127,
+            47.2512326
+          ],
+          [
+            12.3017916,
+            47.2510885
+          ],
+          [
+            12.3008997,
+            47.2503486
+          ],
+          [
+            12.297856,
+            47.2501756
+          ],
+          [
+            12.2957183,
+            47.2506657
+          ],
+          [
+            12.2958741,
+            47.2518861
+          ],
+          [
+            12.2950954,
+            47.2522608
+          ],
+          [
+            12.2919102,
+            47.2519437
+          ],
+          [
+            12.2880737,
+            47.2517131
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1750223,
+            47.2163424
+          ],
+          [
+            12.175164,
+            47.2163803
+          ],
+          [
+            12.176058,
+            47.2167834
+          ],
+          [
+            12.1766065,
+            47.2169205
+          ],
+          [
+            12.1775077,
+            47.2171828
+          ],
+          [
+            12.1783574,
+            47.2176492
+          ],
+          [
+            12.1786774,
+            47.2178335
+          ],
+          [
+            12.1788896,
+            47.2180456
+          ],
+          [
+            12.1790916,
+            47.21836
+          ],
+          [
+            12.1793738,
+            47.2185557
+          ],
+          [
+            12.1799776,
+            47.2187842
+          ],
+          [
+            12.1807545,
+            47.2189703
+          ],
+          [
+            12.1819738,
+            47.2194363
+          ],
+          [
+            12.1821595,
+            47.2195613
+          ],
+          [
+            12.1823142,
+            47.219844
+          ],
+          [
+            12.1828057,
+            47.2202696
+          ],
+          [
+            12.1829977,
+            47.2204365
+          ],
+          [
+            12.1831357,
+            47.2206878
+          ],
+          [
+            12.1833065,
+            47.220864
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1855142,
+            47.2218429
+          ],
+          [
+            12.1854334,
+            47.2216787
+          ],
+          [
+            12.1851667,
+            47.2215093
+          ],
+          [
+            12.1851286,
+            47.2214943
+          ],
+          [
+            12.184451,
+            47.2212276
+          ],
+          [
+            12.1835841,
+            47.2209537
+          ],
+          [
+            12.1833065,
+            47.220864
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1973904,
+            47.2315401
+          ],
+          [
+            12.1970747,
+            47.2314365
+          ],
+          [
+            12.1966422,
+            47.2312945
+          ],
+          [
+            12.195406,
+            47.2304763
+          ],
+          [
+            12.1951793,
+            47.2298362
+          ],
+          [
+            12.1936608,
+            47.2290435
+          ],
+          [
+            12.1930406,
+            47.2288692
+          ],
+          [
+            12.1925818,
+            47.2287738
+          ],
+          [
+            12.1917311,
+            47.2283747
+          ],
+          [
+            12.1910154,
+            47.2278304
+          ],
+          [
+            12.1902717,
+            47.2274108
+          ],
+          [
+            12.1896194,
+            47.2267114
+          ],
+          [
+            12.1895482,
+            47.2265649
+          ],
+          [
+            12.1893716,
+            47.22644
+          ],
+          [
+            12.1888727,
+            47.2262568
+          ],
+          [
+            12.1876195,
+            47.2258487
+          ],
+          [
+            12.1874235,
+            47.2257652
+          ],
+          [
+            12.1873634,
+            47.2257711
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1855142,
+            47.2218429
+          ],
+          [
+            12.1860456,
+            47.222256
+          ],
+          [
+            12.1861778,
+            47.2224077
+          ],
+          [
+            12.1862748,
+            47.2225733
+          ],
+          [
+            12.1862983,
+            47.2228148
+          ],
+          [
+            12.1863189,
+            47.2229126
+          ],
+          [
+            12.186504,
+            47.223154
+          ],
+          [
+            12.1866215,
+            47.2235032
+          ],
+          [
+            12.1866685,
+            47.2235412
+          ],
+          [
+            12.1867802,
+            47.223591
+          ],
+          [
+            12.1869947,
+            47.2237607
+          ],
+          [
+            12.1872033,
+            47.2240021
+          ],
+          [
+            12.1872415,
+            47.2240939
+          ],
+          [
+            12.1872297,
+            47.2242017
+          ],
+          [
+            12.1871945,
+            47.2242994
+          ],
+          [
+            12.1871122,
+            47.2243972
+          ],
+          [
+            12.1870123,
+            47.2244671
+          ],
+          [
+            12.1869829,
+            47.2245229
+          ],
+          [
+            12.1869476,
+            47.224936
+          ],
+          [
+            12.1869153,
+            47.2250298
+          ],
+          [
+            12.1868507,
+            47.2251076
+          ],
+          [
+            12.1868419,
+            47.2251655
+          ],
+          [
+            12.1868448,
+            47.2252193
+          ],
+          [
+            12.1869711,
+            47.2255107
+          ],
+          [
+            12.1870387,
+            47.2255805
+          ],
+          [
+            12.1871504,
+            47.2256663
+          ],
+          [
+            12.1872444,
+            47.2257222
+          ],
+          [
+            12.1873634,
+            47.2257711
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1982652,
+            47.2327408
+          ],
+          [
+            12.1983097,
+            47.2326776
+          ],
+          [
+            12.1982874,
+            47.2325669
+          ],
+          [
+            12.1981843,
+            47.2324152
+          ],
+          [
+            12.1980487,
+            47.2322901
+          ],
+          [
+            12.1977833,
+            47.2321327
+          ],
+          [
+            12.1973904,
+            47.2315401
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2068955,
+            47.2394982
+          ],
+          [
+            12.2067372,
+            47.2393216
+          ],
+          [
+            12.2058233,
+            47.2390225
+          ],
+          [
+            12.2045284,
+            47.2386528
+          ],
+          [
+            12.2030586,
+            47.2381101
+          ],
+          [
+            12.2011596,
+            47.2372505
+          ],
+          [
+            12.1999741,
+            47.2366532
+          ],
+          [
+            12.1989119,
+            47.2360267
+          ],
+          [
+            12.198295,
+            47.2356588
+          ],
+          [
+            12.1980053,
+            47.2352545
+          ],
+          [
+            12.1979624,
+            47.2347264
+          ],
+          [
+            12.1982056,
+            47.2341027
+          ],
+          [
+            12.1982467,
+            47.2336701
+          ],
+          [
+            12.1981984,
+            47.2330836
+          ],
+          [
+            12.1982652,
+            47.2327408
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2076237,
+            47.2413224
+          ],
+          [
+            12.2068083,
+            47.2415118
+          ],
+          [
+            12.2068566,
+            47.2419816
+          ],
+          [
+            12.2062612,
+            47.2422475
+          ],
+          [
+            12.2050373,
+            47.2423268
+          ],
+          [
+            12.204389,
+            47.2423458
+          ],
+          [
+            12.2028708,
+            47.2420981
+          ],
+          [
+            12.2020286,
+            47.2419488
+          ],
+          [
+            12.2010523,
+            47.2418869
+          ],
+          [
+            12.2006231,
+            47.2414717
+          ],
+          [
+            12.2006017,
+            47.24035
+          ],
+          [
+            12.2007519,
+            47.2400004
+          ],
+          [
+            12.201181,
+            47.239414
+          ],
+          [
+            12.2018248,
+            47.2393411
+          ],
+          [
+            12.2030961,
+            47.2397308
+          ],
+          [
+            12.2036111,
+            47.2399639
+          ],
+          [
+            12.2038096,
+            47.2404447
+          ],
+          [
+            12.2039491,
+            47.2407251
+          ],
+          [
+            12.2039545,
+            47.2408453
+          ],
+          [
+            12.2035629,
+            47.2411367
+          ],
+          [
+            12.203182,
+            47.2414572
+          ],
+          [
+            12.2025919,
+            47.2417959
+          ],
+          [
+            12.2020286,
+            47.2419488
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2039491,
+            47.2407251
+          ],
+          [
+            12.2046867,
+            47.2411166
+          ],
+          [
+            12.2060493,
+            47.2413115
+          ],
+          [
+            12.2068083,
+            47.2415118
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2084845,
+            47.2408328
+          ],
+          [
+            12.2082031,
+            47.2410711
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2774616,
+            47.2481809
+          ],
+          [
+            12.2774054,
+            47.2480514
+          ],
+          [
+            12.276932,
+            47.2478985
+          ],
+          [
+            12.2764184,
+            47.2477674
+          ],
+          [
+            12.2760321,
+            47.2476272
+          ],
+          [
+            12.2754809,
+            47.2473268
+          ],
+          [
+            12.2750223,
+            47.2468324
+          ],
+          [
+            12.2749056,
+            47.2466376
+          ],
+          [
+            12.2748667,
+            47.2463444
+          ],
+          [
+            12.2747634,
+            47.2460203
+          ],
+          [
+            12.2743245,
+            47.2455052
+          ],
+          [
+            12.2738944,
+            47.2451609
+          ],
+          [
+            12.2735712,
+            47.2449187
+          ],
+          [
+            12.2726995,
+            47.2444271
+          ],
+          [
+            12.2715515,
+            47.2435767
+          ],
+          [
+            12.2707629,
+            47.2431033
+          ],
+          [
+            12.2698778,
+            47.2426299
+          ],
+          [
+            12.2693011,
+            47.2426991
+          ],
+          [
+            12.2688559,
+            47.2425388
+          ],
+          [
+            12.2684911,
+            47.2422365
+          ],
+          [
+            12.267909,
+            47.2422147
+          ],
+          [
+            12.2668523,
+            47.2424168
+          ],
+          [
+            12.2663185,
+            47.2424569
+          ],
+          [
+            12.2657713,
+            47.242557
+          ],
+          [
+            12.2642747,
+            47.242628
+          ],
+          [
+            12.2633171,
+            47.2427956
+          ],
+          [
+            12.2627914,
+            47.2428447
+          ],
+          [
+            12.2622496,
+            47.2427719
+          ],
+          [
+            12.2618178,
+            47.2425206
+          ],
+          [
+            12.2612505,
+            47.2423818
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2850638,
+            47.2502202
+          ],
+          [
+            12.283726,
+            47.2493596
+          ],
+          [
+            12.2834873,
+            47.2490501
+          ],
+          [
+            12.2836241,
+            47.2487278
+          ],
+          [
+            12.2835088,
+            47.2484219
+          ],
+          [
+            12.283321,
+            47.2482253
+          ],
+          [
+            12.2828034,
+            47.2482198
+          ],
+          [
+            12.2824118,
+            47.2482836
+          ],
+          [
+            12.2817734,
+            47.2479977
+          ],
+          [
+            12.2808319,
+            47.2475789
+          ],
+          [
+            12.2796732,
+            47.2470964
+          ],
+          [
+            12.2779834,
+            47.2465757
+          ],
+          [
+            12.2769883,
+            47.246186
+          ],
+          [
+            12.2760791,
+            47.2457418
+          ],
+          [
+            12.2760415,
+            47.2455651
+          ],
+          [
+            12.2754326,
+            47.2452574
+          ],
+          [
+            12.2751886,
+            47.2450844
+          ],
+          [
+            12.2748676,
+            47.2450628
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2777197,
+            47.2485421
+          ],
+          [
+            12.2777487,
+            47.2485776
+          ],
+          [
+            12.2781296,
+            47.2492149
+          ],
+          [
+            12.2779874,
+            47.2495863
+          ],
+          [
+            12.2779405,
+            47.2496937
+          ],
+          [
+            12.2782476,
+            47.2500224
+          ],
+          [
+            12.2786325,
+            47.2502199
+          ],
+          [
+            12.2788833,
+            47.2503255
+          ],
+          [
+            12.2791676,
+            47.2503865
+          ],
+          [
+            12.2794908,
+            47.2505085
+          ],
+          [
+            12.279916,
+            47.2506432
+          ],
+          [
+            12.2804202,
+            47.2507825
+          ],
+          [
+            12.280734,
+            47.2508808
+          ],
+          [
+            12.2808022,
+            47.2508711
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3597031,
+            47.2730167
+          ],
+          [
+            12.3610353,
+            47.2731371
+          ],
+          [
+            12.3619162,
+            47.273306
+          ],
+          [
+            12.3624524,
+            47.2731241
+          ],
+          [
+            12.363729,
+            47.2728253
+          ],
+          [
+            12.3649322,
+            47.2722699
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.3655104,
+            47.2719846
+          ],
+          [
+            12.3677185,
+            47.2719504
+          ],
+          [
+            12.3678844,
+            47.2718811
+          ],
+          [
+            12.3675818,
+            47.2715851
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.5699183,
+            47.2795318
+          ],
+          [
+            12.5699987,
+            47.2794663
+          ],
+          [
+            12.5698593,
+            47.2791315
+          ],
+          [
+            12.5700524,
+            47.2790732
+          ],
+          [
+            12.5750252,
+            47.2793571
+          ],
+          [
+            12.5766184,
+            47.2794445
+          ],
+          [
+            12.5794777,
+            47.2797465
+          ],
+          [
+            12.5808027,
+            47.2803688
+          ],
+          [
+            12.5817146,
+            47.2806418
+          ],
+          [
+            12.5821009,
+            47.2806709
+          ],
+          [
+            12.5847294,
+            47.2806782
+          ],
+          [
+            12.586548,
+            47.2805035
+          ],
+          [
+            12.5885811,
+            47.2799248
+          ],
+          [
+            12.5919928,
+            47.2795646
+          ],
+          [
+            12.5938865,
+            47.279459
+          ],
+          [
+            12.5944766,
+            47.2796883
+          ],
+          [
+            12.5956299,
+            47.2794845
+          ],
+          [
+            12.598752,
+            47.2795063
+          ],
+          [
+            12.6016756,
+            47.2794881
+          ],
+          [
+            12.603124,
+            47.2794153
+          ],
+          [
+            12.6042935,
+            47.279368
+          ],
+          [
+            12.6072063,
+            47.2788258
+          ],
+          [
+            12.6079305,
+            47.2787675
+          ],
+          [
+            12.608585,
+            47.2785237
+          ],
+          [
+            12.6091643,
+            47.2785164
+          ],
+          [
+            12.6099207,
+            47.2788512
+          ],
+          [
+            12.6109561,
+            47.2790951
+          ],
+          [
+            12.6113423,
+            47.2794153
+          ],
+          [
+            12.613472,
+            47.2794044
+          ],
+          [
+            12.613767,
+            47.2792807
+          ],
+          [
+            12.6144537,
+            47.2794445
+          ],
+          [
+            12.6163151,
+            47.2794299
+          ],
+          [
+            12.618021,
+            47.2791751
+          ],
+          [
+            12.6182731,
+            47.2789167
+          ],
+          [
+            12.6213201,
+            47.2786911
+          ],
+          [
+            12.6213523,
+            47.2792479
+          ],
+          [
+            12.6215615,
+            47.2794263
+          ],
+          [
+            12.621937,
+            47.280125
+          ],
+          [
+            12.6231601,
+            47.2813369
+          ],
+          [
+            12.6250108,
+            47.2816426
+          ],
+          [
+            12.6258799,
+            47.2821048
+          ],
+          [
+            12.6276287,
+            47.2814315
+          ],
+          [
+            12.6280954,
+            47.2814206
+          ],
+          [
+            12.6282456,
+            47.2815771
+          ],
+          [
+            12.6290932,
+            47.28185
+          ],
+          [
+            12.6290663,
+            47.2820574
+          ],
+          [
+            12.6292487,
+            47.2822685
+          ],
+          [
+            12.6306167,
+            47.2825596
+          ],
+          [
+            12.6322759,
+            47.2824855
+          ],
+          [
+            12.6323542,
+            47.2824668
+          ],
+          [
+            12.6324512,
+            47.282417
+          ],
+          [
+            12.6324888,
+            47.2823486
+          ],
+          [
+            12.632501,
+            47.2822636
+          ],
+          [
+            12.6324819,
+            47.282245
+          ],
+          [
+            12.6324034,
+            47.2821683
+          ],
+          [
+            12.632362,
+            47.2821067
+          ],
+          [
+            12.6323192,
+            47.2820163
+          ],
+          [
+            12.6322348,
+            47.2817561
+          ],
+          [
+            12.6322096,
+            47.2816883
+          ],
+          [
+            12.6334544,
+            47.2807
+          ],
+          [
+            12.6354232,
+            47.2798557
+          ],
+          [
+            12.636319,
+            47.2793389
+          ],
+          [
+            12.6378533,
+            47.2787202
+          ],
+          [
+            12.6390916,
+            47.2783979
+          ],
+          [
+            12.6408244,
+            47.2779159
+          ],
+          [
+            12.6423042,
+            47.2775213
+          ],
+          [
+            12.6425602,
+            47.2774265
+          ],
+          [
+            12.6426576,
+            47.2773637
+          ],
+          [
+            12.6426996,
+            47.2772756
+          ],
+          [
+            12.6427173,
+            47.2771495
+          ],
+          [
+            12.6427384,
+            47.2770712
+          ],
+          [
+            12.6428234,
+            47.2769609
+          ],
+          [
+            12.6429687,
+            47.276889
+          ],
+          [
+            12.6431183,
+            47.2768411
+          ],
+          [
+            12.6432542,
+            47.2768112
+          ],
+          [
+            12.6434331,
+            47.2768031
+          ],
+          [
+            12.6440831,
+            47.2768502
+          ],
+          [
+            12.6444998,
+            47.2769013
+          ],
+          [
+            12.6447282,
+            47.2769725
+          ],
+          [
+            12.6449341,
+            47.2770841
+          ],
+          [
+            12.645303,
+            47.2773313
+          ],
+          [
+            12.6455037,
+            47.2774715
+          ],
+          [
+            12.6456501,
+            47.2776519
+          ],
+          [
+            12.6456993,
+            47.27774
+          ],
+          [
+            12.6457306,
+            47.2778388
+          ],
+          [
+            12.6458224,
+            47.2779837
+          ],
+          [
+            12.6459669,
+            47.2781727
+          ],
+          [
+            12.6460016,
+            47.2782138
+          ],
+          [
+            12.646015,
+            47.2782457
+          ],
+          [
+            12.6460038,
+            47.2783168
+          ],
+          [
+            12.6460018,
+            47.2783323
+          ],
+          [
+            12.6460192,
+            47.2783499
+          ],
+          [
+            12.6462481,
+            47.2783775
+          ],
+          [
+            12.6463936,
+            47.2783862
+          ],
+          [
+            12.6466314,
+            47.2783851
+          ],
+          [
+            12.6467403,
+            47.2783812
+          ],
+          [
+            12.6467989,
+            47.2783745
+          ],
+          [
+            12.6469112,
+            47.2783616
+          ],
+          [
+            12.6470456,
+            47.2783595
+          ],
+          [
+            12.647856,
+            47.2784001
+          ],
+          [
+            12.648262,
+            47.2784432
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4170077,
+            47.2775276
+          ],
+          [
+            12.4185875,
+            47.2772783
+          ],
+          [
+            12.4191132,
+            47.2773365
+          ],
+          [
+            12.4195424,
+            47.2775967
+          ],
+          [
+            12.4197301,
+            47.2777951
+          ],
+          [
+            12.4205294,
+            47.2779261
+          ],
+          [
+            12.4210605,
+            47.278028
+          ],
+          [
+            12.421664,
+            47.2779534
+          ],
+          [
+            12.4222916,
+            47.2777168
+          ],
+          [
+            12.4229139,
+            47.2774821
+          ],
+          [
+            12.4231124,
+            47.277422
+          ],
+          [
+            12.4260306,
+            47.2775167
+          ],
+          [
+            12.4271196,
+            47.2775567
+          ],
+          [
+            12.4316686,
+            47.2780498
+          ],
+          [
+            12.4359333,
+            47.2788723
+          ],
+          [
+            12.4379772,
+            47.2788651
+          ],
+          [
+            12.440654,
+            47.2786758
+          ],
+          [
+            12.4424136,
+            47.2786867
+          ],
+          [
+            12.4449241,
+            47.2787159
+          ],
+          [
+            12.4491835,
+            47.279269
+          ],
+          [
+            12.4500471,
+            47.2794292
+          ],
+          [
+            12.4506158,
+            47.2796694
+          ],
+          [
+            12.4513882,
+            47.2797967
+          ],
+          [
+            12.453078,
+            47.2796475
+          ],
+          [
+            12.4552882,
+            47.279804
+          ],
+          [
+            12.4568868,
+            47.2800406
+          ],
+          [
+            12.4580079,
+            47.2802225
+          ],
+          [
+            12.4583781,
+            47.280248
+          ],
+          [
+            12.4587214,
+            47.2801898
+          ],
+          [
+            12.4591935,
+            47.2800224
+          ],
+          [
+            12.4598533,
+            47.2796912
+          ],
+          [
+            12.4601108,
+            47.2796548
+          ],
+          [
+            12.460953,
+            47.2797276
+          ],
+          [
+            12.4619025,
+            47.2798222
+          ],
+          [
+            12.4626696,
+            47.2799314
+          ],
+          [
+            12.4631256,
+            47.2797385
+          ],
+          [
+            12.4670377,
+            47.2801165
+          ],
+          [
+            12.4681642,
+            47.2802266
+          ],
+          [
+            12.4692585,
+            47.2798772
+          ],
+          [
+            12.4703636,
+            47.2799719
+          ],
+          [
+            12.47296,
+            47.2809108
+          ],
+          [
+            12.4732604,
+            47.2809108
+          ],
+          [
+            12.4734813,
+            47.2806306
+          ],
+          [
+            12.47296,
+            47.2800082
+          ],
+          [
+            12.4744406,
+            47.2794405
+          ],
+          [
+            12.4747088,
+            47.2790402
+          ],
+          [
+            12.475703,
+            47.2789895
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.5696008,
+            47.2796449
+          ],
+          [
+            12.5694442,
+            47.2795201
+          ],
+          [
+            12.5690113,
+            47.2793942
+          ],
+          [
+            12.5659005,
+            47.2795104
+          ],
+          [
+            12.5636221,
+            47.2796362
+          ],
+          [
+            12.5629752,
+            47.2794813
+          ],
+          [
+            12.5624282,
+            47.2792845
+          ],
+          [
+            12.5614112,
+            47.2788764
+          ],
+          [
+            12.5611732,
+            47.2788369
+          ],
+          [
+            12.5608234,
+            47.2788204
+          ],
+          [
+            12.5600899,
+            47.27886
+          ],
+          [
+            12.5594536,
+            47.2792587
+          ],
+          [
+            12.5591573,
+            47.2796542
+          ],
+          [
+            12.5590115,
+            47.279875
+          ],
+          [
+            12.5586909,
+            47.2804056
+          ],
+          [
+            12.55838,
+            47.2806857
+          ],
+          [
+            12.5577534,
+            47.2809131
+          ],
+          [
+            12.5558735,
+            47.2809954
+          ],
+          [
+            12.5546154,
+            47.2810251
+          ],
+          [
+            12.5511665,
+            47.2812953
+          ],
+          [
+            12.5479246,
+            47.2815497
+          ],
+          [
+            12.5475084,
+            47.2815827
+          ],
+          [
+            12.5463015,
+            47.2815319
+          ],
+          [
+            12.5441784,
+            47.2814069
+          ],
+          [
+            12.5408007,
+            47.2815557
+          ],
+          [
+            12.539239,
+            47.2816509
+          ],
+          [
+            12.538932,
+            47.2816985
+          ],
+          [
+            12.5386775,
+            47.2816331
+          ],
+          [
+            12.5385547,
+            47.2814248
+          ],
+          [
+            12.5385372,
+            47.2810141
+          ],
+          [
+            12.5386425,
+            47.2804606
+          ],
+          [
+            12.5388004,
+            47.2802522
+          ],
+          [
+            12.5388179,
+            47.2800082
+          ],
+          [
+            12.5386512,
+            47.2798059
+          ],
+          [
+            12.5384494,
+            47.2796809
+          ],
+          [
+            12.5363088,
+            47.2797523
+          ],
+          [
+            12.5320625,
+            47.279913
+          ],
+          [
+            12.5314133,
+            47.2801094
+          ],
+          [
+            12.5312729,
+            47.280407
+          ],
+          [
+            12.5312817,
+            47.2811391
+          ],
+          [
+            12.531115,
+            47.2815081
+          ],
+          [
+            12.5300534,
+            47.2818592
+          ],
+          [
+            12.5277724,
+            47.2826091
+          ],
+          [
+            12.5274829,
+            47.2824782
+          ],
+          [
+            12.5273096,
+            47.2824886
+          ],
+          [
+            12.5271275,
+            47.2825824
+          ],
+          [
+            12.5270222,
+            47.282678
+          ],
+          [
+            12.5268929,
+            47.2828189
+          ],
+          [
+            12.5266669,
+            47.2828948
+          ],
+          [
+            12.5263884,
+            47.2828799
+          ],
+          [
+            12.5253707,
+            47.2826404
+          ],
+          [
+            12.5243398,
+            47.2823636
+          ],
+          [
+            12.5238442,
+            47.2821762
+          ],
+          [
+            12.5234976,
+            47.2818488
+          ],
+          [
+            12.5232914,
+            47.2814084
+          ],
+          [
+            12.5230853,
+            47.2810126
+          ],
+          [
+            12.5228221,
+            47.2808281
+          ],
+          [
+            12.5223527,
+            47.2807329
+          ],
+          [
+            12.5216157,
+            47.280712
+          ],
+          [
+            12.5207735,
+            47.2808132
+          ],
+          [
+            12.5199883,
+            47.2808251
+          ],
+          [
+            12.5199069,
+            47.2807358
+          ],
+          [
+            12.5198082,
+            47.2806897
+          ],
+          [
+            12.5197358,
+            47.2807076
+          ],
+          [
+            12.519613,
+            47.2807879
+          ],
+          [
+            12.5194663,
+            47.2808757
+          ],
+          [
+            12.5191197,
+            47.280968
+          ],
+          [
+            12.5182336,
+            47.2810156
+          ],
+          [
+            12.5175754,
+            47.2811331
+          ],
+          [
+            12.5167948,
+            47.2811703
+          ],
+          [
+            12.5156719,
+            47.2811227
+          ],
+          [
+            12.5152855,
+            47.2810334
+          ],
+          [
+            12.5150969,
+            47.2808504
+          ],
+          [
+            12.5150529,
+            47.2807818
+          ],
+          [
+            12.5148381,
+            47.2805424
+          ],
+          [
+            12.5144718,
+            47.2803996
+          ],
+          [
+            12.5139235,
+            47.28034
+          ],
+          [
+            12.511119,
+            47.2801606
+          ],
+          [
+            12.5101451,
+            47.2797499
+          ],
+          [
+            12.5096889,
+            47.2792618
+          ],
+          [
+            12.5095047,
+            47.2786607
+          ],
+          [
+            12.5093819,
+            47.2782381
+          ],
+          [
+            12.5088993,
+            47.2778333
+          ],
+          [
+            12.5080922,
+            47.2774464
+          ],
+          [
+            12.5064077,
+            47.2775238
+          ],
+          [
+            12.5047759,
+            47.2777679
+          ],
+          [
+            12.5029686,
+            47.2778274
+          ],
+          [
+            12.5015912,
+            47.2779524
+          ],
+          [
+            12.5003629,
+            47.2779762
+          ],
+          [
+            12.4984416,
+            47.2782024
+          ],
+          [
+            12.4966343,
+            47.2781905
+          ],
+          [
+            12.4957745,
+            47.2779524
+          ],
+          [
+            12.4954324,
+            47.2775417
+          ],
+          [
+            12.494634,
+            47.2774345
+          ],
+          [
+            12.4938181,
+            47.2774583
+          ],
+          [
+            12.4929232,
+            47.2775476
+          ],
+          [
+            12.4926688,
+            47.2774464
+          ],
+          [
+            12.4925284,
+            47.2772322
+          ],
+          [
+            12.4924933,
+            47.2769524
+          ],
+          [
+            12.4923968,
+            47.2764941
+          ],
+          [
+            12.4920722,
+            47.276125
+          ],
+          [
+            12.491695,
+            47.2759643
+          ],
+          [
+            12.4915019,
+            47.2757619
+          ],
+          [
+            12.4915195,
+            47.2754226
+          ],
+          [
+            12.4915107,
+            47.2751429
+          ],
+          [
+            12.4913089,
+            47.2749226
+          ],
+          [
+            12.491151,
+            47.2748512
+          ],
+          [
+            12.4905983,
+            47.2748453
+          ],
+          [
+            12.4902649,
+            47.2746548
+          ],
+          [
+            12.4897034,
+            47.2744524
+          ],
+          [
+            12.4885366,
+            47.2742202
+          ],
+          [
+            12.4880756,
+            47.27407
+          ],
+          [
+            12.4876529,
+            47.2740058
+          ],
+          [
+            12.487421,
+            47.2739445
+          ],
+          [
+            12.4872031,
+            47.2738626
+          ],
+          [
+            12.4869861,
+            47.2737882
+          ],
+          [
+            12.4867715,
+            47.2736852
+          ],
+          [
+            12.4865685,
+            47.273576
+          ],
+          [
+            12.4864221,
+            47.2735128
+          ],
+          [
+            12.486172,
+            47.2734767
+          ],
+          [
+            12.4858793,
+            47.2734713
+          ],
+          [
+            12.4857638,
+            47.2735251
+          ],
+          [
+            12.4857103,
+            47.2735121
+          ],
+          [
+            12.4855121,
+            47.2734641
+          ],
+          [
+            12.485289,
+            47.2734139
+          ],
+          [
+            12.4850767,
+            47.2733363
+          ],
+          [
+            12.4843543,
+            47.2733256
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4825694,
+            47.2763145
+          ],
+          [
+            12.4829503,
+            47.2761653
+          ],
+          [
+            12.4833473,
+            47.2752954
+          ],
+          [
+            12.483181,
+            47.2750625
+          ],
+          [
+            12.4826445,
+            47.2747822
+          ],
+          [
+            12.48243,
+            47.2743528
+          ],
+          [
+            12.4823549,
+            47.2732681
+          ],
+          [
+            12.4839588,
+            47.2733664
+          ],
+          [
+            12.4843543,
+            47.2733256
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4966343,
+            47.2781905
+          ],
+          [
+            12.4962948,
+            47.2783494
+          ],
+          [
+            12.4959598,
+            47.2789891
+          ],
+          [
+            12.4957737,
+            47.2793931
+          ],
+          [
+            12.4954573,
+            47.279995
+          ],
+          [
+            12.495316,
+            47.2801042
+          ],
+          [
+            12.4952588,
+            47.280218
+          ],
+          [
+            12.4951517,
+            47.2802492
+          ],
+          [
+            12.4949982,
+            47.2802454
+          ],
+          [
+            12.4946322,
+            47.2802138
+          ],
+          [
+            12.4944585,
+            47.2802176
+          ],
+          [
+            12.4943701,
+            47.2802313
+          ],
+          [
+            12.4942848,
+            47.2802643
+          ],
+          [
+            12.4941235,
+            47.2806347
+          ],
+          [
+            12.4937885,
+            47.2810177
+          ],
+          [
+            12.4936846,
+            47.2811278
+          ],
+          [
+            12.4935093,
+            47.2812029
+          ],
+          [
+            12.4927587,
+            47.2812239
+          ],
+          [
+            12.4918133,
+            47.2813538
+          ],
+          [
+            12.4915676,
+            47.2813922
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.4918133,
+            47.2813538
+          ],
+          [
+            12.4921554,
+            47.2811573
+          ],
+          [
+            12.492344,
+            47.2809342
+          ],
+          [
+            12.4926818,
+            47.2807883
+          ],
+          [
+            12.4931556,
+            47.2806842
+          ],
+          [
+            12.4936118,
+            47.2806604
+          ],
+          [
+            12.493875,
+            47.2806872
+          ],
+          [
+            12.4941235,
+            47.2806347
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "pinzga-loipe-zell-am-see-kaprun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    }
+  ]
+}
