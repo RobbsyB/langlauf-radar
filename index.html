@@ -1353,11 +1353,16 @@
       const checkedAtDisplay = item.checkedAtDisplay || '';
       const snowfall = item.lastSnowfall;
       const detailList = formatDetailsList(item.details);
+      const fallbackSource = (Array.isArray(item.sources) ? item.sources : [])
+        .filter(source => source?.url && source?.label)
+        .sort((a, b) => Number(a.tier || 99) - Number(b.tier || 99))[0];
+      const sourceName = item.sourceName || fallbackSource?.label || '';
+      const sourceUrl = item.sourceUrl || fallbackSource?.url || '';
       const webcamHtml = item.webcamUrl
         ? `<a href="${escapeHtml(item.webcamUrl)}" target="_blank" rel="noopener noreferrer">Webcam</a>`
         : '';
-      const sourceHtml = item.sourceName && item.sourceUrl
-        ? `<span><strong>Quelle:</strong> <a class="accordion-source" href="${escapeHtml(item.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.sourceName)}</a></span>`
+      const sourceHtml = sourceName && sourceUrl
+        ? `<span><strong>Quelle:</strong> <a class="accordion-source" href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(sourceName)}</a></span>`
         : '';
 
       tr.innerHTML = `
