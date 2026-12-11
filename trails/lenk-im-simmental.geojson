@@ -1,0 +1,4637 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4409061,
+            46.4521561
+          ],
+          [
+            7.4408627,
+            46.4522523
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4559854,
+            46.4385848
+          ],
+          [
+            7.4558642,
+            46.4387959
+          ],
+          [
+            7.4555903,
+            46.439442
+          ],
+          [
+            7.4553141,
+            46.4401756
+          ],
+          [
+            7.4552266,
+            46.4407312
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4416615,
+            46.4493545
+          ],
+          [
+            7.442287,
+            46.4495571
+          ],
+          [
+            7.4423263,
+            46.4495702
+          ],
+          [
+            7.4426652,
+            46.4496824
+          ],
+          [
+            7.442711,
+            46.4497041
+          ],
+          [
+            7.4427591,
+            46.4497393
+          ],
+          [
+            7.4427969,
+            46.4497826
+          ],
+          [
+            7.4429326,
+            46.4500112
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Seestrasse",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4419346,
+            46.4485078
+          ],
+          [
+            7.4421606,
+            46.4481867
+          ],
+          [
+            7.4422013,
+            46.4480846
+          ],
+          [
+            7.4422319,
+            46.4479581
+          ],
+          [
+            7.4422764,
+            46.4478827
+          ],
+          [
+            7.442333,
+            46.4478295
+          ],
+          [
+            7.442474,
+            46.4477381
+          ],
+          [
+            7.4425633,
+            46.4476687
+          ],
+          [
+            7.4426009,
+            46.4475986
+          ],
+          [
+            7.442624,
+            46.4475242
+          ],
+          [
+            7.442659,
+            46.447273
+          ],
+          [
+            7.4427165,
+            46.4471686
+          ],
+          [
+            7.4428114,
+            46.4470853
+          ],
+          [
+            7.4428839,
+            46.4470437
+          ],
+          [
+            7.4429716,
+            46.4470123
+          ],
+          [
+            7.4431563,
+            46.4469596
+          ],
+          [
+            7.443379,
+            46.4469135
+          ],
+          [
+            7.4434532,
+            46.4469069
+          ],
+          [
+            7.443536,
+            46.4469074
+          ],
+          [
+            7.4436202,
+            46.446912
+          ],
+          [
+            7.4437018,
+            46.4469229
+          ],
+          [
+            7.4441785,
+            46.4470647
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Seeweg",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4462619,
+            46.4546678
+          ],
+          [
+            7.4464306,
+            46.4546757
+          ],
+          [
+            7.4468733,
+            46.4547905
+          ],
+          [
+            7.4472322,
+            46.4550029
+          ],
+          [
+            7.4474637,
+            46.4552871
+          ],
+          [
+            7.4475398,
+            46.4556088
+          ],
+          [
+            7.4474512,
+            46.455929
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4429326,
+            46.4500112
+          ],
+          [
+            7.4429091,
+            46.4501105
+          ],
+          [
+            7.4427097,
+            46.4503592
+          ],
+          [
+            7.4414991,
+            46.4510139
+          ],
+          [
+            7.4409061,
+            46.4521561
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4408627,
+            46.4522523
+          ],
+          [
+            7.4408381,
+            46.4523743
+          ],
+          [
+            7.4409399,
+            46.4525147
+          ],
+          [
+            7.4412712,
+            46.4526589
+          ],
+          [
+            7.4424525,
+            46.4531354
+          ],
+          [
+            7.4428257,
+            46.4533738
+          ],
+          [
+            7.4429396,
+            46.4535736
+          ],
+          [
+            7.4429664,
+            46.4537953
+          ],
+          [
+            7.4424219,
+            46.4548283
+          ],
+          [
+            7.4421851,
+            46.4556011
+          ],
+          [
+            7.442232,
+            46.4556513
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4389147,
+            46.4648122
+          ],
+          [
+            7.4388049,
+            46.464903
+          ],
+          [
+            7.4386516,
+            46.4648883
+          ],
+          [
+            7.4363835,
+            46.4670502
+          ],
+          [
+            7.4358895,
+            46.4675384
+          ],
+          [
+            7.4358347,
+            46.4676041
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4361018,
+            46.4677055
+          ],
+          [
+            7.4360221,
+            46.4677964
+          ],
+          [
+            7.4360304,
+            46.468045
+          ],
+          [
+            7.4358604,
+            46.4682878
+          ],
+          [
+            7.4352644,
+            46.4687959
+          ],
+          [
+            7.4336263,
+            46.4700906
+          ],
+          [
+            7.4326806,
+            46.4709418
+          ],
+          [
+            7.4321415,
+            46.4715017
+          ],
+          [
+            7.4313336,
+            46.4721422
+          ],
+          [
+            7.4307913,
+            46.4728044
+          ],
+          [
+            7.4298603,
+            46.4747351
+          ],
+          [
+            7.4292397,
+            46.476025
+          ],
+          [
+            7.4291484,
+            46.4764232
+          ],
+          [
+            7.4285022,
+            46.4779479
+          ],
+          [
+            7.4281311,
+            46.478375
+          ],
+          [
+            7.4275233,
+            46.4802396
+          ],
+          [
+            7.4270216,
+            46.4813893
+          ],
+          [
+            7.4267639,
+            46.4820565
+          ],
+          [
+            7.4264853,
+            46.4830653
+          ],
+          [
+            7.4268409,
+            46.4836289
+          ],
+          [
+            7.427027,
+            46.4839819
+          ],
+          [
+            7.4268887,
+            46.4842414
+          ],
+          [
+            7.4267342,
+            46.4845705
+          ],
+          [
+            7.4266759,
+            46.4851071
+          ],
+          [
+            7.4267033,
+            46.4854435
+          ],
+          [
+            7.4267404,
+            46.4859161
+          ],
+          [
+            7.4267556,
+            46.4862274
+          ],
+          [
+            7.4265914,
+            46.4867266
+          ],
+          [
+            7.4264367,
+            46.4871271
+          ],
+          [
+            7.4260072,
+            46.4881333
+          ],
+          [
+            7.4255702,
+            46.4885634
+          ],
+          [
+            7.4250364,
+            46.4890581
+          ],
+          [
+            7.4237812,
+            46.4900192
+          ],
+          [
+            7.4224849,
+            46.4904755
+          ],
+          [
+            7.4218432,
+            46.4914134
+          ],
+          [
+            7.4203821,
+            46.4921836
+          ],
+          [
+            7.4178659,
+            46.4942928
+          ],
+          [
+            7.4126279,
+            46.4981707
+          ],
+          [
+            7.4118148,
+            46.4986398
+          ],
+          [
+            7.4114799,
+            46.4989979
+          ],
+          [
+            7.411201,
+            46.4999247
+          ],
+          [
+            7.4107665,
+            46.5007408
+          ],
+          [
+            7.4101442,
+            46.5012245
+          ],
+          [
+            7.4089922,
+            46.5015844
+          ],
+          [
+            7.4085242,
+            46.5015901
+          ],
+          [
+            7.4076927,
+            46.5020332
+          ],
+          [
+            7.40677,
+            46.5026387
+          ],
+          [
+            7.4043325,
+            46.5038198
+          ],
+          [
+            7.4028976,
+            46.5043426
+          ],
+          [
+            7.4024692,
+            46.5044084
+          ],
+          [
+            7.4022869,
+            46.5044795
+          ],
+          [
+            7.4005947,
+            46.5046108
+          ],
+          [
+            7.4004039,
+            46.5046879
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.471849,
+            46.4269421
+          ],
+          [
+            7.4718244,
+            46.4269221
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4548988,
+            46.4413608
+          ],
+          [
+            7.4547157,
+            46.4414355
+          ],
+          [
+            7.4544455,
+            46.4414506
+          ],
+          [
+            7.4542612,
+            46.4414547
+          ],
+          [
+            7.4541834,
+            46.4414353
+          ],
+          [
+            7.4541339,
+            46.441404
+          ],
+          [
+            7.4540583,
+            46.4413563
+          ],
+          [
+            7.4539967,
+            46.4413197
+          ],
+          [
+            7.4538661,
+            46.441242
+          ],
+          [
+            7.4535464,
+            46.4410518
+          ],
+          [
+            7.4528216,
+            46.4406495
+          ],
+          [
+            7.452134,
+            46.4403723
+          ],
+          [
+            7.4518445,
+            46.4403143
+          ],
+          [
+            7.4514911,
+            46.4402308
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4552298,
+            46.441383
+          ],
+          [
+            7.455161,
+            46.4413784
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4552266,
+            46.4407312
+          ],
+          [
+            7.4552118,
+            46.4412441
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4442829,
+            46.4470968
+          ],
+          [
+            7.4442901,
+            46.4472634
+          ],
+          [
+            7.4443301,
+            46.447468
+          ],
+          [
+            7.4443454,
+            46.4477107
+          ],
+          [
+            7.4443301,
+            46.4479432
+          ],
+          [
+            7.444305,
+            46.448087
+          ],
+          [
+            7.444227,
+            46.4482637
+          ],
+          [
+            7.4441305,
+            46.4484032
+          ],
+          [
+            7.4438924,
+            46.4487385
+          ],
+          [
+            7.4431916,
+            46.4497498
+          ],
+          [
+            7.4430665,
+            46.4499584
+          ],
+          [
+            7.443041,
+            46.4499726
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4667289,
+            46.4289917
+          ],
+          [
+            7.4672813,
+            46.4284749
+          ],
+          [
+            7.4679229,
+            46.4278148
+          ],
+          [
+            7.4682945,
+            46.4275824
+          ],
+          [
+            7.4694072,
+            46.4271717
+          ],
+          [
+            7.4709746,
+            46.426639
+          ],
+          [
+            7.4712101,
+            46.4266173
+          ],
+          [
+            7.4714354,
+            46.4266538
+          ],
+          [
+            7.4716255,
+            46.4267785
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4480897,
+            46.4530274
+          ],
+          [
+            7.4475286,
+            46.4539329
+          ],
+          [
+            7.4462619,
+            46.4546678
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4718244,
+            46.4269221
+          ],
+          [
+            7.4717394,
+            46.4268601
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4717394,
+            46.4268601
+          ],
+          [
+            7.4716255,
+            46.4267785
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.455161,
+            46.4413784
+          ],
+          [
+            7.4550177,
+            46.4413688
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4550177,
+            46.4413688
+          ],
+          [
+            7.4548988,
+            46.4413608
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4726531,
+            46.4259804
+          ],
+          [
+            7.4725086,
+            46.4260364
+          ],
+          [
+            7.4724096,
+            46.4261106
+          ],
+          [
+            7.4721757,
+            46.4263813
+          ],
+          [
+            7.4719932,
+            46.4265409
+          ],
+          [
+            7.4716255,
+            46.4267785
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4593036,
+            46.4353863
+          ],
+          [
+            7.4592106,
+            46.4354888
+          ],
+          [
+            7.459072,
+            46.4356193
+          ],
+          [
+            7.4587086,
+            46.4360107
+          ],
+          [
+            7.4584957,
+            46.4361761
+          ],
+          [
+            7.4580508,
+            46.4365926
+          ],
+          [
+            7.4579379,
+            46.4367014
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4563054,
+            46.4385432
+          ],
+          [
+            7.4564042,
+            46.4382975
+          ],
+          [
+            7.4567337,
+            46.4379663
+          ],
+          [
+            7.4573744,
+            46.4378047
+          ],
+          [
+            7.4582504,
+            46.4373839
+          ],
+          [
+            7.4585353,
+            46.4371262
+          ],
+          [
+            7.4587989,
+            46.4366093
+          ],
+          [
+            7.458912,
+            46.43643
+          ],
+          [
+            7.4588633,
+            46.4363132
+          ],
+          [
+            7.4587086,
+            46.4360107
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4472764,
+            46.4561188
+          ],
+          [
+            7.4474512,
+            46.455929
+          ],
+          [
+            7.4469109,
+            46.4565205
+          ],
+          [
+            7.4467205,
+            46.4567348
+          ],
+          [
+            7.446711,
+            46.4568467
+          ],
+          [
+            7.4467246,
+            46.4570157
+          ],
+          [
+            7.4467418,
+            46.4572829
+          ],
+          [
+            7.4469056,
+            46.4575562
+          ],
+          [
+            7.4471298,
+            46.4576334
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.471849,
+            46.4269421
+          ],
+          [
+            7.4720344,
+            46.4270509
+          ],
+          [
+            7.4723868,
+            46.4270935
+          ],
+          [
+            7.4731773,
+            46.4266231
+          ],
+          [
+            7.4735548,
+            46.426461
+          ],
+          [
+            7.4743563,
+            46.4262661
+          ],
+          [
+            7.4749029,
+            46.4263164
+          ],
+          [
+            7.4751169,
+            46.426351
+          ],
+          [
+            7.4756042,
+            46.4265213
+          ],
+          [
+            7.4758311,
+            46.4265811
+          ],
+          [
+            7.4760658,
+            46.4266268
+          ],
+          [
+            7.476248,
+            46.4266471
+          ],
+          [
+            7.4765696,
+            46.426836
+          ],
+          [
+            7.4767002,
+            46.4269926
+          ],
+          [
+            7.476731,
+            46.4270865
+          ],
+          [
+            7.4767124,
+            46.4271363
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4749029,
+            46.4263164
+          ],
+          [
+            7.4755768,
+            46.4263605
+          ],
+          [
+            7.4757263,
+            46.4263352
+          ],
+          [
+            7.4757926,
+            46.4262827
+          ],
+          [
+            7.4759401,
+            46.4261579
+          ],
+          [
+            7.4761333,
+            46.426145
+          ],
+          [
+            7.4763247,
+            46.4261675
+          ],
+          [
+            7.4768362,
+            46.4262857
+          ],
+          [
+            7.4770975,
+            46.4264158
+          ],
+          [
+            7.4774208,
+            46.4267844
+          ],
+          [
+            7.4775917,
+            46.4268084
+          ],
+          [
+            7.4785937,
+            46.4267751
+          ],
+          [
+            7.4787942,
+            46.4268723
+          ],
+          [
+            7.4790098,
+            46.4269226
+          ],
+          [
+            7.4791399,
+            46.4271039
+          ],
+          [
+            7.4791394,
+            46.4272209
+          ],
+          [
+            7.4790555,
+            46.427325
+          ],
+          [
+            7.4788178,
+            46.4273977
+          ],
+          [
+            7.4785568,
+            46.4273659
+          ],
+          [
+            7.4777953,
+            46.4270687
+          ],
+          [
+            7.477363,
+            46.4269353
+          ],
+          [
+            7.4770921,
+            46.426939
+          ],
+          [
+            7.4768669,
+            46.427025
+          ],
+          [
+            7.4767124,
+            46.4271363
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4580823,
+            46.4403623
+          ],
+          [
+            7.4585186,
+            46.440775
+          ],
+          [
+            7.4585768,
+            46.4409339
+          ],
+          [
+            7.4583694,
+            46.4412037
+          ],
+          [
+            7.4580419,
+            46.4412651
+          ],
+          [
+            7.457914,
+            46.4412117
+          ],
+          [
+            7.4574353,
+            46.4410474
+          ],
+          [
+            7.4571155,
+            46.4408845
+          ],
+          [
+            7.4569856,
+            46.4406628
+          ],
+          [
+            7.4569934,
+            46.4404264
+          ],
+          [
+            7.4570961,
+            46.4402554
+          ],
+          [
+            7.4573248,
+            46.4400417
+          ],
+          [
+            7.4575693,
+            46.4399245
+          ],
+          [
+            7.4578488,
+            46.4399827
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4497237,
+            46.4390912
+          ],
+          [
+            7.4497249,
+            46.4389207
+          ],
+          [
+            7.4496898,
+            46.4388978
+          ],
+          [
+            7.4493076,
+            46.4386488
+          ],
+          [
+            7.44878,
+            46.4381342
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4480897,
+            46.4530274
+          ],
+          [
+            7.4495418,
+            46.4518372
+          ],
+          [
+            7.451245,
+            46.4505519
+          ],
+          [
+            7.4517412,
+            46.450213
+          ],
+          [
+            7.4521894,
+            46.4500052
+          ],
+          [
+            7.4524734,
+            46.4498018
+          ],
+          [
+            7.4525598,
+            46.4496849
+          ],
+          [
+            7.4527723,
+            46.4495417
+          ],
+          [
+            7.4529881,
+            46.4493157
+          ],
+          [
+            7.4530766,
+            46.4491599
+          ],
+          [
+            7.4532205,
+            46.4486857
+          ],
+          [
+            7.4535218,
+            46.4480506
+          ],
+          [
+            7.4546587,
+            46.4452821
+          ],
+          [
+            7.4549346,
+            46.4448425
+          ],
+          [
+            7.4558227,
+            46.4447177
+          ],
+          [
+            7.4570469,
+            46.4446405
+          ],
+          [
+            7.4572592,
+            46.4445592
+          ],
+          [
+            7.4573315,
+            46.4444385
+          ],
+          [
+            7.4572625,
+            46.4442009
+          ],
+          [
+            7.4572706,
+            46.4432244
+          ],
+          [
+            7.4575996,
+            46.4424828
+          ],
+          [
+            7.4583553,
+            46.4418447
+          ],
+          [
+            7.4586607,
+            46.441542
+          ],
+          [
+            7.4589522,
+            46.4406827
+          ],
+          [
+            7.4587777,
+            46.4403546
+          ],
+          [
+            7.4585552,
+            46.4403062
+          ],
+          [
+            7.4583196,
+            46.4403697
+          ],
+          [
+            7.4580823,
+            46.4403623
+          ],
+          [
+            7.4579324,
+            46.4402741
+          ],
+          [
+            7.4578459,
+            46.4401326
+          ],
+          [
+            7.4578488,
+            46.4399827
+          ],
+          [
+            7.4579727,
+            46.4397773
+          ],
+          [
+            7.458215,
+            46.439527
+          ],
+          [
+            7.458751,
+            46.4394312
+          ],
+          [
+            7.4590919,
+            46.439367
+          ],
+          [
+            7.4593042,
+            46.4392756
+          ],
+          [
+            7.4604384,
+            46.4387908
+          ],
+          [
+            7.4623982,
+            46.437915
+          ],
+          [
+            7.4627064,
+            46.4372783
+          ],
+          [
+            7.4627462,
+            46.4367202
+          ],
+          [
+            7.4626211,
+            46.4361345
+          ],
+          [
+            7.4627598,
+            46.4353574
+          ],
+          [
+            7.4631116,
+            46.4351047
+          ],
+          [
+            7.4641088,
+            46.4347971
+          ],
+          [
+            7.4648089,
+            46.4346531
+          ],
+          [
+            7.4656099,
+            46.4345386
+          ],
+          [
+            7.4661324,
+            46.4343159
+          ],
+          [
+            7.4680459,
+            46.4324407
+          ],
+          [
+            7.4694748,
+            46.4310344
+          ],
+          [
+            7.470251,
+            46.430409
+          ],
+          [
+            7.471024,
+            46.4298396
+          ],
+          [
+            7.472445,
+            46.4292129
+          ],
+          [
+            7.4741914,
+            46.4285051
+          ],
+          [
+            7.4747772,
+            46.4281641
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4694072,
+            46.4271717
+          ],
+          [
+            7.4695023,
+            46.4269302
+          ],
+          [
+            7.4698944,
+            46.42648
+          ],
+          [
+            7.4706563,
+            46.4260531
+          ],
+          [
+            7.4709359,
+            46.4256525
+          ],
+          [
+            7.4712429,
+            46.4255467
+          ],
+          [
+            7.4714786,
+            46.4256374
+          ],
+          [
+            7.4715005,
+            46.4258792
+          ],
+          [
+            7.4714183,
+            46.4260568
+          ],
+          [
+            7.4714512,
+            46.4261513
+          ],
+          [
+            7.4716595,
+            46.426208
+          ],
+          [
+            7.4722021,
+            46.4260606
+          ],
+          [
+            7.472405,
+            46.4258603
+          ],
+          [
+            7.4726462,
+            46.4257394
+          ],
+          [
+            7.4727256,
+            46.4258679
+          ],
+          [
+            7.4726531,
+            46.4259804
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4560266,
+            46.4361186
+          ],
+          [
+            7.4546501,
+            46.4366688
+          ],
+          [
+            7.4535245,
+            46.4369393
+          ],
+          [
+            7.4518182,
+            46.4371513
+          ],
+          [
+            7.4507082,
+            46.4374571
+          ],
+          [
+            7.4498104,
+            46.4377345
+          ],
+          [
+            7.44878,
+            46.4381342
+          ],
+          [
+            7.4485704,
+            46.4383173
+          ],
+          [
+            7.4485836,
+            46.4388751
+          ],
+          [
+            7.4481362,
+            46.4394289
+          ],
+          [
+            7.4481356,
+            46.4397365
+          ],
+          [
+            7.4482491,
+            46.4399067
+          ],
+          [
+            7.4484343,
+            46.4400884
+          ],
+          [
+            7.448747,
+            46.4403445
+          ],
+          [
+            7.4487981,
+            46.4406916
+          ],
+          [
+            7.4487465,
+            46.4413288
+          ],
+          [
+            7.4480762,
+            46.4431256
+          ],
+          [
+            7.4462635,
+            46.445988
+          ],
+          [
+            7.4457726,
+            46.4465864
+          ],
+          [
+            7.4450835,
+            46.4468465
+          ],
+          [
+            7.4442829,
+            46.4470968
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.443041,
+            46.4499726
+          ],
+          [
+            7.4429326,
+            46.4500112
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4677373,
+            46.4293077
+          ],
+          [
+            7.4677835,
+            46.4293096
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4677373,
+            46.4293077
+          ],
+          [
+            7.4675995,
+            46.4292856
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4675995,
+            46.4292856
+          ],
+          [
+            7.4675436,
+            46.4292709
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4588883,
+            46.434418
+          ],
+          [
+            7.4584141,
+            46.4343275
+          ],
+          [
+            7.4580592,
+            46.4343435
+          ],
+          [
+            7.4577529,
+            46.4345168
+          ],
+          [
+            7.457431,
+            46.434889
+          ],
+          [
+            7.4560266,
+            46.4361186
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4667289,
+            46.4289917
+          ],
+          [
+            7.4657947,
+            46.4296678
+          ],
+          [
+            7.4652505,
+            46.4297414
+          ],
+          [
+            7.4650866,
+            46.4298379
+          ],
+          [
+            7.4645222,
+            46.4304488
+          ],
+          [
+            7.4636355,
+            46.4307123
+          ],
+          [
+            7.4633868,
+            46.4308697
+          ],
+          [
+            7.4633244,
+            46.4311042
+          ],
+          [
+            7.4627317,
+            46.4316291
+          ],
+          [
+            7.4608568,
+            46.4327691
+          ],
+          [
+            7.4606395,
+            46.4331321
+          ],
+          [
+            7.4605029,
+            46.4332518
+          ],
+          [
+            7.4600368,
+            46.4333826
+          ],
+          [
+            7.4596901,
+            46.4335843
+          ],
+          [
+            7.4594915,
+            46.4338919
+          ],
+          [
+            7.4593574,
+            46.4341784
+          ],
+          [
+            7.4592473,
+            46.4343647
+          ],
+          [
+            7.4590704,
+            46.434415
+          ],
+          [
+            7.4588883,
+            46.434418
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4681671,
+            46.4293248
+          ],
+          [
+            7.4679257,
+            46.4292657
+          ],
+          [
+            7.4677828,
+            46.4293099
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4675436,
+            46.4292709
+          ],
+          [
+            7.4667289,
+            46.4289917
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4747772,
+            46.4281641
+          ],
+          [
+            7.4756618,
+            46.4277887
+          ],
+          [
+            7.4765391,
+            46.4273485
+          ],
+          [
+            7.4767124,
+            46.4271363
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4684236,
+            46.4292963
+          ],
+          [
+            7.4686056,
+            46.4292722
+          ],
+          [
+            7.470251,
+            46.430409
+          ],
+          [
+            7.4709016,
+            46.430703
+          ],
+          [
+            7.4713844,
+            46.4308177
+          ],
+          [
+            7.4721301,
+            46.4307548
+          ],
+          [
+            7.4725378,
+            46.4306883
+          ],
+          [
+            7.4759871,
+            46.4293868
+          ],
+          [
+            7.4761158,
+            46.4292629
+          ],
+          [
+            7.4760729,
+            46.4291649
+          ],
+          [
+            7.475861,
+            46.4291298
+          ],
+          [
+            7.4755552,
+            46.4291723
+          ],
+          [
+            7.4751019,
+            46.4291317
+          ],
+          [
+            7.4747452,
+            46.4290392
+          ],
+          [
+            7.4745494,
+            46.4289154
+          ],
+          [
+            7.4744207,
+            46.4287157
+          ],
+          [
+            7.4744636,
+            46.4285179
+          ],
+          [
+            7.4745762,
+            46.4283349
+          ],
+          [
+            7.4747772,
+            46.4281641
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4577805,
+            46.4368148
+          ],
+          [
+            7.4575945,
+            46.436953
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4570622,
+            46.4374875
+          ],
+          [
+            7.4560949,
+            46.4384589
+          ],
+          [
+            7.4559854,
+            46.4385848
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4552118,
+            46.4412441
+          ],
+          [
+            7.4552298,
+            46.441383
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4579379,
+            46.4367014
+          ],
+          [
+            7.4577805,
+            46.4368148
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4575945,
+            46.436953
+          ],
+          [
+            7.4570622,
+            46.4374875
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4416615,
+            46.4493545
+          ],
+          [
+            7.4417272,
+            46.449229
+          ],
+          [
+            7.4417567,
+            46.4490528
+          ],
+          [
+            7.4417606,
+            46.4490396
+          ],
+          [
+            7.4418043,
+            46.4488395
+          ],
+          [
+            7.4418601,
+            46.4486701
+          ],
+          [
+            7.4419346,
+            46.4485078
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Seeweg",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4514911,
+            46.4402308
+          ],
+          [
+            7.4512839,
+            46.4401711
+          ],
+          [
+            7.4510889,
+            46.4401048
+          ],
+          [
+            7.4507514,
+            46.4399557
+          ],
+          [
+            7.4506214,
+            46.4398716
+          ],
+          [
+            7.4505065,
+            46.4397665
+          ],
+          [
+            7.4501378,
+            46.4393971
+          ],
+          [
+            7.4497237,
+            46.4390912
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4474512,
+            46.455929
+          ],
+          [
+            7.4475868,
+            46.4557209
+          ],
+          [
+            7.4478109,
+            46.4555011
+          ],
+          [
+            7.4481127,
+            46.4551803
+          ],
+          [
+            7.4487248,
+            46.4543963
+          ],
+          [
+            7.4488541,
+            46.454028
+          ],
+          [
+            7.4487852,
+            46.4537192
+          ],
+          [
+            7.4486127,
+            46.4534638
+          ],
+          [
+            7.4483786,
+            46.4532409
+          ],
+          [
+            7.4480897,
+            46.4530274
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4578488,
+            46.4399827
+          ],
+          [
+            7.4577299,
+            46.4396638
+          ],
+          [
+            7.4576136,
+            46.4394154
+          ],
+          [
+            7.4574488,
+            46.4392498
+          ],
+          [
+            7.4564507,
+            46.4386768
+          ],
+          [
+            7.4563054,
+            46.4385432
+          ],
+          [
+            7.4560949,
+            46.4384589
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4442425,
+            46.4470844
+          ],
+          [
+            7.4442829,
+            46.4470968
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Seeweg",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4441785,
+            46.4470647
+          ],
+          [
+            7.4442425,
+            46.4470844
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Seeweg",
+        "grooming": "classic",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.5663503,
+            46.4452445
+          ],
+          [
+            7.5656039,
+            46.4453473
+          ],
+          [
+            7.5651176,
+            46.4453238
+          ],
+          [
+            7.5647351,
+            46.4450782
+          ],
+          [
+            7.5644471,
+            46.4444244
+          ],
+          [
+            7.5643815,
+            46.4443655
+          ],
+          [
+            7.564073,
+            46.4440887
+          ],
+          [
+            7.5634083,
+            46.4438434
+          ],
+          [
+            7.5627611,
+            46.4436731
+          ],
+          [
+            7.5624009,
+            46.4437005
+          ],
+          [
+            7.5620888,
+            46.4438838
+          ],
+          [
+            7.5614905,
+            46.4442086
+          ],
+          [
+            7.5611043,
+            46.444275
+          ],
+          [
+            7.5607569,
+            46.4442033
+          ],
+          [
+            7.5604046,
+            46.4439126
+          ],
+          [
+            7.5603562,
+            46.4436096
+          ],
+          [
+            7.5602256,
+            46.4434747
+          ],
+          [
+            7.5598087,
+            46.4433552
+          ],
+          [
+            7.55947,
+            46.4433345
+          ],
+          [
+            7.5591877,
+            46.4432598
+          ],
+          [
+            7.5589575,
+            46.443173
+          ],
+          [
+            7.5587049,
+            46.4428102
+          ],
+          [
+            7.5587477,
+            46.4425101
+          ],
+          [
+            7.5588336,
+            46.4421169
+          ],
+          [
+            7.5586592,
+            46.441775
+          ],
+          [
+            7.5564577,
+            46.4393918
+          ],
+          [
+            7.5561276,
+            46.4392571
+          ],
+          [
+            7.5556631,
+            46.4392546
+          ],
+          [
+            7.5555198,
+            46.4391887
+          ],
+          [
+            7.5554846,
+            46.4389832
+          ],
+          [
+            7.5554886,
+            46.4388031
+          ],
+          [
+            7.5558932,
+            46.4382581
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.5558932,
+            46.4382581
+          ],
+          [
+            7.5562835,
+            46.4381167
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.5558932,
+            46.4382581
+          ],
+          [
+            7.5558712,
+            46.4381081
+          ],
+          [
+            7.5557602,
+            46.4379627
+          ],
+          [
+            7.5554796,
+            46.4376539
+          ],
+          [
+            7.5553145,
+            46.4375716
+          ],
+          [
+            7.5547931,
+            46.4372915
+          ],
+          [
+            7.554539,
+            46.4372018
+          ],
+          [
+            7.554218,
+            46.4372921
+          ],
+          [
+            7.5536391,
+            46.4375732
+          ],
+          [
+            7.5534656,
+            46.4376154
+          ],
+          [
+            7.5532008,
+            46.4375992
+          ],
+          [
+            7.5528555,
+            46.437478
+          ],
+          [
+            7.5527899,
+            46.437247
+          ],
+          [
+            7.552602,
+            46.4366276
+          ],
+          [
+            7.5523259,
+            46.4363788
+          ],
+          [
+            7.5519151,
+            46.4360521
+          ],
+          [
+            7.5515587,
+            46.4358439
+          ],
+          [
+            7.548897,
+            46.4341782
+          ],
+          [
+            7.5487208,
+            46.4339473
+          ],
+          [
+            7.5488592,
+            46.4337041
+          ],
+          [
+            7.5490803,
+            46.4336094
+          ],
+          [
+            7.5494645,
+            46.43363
+          ],
+          [
+            7.5504725,
+            46.4342126
+          ],
+          [
+            7.5512763,
+            46.4346334
+          ],
+          [
+            7.5518821,
+            46.4347934
+          ],
+          [
+            7.5532627,
+            46.4350036
+          ],
+          [
+            7.5538271,
+            46.435093
+          ],
+          [
+            7.5541547,
+            46.4350927
+          ],
+          [
+            7.5554283,
+            46.4349654
+          ],
+          [
+            7.5559271,
+            46.4348433
+          ],
+          [
+            7.556183,
+            46.434777
+          ],
+          [
+            7.5564869,
+            46.4347962
+          ],
+          [
+            7.5565913,
+            46.4349011
+          ],
+          [
+            7.5566286,
+            46.4351112
+          ],
+          [
+            7.5565595,
+            46.4352568
+          ],
+          [
+            7.5560939,
+            46.4357253
+          ],
+          [
+            7.5559923,
+            46.4358785
+          ],
+          [
+            7.5559839,
+            46.436024
+          ],
+          [
+            7.5560514,
+            46.4361305
+          ],
+          [
+            7.5561948,
+            46.4361888
+          ],
+          [
+            7.5572772,
+            46.4359672
+          ],
+          [
+            7.5574768,
+            46.4359805
+          ],
+          [
+            7.5575964,
+            46.4360659
+          ],
+          [
+            7.5576118,
+            46.4361769
+          ],
+          [
+            7.5572437,
+            46.4365328
+          ],
+          [
+            7.556912,
+            46.4367027
+          ],
+          [
+            7.5564522,
+            46.4368382
+          ],
+          [
+            7.5561897,
+            46.43687
+          ],
+          [
+            7.5558381,
+            46.4368554
+          ],
+          [
+            7.5555429,
+            46.4368302
+          ],
+          [
+            7.5553239,
+            46.4368994
+          ],
+          [
+            7.5552634,
+            46.4370255
+          ],
+          [
+            7.5552703,
+            46.4371875
+          ],
+          [
+            7.5554988,
+            46.4375068
+          ],
+          [
+            7.5559402,
+            46.4378935
+          ],
+          [
+            7.5561164,
+            46.4380838
+          ],
+          [
+            7.5562835,
+            46.4381167
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.5562835,
+            46.4381167
+          ],
+          [
+            7.5580539,
+            46.4378868
+          ],
+          [
+            7.5590694,
+            46.4378452
+          ],
+          [
+            7.5598074,
+            46.4378684
+          ],
+          [
+            7.561279,
+            46.4379959
+          ],
+          [
+            7.561672,
+            46.438084
+          ],
+          [
+            7.5618765,
+            46.4382878
+          ],
+          [
+            7.5618989,
+            46.4385984
+          ],
+          [
+            7.5617313,
+            46.4393622
+          ],
+          [
+            7.5616495,
+            46.4396579
+          ],
+          [
+            7.5617366,
+            46.4398018
+          ],
+          [
+            7.5618495,
+            46.4398182
+          ],
+          [
+            7.5620186,
+            46.439734
+          ],
+          [
+            7.5622194,
+            46.4392612
+          ],
+          [
+            7.5624188,
+            46.4391574
+          ],
+          [
+            7.5626858,
+            46.4391706
+          ],
+          [
+            7.5628794,
+            46.4393985
+          ],
+          [
+            7.562839,
+            46.4397376
+          ],
+          [
+            7.561735,
+            46.442918
+          ],
+          [
+            7.5617614,
+            46.443098
+          ],
+          [
+            7.5619269,
+            46.4433289
+          ],
+          [
+            7.5621441,
+            46.4434037
+          ],
+          [
+            7.562361,
+            46.4433584
+          ],
+          [
+            7.5625299,
+            46.4431632
+          ],
+          [
+            7.5645726,
+            46.438612
+          ],
+          [
+            7.5648498,
+            46.4383866
+          ],
+          [
+            7.5652314,
+            46.4382421
+          ],
+          [
+            7.566698,
+            46.4380305
+          ],
+          [
+            7.5674619,
+            46.4380296
+          ],
+          [
+            7.5679419,
+            46.4381971
+          ],
+          [
+            7.5682375,
+            46.4384083
+          ],
+          [
+            7.5683056,
+            46.4387278
+          ],
+          [
+            7.566554,
+            46.4451122
+          ],
+          [
+            7.5663503,
+            46.4452445
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4471298,
+            46.4576334
+          ],
+          [
+            7.4474661,
+            46.457568
+          ],
+          [
+            7.4477419,
+            46.4574433
+          ],
+          [
+            7.4481213,
+            46.4571642
+          ],
+          [
+            7.4482161,
+            46.4569919
+          ],
+          [
+            7.4481472,
+            46.4568078
+          ],
+          [
+            7.4472764,
+            46.4561188
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.444791,
+            46.4552062
+          ],
+          [
+            7.4450183,
+            46.4550551
+          ],
+          [
+            7.4454122,
+            46.4549175
+          ],
+          [
+            7.4462619,
+            46.4546678
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4699487,
+            46.4538189
+          ],
+          [
+            7.4701968,
+            46.4537923
+          ],
+          [
+            7.4703407,
+            46.4539066
+          ],
+          [
+            7.4707379,
+            46.4540435
+          ],
+          [
+            7.471137,
+            46.454371
+          ],
+          [
+            7.4714962,
+            46.4546566
+          ],
+          [
+            7.4717726,
+            46.4550469
+          ],
+          [
+            7.472125,
+            46.4554657
+          ],
+          [
+            7.4723063,
+            46.4555365
+          ],
+          [
+            7.4726187,
+            46.4555333
+          ],
+          [
+            7.4728849,
+            46.4558322
+          ],
+          [
+            7.4728158,
+            46.4560369
+          ],
+          [
+            7.4726293,
+            46.456213
+          ],
+          [
+            7.4725671,
+            46.4565033
+          ],
+          [
+            7.4727122,
+            46.4567127
+          ],
+          [
+            7.472954,
+            46.4568936
+          ],
+          [
+            7.4733017,
+            46.4572936
+          ],
+          [
+            7.4732007,
+            46.4576069
+          ],
+          [
+            7.4731574,
+            46.457766
+          ],
+          [
+            7.4730058,
+            46.4581191
+          ],
+          [
+            7.4730058,
+            46.458492
+          ],
+          [
+            7.4730852,
+            46.4587307
+          ],
+          [
+            7.4732945,
+            46.4589147
+          ],
+          [
+            7.4737276,
+            46.4592329
+          ],
+          [
+            7.4742329,
+            46.4594716
+          ],
+          [
+            7.4745938,
+            46.4596556
+          ],
+          [
+            7.4746371,
+            46.4598744
+          ],
+          [
+            7.4745577,
+            46.4600484
+          ],
+          [
+            7.4743989,
+            46.4602225
+          ],
+          [
+            7.4739297,
+            46.4605556
+          ],
+          [
+            7.4736843,
+            46.4607097
+          ],
+          [
+            7.4734677,
+            46.4607296
+          ],
+          [
+            7.4731718,
+            46.4607843
+          ],
+          [
+            7.4726376,
+            46.4608291
+          ],
+          [
+            7.4721684,
+            46.4608142
+          ],
+          [
+            7.4720444,
+            46.4607986
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4720444,
+            46.4607986
+          ],
+          [
+            7.4719287,
+            46.4606119
+          ],
+          [
+            7.4718598,
+            46.4604963
+          ],
+          [
+            7.4718161,
+            46.4603907
+          ],
+          [
+            7.4717673,
+            46.4602898
+          ],
+          [
+            7.471702,
+            46.4602418
+          ],
+          [
+            7.4715587,
+            46.4601757
+          ],
+          [
+            7.471455,
+            46.4601043
+          ],
+          [
+            7.4713589,
+            46.4600427
+          ],
+          [
+            7.471249,
+            46.4599845
+          ],
+          [
+            7.4710894,
+            46.4598865
+          ],
+          [
+            7.4710304,
+            46.4598108
+          ],
+          [
+            7.4710116,
+            46.4597858
+          ],
+          [
+            7.4709807,
+            46.4597623
+          ],
+          [
+            7.4708823,
+            46.459656
+          ],
+          [
+            7.470856,
+            46.4595928
+          ],
+          [
+            7.4708721,
+            46.4595207
+          ],
+          [
+            7.4709673,
+            46.4594579
+          ],
+          [
+            7.4710434,
+            46.4594299
+          ],
+          [
+            7.4710633,
+            46.4593899
+          ],
+          [
+            7.4710719,
+            46.4593553
+          ],
+          [
+            7.4710558,
+            46.4592916
+          ],
+          [
+            7.4710075,
+            46.4592516
+          ],
+          [
+            7.470907,
+            46.4591844
+          ],
+          [
+            7.4707943,
+            46.4591253
+          ],
+          [
+            7.4706602,
+            46.4590551
+          ],
+          [
+            7.4705953,
+            46.4589918
+          ],
+          [
+            7.4705792,
+            46.4589146
+          ],
+          [
+            7.4706039,
+            46.4588421
+          ],
+          [
+            7.4706508,
+            46.4587437
+          ],
+          [
+            7.4707407,
+            46.4586246
+          ],
+          [
+            7.4707735,
+            46.4585687
+          ],
+          [
+            7.4707769,
+            46.4585239
+          ],
+          [
+            7.4707656,
+            46.4584852
+          ],
+          [
+            7.47074,
+            46.4584615
+          ],
+          [
+            7.4707085,
+            46.4584416
+          ],
+          [
+            7.4706244,
+            46.4583848
+          ],
+          [
+            7.470575,
+            46.4583428
+          ],
+          [
+            7.4705254,
+            46.4582772
+          ],
+          [
+            7.4704885,
+            46.4582398
+          ],
+          [
+            7.4704288,
+            46.4582036
+          ],
+          [
+            7.4703484,
+            46.4581742
+          ],
+          [
+            7.4702619,
+            46.4581451
+          ],
+          [
+            7.4701689,
+            46.4581079
+          ],
+          [
+            7.4700849,
+            46.4580762
+          ],
+          [
+            7.4700158,
+            46.4580402
+          ],
+          [
+            7.4699489,
+            46.4579879
+          ],
+          [
+            7.4699099,
+            46.4579395
+          ],
+          [
+            7.4698455,
+            46.4578993
+          ],
+          [
+            7.469767,
+            46.4578591
+          ],
+          [
+            7.4697027,
+            46.4578106
+          ],
+          [
+            7.4696763,
+            46.4577658
+          ],
+          [
+            7.4696695,
+            46.4576781
+          ],
+          [
+            7.4696665,
+            46.4576018
+          ],
+          [
+            7.4696514,
+            46.4575797
+          ],
+          [
+            7.4695974,
+            46.4575718
+          ],
+          [
+            7.4695313,
+            46.4575818
+          ],
+          [
+            7.4694573,
+            46.4575818
+          ],
+          [
+            7.4693989,
+            46.4575709
+          ],
+          [
+            7.4693499,
+            46.4575529
+          ],
+          [
+            7.4693037,
+            46.4575201
+          ],
+          [
+            7.4692688,
+            46.4574993
+          ],
+          [
+            7.4692507,
+            46.4574646
+          ],
+          [
+            7.4692212,
+            46.4574323
+          ],
+          [
+            7.4691182,
+            46.4573924
+          ],
+          [
+            7.4689483,
+            46.4573381
+          ],
+          [
+            7.4688819,
+            46.457302
+          ],
+          [
+            7.4688457,
+            46.4572572
+          ],
+          [
+            7.4688202,
+            46.4571796
+          ],
+          [
+            7.4688024,
+            46.4571502
+          ],
+          [
+            7.4687592,
+            46.4571233
+          ],
+          [
+            7.4686995,
+            46.4571108
+          ],
+          [
+            7.4686237,
+            46.4571126
+          ],
+          [
+            7.4685157,
+            46.4571268
+          ],
+          [
+            7.4683743,
+            46.457157
+          ],
+          [
+            7.4682417,
+            46.4571793
+          ],
+          [
+            7.4680816,
+            46.4571985
+          ],
+          [
+            7.4679688,
+            46.4572064
+          ],
+          [
+            7.4679002,
+            46.4571967
+          ],
+          [
+            7.4678452,
+            46.4571741
+          ],
+          [
+            7.4677862,
+            46.4571288
+          ],
+          [
+            7.4677212,
+            46.4570701
+          ],
+          [
+            7.4676606,
+            46.4570636
+          ],
+          [
+            7.4675669,
+            46.4570627
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3911183,
+            46.5091491
+          ],
+          [
+            7.3910128,
+            46.5092177
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3900291,
+            46.5095456
+          ],
+          [
+            7.3896333,
+            46.5099831
+          ],
+          [
+            7.389176,
+            46.5111406
+          ],
+          [
+            7.388654,
+            46.5116302
+          ],
+          [
+            7.3885366,
+            46.5116834
+          ],
+          [
+            7.3885002,
+            46.5118601
+          ],
+          [
+            7.3886699,
+            46.5131026
+          ],
+          [
+            7.3886104,
+            46.5135132
+          ],
+          [
+            7.3884919,
+            46.5140398
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3910128,
+            46.5092177
+          ],
+          [
+            7.3910711,
+            46.5094345
+          ],
+          [
+            7.3907826,
+            46.5095449
+          ],
+          [
+            7.3900291,
+            46.5095456
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3880536,
+            46.514539
+          ],
+          [
+            7.3878755,
+            46.5150022
+          ],
+          [
+            7.3877054,
+            46.5153065
+          ],
+          [
+            7.3873305,
+            46.5155094
+          ],
+          [
+            7.3866718,
+            46.5158556
+          ],
+          [
+            7.3866429,
+            46.516032
+          ],
+          [
+            7.3867478,
+            46.5164677
+          ],
+          [
+            7.3869201,
+            46.5166134
+          ],
+          [
+            7.386947,
+            46.5167166
+          ],
+          [
+            7.3867586,
+            46.5175267
+          ],
+          [
+            7.3865381,
+            46.5178034
+          ],
+          [
+            7.3863872,
+            46.5183263
+          ],
+          [
+            7.3861543,
+            46.5186872
+          ],
+          [
+            7.3861158,
+            46.5189941
+          ],
+          [
+            7.3864059,
+            46.5193841
+          ],
+          [
+            7.38672,
+            46.5202412
+          ],
+          [
+            7.3870484,
+            46.5219242
+          ],
+          [
+            7.3869252,
+            46.5223117
+          ],
+          [
+            7.3863152,
+            46.5231754
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3884919,
+            46.5140398
+          ],
+          [
+            7.3882567,
+            46.5142313
+          ],
+          [
+            7.3880536,
+            46.514539
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3926592,
+            46.5080668
+          ],
+          [
+            7.3914241,
+            46.5091943
+          ],
+          [
+            7.3911183,
+            46.5091491
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3976181,
+            46.505707
+          ],
+          [
+            7.3973504,
+            46.5056826
+          ],
+          [
+            7.3957974,
+            46.5058631
+          ],
+          [
+            7.3943597,
+            46.5061657
+          ],
+          [
+            7.3938554,
+            46.5063779
+          ],
+          [
+            7.3933918,
+            46.5067017
+          ],
+          [
+            7.3930823,
+            46.5073589
+          ],
+          [
+            7.3926592,
+            46.5080668
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.4004039,
+            46.5046879
+          ],
+          [
+            7.3998444,
+            46.5048591
+          ],
+          [
+            7.3993259,
+            46.5050392
+          ],
+          [
+            7.3992354,
+            46.505035
+          ],
+          [
+            7.3991695,
+            46.5049958
+          ],
+          [
+            7.3990693,
+            46.5048594
+          ],
+          [
+            7.3989833,
+            46.5048614
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3989833,
+            46.5048614
+          ],
+          [
+            7.3988666,
+            46.5049321
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3976181,
+            46.505707
+          ],
+          [
+            7.3983772,
+            46.505539
+          ],
+          [
+            7.3985624,
+            46.5053633
+          ],
+          [
+            7.3988666,
+            46.5049321
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3863152,
+            46.5231754
+          ],
+          [
+            7.3862448,
+            46.5251206
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3862448,
+            46.5251206
+          ],
+          [
+            7.3861745,
+            46.5257986
+          ],
+          [
+            7.3864736,
+            46.5265371
+          ],
+          [
+            7.3872185,
+            46.5271666
+          ],
+          [
+            7.3871869,
+            46.5280281
+          ],
+          [
+            7.3870719,
+            46.5288054
+          ],
+          [
+            7.3880513,
+            46.5302939
+          ],
+          [
+            7.3887939,
+            46.5306255
+          ],
+          [
+            7.3893125,
+            46.5310608
+          ],
+          [
+            7.3896376,
+            46.5315674
+          ],
+          [
+            7.389851,
+            46.5321034
+          ],
+          [
+            7.390163,
+            46.5322269
+          ],
+          [
+            7.3901571,
+            46.5327918
+          ],
+          [
+            7.3901551,
+            46.5329929
+          ],
+          [
+            7.3899985,
+            46.5332157
+          ],
+          [
+            7.3900379,
+            46.5333245
+          ],
+          [
+            7.390036,
+            46.5334629
+          ],
+          [
+            7.3899716,
+            46.533605
+          ],
+          [
+            7.3896569,
+            46.5338378
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3863152,
+            46.5231754
+          ],
+          [
+            7.385654,
+            46.5234468
+          ],
+          [
+            7.3855359,
+            46.5237052
+          ],
+          [
+            7.3862448,
+            46.5251206
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3896569,
+            46.5338378
+          ],
+          [
+            7.388984,
+            46.5340992
+          ],
+          [
+            7.3883506,
+            46.5343292
+          ],
+          [
+            7.387588,
+            46.5347206
+          ],
+          [
+            7.3862921,
+            46.5351036
+          ],
+          [
+            7.3859957,
+            46.5350848
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3848639,
+            46.5384981
+          ],
+          [
+            7.3847022,
+            46.5385537
+          ],
+          [
+            7.3836758,
+            46.5394413
+          ],
+          [
+            7.382403,
+            46.5406678
+          ],
+          [
+            7.3807782,
+            46.542217
+          ],
+          [
+            7.3807372,
+            46.5425599
+          ],
+          [
+            7.3803559,
+            46.545513
+          ],
+          [
+            7.3793705,
+            46.5476672
+          ],
+          [
+            7.3790068,
+            46.5484216
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3853107,
+            46.5380312
+          ],
+          [
+            7.3852468,
+            46.538104
+          ],
+          [
+            7.3850771,
+            46.5382632
+          ],
+          [
+            7.3848639,
+            46.5384981
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3855986,
+            46.5362794
+          ],
+          [
+            7.3853885,
+            46.5365242
+          ],
+          [
+            7.3855028,
+            46.5368913
+          ],
+          [
+            7.3854506,
+            46.5371995
+          ],
+          [
+            7.3854236,
+            46.5373683
+          ],
+          [
+            7.3854636,
+            46.5376463
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3854636,
+            46.5376463
+          ],
+          [
+            7.3853839,
+            46.5378873
+          ],
+          [
+            7.3853107,
+            46.5380312
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.3859957,
+            46.5350848
+          ],
+          [
+            7.3858979,
+            46.5351814
+          ],
+          [
+            7.3858587,
+            46.5352489
+          ],
+          [
+            7.3857966,
+            46.5354895
+          ],
+          [
+            7.3857834,
+            46.5356109
+          ],
+          [
+            7.3857824,
+            46.5356164
+          ],
+          [
+            7.385767,
+            46.5357009
+          ],
+          [
+            7.3857343,
+            46.5358223
+          ],
+          [
+            7.3856817,
+            46.5359867
+          ],
+          [
+            7.3856111,
+            46.5362052
+          ],
+          [
+            7.3855986,
+            46.5362794
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "lenk-im-simmental",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    }
+  ]
+}
