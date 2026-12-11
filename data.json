@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "11.12.2026, 12:41 Uhr",
-  "changesSummary": "Batch 10 (9 italienische Gebiete + Klingenthal): Klingenthal geschlossen; für die 9 italienischen Gebiete keine datierten aktuellen Langlaufmeldungen bestätigt.",
+  "lastUpdated": "11.12.2026, 12:44 Uhr",
+  "changesSummary": "Abschlussbatch (3 Gebiete): keine neuen datierten Loipenberichte für Boží Dar, Oberhof oder Ochsenkopf; veraltete Alt-Einträge entfernt.",
   "loipen": [
     {
       "id": "olympiaregion-seefeld",
@@ -83,46 +83,6 @@
       "displayOrder": 4
     },
     {
-      "id": "bozidar",
-      "availability": "open",
-      "markerColor": "#16a34a",
-      "markerRadius": 9,
-      "displayOrder": 5,
-      "ampel": "green",
-      "sourceTier": 1,
-      "status": "Maschinelle Pflege auf mehreren Abschnitten gemeldet",
-      "details": "Mehrere Kartenabschnitte als maschinell gepflegt markiert",
-      "updated": "09.12.2026, 12:23 Uhr",
-      "updatedDisplay": "09.12.2026, 12:23 Uhr",
-      "updatedCompact": "09.12., 12:23",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
-      "freshnessClass": "freshness-current",
-      "lastSnowfall": "",
-      "sourceName": "Bílé Stopy",
-      "sourceUrl": "https://bilestopy.com",
-      "webcamUrl": ""
-    },
-    {
-      "id": "oberhof",
-      "availability": "open",
-      "markerColor": "#16a34a",
-      "markerRadius": 9,
-      "displayOrder": 6,
-      "ampel": "orange",
-      "sourceTier": 1,
-      "status": "Teilbereich geöffnet",
-      "details": "1,5-km-Trainingsabschnitt in Betrieb; technische Schneeproduktion lief",
-      "updated": "27.11.2026",
-      "updatedDisplay": "27.11.2026",
-      "updatedCompact": "27.11.",
-      "freshnessLabel": "Tier 1 · älter",
-      "freshnessClass": "freshness-older",
-      "lastSnowfall": "",
-      "sourceName": "Thüringer Wintersport",
-      "sourceUrl": "https://www.wintersportzentrum-thueringen.de/news-detail/oberhof-schaltet-auf-winter",
-      "webcamUrl": ""
-    },
-    {
       "id": "biathlon-arena-lenzerheide",
       "availability": "closed",
       "markerColor": "#dc2626",
@@ -140,14 +100,14 @@
       "sourceName": "Lenzerheide",
       "sourceUrl": "https://arosalenzerheide.swiss/de/Lenzerheide/Winter/Langlaufen",
       "webcamUrl": "",
-      "displayOrder": 7
+      "displayOrder": 5
     },
     {
       "id": "kaiserwinkl",
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 8,
+      "displayOrder": 6,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -167,7 +127,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 9,
+      "displayOrder": 7,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -200,27 +160,7 @@
       "sourceName": "Schwedentritt",
       "sourceUrl": "https://www.schwedentritt.ch",
       "webcamUrl": "",
-      "displayOrder": 10
-    },
-    {
-      "id": "ochsenkopf",
-      "availability": "closed",
-      "markerColor": "#dc2626",
-      "markerRadius": 6,
-      "displayOrder": 11,
-      "ampel": "red",
-      "sourceTier": 1,
-      "status": "Geschlossen",
-      "details": "31 Strecken geschlossen; 0 km klassisch und skating gespurt",
-      "updated": "16.11.2026, 15:39 Uhr",
-      "updatedDisplay": "16.11.2026, 15:39 Uhr",
-      "updatedCompact": "16.11., 15:39",
-      "freshnessLabel": "Tier 1 · älter",
-      "freshnessClass": "freshness-older",
-      "lastSnowfall": "",
-      "sourceName": "Fichtelgebirge",
-      "sourceUrl": "https://www.fichtelgebirge.bayern/natur/wintersport/schneebericht-langlauf",
-      "webcamUrl": ""
+      "displayOrder": 8
     },
     {
       "id": "arosa",
@@ -240,7 +180,7 @@
       "sourceName": "Arosa",
       "sourceUrl": "https://arosalenzerheide.swiss/de/Arosa/Winter/Langlaufen",
       "webcamUrl": "",
-      "displayOrder": 12
+      "displayOrder": 9
     },
     {
       "id": "klingenthal",
@@ -260,14 +200,14 @@
       "sourceName": "Kammloipe",
       "sourceUrl": "https://kammloipe.com/die-kammloipe/loipenbericht",
       "webcamUrl": "",
-      "displayOrder": 13
+      "displayOrder": 10
     },
     {
       "id": "bayrischzell",
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 14,
+      "displayOrder": 11,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -300,7 +240,7 @@
       "sourceName": "Notschrei",
       "sourceUrl": "https://www.notschrei-loipe.de/",
       "webcamUrl": "",
-      "displayOrder": 15
+      "displayOrder": 12
     },
     {
       "id": "bernau_schwarzwald",
@@ -320,7 +260,7 @@
       "sourceName": "Loipenzentrum",
       "sourceUrl": "https://www.loipenzentrum.de/schneebericht/",
       "webcamUrl": "",
-      "displayOrder": 16
+      "displayOrder": 13
     }
   ]
 }
