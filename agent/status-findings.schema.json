@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://robbsyb.github.io/langlauf-radar/agent/status-findings.schema.json",
+  "title": "Langlauf Radar regional status findings envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "protocolVersion",
+    "status",
+    "regionId",
+    "assignedResortIds",
+    "worker",
+    "results"
+  ],
+  "properties": {
+    "protocolVersion": {
+      "const": 1
+    },
+    "status": {
+      "enum": [
+        "ready",
+        "blocked"
+      ]
+    },
+    "regionId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "assignedResortIds": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "worker": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "webAccess",
+        "preflight"
+      ],
+      "properties": {
+        "webAccess": {
+          "enum": [
+            "headless-js",
+            "visual-browser",
+            "http-only",
+            "none"
+          ]
+        },
+        "preflight": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "status",
+            "resortId",
+            "sourceUrl",
+            "checkedAt",
+            "opened",
+            "relevantContentVisible",
+            "reportUpdateText",
+            "reason"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "passed",
+                "blocked"
+              ]
+            },
+            "resortId": {
+              "type": "string"
+            },
+            "sourceUrl": {
+              "type": "string",
+              "format": "uri"
+            },
+            "checkedAt": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "opened": {
+              "type": "boolean"
+            },
+            "relevantContentVisible": {
+              "type": "boolean"
+            },
+            "reportUpdateText": {
+              "type": "string"
+            },
+            "reason": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/result"
+      }
+    }
+  },
+  "$defs": {
+    "result": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "decision",
+        "availability",
+        "sourceTier",
+        "sourceName",
+        "sourceUrl",
+        "updated",
+        "evidenceQuote",
+        "evidenceDate",
+        "reason",
+        "record"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "decision": {
+          "enum": [
+            "reportable",
+            "omit"
+          ]
+        },
+        "availability": {
+          "enum": [
+            "open",
+            "partial",
+            "closed",
+            null
+          ]
+        },
+        "sourceTier": {
+          "enum": [
+            1,
+            2,
+            null
+          ]
+        },
+        "sourceName": {
+          "type": "string"
+        },
+        "sourceUrl": {
+          "type": "string"
+        },
+        "updated": {
+          "type": "string"
+        },
+        "evidenceQuote": {
+          "type": "string"
+        },
+        "evidenceDate": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "record": {
+          "oneOf": [
+            {
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
