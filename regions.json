@@ -18,5 +18,10 @@
     "id": "oesterreich",
     "name": "Österreich",
     "file": "regions/oesterreich.geojson"
+  },
+  {
+    "id": "schweiz",
+    "name": "Schweiz",
+    "file": "regions/schweiz.geojson"
   }
 ]
