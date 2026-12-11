@@ -105,23 +105,28 @@
     .groomer-marker { display: flex; align-items: center; justify-content: center; border: 0; background: transparent; font-size: 24px; line-height: 1; }
     .mobile-tabs, .mobile-info-panel { display: none; }
     .desktop-filter-toolbar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 0 10px; background: #fff; }
-    .desktop-filter-control { display: flex; align-items: center; gap: 12px; min-width: 0; }
-    .filter-empty-state { display: grid; justify-items: center; gap: 8px; padding: 28px 16px; color: #64748b; text-align: center; }
-    .filter-empty-state[hidden] { display: none; }
-    .filter-empty-state strong { color: #334155; font-size: 0.94rem; }
-    .filter-empty-state span { font-size: 0.8rem; }
-    .filter-empty-state button { min-height: 36px; padding: 6px 11px; border: 0; border-radius: 8px; background: #eff6ff; color: #1d4ed8; font-size: 0.8rem; font-weight: 700; cursor: pointer; }
+    .desktop-filter-control { display: flex; align-items: center; min-width: 0; }
+    .desktop-search-control { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .desktop-search-label { color: #334155; font-size: 0.78rem; font-weight: 600; white-space: nowrap; }
+    .table-pane.compact-filter-toolbar .desktop-search-label { display: none; }
+    .table-pane.compact-filter-toolbar .filter-desktop-search { width: 170px; }
+    .table-pane.compact-hide-weather .filter-desktop-search { width: 130px; }
+    .filter-empty-state[hidden] { display: none !important; }
+    .filter-empty-state td { padding: 0; border-bottom: 0; }
+    .filter-empty-state-content { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 8px; padding: 12px 8px; color: #64748b; text-align: center; }
+    .filter-empty-state-content strong { color: #334155; font-size: 0.82rem; }
+    .filter-empty-state-content span { font-size: 0.76rem; }
+    .filter-empty-state-content button { min-height: 30px; padding: 5px 9px; border: 0; border-radius: 8px; background: #eff6ff; color: #1d4ed8; font-size: 0.76rem; font-weight: 700; cursor: pointer; }
     .filter-trigger { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 38px; padding: 7px 12px; border: 1px solid #cbd5e1; border-radius: 9px; background: #fff; color: #0f172a; font-size: 0.84rem; font-weight: 700; cursor: pointer; }
     .filter-trigger:hover, .filter-trigger[aria-expanded="true"] { border-color: #94a3b8; background: #f8fafc; }
     .filter-trigger:focus-visible, .filter-panel button:focus-visible, .filter-panel select:focus-visible, .mobile-filter-toolbar input:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
     .filter-count { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 999px; background: #dbeafe; color: #1d4ed8; font-size: 0.72rem; }
     .filter-count[hidden] { display: none; }
-    .filter-result-count { color: #64748b; font-size: 0.78rem; white-space: nowrap; }
     .mobile-filter-toolbar, .active-filter-chips { display: none; }
     .filter-backdrop { display: none; position: fixed; z-index: 2100; inset: 0; background: rgba(15,23,42,0.42); }
     .filter-backdrop[hidden], .filter-panel[hidden] { display: none !important; }
     .filter-panel { position: fixed; z-index: 2101; display: flex; flex-direction: column; width: min(420px, calc(100vw - 24px)); max-height: min(72vh, 640px); overflow: hidden; border: 1px solid #cbd5e1; border-radius: 14px; background: #fff; color: #1e293b; box-shadow: 0 16px 42px rgba(15,23,42,0.22); }
-    .filter-panel-header { display: flex; flex: 0 0 auto; align-items: center; justify-content: space-between; padding: 12px 14px; border-bottom: 1px solid #e2e8f0; background: #fff; color: #1e293b; }
+    .filter-panel-header { display: none; flex: 0 0 auto; align-items: center; justify-content: space-between; padding: 12px 14px; border-bottom: 1px solid #e2e8f0; background: #fff; color: #1e293b; }
     .filter-panel-title { margin: 0; font-size: 0.98rem; }
     .filter-panel-close { display: grid; place-items: center; width: 34px; height: 34px; border: 0; border-radius: 8px; background: transparent; color: #475569; font-size: 1.2rem; cursor: pointer; }
     .filter-panel-close:hover { background: #f1f5f9; }
@@ -129,8 +134,8 @@
     .filter-region-wrap { display: block; }
     .filter-panel-body fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
     .filter-panel-body legend, .filter-section-label { display: block; margin-bottom: 7px; color: #334155; font-size: 0.78rem; font-weight: 700; }
-    .filter-search-label { display: block; margin-bottom: 6px; color: #334155; font-size: 0.78rem; font-weight: 700; }
-    .filter-desktop-search, .mobile-search-input { width: 100%; min-width: 0; height: 40px; padding: 8px 11px; border: 1px solid #cbd5e1; border-radius: 9px; background: #fff; color: #0f172a; font: inherit; font-size: 0.84rem; }
+    .filter-desktop-search, .mobile-search-input { width: 220px; min-width: 0; height: 38px; padding: 8px 11px; border: 1px solid #cbd5e1; border-radius: 9px; background: #fff; color: #0f172a; font: inherit; font-size: 0.84rem; }
+    .mobile-search-input { width: 100%; }
     .filter-region-select { width: 100%; min-height: 40px; padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 9px; background: #fff; color: #1e293b; font: inherit; font-size: 0.84rem; }
     .filter-choice-group { display: flex; flex-wrap: wrap; gap: 7px; }
     .filter-choice { min-height: 34px; padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 999px; background: #fff; color: #334155; font: inherit; font-size: 0.78rem; font-weight: 600; cursor: pointer; }
@@ -169,14 +174,14 @@
       .active-filter-chips:not(:empty)::-webkit-scrollbar { display: none; }
       .filter-backdrop:not([hidden]) { display: block; }
       .filter-panel:not([hidden]) { inset: auto 0 0; width: 100%; max-width: none; max-height: min(86vh, 86dvh); border-right: 0; border-bottom: 0; border-left: 0; border-radius: 18px 18px 0 0; padding-bottom: env(safe-area-inset-bottom); }
-      .filter-panel-header { padding: 10px 16px; }
+      .filter-panel-header { display: flex; padding: 10px 16px; }
       .filter-panel-body { gap: 16px; padding: 14px 16px 18px; }
       .filter-panel-body legend, .filter-section-label { margin-bottom: 9px; font-size: 0.8rem; }
       .filter-choice-group { gap: 8px; }
       .filter-choice { min-height: 38px; padding: 8px 12px; font-size: 0.8rem; }
       .filter-panel-footer { padding: 10px 16px 12px; }
       .filter-reset, .filter-apply { min-height: 44px; }
-      .filter-desktop-search-wrap { display: none; }
+      .desktop-search-control { display: none; }
       #changes-panel { flex: 0 0 auto; padding: 10px 16px; }
       .container { flex: 1 1 auto; min-height: 0; overflow: hidden; }
       .container[data-mobile-view="list"] .table-pane { display: block; flex: 1 1 100%; width: 100%; height: 100%; min-height: 0; overflow: auto; padding: 12px; border: 0; }
@@ -188,6 +193,8 @@
       .leaflet-interactive.resort-marker:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
       table, tbody { display: block; width: 100%; }
       thead { display: none; }
+      .filter-empty-state { display: block; margin: 0 0 8px; }
+      .filter-empty-state td { display: block; width: 100%; }
       tr.loipe-row { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 8px; margin: 0 0 6px; padding: 8px; border: 1px solid #e2e8f0; border-radius: 9px; background: #fff; box-shadow: 0 1px 4px rgba(15,23,42,0.06); }
       tr.loipe-row:hover { background: #fff !important; }
       tr.loipe-row.active-highlight { background: #fef08a !important; border-color: #eab308; }
@@ -289,16 +296,12 @@
 <div id="active-filter-chips" class="active-filter-chips" aria-label="Aktive Filter"></div>
 
 <div id="filter-backdrop" class="filter-backdrop" hidden></div>
-<section id="resort-filter-panel" class="filter-panel" role="dialog" aria-labelledby="filter-panel-title" hidden>
+<section id="resort-filter-panel" class="filter-panel" role="dialog" aria-label="Filteroptionen" hidden>
   <header class="filter-panel-header">
     <h2 id="filter-panel-title" class="filter-panel-title">Filter</h2>
     <button id="filter-panel-close" class="filter-panel-close" type="button" aria-label="Filter schließen">×</button>
   </header>
   <div class="filter-panel-body">
-    <div class="filter-desktop-search-wrap">
-      <label class="filter-search-label" for="desktop-filter-search">Gebiet suchen</label>
-      <input id="desktop-filter-search" class="filter-desktop-search" type="search" placeholder="Name oder Region" autocomplete="off">
-    </div>
     <label class="filter-region-wrap">
       <span class="filter-section-label">Region</span>
       <select id="filter-region" class="filter-region-select" aria-label="Nach Region filtern">
@@ -309,10 +312,9 @@
       <legend>Status</legend>
       <div class="filter-choice-group" role="group" aria-label="Loipenstatus">
         <button class="filter-choice" type="button" data-filter-group="availability" data-filter-value="all" aria-pressed="true">Alle</button>
-        <button class="filter-choice" type="button" data-filter-group="availability" data-filter-value="open" aria-pressed="false">Offen</button>
-        <button class="filter-choice" type="button" data-filter-group="availability" data-filter-value="partial" aria-pressed="false">Teilweise</button>
+        <button class="filter-choice" type="button" data-filter-group="availability" data-filter-value="operational" aria-pressed="false">Langlaufbetrieb möglich</button>
         <button class="filter-choice" type="button" data-filter-group="availability" data-filter-value="closed" aria-pressed="false">Geschlossen</button>
-        <button class="filter-choice" type="button" data-filter-group="availability" data-filter-value="unknown" aria-pressed="false">Ohne Meldung</button>
+        <button class="filter-choice" type="button" data-filter-group="availability" data-filter-value="unknown" aria-pressed="false">Kein Saison-Update</button>
       </div>
     </fieldset>
     <fieldset>
@@ -340,15 +342,13 @@
     <div class="desktop-filter-toolbar">
       <div class="desktop-filter-control">
         <button id="desktop-filter-toggle" class="filter-trigger" type="button" aria-expanded="false" aria-controls="resort-filter-panel">
-          Filter <span id="desktop-filter-count" class="filter-count" hidden>0</span><span aria-hidden="true">⌄</span>
+          Filter <span id="desktop-filter-count" class="filter-count" hidden>0</span>
         </button>
-        <span id="desktop-filter-result-count" class="filter-result-count" role="status" aria-live="polite">Lade Gebiete …</span>
       </div>
-    </div>
-    <div id="filter-empty-state" class="filter-empty-state" hidden>
-      <strong>Keine Gebiete gefunden</strong>
-      <span>Ändere die Filter oder setze sie zurück.</span>
-      <button id="filter-empty-reset" type="button">Filter zurücksetzen</button>
+      <label class="desktop-search-control" for="desktop-filter-search">
+        <span class="desktop-search-label">Gebiet suchen</span>
+        <input id="desktop-filter-search" class="filter-desktop-search" type="search" placeholder="Name oder Region" aria-label="Gebiet oder Region suchen" autocomplete="off">
+      </label>
     </div>
     <table>
       <thead>
@@ -357,7 +357,17 @@
           <th style="width:32%;">Wetter heute</th>
         </tr>
       </thead>
-      <tbody id="table-body"></tbody>
+      <tbody id="table-body">
+        <tr id="filter-empty-state" class="filter-empty-state" hidden>
+          <td colspan="2">
+            <div class="filter-empty-state-content">
+              <strong>Keine Gebiete gefunden</strong>
+              <span>Ändere die Filter oder setze sie zurück.</span>
+              <button id="filter-empty-reset" type="button">Filter zurücksetzen</button>
+            </div>
+          </td>
+        </tr>
+      </tbody>
     </table>
   </div>
   <div class="desktop-splitter" role="separator" aria-label="Listenbreite anpassen" aria-orientation="vertical" aria-valuemin="320" aria-valuenow="320" tabindex="0"></div>
@@ -463,6 +473,7 @@
     function updateCompactRowVisibility(width = tablePane.getBoundingClientRect().width) {
       const desktop = window.innerWidth > 768;
       tablePane.classList.toggle('compact-hide-weather', desktop && width < 420);
+      tablePane.classList.toggle('compact-filter-toolbar', desktop && width < 540);
       if (desktop) {
         splitter.setAttribute('aria-valuenow', String(Math.round(width)));
         splitter.setAttribute('aria-valuemax', String(Math.round(Math.max(320, container.getBoundingClientRect().width * 0.65))));
@@ -558,10 +569,10 @@
     const availabilityValues = ['open', 'partial', 'closed', 'unknown'];
     const freshnessValues = ['freshness-current', 'freshness-older', 'freshness-none'];
     const availabilityLabels = {
-      open: 'Offen',
-      partial: 'Teilweise',
+      open: 'Langlaufbetrieb möglich',
+      partial: 'Langlaufbetrieb möglich',
       closed: 'Geschlossen',
-      unknown: 'Ohne Meldung'
+      unknown: 'Kein Saison-Update'
     };
     const freshnessLabels = {
       'freshness-current': 'Aktuell',
@@ -916,7 +927,8 @@
         const group = button.dataset.filterGroup;
         const value = button.dataset.filterValue;
         const selected = filterState[group];
-        const pressed = value === 'all' ? selected.size === 0 : selected.has(value);
+        const values = group === 'availability' && value === 'operational' ? ['open', 'partial'] : [value];
+        const pressed = value === 'all' ? selected.size === 0 : values.every(item => selected.has(item));
         button.setAttribute('aria-pressed', String(pressed));
       });
     }
@@ -939,7 +951,7 @@
         chips.push({ label: `Region: ${region?.name || filterState.regionId}`, clear: () => { filterState.regionId = ''; }, fitMap: true });
       }
       if (filterState.availability.size) chips.push({
-        label: `Status: ${availabilityValues.filter(value => filterState.availability.has(value)).map(value => availabilityLabels[value]).join(' + ')}`,
+        label: `Status: ${Array.from(new Set(availabilityValues.filter(value => filterState.availability.has(value)).map(value => availabilityLabels[value]))).join(' + ')}`,
         clear: () => filterState.availability.clear()
       });
       if (filterState.freshness.size) chips.push({
@@ -998,8 +1010,6 @@
       desktopCount.hidden = activeCount === 0;
       mobileCount.hidden = activeCount === 0;
 
-      const totalWord = merged.length === 1 ? 'Gebiet' : 'Gebieten';
-      document.getElementById('desktop-filter-result-count').textContent = `${filteredItems.length} von ${merged.length} ${totalWord}`;
       document.getElementById('filter-apply').textContent = `Ergebnisse anzeigen (${filteredItems.length})`;
       renderActiveFilterChips();
     }
@@ -1087,7 +1097,7 @@
       } else {
         requestAnimationFrame(() => {
           positionDesktopFilterPanel();
-          desktopFilterSearch.focus();
+          filterRegion.focus();
         });
       }
     }
@@ -1123,9 +1133,10 @@
         const value = button.dataset.filterValue;
         const values = group === 'availability' ? availabilityValues : freshnessValues;
         const selected = filterState[group];
+        const selectedValues = group === 'availability' && value === 'operational' ? ['open', 'partial'] : [value];
         if (value === 'all') selected.clear();
-        else if (selected.has(value)) selected.delete(value);
-        else selected.add(value);
+        else if (selectedValues.every(item => selected.has(item))) selectedValues.forEach(item => selected.delete(item));
+        else selectedValues.forEach(item => selected.add(item));
         if (selected.size === values.length) selected.clear();
         updateFilterChoiceButtons();
         applyFilters();
