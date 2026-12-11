@@ -441,12 +441,17 @@
         "featureType": "resort",
         "name": "Langlaufregion Saalfelden Leogang",
         "sortOrder": 15,
-        "defaultUrl": "https://www.saalfelden-leogang.com/de/region-erleben/abseits-der-piste/langlaufen",
+        "defaultUrl": "https://www.bergfex.at/salzburg/langlaufen/saalfelden/loipen/",
         "sources": [
           {
             "url": "https://www.saalfelden-leogang.com/de/region-erleben/abseits-der-piste/langlaufen",
             "tier": 1,
             "label": "Saalfelden Leogang"
+          },
+          {
+            "url": "https://www.bergfex.at/salzburg/langlaufen/saalfelden/loipen/",
+            "tier": 2,
+            "label": "Bergfex"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=47.4199574&mlon=12.8469426#map=16/47.4199574/12.8469426",

@@ -397,10 +397,10 @@
         "featureType": "resort",
         "name": "Espace Nordique Vallée de Joux",
         "sortOrder": 14,
-        "defaultUrl": "https://www.myvalleedejoux.ch/fr/ski-de-fond",
+        "defaultUrl": "https://www.myvalleedejoux.ch/info-neige-et-etat-des-pistes/#Bloc-ski-de-fond",
         "sources": [
           {
-            "url": "https://www.myvalleedejoux.ch/fr/ski-de-fond",
+            "url": "https://www.myvalleedejoux.ch/info-neige-et-etat-des-pistes/#Bloc-ski-de-fond",
             "tier": 1,
             "label": "Vallée de Joux Tourisme"
           },
