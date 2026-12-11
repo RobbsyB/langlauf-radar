@@ -124,6 +124,8 @@
       .container[data-mobile-view="map"] .table-pane { display: none; }
       .container[data-mobile-view="map"] .map-pane { display: block; flex: 1 1 100%; width: 100%; height: 100%; min-height: 0; }
       #map { height: 100%; }
+      .leaflet-interactive.resort-marker:focus { outline: none; }
+      .leaflet-interactive.resort-marker:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
       table, tbody { display: block; width: 100%; }
       thead { display: none; }
       tr.loipe-row { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 8px; margin: 0 0 6px; padding: 8px; border: 1px solid #e2e8f0; border-radius: 9px; background: #fff; box-shadow: 0 1px 4px rgba(15,23,42,0.06); }
@@ -433,7 +435,15 @@
       }
     }
     function clearMapSelection() {
-      if (window.innerWidth <= 768 || !selectedAreaId) return;
+      if (window.innerWidth <= 768) {
+        const previousItem = mobileInfo.selectedItem;
+        if (!previousItem) return;
+        mobileInfo.selectedItem = null;
+        mobileInfo.hide();
+        if (expandedRowId === previousItem.id) closeAccordion(previousItem.id);
+        return;
+      }
+      if (!selectedAreaId) return;
       const previousId = selectedAreaId;
       clearSelectedArea();
       if (expandedRowId === previousId) closeAccordion(previousId);
@@ -780,6 +790,7 @@
       const gmapsUrl = `https://${mapsHost}/maps/dir/?api=1&destination=${item.lat},${item.lng}`;
 
       const marker = L.circleMarker([item.lat, item.lng], {
+        className: 'resort-marker',
         pane: 'markersPane',
         radius: item.markerRadius,
         fillColor: item.markerColor,
