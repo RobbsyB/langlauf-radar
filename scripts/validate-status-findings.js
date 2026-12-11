@@ -34,6 +34,26 @@ function parseGermanDate(value) {
   const timestamp = wallClockUtc - berlinOffsetMinutes(new Date(wallClockUtc)) * 60000;
   return { dayNumber, timestamp };
 }
+function parseIsoDateTime(value) {
+  const match = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2})(?:\.\d+)?(Z|([+-])(\d{2}):(\d{2}))$/.exec(value || '');
+  if (!match) return NaN;
+  const [, yearText, monthText, dayText, hourText, minuteText, secondText, zone, sign, offsetHourText, offsetMinuteText] = match;
+  const year = Number(yearText);
+  const month = Number(monthText);
+  const day = Number(dayText);
+  const hour = Number(hourText);
+  const minute = Number(minuteText);
+  const second = Number(secondText);
+  const calendarDate = new Date(Date.UTC(year, month - 1, day));
+  if (calendarDate.getUTCFullYear() !== year || calendarDate.getUTCMonth() !== month - 1 || calendarDate.getUTCDate() !== day
+      || hour > 23 || minute > 59 || second > 59) return NaN;
+  if (zone !== 'Z') {
+    const offsetHour = Number(offsetHourText);
+    const offsetMinute = Number(offsetMinuteText);
+    if (offsetHour > 14 || offsetMinute > 59 || (offsetHour === 14 && offsetMinute !== 0)) return NaN;
+  }
+  return Date.parse(value);
+}
 function normalizedUrl(raw) {
   try {
     const url = new URL(raw);
@@ -127,7 +147,7 @@ function main() {
     if (preflightFeature && !sourceAllowed(preflightFeature, null, preflight.sourceUrl)) {
       fail('preflight sourceUrl must match a registered status page for its resort');
     }
-    if (!Number.isFinite(Date.parse(preflight.checkedAt || ''))) fail('preflight.checkedAt must be an ISO timestamp');
+    if (!Number.isFinite(parseIsoDateTime(preflight.checkedAt))) fail('preflight.checkedAt must be an ISO date-time with an explicit timezone');
     const results = report.results || [];
     const seen = new Set();
     for (const item of results) {
@@ -135,8 +155,8 @@ function main() {
       if (!assigned.has(item.id)) fail('Result is outside assignedResortIds: ' + item.id);
       if (seen.has(item.id)) fail('Duplicate result id: ' + item.id);
       seen.add(item.id);
-      const checkedAt = Date.parse(item.checkedAt || '');
-      if (!Number.isFinite(checkedAt)) fail(item.id + ': checkedAt must be an ISO timestamp for this resort check');
+      const checkedAt = parseIsoDateTime(item.checkedAt);
+      if (!Number.isFinite(checkedAt)) fail(item.id + ': checkedAt must be an ISO date-time with an explicit timezone for this resort check');
       if (!['reportable', 'omit'].includes(item.decision)) fail(item.id + ': decision must be reportable or omit');
       if (item.decision === 'omit') {
         if (!item.reason || !item.reason.trim()) fail(item.id + ': omit decision requires a reason');
