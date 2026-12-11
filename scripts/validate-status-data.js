@@ -43,8 +43,8 @@ for (const region of regions) {
 
 report(Array.isArray(data.loipen), 'data.json loipen must be an array');
 if (!Array.isArray(data.loipen)) process.exit(1);
-report(data.loipen.length === resorts.size, `Expected ${resorts.size} resort records; found ${data.loipen.length}`);
 
+// Status snapshots are intentionally sparse: resorts without verified current-season updates are omitted.
 const seen = new Set();
 const availabilityRank = { open: 0, partial: 0, closed: 1, unknown: 2 };
 const colorByAvailability = {
@@ -142,7 +142,6 @@ for (let index = 0; index < data.loipen.length; index += 1) {
   }
 }
 
-for (const id of resorts.keys()) report(seen.has(id), `Missing resort record: ${id}`);
 for (const item of data.loipen) report(resorts.has(item.id), `Unexpected data id: ${item.id}`);
 
 if (errors.length) {
@@ -151,4 +150,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`Status data valid: ${data.loipen.length} complete resort records, ordered for display.`);
+console.log(`Status data valid: ${data.loipen.length} reported resort records for ${resorts.size} known resort features, ordered for display.`);
