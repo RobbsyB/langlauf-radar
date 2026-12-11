@@ -1,0 +1,5321 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1577856,
+            46.8843067
+          ],
+          [
+            12.157737,
+            46.8842486
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.157737,
+            46.8842486
+          ],
+          [
+            12.1576474,
+            46.8840966
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1576474,
+            46.8840966
+          ],
+          [
+            12.157645,
+            46.8840623
+          ],
+          [
+            12.1576511,
+            46.8840396
+          ],
+          [
+            12.1577016,
+            46.8839807
+          ],
+          [
+            12.1579226,
+            46.8838528
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2028589,
+            46.8896348
+          ],
+          [
+            12.2027518,
+            46.8896714
+          ],
+          [
+            12.2026252,
+            46.8897302
+          ],
+          [
+            12.2021695,
+            46.8899791
+          ],
+          [
+            12.2020335,
+            46.890073
+          ],
+          [
+            12.2019853,
+            46.8901127
+          ],
+          [
+            12.2018851,
+            46.8902191
+          ],
+          [
+            12.2018256,
+            46.8903529
+          ],
+          [
+            12.2017789,
+            46.8904929
+          ],
+          [
+            12.2017456,
+            46.8906978
+          ],
+          [
+            12.2017235,
+            46.8908344
+          ],
+          [
+            12.2017212,
+            46.8910235
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.202754,
+            46.8915844
+          ],
+          [
+            12.2027998,
+            46.8916246
+          ],
+          [
+            12.2028804,
+            46.8916907
+          ],
+          [
+            12.2029994,
+            46.8917971
+          ],
+          [
+            12.2031541,
+            46.8919188
+          ],
+          [
+            12.2032207,
+            46.8919702
+          ],
+          [
+            12.2033084,
+            46.8920332
+          ],
+          [
+            12.2034091,
+            46.8920764
+          ],
+          [
+            12.2034843,
+            46.8921032
+          ],
+          [
+            12.2035495,
+            46.8921237
+          ],
+          [
+            12.2036579,
+            46.8921524
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2019171,
+            46.8909688
+          ],
+          [
+            12.2019259,
+            46.8909802
+          ],
+          [
+            12.2019881,
+            46.8910207
+          ],
+          [
+            12.2020637,
+            46.8910551
+          ],
+          [
+            12.2021511,
+            46.8910865
+          ],
+          [
+            12.2021851,
+            46.8911118
+          ],
+          [
+            12.2021936,
+            46.8911234
+          ],
+          [
+            12.2021875,
+            46.8911503
+          ],
+          [
+            12.2021754,
+            46.8911762
+          ],
+          [
+            12.2021549,
+            46.8912136
+          ],
+          [
+            12.2021402,
+            46.8912414
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2019886,
+            46.8903127
+          ],
+          [
+            12.201927,
+            46.8904454
+          ],
+          [
+            12.2019037,
+            46.8905244
+          ],
+          [
+            12.2019008,
+            46.8905974
+          ],
+          [
+            12.2019091,
+            46.8906764
+          ],
+          [
+            12.201895,
+            46.89074
+          ],
+          [
+            12.2018915,
+            46.8908057
+          ],
+          [
+            12.2019096,
+            46.8908809
+          ],
+          [
+            12.2019171,
+            46.8909688
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2023275,
+            46.8913096
+          ],
+          [
+            12.2024844,
+            46.8913463
+          ],
+          [
+            12.2025812,
+            46.891391
+          ],
+          [
+            12.2026374,
+            46.891442
+          ],
+          [
+            12.2027027,
+            46.8914974
+          ],
+          [
+            12.2027392,
+            46.8915626
+          ],
+          [
+            12.202754,
+            46.8915844
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2098018,
+            46.8913314
+          ],
+          [
+            12.2097222,
+            46.8912888
+          ],
+          [
+            12.2096273,
+            46.8912483
+          ],
+          [
+            12.2095439,
+            46.8912217
+          ],
+          [
+            12.2094626,
+            46.8911992
+          ],
+          [
+            12.209359,
+            46.8911764
+          ],
+          [
+            12.2092417,
+            46.8911368
+          ],
+          [
+            12.2091625,
+            46.8911163
+          ],
+          [
+            12.2090828,
+            46.8910911
+          ],
+          [
+            12.2090072,
+            46.8910709
+          ],
+          [
+            12.2089431,
+            46.8910553
+          ],
+          [
+            12.2089105,
+            46.891043
+          ],
+          [
+            12.2088474,
+            46.8910181
+          ],
+          [
+            12.2087887,
+            46.890978
+          ],
+          [
+            12.2086603,
+            46.890899
+          ],
+          [
+            12.2085645,
+            46.8908453
+          ],
+          [
+            12.2085007,
+            46.8908232
+          ],
+          [
+            12.2084153,
+            46.8907982
+          ],
+          [
+            12.2082018,
+            46.8907467
+          ],
+          [
+            12.2081312,
+            46.8907423
+          ],
+          [
+            12.2080257,
+            46.8907368
+          ],
+          [
+            12.2079461,
+            46.8907217
+          ],
+          [
+            12.2078773,
+            46.8906914
+          ],
+          [
+            12.2078182,
+            46.8906594
+          ],
+          [
+            12.2076651,
+            46.8905898
+          ],
+          [
+            12.2075744,
+            46.8905565
+          ],
+          [
+            12.2074825,
+            46.8905184
+          ],
+          [
+            12.2073979,
+            46.8904844
+          ],
+          [
+            12.2072925,
+            46.8904293
+          ],
+          [
+            12.2071848,
+            46.8903713
+          ],
+          [
+            12.2071048,
+            46.8903266
+          ],
+          [
+            12.207029,
+            46.8902872
+          ],
+          [
+            12.206902,
+            46.8902139
+          ],
+          [
+            12.2068446,
+            46.8901792
+          ],
+          [
+            12.2067813,
+            46.8901402
+          ],
+          [
+            12.2067057,
+            46.8900981
+          ],
+          [
+            12.2066608,
+            46.8900739
+          ],
+          [
+            12.2066124,
+            46.8900227
+          ],
+          [
+            12.2065538,
+            46.8899721
+          ],
+          [
+            12.2065074,
+            46.8899332
+          ],
+          [
+            12.2064489,
+            46.8898997
+          ],
+          [
+            12.20641,
+            46.8898606
+          ],
+          [
+            12.2063746,
+            46.8898309
+          ],
+          [
+            12.206313,
+            46.889782
+          ],
+          [
+            12.2062135,
+            46.8897149
+          ],
+          [
+            12.2061322,
+            46.8896683
+          ],
+          [
+            12.2060925,
+            46.8896332
+          ],
+          [
+            12.2060338,
+            46.8896056
+          ],
+          [
+            12.2059713,
+            46.8895671
+          ],
+          [
+            12.2059316,
+            46.8895265
+          ],
+          [
+            12.2059049,
+            46.8894843
+          ],
+          [
+            12.2058964,
+            46.8894379
+          ],
+          [
+            12.2058979,
+            46.8894012
+          ],
+          [
+            12.2058913,
+            46.8893859
+          ],
+          [
+            12.2058465,
+            46.8893595
+          ],
+          [
+            12.2058181,
+            46.8893439
+          ],
+          [
+            12.2057819,
+            46.8893342
+          ],
+          [
+            12.2057311,
+            46.8893124
+          ],
+          [
+            12.2057165,
+            46.8892969
+          ],
+          [
+            12.2056966,
+            46.8892875
+          ],
+          [
+            12.2056442,
+            46.8892847
+          ],
+          [
+            12.2055966,
+            46.8892748
+          ],
+          [
+            12.205514,
+            46.8892649
+          ],
+          [
+            12.2054705,
+            46.8892438
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2030069,
+            46.8897052
+          ],
+          [
+            12.2028807,
+            46.8897124
+          ],
+          [
+            12.2028155,
+            46.8897251
+          ],
+          [
+            12.2027366,
+            46.8897615
+          ],
+          [
+            12.2026652,
+            46.8898069
+          ],
+          [
+            12.2025938,
+            46.8898538
+          ],
+          [
+            12.2025188,
+            46.8898846
+          ],
+          [
+            12.2024206,
+            46.8899281
+          ],
+          [
+            12.202334,
+            46.8899658
+          ],
+          [
+            12.2022711,
+            46.8900022
+          ],
+          [
+            12.2021694,
+            46.8900608
+          ],
+          [
+            12.2020843,
+            46.8901243
+          ],
+          [
+            12.2020451,
+            46.8902062
+          ],
+          [
+            12.2020257,
+            46.8902471
+          ],
+          [
+            12.2020051,
+            46.8902763
+          ],
+          [
+            12.2019886,
+            46.8903127
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1554965,
+            46.8843886
+          ],
+          [
+            12.1555699,
+            46.8844086
+          ],
+          [
+            12.1560688,
+            46.884557
+          ],
+          [
+            12.1562889,
+            46.8846003
+          ],
+          [
+            12.1564829,
+            46.8846172
+          ],
+          [
+            12.1567368,
+            46.8846241
+          ],
+          [
+            12.1569166,
+            46.8846241
+          ],
+          [
+            12.1570626,
+            46.8846188
+          ],
+          [
+            12.1572089,
+            46.8846259
+          ],
+          [
+            12.157329,
+            46.8846309
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.157737,
+            46.8842486
+          ],
+          [
+            12.1581192,
+            46.8841795
+          ],
+          [
+            12.1583023,
+            46.8841575
+          ],
+          [
+            12.1589207,
+            46.8840917
+          ],
+          [
+            12.1591696,
+            46.8840588
+          ],
+          [
+            12.1617519,
+            46.8837404
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "novice",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1555699,
+            46.8844086
+          ],
+          [
+            12.1556103,
+            46.8844701
+          ],
+          [
+            12.1556371,
+            46.8845709
+          ],
+          [
+            12.1556621,
+            46.8846344
+          ],
+          [
+            12.155668,
+            46.8847772
+          ],
+          [
+            12.1556895,
+            46.8849031
+          ],
+          [
+            12.1557322,
+            46.88501
+          ],
+          [
+            12.1557828,
+            46.8851048
+          ],
+          [
+            12.155837,
+            46.8851658
+          ],
+          [
+            12.1558879,
+            46.885207
+          ],
+          [
+            12.1560061,
+            46.8852566
+          ],
+          [
+            12.1561025,
+            46.8852923
+          ],
+          [
+            12.156209,
+            46.8853153
+          ],
+          [
+            12.1562876,
+            46.8853326
+          ],
+          [
+            12.1563646,
+            46.8853391
+          ],
+          [
+            12.156419,
+            46.8853353
+          ],
+          [
+            12.1564967,
+            46.8853107
+          ],
+          [
+            12.1565645,
+            46.8852868
+          ],
+          [
+            12.1566121,
+            46.8852657
+          ],
+          [
+            12.1567256,
+            46.8852188
+          ],
+          [
+            12.1568334,
+            46.8851823
+          ],
+          [
+            12.156943,
+            46.8851599
+          ],
+          [
+            12.1570077,
+            46.8851521
+          ],
+          [
+            12.1571016,
+            46.8851484
+          ],
+          [
+            12.1573081,
+            46.8851375
+          ],
+          [
+            12.1575434,
+            46.8852008
+          ],
+          [
+            12.1576112,
+            46.8852098
+          ],
+          [
+            12.1576813,
+            46.8852082
+          ],
+          [
+            12.1577293,
+            46.8851979
+          ],
+          [
+            12.1577668,
+            46.8851841
+          ],
+          [
+            12.1577871,
+            46.8851708
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1632201,
+            46.8828218
+          ],
+          [
+            12.1633787,
+            46.8826792
+          ],
+          [
+            12.1634585,
+            46.8824392
+          ],
+          [
+            12.16337,
+            46.88205
+          ],
+          [
+            12.1633283,
+            46.8819627
+          ],
+          [
+            12.16324,
+            46.88169
+          ],
+          [
+            12.163197,
+            46.8815293
+          ],
+          [
+            12.1631044,
+            46.8813737
+          ],
+          [
+            12.1627073,
+            46.8813115
+          ],
+          [
+            12.1625646,
+            46.8813733
+          ],
+          [
+            12.1624506,
+            46.881527
+          ],
+          [
+            12.1624131,
+            46.8817083
+          ],
+          [
+            12.1621846,
+            46.8819179
+          ],
+          [
+            12.1620851,
+            46.8819421
+          ],
+          [
+            12.1619479,
+            46.8818914
+          ],
+          [
+            12.1618044,
+            46.8817593
+          ],
+          [
+            12.1616731,
+            46.881659
+          ],
+          [
+            12.1614227,
+            46.8816359
+          ],
+          [
+            12.1608862,
+            46.8816359
+          ],
+          [
+            12.1606,
+            46.88167
+          ],
+          [
+            12.16034,
+            46.88179
+          ],
+          [
+            12.159867,
+            46.882177
+          ],
+          [
+            12.15968,
+            46.88233
+          ],
+          [
+            12.15955,
+            46.8824
+          ],
+          [
+            12.1594121,
+            46.8824518
+          ],
+          [
+            12.1592407,
+            46.8824563
+          ],
+          [
+            12.1590771,
+            46.8824193
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1513964,
+            46.8830036
+          ],
+          [
+            12.1515705,
+            46.8830585
+          ],
+          [
+            12.1517687,
+            46.8831089
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1522017,
+            46.8831807
+          ],
+          [
+            12.1527457,
+            46.8835076
+          ],
+          [
+            12.1531449,
+            46.8835834
+          ],
+          [
+            12.1532218,
+            46.8836103
+          ],
+          [
+            12.15328,
+            46.88364
+          ],
+          [
+            12.1533117,
+            46.8836726
+          ],
+          [
+            12.1533302,
+            46.8836962
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1597029,
+            46.8828603
+          ],
+          [
+            12.1592898,
+            46.883049
+          ],
+          [
+            12.1591295,
+            46.8830527
+          ],
+          [
+            12.1587546,
+            46.8829503
+          ],
+          [
+            12.1583824,
+            46.8829173
+          ],
+          [
+            12.1580931,
+            46.8829303
+          ],
+          [
+            12.1577768,
+            46.8828253
+          ],
+          [
+            12.1576,
+            46.8827
+          ],
+          [
+            12.1574312,
+            46.8825
+          ],
+          [
+            12.15727,
+            46.8824
+          ],
+          [
+            12.1571,
+            46.88231
+          ],
+          [
+            12.1564746,
+            46.8821177
+          ],
+          [
+            12.1555707,
+            46.8818977
+          ],
+          [
+            12.15502,
+            46.88184
+          ],
+          [
+            12.15483,
+            46.88184
+          ],
+          [
+            12.15433,
+            46.88175
+          ],
+          [
+            12.15375,
+            46.88175
+          ],
+          [
+            12.1535075,
+            46.881656
+          ],
+          [
+            12.1532885,
+            46.8815357
+          ],
+          [
+            12.1531759,
+            46.8814075
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.157329,
+            46.8846309
+          ],
+          [
+            12.1576287,
+            46.8849843
+          ],
+          [
+            12.1577707,
+            46.8850466
+          ],
+          [
+            12.1578484,
+            46.8851249
+          ],
+          [
+            12.1580322,
+            46.8851533
+          ],
+          [
+            12.1585226,
+            46.8852352
+          ],
+          [
+            12.1587351,
+            46.8852785
+          ],
+          [
+            12.1589704,
+            46.8853489
+          ],
+          [
+            12.1591133,
+            46.8854105
+          ],
+          [
+            12.1591933,
+            46.885451
+          ],
+          [
+            12.1592447,
+            46.885515
+          ],
+          [
+            12.1592657,
+            46.8855722
+          ],
+          [
+            12.1592689,
+            46.8856507
+          ],
+          [
+            12.1592771,
+            46.8857649
+          ],
+          [
+            12.1592823,
+            46.8858853
+          ],
+          [
+            12.1593127,
+            46.8859522
+          ],
+          [
+            12.1593751,
+            46.8860218
+          ],
+          [
+            12.1596119,
+            46.8862051
+          ],
+          [
+            12.1597382,
+            46.8862996
+          ],
+          [
+            12.159829,
+            46.8863822
+          ],
+          [
+            12.1598656,
+            46.8864233
+          ],
+          [
+            12.1599788,
+            46.8865746
+          ],
+          [
+            12.1605868,
+            46.8872222
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1598941,
+            46.8830203
+          ],
+          [
+            12.1590636,
+            46.8834537
+          ],
+          [
+            12.1588397,
+            46.8835314
+          ],
+          [
+            12.1587608,
+            46.8835739
+          ],
+          [
+            12.1586372,
+            46.8836067
+          ],
+          [
+            12.1585218,
+            46.8836048
+          ],
+          [
+            12.1580722,
+            46.8833916
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1533817,
+            46.8832179
+          ],
+          [
+            12.1531811,
+            46.883111
+          ],
+          [
+            12.1527609,
+            46.88291
+          ],
+          [
+            12.15253,
+            46.88291
+          ],
+          [
+            12.152341,
+            46.882969
+          ],
+          [
+            12.1522059,
+            46.8830325
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1532572,
+            46.8839877
+          ],
+          [
+            12.1532321,
+            46.8840668
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1532321,
+            46.8840668
+          ],
+          [
+            12.1532067,
+            46.8841451
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1581415,
+            46.8837601
+          ],
+          [
+            12.1581041,
+            46.8836421
+          ],
+          [
+            12.1580908,
+            46.8835463
+          ],
+          [
+            12.1580722,
+            46.8833916
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1607244,
+            46.8829968
+          ],
+          [
+            12.1607524,
+            46.882919
+          ],
+          [
+            12.1607589,
+            46.8827652
+          ],
+          [
+            12.1607716,
+            46.8826777
+          ],
+          [
+            12.1607642,
+            46.8826148
+          ],
+          [
+            12.1607389,
+            46.8825443
+          ],
+          [
+            12.1607212,
+            46.8825057
+          ],
+          [
+            12.1607047,
+            46.8824295
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1527609,
+            46.88291
+          ],
+          [
+            12.1520897,
+            46.8823209
+          ],
+          [
+            12.1516118,
+            46.8820196
+          ],
+          [
+            12.1510888,
+            46.8818176
+          ],
+          [
+            12.1507831,
+            46.8817357
+          ],
+          [
+            12.1505875,
+            46.8817919
+          ],
+          [
+            12.150532,
+            46.8819323
+          ],
+          [
+            12.1506429,
+            46.8821034
+          ],
+          [
+            12.15099,
+            46.88248
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1469178,
+            46.8787787
+          ],
+          [
+            12.14667,
+            46.87918
+          ],
+          [
+            12.14646,
+            46.87935
+          ],
+          [
+            12.14631,
+            46.87952
+          ],
+          [
+            12.1462,
+            46.88006
+          ],
+          [
+            12.14616,
+            46.88049
+          ],
+          [
+            12.1465213,
+            46.8807367
+          ],
+          [
+            12.1467774,
+            46.8809285
+          ],
+          [
+            12.14715,
+            46.88115
+          ],
+          [
+            12.14828,
+            46.88139
+          ],
+          [
+            12.14893,
+            46.8816
+          ],
+          [
+            12.1493009,
+            46.8817602
+          ],
+          [
+            12.14955,
+            46.88184
+          ],
+          [
+            12.14978,
+            46.88192
+          ],
+          [
+            12.15013,
+            46.88222
+          ],
+          [
+            12.15107,
+            46.88282
+          ],
+          [
+            12.1512429,
+            46.8829373
+          ],
+          [
+            12.1513964,
+            46.8830036
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1590771,
+            46.8824193
+          ],
+          [
+            12.158784,
+            46.8821329
+          ],
+          [
+            12.15837,
+            46.88177
+          ],
+          [
+            12.15815,
+            46.88162
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1577856,
+            46.8843067
+          ],
+          [
+            12.1578355,
+            46.8843801
+          ],
+          [
+            12.1579086,
+            46.8844875
+          ],
+          [
+            12.1579656,
+            46.8845713
+          ],
+          [
+            12.1579814,
+            46.8846699
+          ],
+          [
+            12.1579818,
+            46.8847338
+          ],
+          [
+            12.1578939,
+            46.8849519
+          ],
+          [
+            12.1578484,
+            46.8851249
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1579226,
+            46.8838528
+          ],
+          [
+            12.1580537,
+            46.8837958
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1580537,
+            46.8837958
+          ],
+          [
+            12.1581255,
+            46.8837639
+          ],
+          [
+            12.1581415,
+            46.8837601
+          ],
+          [
+            12.1581857,
+            46.8837495
+          ],
+          [
+            12.1585207,
+            46.8837377
+          ],
+          [
+            12.1589959,
+            46.8836563
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1597131,
+            46.8836064
+          ],
+          [
+            12.1598556,
+            46.8835677
+          ],
+          [
+            12.1601681,
+            46.8835645
+          ],
+          [
+            12.1604128,
+            46.8835381
+          ],
+          [
+            12.1605868,
+            46.8835265
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1586762,
+            46.8864211
+          ],
+          [
+            12.1587338,
+            46.8864499
+          ],
+          [
+            12.1587954,
+            46.8864673
+          ],
+          [
+            12.159727,
+            46.8866904
+          ],
+          [
+            12.1597999,
+            46.8867185
+          ],
+          [
+            12.1598483,
+            46.8867388
+          ],
+          [
+            12.1599032,
+            46.8867762
+          ],
+          [
+            12.1599437,
+            46.8868162
+          ],
+          [
+            12.1599649,
+            46.8868651
+          ],
+          [
+            12.1601272,
+            46.8870732
+          ],
+          [
+            12.1603553,
+            46.8872195
+          ],
+          [
+            12.1604276,
+            46.8872602
+          ],
+          [
+            12.1604928,
+            46.8872798
+          ],
+          [
+            12.1605489,
+            46.8872803
+          ],
+          [
+            12.1605764,
+            46.8872716
+          ],
+          [
+            12.1605925,
+            46.8872497
+          ],
+          [
+            12.1605868,
+            46.8872222
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1578484,
+            46.8851249
+          ],
+          [
+            12.1579425,
+            46.8853152
+          ],
+          [
+            12.1580498,
+            46.885504
+          ],
+          [
+            12.1582733,
+            46.8858847
+          ],
+          [
+            12.1583475,
+            46.8860008
+          ],
+          [
+            12.1584629,
+            46.8861447
+          ],
+          [
+            12.1586762,
+            46.8864211
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1577871,
+            46.8851708
+          ],
+          [
+            12.1578084,
+            46.8851429
+          ],
+          [
+            12.1578484,
+            46.8851249
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1524789,
+            46.8853813
+          ],
+          [
+            12.1525646,
+            46.8854061
+          ],
+          [
+            12.1535733,
+            46.8856703
+          ],
+          [
+            12.1536888,
+            46.8857002
+          ],
+          [
+            12.1537615,
+            46.8855838
+          ],
+          [
+            12.1538249,
+            46.8854866
+          ],
+          [
+            12.1538823,
+            46.8853575
+          ],
+          [
+            12.1541088,
+            46.8849066
+          ],
+          [
+            12.1541431,
+            46.8848433
+          ],
+          [
+            12.1541774,
+            46.8847732
+          ],
+          [
+            12.1542189,
+            46.8846667
+          ],
+          [
+            12.1542417,
+            46.884587
+          ],
+          [
+            12.1542585,
+            46.8845439
+          ],
+          [
+            12.1542706,
+            46.8845123
+          ],
+          [
+            12.1542867,
+            46.8844916
+          ],
+          [
+            12.1543075,
+            46.8844663
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1532067,
+            46.8841451
+          ],
+          [
+            12.1530471,
+            46.8844412
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1525573,
+            46.8852694
+          ],
+          [
+            12.1527921,
+            46.8853337
+          ],
+          [
+            12.1532316,
+            46.8854498
+          ],
+          [
+            12.1533807,
+            46.8854893
+          ],
+          [
+            12.1536553,
+            46.8855619
+          ],
+          [
+            12.1537615,
+            46.8855838
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "novice",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1605868,
+            46.8835265
+          ],
+          [
+            12.1607176,
+            46.8835246
+          ],
+          [
+            12.1608272,
+            46.8835203
+          ],
+          [
+            12.1610341,
+            46.8834996
+          ],
+          [
+            12.1612648,
+            46.883459
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1589959,
+            46.8836563
+          ],
+          [
+            12.1592508,
+            46.8835741
+          ],
+          [
+            12.1593983,
+            46.8835544
+          ],
+          [
+            12.1597131,
+            46.8836064
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Sentiero Natura Lago di Anterselva",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1612648,
+            46.883459
+          ],
+          [
+            12.1619859,
+            46.8832841
+          ],
+          [
+            12.1624294,
+            46.8832179
+          ],
+          [
+            12.1625151,
+            46.8831919
+          ],
+          [
+            12.1627779,
+            46.8830766
+          ],
+          [
+            12.1632201,
+            46.8828218
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2017212,
+            46.8910235
+          ],
+          [
+            12.2017126,
+            46.8911159
+          ],
+          [
+            12.2016831,
+            46.8912864
+          ],
+          [
+            12.201679,
+            46.891385
+          ],
+          [
+            12.2017244,
+            46.8914668
+          ],
+          [
+            12.201796,
+            46.8915412
+          ],
+          [
+            12.2018555,
+            46.8915739
+          ],
+          [
+            12.2018836,
+            46.8915893
+          ],
+          [
+            12.2019857,
+            46.8916305
+          ],
+          [
+            12.2020439,
+            46.8916449
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1601039,
+            46.8826691
+          ],
+          [
+            12.1602049,
+            46.8826827
+          ],
+          [
+            12.1602318,
+            46.8827157
+          ],
+          [
+            12.1602425,
+            46.8827872
+          ],
+          [
+            12.1602103,
+            46.8828889
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1607047,
+            46.8824295
+          ],
+          [
+            12.16039,
+            46.8821144
+          ],
+          [
+            12.1602505,
+            46.8821015
+          ],
+          [
+            12.160154,
+            46.8821034
+          ],
+          [
+            12.159867,
+            46.882177
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1530234,
+            46.8820958
+          ],
+          [
+            12.1530354,
+            46.8818614
+          ],
+          [
+            12.1530354,
+            46.8817403
+          ],
+          [
+            12.1530354,
+            46.8815607
+          ],
+          [
+            12.1529179,
+            46.8813689
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1510888,
+            46.8818176
+          ],
+          [
+            12.15058,
+            46.8814327
+          ],
+          [
+            12.15034,
+            46.88119
+          ],
+          [
+            12.15017,
+            46.881
+          ],
+          [
+            12.15013,
+            46.88092
+          ],
+          [
+            12.15015,
+            46.88051
+          ],
+          [
+            12.1501393,
+            46.8803999
+          ],
+          [
+            12.15,
+            46.8801
+          ],
+          [
+            12.14985,
+            46.88001
+          ],
+          [
+            12.14933,
+            46.87982
+          ],
+          [
+            12.14886,
+            46.87973
+          ],
+          [
+            12.14845,
+            46.87973
+          ],
+          [
+            12.14813,
+            46.87995
+          ],
+          [
+            12.14796,
+            46.88014
+          ],
+          [
+            12.14792,
+            46.88025
+          ],
+          [
+            12.148,
+            46.88049
+          ],
+          [
+            12.14843,
+            46.88107
+          ],
+          [
+            12.14865,
+            46.88119
+          ],
+          [
+            12.14903,
+            46.88132
+          ],
+          [
+            12.14938,
+            46.88134
+          ],
+          [
+            12.14963,
+            46.88141
+          ],
+          [
+            12.1499517,
+            46.8816583
+          ],
+          [
+            12.150321,
+            46.8821034
+          ],
+          [
+            12.15099,
+            46.88248
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.15815,
+            46.88162
+          ],
+          [
+            12.1579064,
+            46.881615
+          ],
+          [
+            12.1573643,
+            46.88169
+          ],
+          [
+            12.1570216,
+            46.8816877
+          ],
+          [
+            12.1561627,
+            46.881457
+          ],
+          [
+            12.1553045,
+            46.8813444
+          ],
+          [
+            12.1546141,
+            46.8813163
+          ],
+          [
+            12.15416,
+            46.88124
+          ],
+          [
+            12.1537878,
+            46.8812489
+          ],
+          [
+            12.1531759,
+            46.8814075
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1554224,
+            46.8843755
+          ],
+          [
+            12.1554965,
+            46.8843886
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1547557,
+            46.8843703
+          ],
+          [
+            12.1550682,
+            46.8843343
+          ],
+          [
+            12.1551946,
+            46.8843409
+          ],
+          [
+            12.1554224,
+            46.8843755
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2177275,
+            46.896792
+          ],
+          [
+            12.2157902,
+            46.8955504
+          ],
+          [
+            12.2151055,
+            46.8951031
+          ],
+          [
+            12.2149857,
+            46.8950653
+          ],
+          [
+            12.2148685,
+            46.8950672
+          ],
+          [
+            12.2147677,
+            46.8951178
+          ],
+          [
+            12.214688,
+            46.8951828
+          ],
+          [
+            12.2145779,
+            46.8952986
+          ],
+          [
+            12.2144714,
+            46.8953214
+          ],
+          [
+            12.2142027,
+            46.8952856
+          ],
+          [
+            12.2138303,
+            46.8952317
+          ],
+          [
+            12.2136493,
+            46.8952254
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2129212,
+            46.8946218
+          ],
+          [
+            12.2129375,
+            46.8946313
+          ],
+          [
+            12.2129858,
+            46.8947005
+          ],
+          [
+            12.2130051,
+            46.8947253
+          ],
+          [
+            12.2130356,
+            46.8947762
+          ],
+          [
+            12.2130825,
+            46.8948143
+          ],
+          [
+            12.2131663,
+            46.8948553
+          ],
+          [
+            12.2132396,
+            46.8949112
+          ],
+          [
+            12.2132672,
+            46.8949384
+          ],
+          [
+            12.213279,
+            46.8949634
+          ],
+          [
+            12.213322,
+            46.8949987
+          ],
+          [
+            12.213331,
+            46.8950196
+          ],
+          [
+            12.2133387,
+            46.8950492
+          ],
+          [
+            12.213378,
+            46.8950757
+          ],
+          [
+            12.2134495,
+            46.8951094
+          ],
+          [
+            12.2135319,
+            46.8951601
+          ],
+          [
+            12.2135963,
+            46.8951985
+          ],
+          [
+            12.2136493,
+            46.8952254
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2129212,
+            46.8946218
+          ],
+          [
+            12.2127752,
+            46.8944482
+          ],
+          [
+            12.2124667,
+            46.8942209
+          ],
+          [
+            12.2123985,
+            46.8940853
+          ],
+          [
+            12.2124047,
+            46.8938749
+          ],
+          [
+            12.2124722,
+            46.8936241
+          ],
+          [
+            12.2124384,
+            46.893528
+          ],
+          [
+            12.212353,
+            46.8934648
+          ],
+          [
+            12.2121857,
+            46.8934453
+          ],
+          [
+            12.2117747,
+            46.8934526
+          ],
+          [
+            12.2114401,
+            46.8933967
+          ],
+          [
+            12.2100949,
+            46.892847
+          ],
+          [
+            12.2098546,
+            46.8927121
+          ],
+          [
+            12.2097479,
+            46.8925698
+          ],
+          [
+            12.2096998,
+            46.8924676
+          ],
+          [
+            12.2097359,
+            46.8924104
+          ],
+          [
+            12.2099258,
+            46.8923023
+          ],
+          [
+            12.2103173,
+            46.8921466
+          ],
+          [
+            12.2104685,
+            46.8920274
+          ],
+          [
+            12.2104632,
+            46.8918998
+          ],
+          [
+            12.2103636,
+            46.8917599
+          ],
+          [
+            12.2101287,
+            46.8916237
+          ],
+          [
+            12.209618,
+            46.8914109
+          ],
+          [
+            12.2088599,
+            46.89113
+          ],
+          [
+            12.2081962,
+            46.8909585
+          ],
+          [
+            12.2078812,
+            46.8907676
+          ],
+          [
+            12.2067015,
+            46.8902776
+          ],
+          [
+            12.2062526,
+            46.8900076
+          ],
+          [
+            12.2056601,
+            46.8895472
+          ],
+          [
+            12.2055609,
+            46.8894046
+          ],
+          [
+            12.2052963,
+            46.8892831
+          ],
+          [
+            12.2051175,
+            46.8892401
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2051175,
+            46.8892401
+          ],
+          [
+            12.2049951,
+            46.8892253
+          ],
+          [
+            12.2048996,
+            46.8892027
+          ],
+          [
+            12.2047923,
+            46.8891905
+          ],
+          [
+            12.2046859,
+            46.8891696
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2046859,
+            46.8891696
+          ],
+          [
+            12.2045571,
+            46.8891851
+          ],
+          [
+            12.204354,
+            46.8892689
+          ],
+          [
+            12.2041024,
+            46.8894651
+          ],
+          [
+            12.2039679,
+            46.8895783
+          ],
+          [
+            12.2037207,
+            46.8896374
+          ],
+          [
+            12.2032669,
+            46.8896669
+          ],
+          [
+            12.2030069,
+            46.8897052
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2021402,
+            46.8912414
+          ],
+          [
+            12.2021431,
+            46.8912725
+          ],
+          [
+            12.2022112,
+            46.8912973
+          ],
+          [
+            12.2023275,
+            46.8913096
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2036579,
+            46.8921524
+          ],
+          [
+            12.2037226,
+            46.8922323
+          ],
+          [
+            12.2036751,
+            46.8923241
+          ],
+          [
+            12.2035056,
+            46.8923608
+          ],
+          [
+            12.2030426,
+            46.8923128
+          ],
+          [
+            12.2025197,
+            46.8922012
+          ],
+          [
+            12.2022676,
+            46.8920444
+          ],
+          [
+            12.2020382,
+            46.8918848
+          ],
+          [
+            12.202032,
+            46.8917563
+          ],
+          [
+            12.2020439,
+            46.8916449
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2028589,
+            46.8896348
+          ],
+          [
+            12.2032219,
+            46.8894093
+          ],
+          [
+            12.203252,
+            46.8892422
+          ],
+          [
+            12.20303,
+            46.8890314
+          ],
+          [
+            12.2027705,
+            46.888836
+          ],
+          [
+            12.2028118,
+            46.8886714
+          ],
+          [
+            12.2030338,
+            46.8885403
+          ],
+          [
+            12.2033987,
+            46.8885737
+          ],
+          [
+            12.2042037,
+            46.8889234
+          ],
+          [
+            12.2046815,
+            46.8890622
+          ],
+          [
+            12.2053586,
+            46.8891908
+          ],
+          [
+            12.2054705,
+            46.8892438
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2098018,
+            46.8913314
+          ],
+          [
+            12.2105501,
+            46.8917176
+          ],
+          [
+            12.2106059,
+            46.8919743
+          ],
+          [
+            12.210337,
+            46.8922379
+          ],
+          [
+            12.2100578,
+            46.8923766
+          ],
+          [
+            12.2099176,
+            46.8924631
+          ],
+          [
+            12.2099005,
+            46.8926124
+          ],
+          [
+            12.2101898,
+            46.8927824
+          ],
+          [
+            12.2108175,
+            46.8930731
+          ],
+          [
+            12.2114783,
+            46.8933684
+          ],
+          [
+            12.2117906,
+            46.8934218
+          ],
+          [
+            12.2123985,
+            46.8934256
+          ],
+          [
+            12.2125379,
+            46.893519
+          ],
+          [
+            12.2126271,
+            46.8936543
+          ],
+          [
+            12.2126606,
+            46.893761
+          ],
+          [
+            12.2128028,
+            46.8938086
+          ],
+          [
+            12.2133688,
+            46.8939477
+          ],
+          [
+            12.213748,
+            46.8939477
+          ],
+          [
+            12.2140994,
+            46.8940392
+          ],
+          [
+            12.2144117,
+            46.8942411
+          ],
+          [
+            12.2146626,
+            46.8943421
+          ],
+          [
+            12.2152036,
+            46.8943345
+          ],
+          [
+            12.2154545,
+            46.8943974
+          ],
+          [
+            12.2156915,
+            46.8946927
+          ],
+          [
+            12.2161182,
+            46.8954739
+          ],
+          [
+            12.2163914,
+            46.8957083
+          ],
+          [
+            12.2168766,
+            46.8959846
+          ],
+          [
+            12.217016,
+            46.896017
+          ],
+          [
+            12.2171006,
+            46.8959915
+          ],
+          [
+            12.217359,
+            46.8959179
+          ],
+          [
+            12.2178442,
+            46.8959065
+          ],
+          [
+            12.2183684,
+            46.8959369
+          ],
+          [
+            12.2185217,
+            46.8959979
+          ],
+          [
+            12.2185886,
+            46.8960875
+          ],
+          [
+            12.2185106,
+            46.8962113
+          ],
+          [
+            12.2182708,
+            46.896299
+          ],
+          [
+            12.218031,
+            46.8964076
+          ],
+          [
+            12.217872,
+            46.8966
+          ],
+          [
+            12.2177275,
+            46.896792
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.2027705,
+            46.888836
+          ],
+          [
+            12.2022649,
+            46.8884134
+          ],
+          [
+            12.2019669,
+            46.8882916
+          ],
+          [
+            12.2002958,
+            46.8879153
+          ],
+          [
+            12.2000005,
+            46.8878535
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.15099,
+            46.88248
+          ],
+          [
+            12.15122,
+            46.88278
+          ],
+          [
+            12.1515309,
+            46.88298
+          ],
+          [
+            12.1517687,
+            46.8831089
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1580722,
+            46.8833916
+          ],
+          [
+            12.1579247,
+            46.8832651
+          ],
+          [
+            12.1578388,
+            46.8831887
+          ],
+          [
+            12.1577534,
+            46.8831529
+          ],
+          [
+            12.1576461,
+            46.8831184
+          ],
+          [
+            12.1575643,
+            46.8831007
+          ],
+          [
+            12.1574825,
+            46.8831007
+          ],
+          [
+            12.1572947,
+            46.8831153
+          ],
+          [
+            12.1570571,
+            46.8831662
+          ],
+          [
+            12.1569139,
+            46.8832253
+          ],
+          [
+            12.1568254,
+            46.8832858
+          ],
+          [
+            12.1567361,
+            46.8833398
+          ],
+          [
+            12.1566939,
+            46.8833903
+          ],
+          [
+            12.1566054,
+            46.8834838
+          ],
+          [
+            12.1564955,
+            46.8835681
+          ],
+          [
+            12.1564066,
+            46.8836239
+          ],
+          [
+            12.1561937,
+            46.8837249
+          ],
+          [
+            12.1560423,
+            46.8837997
+          ],
+          [
+            12.1559389,
+            46.8838303
+          ],
+          [
+            12.155794,
+            46.8838585
+          ],
+          [
+            12.1557029,
+            46.8838706
+          ],
+          [
+            12.1556398,
+            46.8838587
+          ],
+          [
+            12.1555236,
+            46.8838223
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1555236,
+            46.8838223
+          ],
+          [
+            12.1554172,
+            46.8837707
+          ],
+          [
+            12.1553617,
+            46.8837315
+          ],
+          [
+            12.1553173,
+            46.8836942
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1538945,
+            46.8831368
+          ],
+          [
+            12.1534766,
+            46.8830112
+          ],
+          [
+            12.153185,
+            46.8828022
+          ],
+          [
+            12.1530312,
+            46.882682
+          ],
+          [
+            12.1530005,
+            46.8826075
+          ],
+          [
+            12.1529688,
+            46.8824818
+          ],
+          [
+            12.1529555,
+            46.8824227
+          ],
+          [
+            12.1529635,
+            46.8822765
+          ],
+          [
+            12.1530234,
+            46.8820958
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1519545,
+            46.8831404
+          ],
+          [
+            12.1521418,
+            46.8831721
+          ],
+          [
+            12.1522017,
+            46.8831807
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1531759,
+            46.8814075
+          ],
+          [
+            12.15302,
+            46.88139
+          ],
+          [
+            12.1529179,
+            46.8813689
+          ],
+          [
+            12.1521771,
+            46.881216
+          ],
+          [
+            12.1517801,
+            46.88115
+          ],
+          [
+            12.1515743,
+            46.8811467
+          ],
+          [
+            12.1513992,
+            46.88126
+          ],
+          [
+            12.1514475,
+            46.8814544
+          ],
+          [
+            12.1516514,
+            46.8815754
+          ],
+          [
+            12.152102,
+            46.8816267
+          ],
+          [
+            12.1526653,
+            46.8816634
+          ],
+          [
+            12.1528262,
+            46.881733
+          ],
+          [
+            12.1527329,
+            46.8819184
+          ],
+          [
+            12.1524668,
+            46.8820154
+          ],
+          [
+            12.1516118,
+            46.8820196
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1581255,
+            46.8837639
+          ],
+          [
+            12.1580631,
+            46.8836887
+          ],
+          [
+            12.1579381,
+            46.8836519
+          ],
+          [
+            12.1577812,
+            46.8836412
+          ],
+          [
+            12.1575959,
+            46.8836656
+          ],
+          [
+            12.1574184,
+            46.8837124
+          ],
+          [
+            12.1572116,
+            46.8838024
+          ],
+          [
+            12.156997,
+            46.8839551
+          ],
+          [
+            12.1568423,
+            46.8840163
+          ],
+          [
+            12.1563091,
+            46.8840249
+          ],
+          [
+            12.1557088,
+            46.8840154
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1536653,
+            46.8833053
+          ],
+          [
+            12.1537507,
+            46.8832623
+          ],
+          [
+            12.1538885,
+            46.8832298
+          ],
+          [
+            12.1540295,
+            46.8832149
+          ],
+          [
+            12.1541455,
+            46.8832138
+          ],
+          [
+            12.1542302,
+            46.8832153
+          ],
+          [
+            12.1542729,
+            46.883216
+          ],
+          [
+            12.1544638,
+            46.8832463
+          ],
+          [
+            12.1546734,
+            46.8833108
+          ],
+          [
+            12.1548015,
+            46.8833576
+          ],
+          [
+            12.1548869,
+            46.8833939
+          ],
+          [
+            12.154924,
+            46.8834237
+          ],
+          [
+            12.1550078,
+            46.883541
+          ],
+          [
+            12.155094,
+            46.8836165
+          ],
+          [
+            12.1551424,
+            46.8836567
+          ],
+          [
+            12.1551923,
+            46.8836732
+          ],
+          [
+            12.1552378,
+            46.8836708
+          ],
+          [
+            12.1552793,
+            46.8836627
+          ],
+          [
+            12.1553071,
+            46.8836396
+          ],
+          [
+            12.155339,
+            46.8836131
+          ],
+          [
+            12.1553785,
+            46.8835454
+          ],
+          [
+            12.1554808,
+            46.8833917
+          ],
+          [
+            12.1555501,
+            46.8832392
+          ],
+          [
+            12.1555993,
+            46.8831329
+          ],
+          [
+            12.1555807,
+            46.8830778
+          ],
+          [
+            12.1555428,
+            46.8829957
+          ],
+          [
+            12.1554776,
+            46.8829522
+          ],
+          [
+            12.155372,
+            46.8829274
+          ],
+          [
+            12.1552967,
+            46.8829158
+          ],
+          [
+            12.1551391,
+            46.8828916
+          ],
+          [
+            12.1549594,
+            46.8828663
+          ],
+          [
+            12.154758,
+            46.8828283
+          ],
+          [
+            12.1546234,
+            46.8828085
+          ],
+          [
+            12.1545686,
+            46.8828151
+          ],
+          [
+            12.1545275,
+            46.8828377
+          ],
+          [
+            12.1545082,
+            46.8828724
+          ],
+          [
+            12.1544413,
+            46.8829643
+          ],
+          [
+            12.1543752,
+            46.88302
+          ],
+          [
+            12.1542721,
+            46.8830646
+          ],
+          [
+            12.1541979,
+            46.8830855
+          ],
+          [
+            12.154019,
+            46.883118
+          ],
+          [
+            12.1538945,
+            46.8831368
+          ],
+          [
+            12.1537708,
+            46.8831538
+          ],
+          [
+            12.153633,
+            46.8831643
+          ],
+          [
+            12.1535589,
+            46.8831648
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1536653,
+            46.8833053
+          ],
+          [
+            12.1536218,
+            46.8832425
+          ],
+          [
+            12.1535991,
+            46.8832145
+          ],
+          [
+            12.1535589,
+            46.8831648
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1534187,
+            46.8834
+          ],
+          [
+            12.1535122,
+            46.8834039
+          ],
+          [
+            12.1535831,
+            46.8834017
+          ],
+          [
+            12.1536258,
+            46.8833967
+          ],
+          [
+            12.1536564,
+            46.883357
+          ],
+          [
+            12.1536653,
+            46.8833053
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1535589,
+            46.8831648
+          ],
+          [
+            12.153434,
+            46.8831169
+          ],
+          [
+            12.1533413,
+            46.8830497
+          ],
+          [
+            12.1532317,
+            46.8829153
+          ],
+          [
+            12.1531729,
+            46.8828685
+          ],
+          [
+            12.1531181,
+            46.882863
+          ],
+          [
+            12.153081,
+            46.8828795
+          ],
+          [
+            12.1530714,
+            46.8829098
+          ],
+          [
+            12.1530714,
+            46.8829566
+          ],
+          [
+            12.1531068,
+            46.8829974
+          ],
+          [
+            12.1531576,
+            46.883064
+          ],
+          [
+            12.1531811,
+            46.883111
+          ],
+          [
+            12.1531882,
+            46.8831566
+          ],
+          [
+            12.1531753,
+            46.8832618
+          ],
+          [
+            12.1531794,
+            46.883313
+          ],
+          [
+            12.1531914,
+            46.8833372
+          ],
+          [
+            12.1532309,
+            46.8833631
+          ],
+          [
+            12.1533155,
+            46.8833747
+          ],
+          [
+            12.1534187,
+            46.8834
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1533302,
+            46.8836962
+          ],
+          [
+            12.1534187,
+            46.8834
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1533302,
+            46.8836962
+          ],
+          [
+            12.1532728,
+            46.8839211
+          ],
+          [
+            12.1532572,
+            46.8839877
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.157329,
+            46.8846309
+          ],
+          [
+            12.1574951,
+            46.8846297
+          ],
+          [
+            12.1576206,
+            46.884614
+          ],
+          [
+            12.1577002,
+            46.8845906
+          ],
+          [
+            12.1577534,
+            46.8845663
+          ],
+          [
+            12.157806,
+            46.8845112
+          ],
+          [
+            12.1578118,
+            46.8844437
+          ],
+          [
+            12.1578003,
+            46.8843766
+          ],
+          [
+            12.1577856,
+            46.8843067
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1545448,
+            46.884405
+          ],
+          [
+            12.1547557,
+            46.8843703
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1543075,
+            46.8844663
+          ],
+          [
+            12.1545448,
+            46.884405
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1527921,
+            46.8853337
+          ],
+          [
+            12.1527725,
+            46.885306
+          ],
+          [
+            12.1527621,
+            46.8852761
+          ],
+          [
+            12.1527612,
+            46.8852454
+          ],
+          [
+            12.1527699,
+            46.8852153
+          ],
+          [
+            12.15279,
+            46.8851844
+          ],
+          [
+            12.1528202,
+            46.8851577
+          ],
+          [
+            12.1528587,
+            46.8851365
+          ],
+          [
+            12.1529034,
+            46.885122
+          ],
+          [
+            12.1529518,
+            46.8851151
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "novice",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1536032,
+            46.8853508
+          ],
+          [
+            12.1535857,
+            46.8853805
+          ],
+          [
+            12.1535617,
+            46.885408
+          ],
+          [
+            12.1535316,
+            46.8854325
+          ],
+          [
+            12.1534871,
+            46.8854581
+          ],
+          [
+            12.1534361,
+            46.8854772
+          ],
+          [
+            12.1533807,
+            46.8854893
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "novice",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1532316,
+            46.8854498
+          ],
+          [
+            12.1532111,
+            46.8854232
+          ],
+          [
+            12.153199,
+            46.8853943
+          ],
+          [
+            12.1531958,
+            46.8853643
+          ],
+          [
+            12.1532017,
+            46.8853344
+          ],
+          [
+            12.1532187,
+            46.8853029
+          ],
+          [
+            12.1532457,
+            46.8852749
+          ],
+          [
+            12.1532814,
+            46.8852518
+          ],
+          [
+            12.1533238,
+            46.8852349
+          ],
+          [
+            12.1533708,
+            46.885225
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "novice",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1528032,
+            46.8848502
+          ],
+          [
+            12.1537038,
+            46.8850844
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "novice",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1536553,
+            46.8855619
+          ],
+          [
+            12.1536121,
+            46.8853995
+          ],
+          [
+            12.1536032,
+            46.8853508
+          ],
+          [
+            12.1535987,
+            46.8853262
+          ],
+          [
+            12.153596,
+            46.8852767
+          ],
+          [
+            12.1537038,
+            46.8850844
+          ],
+          [
+            12.1538508,
+            46.8848221
+          ],
+          [
+            12.1539715,
+            46.884636
+          ],
+          [
+            12.1540249,
+            46.8845929
+          ],
+          [
+            12.1540855,
+            46.8845544
+          ],
+          [
+            12.154156,
+            46.8845196
+          ],
+          [
+            12.1542324,
+            46.8844911
+          ],
+          [
+            12.1543075,
+            46.8844663
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "novice",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1526866,
+            46.8850456
+          ],
+          [
+            12.1529518,
+            46.8851151
+          ],
+          [
+            12.1533708,
+            46.885225
+          ],
+          [
+            12.1534981,
+            46.8852584
+          ],
+          [
+            12.153596,
+            46.8852767
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "novice",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1524789,
+            46.8853813
+          ],
+          [
+            12.152216,
+            46.8858427
+          ],
+          [
+            12.1522125,
+            46.8858597
+          ],
+          [
+            12.1522167,
+            46.8858766
+          ],
+          [
+            12.1522269,
+            46.8858907
+          ],
+          [
+            12.1522425,
+            46.8859023
+          ],
+          [
+            12.1522623,
+            46.8859105
+          ],
+          [
+            12.153376,
+            46.8861777
+          ],
+          [
+            12.1534075,
+            46.8861787
+          ],
+          [
+            12.1534377,
+            46.8861727
+          ],
+          [
+            12.1534568,
+            46.8861644
+          ],
+          [
+            12.1534725,
+            46.8861534
+          ],
+          [
+            12.153484,
+            46.8861401
+          ],
+          [
+            12.1536888,
+            46.8857002
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1530471,
+            46.8844412
+          ],
+          [
+            12.1528032,
+            46.8848502
+          ],
+          [
+            12.1526866,
+            46.8850456
+          ],
+          [
+            12.1525573,
+            46.8852694
+          ],
+          [
+            12.1524789,
+            46.8853813
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1552967,
+            46.8829158
+          ],
+          [
+            12.1552153,
+            46.8829327
+          ],
+          [
+            12.1547466,
+            46.8830255
+          ],
+          [
+            12.1543309,
+            46.883086
+          ],
+          [
+            12.1541973,
+            46.8831223
+          ],
+          [
+            12.1539871,
+            46.8831645
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1553173,
+            46.8836942
+          ],
+          [
+            12.1553071,
+            46.8836396
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1553173,
+            46.8836942
+          ],
+          [
+            12.1552378,
+            46.8836708
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1542302,
+            46.8832153
+          ],
+          [
+            12.1539871,
+            46.8831645
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1557088,
+            46.8840154
+          ],
+          [
+            12.1555854,
+            46.8839219
+          ],
+          [
+            12.1555236,
+            46.8838223
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.15968,
+            46.88233
+          ],
+          [
+            12.1596557,
+            46.8823828
+          ],
+          [
+            12.1596597,
+            46.8824347
+          ],
+          [
+            12.1596811,
+            46.8824894
+          ],
+          [
+            12.1597197,
+            46.8825341
+          ],
+          [
+            12.1597757,
+            46.8825787
+          ],
+          [
+            12.1598531,
+            46.8826143
+          ],
+          [
+            12.1599304,
+            46.8826389
+          ],
+          [
+            12.1600171,
+            46.8826535
+          ],
+          [
+            12.1601039,
+            46.8826691
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1633787,
+            46.8826792
+          ],
+          [
+            12.1633602,
+            46.8825292
+          ],
+          [
+            12.1632828,
+            46.8824813
+          ],
+          [
+            12.1632222,
+            46.8824345
+          ],
+          [
+            12.1629562,
+            46.8823261
+          ],
+          [
+            12.162692,
+            46.8822965
+          ],
+          [
+            12.1621844,
+            46.8823069
+          ],
+          [
+            12.1616721,
+            46.8822134
+          ],
+          [
+            12.1612741,
+            46.882198
+          ],
+          [
+            12.1610895,
+            46.8822402
+          ],
+          [
+            12.1609282,
+            46.8823027
+          ],
+          [
+            12.1607047,
+            46.8824295
+          ],
+          [
+            12.1603,
+            46.882575
+          ],
+          [
+            12.1601039,
+            46.8826691
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1601039,
+            46.8826691
+          ],
+          [
+            12.1597924,
+            46.8828187
+          ],
+          [
+            12.1597029,
+            46.8828603
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1605868,
+            46.8835265
+          ],
+          [
+            12.1606231,
+            46.8834963
+          ],
+          [
+            12.1606546,
+            46.8834451
+          ],
+          [
+            12.160678,
+            46.8833345
+          ],
+          [
+            12.1607244,
+            46.8829968
+          ],
+          [
+            12.1606368,
+            46.8829164
+          ],
+          [
+            12.1605801,
+            46.8828853
+          ],
+          [
+            12.1605027,
+            46.8828734
+          ],
+          [
+            12.1603498,
+            46.8828651
+          ],
+          [
+            12.1602728,
+            46.8828743
+          ],
+          [
+            12.1602103,
+            46.8828889
+          ],
+          [
+            12.1599586,
+            46.8829861
+          ],
+          [
+            12.1598941,
+            46.8830203
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1539871,
+            46.8831645
+          ],
+          [
+            12.1538945,
+            46.8831368
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1539871,
+            46.8831645
+          ],
+          [
+            12.1535991,
+            46.8832145
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1530354,
+            46.8817403
+          ],
+          [
+            12.1529861,
+            46.8816772
+          ],
+          [
+            12.1529309,
+            46.8816662
+          ],
+          [
+            12.1528811,
+            46.8816796
+          ],
+          [
+            12.1528262,
+            46.881733
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1535991,
+            46.8832145
+          ],
+          [
+            12.1534774,
+            46.8832301
+          ],
+          [
+            12.15343,
+            46.88323
+          ],
+          [
+            12.1533817,
+            46.8832179
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1533817,
+            46.8832179
+          ],
+          [
+            12.1534108,
+            46.883252
+          ],
+          [
+            12.1534213,
+            46.8832886
+          ],
+          [
+            12.1534213,
+            46.8833258
+          ],
+          [
+            12.1534204,
+            46.8833748
+          ],
+          [
+            12.1534187,
+            46.8834
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1519545,
+            46.8831404
+          ],
+          [
+            12.1519756,
+            46.8831337
+          ],
+          [
+            12.1520557,
+            46.8830972
+          ],
+          [
+            12.1522059,
+            46.8830325
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1522059,
+            46.8830325
+          ],
+          [
+            12.1521781,
+            46.8831272
+          ],
+          [
+            12.1522017,
+            46.8831807
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.1517687,
+            46.8831089
+          ],
+          [
+            12.1519545,
+            46.8831404
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "suedtirol-arena-antholzertal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    }
+  ]
+}
