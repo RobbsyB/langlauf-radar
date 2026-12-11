@@ -64,6 +64,7 @@ function main() {
   if (report.protocolVersion !== 1) fail('protocolVersion must be 1');
   if (!['ready', 'blocked'].includes(report.status)) fail('status must be ready or blocked');
   if (!Array.isArray(report.assignedResortIds) || report.assignedResortIds.length === 0) fail('assignedResortIds must not be empty');
+  if ((report.assignedResortIds || []).length > 10) fail('one findings envelope may cover at most 10 resort IDs');
   if (!Array.isArray(report.results)) fail('results must be an array');
   const assigned = new Set(report.assignedResortIds || []);
   if (assigned.size !== (report.assignedResortIds || []).length) fail('assignedResortIds contains duplicates');

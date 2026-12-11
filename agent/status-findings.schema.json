@@ -33,7 +33,8 @@
         "type": "string",
         "minLength": 1
       },
-      "uniqueItems": true
+      "uniqueItems": true,
+      "maxItems": 10
     },
     "worker": {
       "type": "object",
