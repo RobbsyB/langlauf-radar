@@ -121,6 +121,291 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.9103313,
+          47.8758702
+        ]
+      },
+      "properties": {
+        "id": "notschrei",
+        "featureType": "resort",
+        "name": "Nordic-Center Notschrei",
+        "sortOrder": 34,
+        "defaultUrl": "https://www.notschrei-loipe.de/",
+        "sources": [
+          {
+            "url": "https://www.notschrei-loipe.de/",
+            "tier": 1,
+            "label": "Notschrei"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.2032201,
+          48.1300334
+        ]
+      },
+      "properties": {
+        "id": "schonach_schoenwald",
+        "featureType": "resort",
+        "name": "Langlaufzentrum Schonach-Schönwald",
+        "sortOrder": 35,
+        "defaultUrl": "https://www.schonach.de/wintersport",
+        "sources": [
+          {
+            "url": "https://www.schonach.de/wintersport",
+            "tier": 1,
+            "label": "Schonach"
+          },
+          {
+            "url": "https://www.schwarzwald-tourismus.info/erleben/winterurlaub/schneebericht",
+            "tier": 1,
+            "label": "Schwarzwald"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.1111109,
+          47.8990533
+        ]
+      },
+      "properties": {
+        "id": "hinterzarten_titisee",
+        "featureType": "resort",
+        "name": "Loipengebiet Hinterzarten-Titisee",
+        "sortOrder": 36,
+        "defaultUrl": "https://www.schwarzwald-tourismus.info/erleben/winterurlaub/schneebericht",
+        "sources": [
+          {
+            "url": "https://www.schwarzwald-tourismus.info/erleben/winterurlaub/schneebericht",
+            "tier": 1,
+            "label": "Schwarzwald"
+          },
+          {
+            "url": "https://www.snow-online.de/loipenbericht/langlauf/hochschwarzwald.html",
+            "tier": 2,
+            "label": "Snow-Online"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.0161545,
+          47.7910261
+        ]
+      },
+      "properties": {
+        "id": "bernau_schwarzwald",
+        "featureType": "resort",
+        "name": "Loipenzentrum Bernau im Schwarzwald",
+        "sortOrder": 37,
+        "defaultUrl": "https://www.loipenzentrum.de/schneebericht/",
+        "sources": [
+          {
+            "url": "https://www.loipenzentrum.de/schneebericht/",
+            "tier": 1,
+            "label": "Loipenzentrum"
+          },
+          {
+            "url": "https://www.snow-online.de/loipenbericht/langlauf/bernau-hofeck-koepfle.html",
+            "tier": 2,
+            "label": "Snow-Online"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.2113884,
+          47.8299152
+        ]
+      },
+      "properties": {
+        "id": "lenzkirch_schluchsee",
+        "featureType": "resort",
+        "name": "Loipengebiet Lenzkirch-Schluchsee",
+        "sortOrder": 38,
+        "defaultUrl": "https://www.lenzkirch.de/leben-in-lenzkirch/sport-/-freizeit/wintersport",
+        "sources": [
+          {
+            "url": "https://www.lenzkirch.de/leben-in-lenzkirch/sport-/-freizeit/wintersport",
+            "tier": 1,
+            "label": "Gemeinde Lenzkirch"
+          },
+          {
+            "url": "https://www.schwarzwald-tourismus.info/erleben/winterurlaub/schneebericht",
+            "tier": 1,
+            "label": "Schwarzwald"
+          },
+          {
+            "url": "https://www.snow-online.de/loipenbericht/langlauf/schluchsee.html",
+            "tier": 2,
+            "label": "Snow-Online"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5367496,
+          51.8022395
+        ]
+      },
+      "properties": {
+        "id": "torfhaus_oderbrueck",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Torfhaus-Oderbrück",
+        "sortOrder": 39,
+        "defaultUrl": "https://www.harzinfo.de/erlebnisse/wintersport/langlauf",
+        "sources": [
+          {
+            "url": "https://www.harzinfo.de/erlebnisse/wintersport/langlauf",
+            "tier": 1,
+            "label": "Harzinfo"
+          },
+          {
+            "url": "https://www.snow-online.de/loipenbericht/langlauf/torfhaus.html",
+            "tier": 2,
+            "label": "Snow-Online"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.422616,
+          51.7775059
+        ]
+      },
+      "properties": {
+        "id": "altenau_dammhaus",
+        "featureType": "resort",
+        "name": "Langlaufzentrum Altenau-Dammhaus",
+        "sortOrder": 40,
+        "defaultUrl": "https://www.oberharz.de/aktivitaeten/wintersport/langlauf-im-harz",
+        "sources": [
+          {
+            "url": "https://www.oberharz.de/aktivitaeten/wintersport/langlauf-im-harz",
+            "tier": 1,
+            "label": "Oberharz"
+          },
+          {
+            "url": "https://www.snow-online.de/loipenbericht/langlauf/altenau.html",
+            "tier": 2,
+            "label": "Snow-Online"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.4300366,
+          51.1564375
+        ]
+      },
+      "properties": {
+        "id": "westfeld",
+        "featureType": "resort",
+        "name": "Skilanglaufzentrum Westfeld",
+        "sortOrder": 41,
+        "defaultUrl": "https://www.skilanglaufzentrum.de/aktueller-loipenbericht/",
+        "sources": [
+          {
+            "url": "https://www.skilanglaufzentrum.de/aktueller-loipenbericht/",
+            "tier": 1,
+            "label": "Skilanglaufzentrum"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.6361449,
+          51.2742396
+        ]
+      },
+      "properties": {
+        "id": "willingen",
+        "featureType": "resort",
+        "name": "Loipengebiet Willingen",
+        "sortOrder": 42,
+        "defaultUrl": "https://www.willingen.de/ski-langlauf",
+        "sources": [
+          {
+            "url": "https://www.willingen.de/ski-langlauf",
+            "tier": 1,
+            "label": "Willingen"
+          },
+          {
+            "url": "https://www.sc-willingen.de/ewf-biathlon-arena",
+            "tier": 1,
+            "label": "SC Willingen"
+          },
+          {
+            "url": "https://www.snow-online.de/loipenbericht/langlauf/willingen.html",
+            "tier": 2,
+            "label": "Snow-Online"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.9750573,
+          50.476614
+        ]
+      },
+      "properties": {
+        "id": "rotes_moor",
+        "featureType": "resort",
+        "name": "Loipenzentrum Rotes Moor",
+        "sortOrder": 43,
+        "defaultUrl": "https://www.rhoen.info/wintersportbericht-loipen",
+        "sources": [
+          {
+            "url": "https://www.rhoen.info/wintersportbericht-loipen",
+            "tier": 1,
+            "label": "Rhön"
+          }
+        ]
+      }
     }
   ]
 }

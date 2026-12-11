@@ -68,6 +68,266 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.2825545,
+          47.383668
+        ]
+      },
+      "properties": {
+        "id": "oberstdorf_nordic_zentrum",
+        "featureType": "resort",
+        "name": "Nordic Zentrum Oberstdorf",
+        "sortOrder": 24,
+        "defaultUrl": "https://www.nordic-zentrum-oberstdorf.de/nordic-active/loipen/",
+        "sources": [
+          {
+            "url": "https://www.nordic-zentrum-oberstdorf.de/nordic-active/loipen/",
+            "tier": 1,
+            "label": "Nordic Zentrum"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.1291463,
+          47.4571391
+        ]
+      },
+      "properties": {
+        "id": "balderschwang",
+        "featureType": "resort",
+        "name": "Langlaufzentrum Balderschwang",
+        "sortOrder": 25,
+        "defaultUrl": "https://www.balderschwang.de/langlauf",
+        "sources": [
+          {
+            "url": "https://www.balderschwang.de/langlauf",
+            "tier": 1,
+            "label": "Balderschwang"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.00322,
+          47.481808
+        ]
+      },
+      "properties": {
+        "id": "hochhaedrich",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Hochhädrich",
+        "sortOrder": 26,
+        "defaultUrl": "https://www.alpenarena.com/de/langlaufen-bregenzerwald-vorarlberg",
+        "sources": [
+          {
+            "url": "https://www.alpenarena.com/de/langlaufen-bregenzerwald-vorarlberg",
+            "tier": 1,
+            "label": "Alpenarena"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.5135041,
+          47.6153695
+        ]
+      },
+      "properties": {
+        "id": "nesselwang_pfronten",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Nesselwang-Pfronten",
+        "sortOrder": 27,
+        "defaultUrl": "https://www.nesselwang.de/langlaufen-im-allgaeu.html",
+        "sources": [
+          {
+            "url": "https://www.nesselwang.de/langlaufen-im-allgaeu.html",
+            "tier": 1,
+            "label": "Nesselwang"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7566034,
+          47.5685631
+        ]
+      },
+      "properties": {
+        "id": "fuessen_schwangau",
+        "featureType": "resort",
+        "name": "Loipengebiet Füssen-Schwangau",
+        "sortOrder": 28,
+        "defaultUrl": "https://www.fuessen.de/outdoor/aktiver-winter/langlauf/",
+        "sources": [
+          {
+            "url": "https://www.fuessen.de/outdoor/aktiver-winter/langlauf/",
+            "tier": 1,
+            "label": "Füssen"
+          },
+          {
+            "url": "https://www.schwangau.de/langlauf",
+            "tier": 1,
+            "label": "Schwangau"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1778483,
+          47.487883
+        ]
+      },
+      "properties": {
+        "id": "kaltenbrunn",
+        "featureType": "resort",
+        "name": "Biathlonzentrum Kaltenbrunn",
+        "sortOrder": 29,
+        "defaultUrl": "https://gapa-tourismus.de/de/Winter/Langlaufen%20-%20Loipen",
+        "sources": [
+          {
+            "url": "https://gapa-tourismus.de/de/Winter/Langlaufen%20-%20Loipen",
+            "tier": 1,
+            "label": "Garmisch"
+          },
+          {
+            "url": "https://www.alpenwelt-karwendel.de/a-langlaufen-auf-dem-rundkurs-klaiskaltenbrunn",
+            "tier": 1,
+            "label": "Alpenwelt"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2572628,
+          47.4888533
+        ]
+      },
+      "properties": {
+        "id": "alpenwelt_karwendel",
+        "featureType": "resort",
+        "name": "Alpenwelt Karwendel",
+        "sortOrder": 30,
+        "defaultUrl": "https://www.alpenwelt-karwendel.de/langlaufen",
+        "sources": [
+          {
+            "url": "https://www.alpenwelt-karwendel.de/langlaufen",
+            "tier": 1,
+            "label": "Alpenwelt"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5669684,
+          47.6625368
+        ]
+      },
+      "properties": {
+        "id": "lenggries_jachenau",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Lenggries-Jachenau",
+        "sortOrder": 31,
+        "defaultUrl": "https://www.lenggries.de/aktiv/winter/langlauf-skaten",
+        "sources": [
+          {
+            "url": "https://www.lenggries.de/aktiv/winter/langlauf-skaten",
+            "tier": 1,
+            "label": "Lenggries"
+          },
+          {
+            "url": "https://www.jachenau.de/loipenbericht",
+            "tier": 1,
+            "label": "Jachenau"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6762936,
+          47.6159944
+        ]
+      },
+      "properties": {
+        "id": "tegernsee_kreuth",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Tegernsee-Kreuth",
+        "sortOrder": 32,
+        "defaultUrl": "https://www.tegernsee.com/aktiv/wintersport/langlaufen",
+        "sources": [
+          {
+            "url": "https://www.tegernsee.com/aktiv/wintersport/langlaufen",
+            "tier": 1,
+            "label": "Tegernsee"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.984495,
+          47.6432339
+        ]
+      },
+      "properties": {
+        "id": "aschauerweiher",
+        "featureType": "resort",
+        "name": "Langlaufzentrum Aschauerweiher",
+        "sortOrder": 33,
+        "defaultUrl": "https://www.berchtesgaden.de/touren/langlaufzentrum-aschauerweiher-bischofswiesen",
+        "sources": [
+          {
+            "url": "https://www.berchtesgaden.de/touren/langlaufzentrum-aschauerweiher-bischofswiesen",
+            "tier": 1,
+            "label": "Berchtesgaden"
+          },
+          {
+            "url": "https://www.ramsau.de/winter/langlauf/langlaufzentrum-aschauerweiher.html",
+            "tier": 1,
+            "label": "Ramsau"
+          }
+        ]
+      }
     }
   ]
 }
