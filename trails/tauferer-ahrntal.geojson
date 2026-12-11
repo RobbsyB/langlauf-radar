@@ -1,0 +1,3353 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0762617,
+            46.9441303
+          ],
+          [
+            12.0759617,
+            46.9440982
+          ],
+          [
+            12.075,
+            46.9438132
+          ],
+          [
+            12.074767,
+            46.9437809
+          ],
+          [
+            12.0742684,
+            46.9438307
+          ],
+          [
+            12.0732505,
+            46.9440227
+          ],
+          [
+            12.0723962,
+            46.9443335
+          ],
+          [
+            12.0722849,
+            46.9443324
+          ],
+          [
+            12.0721828,
+            46.9443006
+          ],
+          [
+            12.072108,
+            46.9442436
+          ],
+          [
+            12.0720484,
+            46.9441617
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0378919,
+            46.9305802
+          ],
+          [
+            12.03803,
+            46.93068
+          ],
+          [
+            12.0384,
+            46.93104
+          ],
+          [
+            12.03863,
+            46.93117
+          ],
+          [
+            12.03934,
+            46.93141
+          ],
+          [
+            12.03996,
+            46.93175
+          ],
+          [
+            12.04102,
+            46.93211
+          ],
+          [
+            12.04144,
+            46.93235
+          ],
+          [
+            12.04144,
+            46.93254
+          ],
+          [
+            12.04106,
+            46.93269
+          ],
+          [
+            12.04082,
+            46.93293
+          ],
+          [
+            12.04114,
+            46.9334
+          ],
+          [
+            12.0416642,
+            46.9339112
+          ],
+          [
+            12.0417464,
+            46.934028
+          ],
+          [
+            12.0418381,
+            46.9341045
+          ],
+          [
+            12.0420177,
+            46.9341476
+          ],
+          [
+            12.0421271,
+            46.9341833
+          ],
+          [
+            12.0422551,
+            46.9342954
+          ],
+          [
+            12.0426555,
+            46.9345116
+          ],
+          [
+            12.0433987,
+            46.9348497
+          ],
+          [
+            12.04378,
+            46.93497
+          ],
+          [
+            12.0444003,
+            46.9351698
+          ],
+          [
+            12.0449767,
+            46.9352583
+          ],
+          [
+            12.0451851,
+            46.9352555
+          ],
+          [
+            12.0454212,
+            46.9352018
+          ],
+          [
+            12.0455305,
+            46.9351944
+          ],
+          [
+            12.045658,
+            46.9352454
+          ],
+          [
+            12.0457468,
+            46.9353049
+          ],
+          [
+            12.0461086,
+            46.9354615
+          ],
+          [
+            12.046541,
+            46.9356975
+          ],
+          [
+            12.0468234,
+            46.9358589
+          ],
+          [
+            12.0473191,
+            46.9361571
+          ],
+          [
+            12.0475381,
+            46.9363417
+          ],
+          [
+            12.0477413,
+            46.9364109
+          ],
+          [
+            12.0478345,
+            46.9365205
+          ],
+          [
+            12.0478594,
+            46.9366496
+          ],
+          [
+            12.0478557,
+            46.9367472
+          ],
+          [
+            12.0479147,
+            46.9368504
+          ],
+          [
+            12.0480364,
+            46.9369406
+          ],
+          [
+            12.04872,
+            46.9372
+          ],
+          [
+            12.049,
+            46.93746
+          ],
+          [
+            12.0492932,
+            46.9376029
+          ],
+          [
+            12.0499279,
+            46.9377346
+          ],
+          [
+            12.0513381,
+            46.9379973
+          ],
+          [
+            12.05187,
+            46.93827
+          ],
+          [
+            12.0520159,
+            46.9384037
+          ],
+          [
+            12.0521051,
+            46.9385448
+          ],
+          [
+            12.0522,
+            46.93868
+          ],
+          [
+            12.052557,
+            46.939064
+          ],
+          [
+            12.0525056,
+            46.9390756
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0378,
+            46.93061
+          ],
+          [
+            12.0378919,
+            46.9305802
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0378,
+            46.93061
+          ],
+          [
+            12.0376,
+            46.93048
+          ],
+          [
+            12.0361,
+            46.93022
+          ],
+          [
+            12.03561,
+            46.92984
+          ],
+          [
+            12.03554,
+            46.92965
+          ],
+          [
+            12.03531,
+            46.9295
+          ],
+          [
+            12.03518,
+            46.92943
+          ],
+          [
+            12.03471,
+            46.92937
+          ],
+          [
+            12.0344721,
+            46.9293194
+          ],
+          [
+            12.0342642,
+            46.9290645
+          ],
+          [
+            12.03385,
+            46.9284
+          ],
+          [
+            12.03408,
+            46.92763
+          ],
+          [
+            12.03426,
+            46.92735
+          ],
+          [
+            12.03454,
+            46.92711
+          ],
+          [
+            12.03503,
+            46.9269
+          ],
+          [
+            12.03533,
+            46.92692
+          ],
+          [
+            12.03563,
+            46.92709
+          ],
+          [
+            12.03582,
+            46.92739
+          ],
+          [
+            12.03589,
+            46.92767
+          ],
+          [
+            12.03569,
+            46.92838
+          ],
+          [
+            12.03578,
+            46.92847
+          ],
+          [
+            12.03636,
+            46.92866
+          ],
+          [
+            12.03692,
+            46.92896
+          ],
+          [
+            12.0377447,
+            46.9298783
+          ],
+          [
+            12.0378018,
+            46.9303677
+          ],
+          [
+            12.0377989,
+            46.9304946
+          ],
+          [
+            12.0378919,
+            46.9305802
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0773843,
+            46.9426627
+          ],
+          [
+            12.0773903,
+            46.9428085
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.06243,
+            46.9454
+          ],
+          [
+            12.0623388,
+            46.9453371
+          ],
+          [
+            12.0622788,
+            46.9452543
+          ],
+          [
+            12.0622823,
+            46.9450924
+          ],
+          [
+            12.06244,
+            46.9446999
+          ],
+          [
+            12.0625238,
+            46.9443709
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.063314,
+            46.9458593
+          ],
+          [
+            12.0631619,
+            46.9457796
+          ],
+          [
+            12.0628,
+            46.94559
+          ],
+          [
+            12.06243,
+            46.9454
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0768802,
+            46.9432066
+          ],
+          [
+            12.0770866,
+            46.943135
+          ],
+          [
+            12.0772617,
+            46.943064
+          ],
+          [
+            12.0773576,
+            46.943059
+          ],
+          [
+            12.0774429,
+            46.9430954
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.052557,
+            46.939064
+          ],
+          [
+            12.0526868,
+            46.9391163
+          ],
+          [
+            12.05328,
+            46.9395919
+          ],
+          [
+            12.0540356,
+            46.9399487
+          ],
+          [
+            12.0545428,
+            46.9402248
+          ],
+          [
+            12.0549058,
+            46.9405246
+          ],
+          [
+            12.0553083,
+            46.9410691
+          ],
+          [
+            12.0555934,
+            46.9411895
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0871405,
+            46.9401268
+          ],
+          [
+            12.0871542,
+            46.9401001
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Wanderweg Nr 8",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0871542,
+            46.9401001
+          ],
+          [
+            12.0872387,
+            46.939985
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Wanderweg Nr 8",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0555934,
+            46.9411895
+          ],
+          [
+            12.0561685,
+            46.9414322
+          ],
+          [
+            12.0565236,
+            46.94144
+          ],
+          [
+            12.0567524,
+            46.9416531
+          ],
+          [
+            12.056492,
+            46.9418899
+          ],
+          [
+            12.0560028,
+            46.9417162
+          ],
+          [
+            12.0558212,
+            46.9414637
+          ],
+          [
+            12.0555934,
+            46.9411895
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.082394,
+            46.9423512
+          ],
+          [
+            12.0819177,
+            46.9426812
+          ],
+          [
+            12.0815474,
+            46.9430681
+          ],
+          [
+            12.0814372,
+            46.9431474
+          ],
+          [
+            12.0810012,
+            46.9433703
+          ],
+          [
+            12.0806735,
+            46.9437087
+          ],
+          [
+            12.0799896,
+            46.9439543
+          ],
+          [
+            12.0794748,
+            46.9440929
+          ],
+          [
+            12.0790489,
+            46.9441334
+          ],
+          [
+            12.0788017,
+            46.9440736
+          ],
+          [
+            12.0784273,
+            46.9438444
+          ],
+          [
+            12.078343,
+            46.9437818
+          ],
+          [
+            12.0781561,
+            46.9436677
+          ],
+          [
+            12.0778281,
+            46.9436025
+          ],
+          [
+            12.0774531,
+            46.9436572
+          ],
+          [
+            12.0773552,
+            46.9437128
+          ],
+          [
+            12.0773075,
+            46.9438114
+          ],
+          [
+            12.0772404,
+            46.9438612
+          ],
+          [
+            12.076699,
+            46.944046
+          ],
+          [
+            12.0762617,
+            46.9441303
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0625238,
+            46.9443709
+          ],
+          [
+            12.0625572,
+            46.9442396
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0625572,
+            46.9442396
+          ],
+          [
+            12.06258,
+            46.94415
+          ],
+          [
+            12.0626757,
+            46.9439271
+          ],
+          [
+            12.0628715,
+            46.9436675
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0719931,
+            46.9440951
+          ],
+          [
+            12.0719346,
+            46.9439983
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0872387,
+            46.939985
+          ],
+          [
+            12.0872522,
+            46.9399463
+          ],
+          [
+            12.0872636,
+            46.9399137
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0646142,
+            46.9447031
+          ],
+          [
+            12.0646532,
+            46.9445844
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0629535,
+            46.9429896
+          ],
+          [
+            12.0630818,
+            46.9430598
+          ],
+          [
+            12.0631374,
+            46.9431434
+          ],
+          [
+            12.0631467,
+            46.9432724
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0646532,
+            46.9445844
+          ],
+          [
+            12.0647557,
+            46.9445251
+          ],
+          [
+            12.0650353,
+            46.9444345
+          ],
+          [
+            12.0654062,
+            46.9443306
+          ],
+          [
+            12.0656183,
+            46.9443151
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0522598,
+            46.9396452
+          ],
+          [
+            12.0521835,
+            46.9395875
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0518794,
+            46.9386641
+          ],
+          [
+            12.0520182,
+            46.9385985
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0524421,
+            46.9393594
+          ],
+          [
+            12.0525502,
+            46.9394332
+          ],
+          [
+            12.0528582,
+            46.9398288
+          ],
+          [
+            12.0531411,
+            46.9400612
+          ],
+          [
+            12.0538239,
+            46.9407659
+          ],
+          [
+            12.05458,
+            46.94134
+          ],
+          [
+            12.05528,
+            46.94175
+          ],
+          [
+            12.05627,
+            46.94218
+          ],
+          [
+            12.0568102,
+            46.942369
+          ],
+          [
+            12.05777,
+            46.94273
+          ],
+          [
+            12.0583356,
+            46.9430949
+          ],
+          [
+            12.0587065,
+            46.9434365
+          ],
+          [
+            12.0589515,
+            46.9435544
+          ],
+          [
+            12.0592353,
+            46.9436311
+          ],
+          [
+            12.0593821,
+            46.9437462
+          ],
+          [
+            12.059443,
+            46.9438912
+          ],
+          [
+            12.0594519,
+            46.9441444
+          ],
+          [
+            12.0595216,
+            46.9442976
+          ],
+          [
+            12.0596696,
+            46.9444057
+          ],
+          [
+            12.0599266,
+            46.94443
+          ],
+          [
+            12.0606291,
+            46.9445265
+          ],
+          [
+            12.0615296,
+            46.9448915
+          ],
+          [
+            12.0621125,
+            46.9452149
+          ],
+          [
+            12.0622788,
+            46.9452543
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0520182,
+            46.9385985
+          ],
+          [
+            12.0521051,
+            46.9385448
+          ],
+          [
+            12.0519137,
+            46.938386
+          ],
+          [
+            12.051656,
+            46.9382519
+          ],
+          [
+            12.0513786,
+            46.9381362
+          ],
+          [
+            12.0508284,
+            46.9379889
+          ],
+          [
+            12.04902,
+            46.93784
+          ],
+          [
+            12.0485705,
+            46.9376899
+          ],
+          [
+            12.04823,
+            46.93754
+          ],
+          [
+            12.04696,
+            46.93694
+          ],
+          [
+            12.0462326,
+            46.9366773
+          ],
+          [
+            12.0455768,
+            46.936412
+          ],
+          [
+            12.0449261,
+            46.9360953
+          ],
+          [
+            12.0432716,
+            46.9351855
+          ],
+          [
+            12.0421167,
+            46.9344621
+          ],
+          [
+            12.04142,
+            46.93409
+          ],
+          [
+            12.04063,
+            46.93299
+          ],
+          [
+            12.04031,
+            46.93233
+          ],
+          [
+            12.0398555,
+            46.9318402
+          ],
+          [
+            12.0391855,
+            46.9314553
+          ],
+          [
+            12.03866,
+            46.93132
+          ],
+          [
+            12.03814,
+            46.93113
+          ],
+          [
+            12.03803,
+            46.93104
+          ],
+          [
+            12.0378,
+            46.9307
+          ],
+          [
+            12.0378,
+            46.93061
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.06243,
+            46.9454
+          ],
+          [
+            12.0621123,
+            46.9454467
+          ],
+          [
+            12.0614434,
+            46.9455644
+          ],
+          [
+            12.0612426,
+            46.9455117
+          ],
+          [
+            12.0608494,
+            46.9452186
+          ],
+          [
+            12.0606189,
+            46.9451554
+          ],
+          [
+            12.0602973,
+            46.9451821
+          ],
+          [
+            12.0601348,
+            46.9451266
+          ],
+          [
+            12.05945,
+            46.94449
+          ],
+          [
+            12.0590407,
+            46.9441749
+          ],
+          [
+            12.0587354,
+            46.9440542
+          ],
+          [
+            12.0570157,
+            46.9437256
+          ],
+          [
+            12.0560504,
+            46.9435533
+          ],
+          [
+            12.0552782,
+            46.943343
+          ],
+          [
+            12.054405,
+            46.9429873
+          ],
+          [
+            12.05391,
+            46.94265
+          ],
+          [
+            12.0535555,
+            46.9423052
+          ],
+          [
+            12.0533464,
+            46.9418146
+          ],
+          [
+            12.0533091,
+            46.9416396
+          ],
+          [
+            12.0532786,
+            46.9411123
+          ],
+          [
+            12.0532231,
+            46.940736
+          ],
+          [
+            12.053063,
+            46.9404986
+          ],
+          [
+            12.052735,
+            46.9400234
+          ],
+          [
+            12.0524424,
+            46.9397765
+          ],
+          [
+            12.0522598,
+            46.9396452
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0525056,
+            46.9390756
+          ],
+          [
+            12.0523195,
+            46.9390999
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0707788,
+            46.9441954
+          ],
+          [
+            12.0707169,
+            46.9441926
+          ],
+          [
+            12.070454,
+            46.94415
+          ],
+          [
+            12.0700969,
+            46.9441459
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0628715,
+            46.9436675
+          ],
+          [
+            12.062577,
+            46.9434439
+          ],
+          [
+            12.0624547,
+            46.9432754
+          ],
+          [
+            12.0624112,
+            46.9431272
+          ],
+          [
+            12.0624463,
+            46.9430449
+          ],
+          [
+            12.0625917,
+            46.9429846
+          ],
+          [
+            12.0628808,
+            46.9429893
+          ],
+          [
+            12.0629535,
+            46.9429896
+          ],
+          [
+            12.0631607,
+            46.9429904
+          ],
+          [
+            12.06335,
+            46.94295
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0523651,
+            46.9393271
+          ],
+          [
+            12.0524421,
+            46.9393594
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0521835,
+            46.9395875
+          ],
+          [
+            12.0520877,
+            46.939466
+          ],
+          [
+            12.0520684,
+            46.9393991
+          ],
+          [
+            12.0519989,
+            46.9391586
+          ],
+          [
+            12.0519166,
+            46.9390403
+          ],
+          [
+            12.051775,
+            46.9389264
+          ],
+          [
+            12.0517786,
+            46.9387912
+          ],
+          [
+            12.0518794,
+            46.9386641
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0631619,
+            46.9457796
+          ],
+          [
+            12.0633571,
+            46.9456898
+          ],
+          [
+            12.0634003,
+            46.945658
+          ],
+          [
+            12.063421,
+            46.9456428
+          ],
+          [
+            12.0634522,
+            46.9455338
+          ],
+          [
+            12.0634321,
+            46.9453675
+          ],
+          [
+            12.063315,
+            46.9451533
+          ],
+          [
+            12.0631742,
+            46.9449525
+          ],
+          [
+            12.0630337,
+            46.9448477
+          ],
+          [
+            12.0628894,
+            46.9448054
+          ],
+          [
+            12.0627574,
+            46.9448204
+          ],
+          [
+            12.0626039,
+            46.9448877
+          ],
+          [
+            12.0625419,
+            46.9449539
+          ],
+          [
+            12.0625102,
+            46.9450529
+          ],
+          [
+            12.0625587,
+            46.9451556
+          ],
+          [
+            12.0626668,
+            46.9452238
+          ],
+          [
+            12.0629827,
+            46.9453648
+          ],
+          [
+            12.0632431,
+            46.9454583
+          ],
+          [
+            12.0633263,
+            46.9455077
+          ],
+          [
+            12.0633893,
+            46.9455827
+          ],
+          [
+            12.063421,
+            46.9456428
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0520684,
+            46.9393991
+          ],
+          [
+            12.0520861,
+            46.9393462
+          ],
+          [
+            12.0521332,
+            46.9393093
+          ],
+          [
+            12.0522118,
+            46.9392862
+          ],
+          [
+            12.0522887,
+            46.9392941
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0523195,
+            46.9390999
+          ],
+          [
+            12.0522193,
+            46.9391332
+          ],
+          [
+            12.0521877,
+            46.9391957
+          ],
+          [
+            12.05224,
+            46.93926
+          ],
+          [
+            12.0522887,
+            46.9392941
+          ],
+          [
+            12.0523651,
+            46.9393271
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.082394,
+            46.9423512
+          ],
+          [
+            12.0828829,
+            46.9421177
+          ],
+          [
+            12.0833461,
+            46.9418873
+          ],
+          [
+            12.0837971,
+            46.9416284
+          ],
+          [
+            12.0839236,
+            46.9415773
+          ],
+          [
+            12.0843432,
+            46.9415123
+          ],
+          [
+            12.084704,
+            46.9414282
+          ],
+          [
+            12.084803,
+            46.9414159
+          ],
+          [
+            12.0849329,
+            46.9414155
+          ],
+          [
+            12.0851821,
+            46.941363
+          ],
+          [
+            12.0856505,
+            46.9412719
+          ],
+          [
+            12.0858192,
+            46.9412171
+          ],
+          [
+            12.0861053,
+            46.9411143
+          ],
+          [
+            12.0864035,
+            46.9409214
+          ],
+          [
+            12.0867055,
+            46.9408144
+          ],
+          [
+            12.0868682,
+            46.9407471
+          ],
+          [
+            12.0869069,
+            46.9407021
+          ],
+          [
+            12.0869099,
+            46.940555
+          ],
+          [
+            12.0869509,
+            46.9404178
+          ],
+          [
+            12.0870583,
+            46.9402783
+          ],
+          [
+            12.0871405,
+            46.9401268
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0719346,
+            46.9439983
+          ],
+          [
+            12.0718597,
+            46.9438995
+          ],
+          [
+            12.0718207,
+            46.9438715
+          ],
+          [
+            12.0717251,
+            46.9438561
+          ],
+          [
+            12.0715651,
+            46.9438878
+          ],
+          [
+            12.0713796,
+            46.9439602
+          ],
+          [
+            12.0710479,
+            46.9441285
+          ],
+          [
+            12.0707788,
+            46.9441954
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0892927,
+            46.9397693
+          ],
+          [
+            12.0893289,
+            46.9399151
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0647863,
+            46.9442506
+          ],
+          [
+            12.0647876,
+            46.9441932
+          ],
+          [
+            12.0648511,
+            46.943847
+          ],
+          [
+            12.06488,
+            46.9435114
+          ],
+          [
+            12.0648858,
+            46.943322
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Bachertal - Via Bachertal",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0700623,
+            46.9440041
+          ],
+          [
+            12.0698924,
+            46.9440248
+          ],
+          [
+            12.0697862,
+            46.9440803
+          ],
+          [
+            12.0697313,
+            46.9441393
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0628715,
+            46.9436675
+          ],
+          [
+            12.063061,
+            46.9437638
+          ],
+          [
+            12.06365,
+            46.94407
+          ],
+          [
+            12.0644,
+            46.94424
+          ],
+          [
+            12.0645324,
+            46.9442436
+          ],
+          [
+            12.0647863,
+            46.9442506
+          ],
+          [
+            12.06513,
+            46.94426
+          ],
+          [
+            12.0656183,
+            46.9443151
+          ],
+          [
+            12.0659598,
+            46.9443351
+          ],
+          [
+            12.066659,
+            46.944376
+          ],
+          [
+            12.0676227,
+            46.9444704
+          ],
+          [
+            12.067934,
+            46.9445375
+          ],
+          [
+            12.0682453,
+            46.9445461
+          ],
+          [
+            12.06928,
+            46.94434
+          ],
+          [
+            12.0699336,
+            46.9442859
+          ],
+          [
+            12.0700086,
+            46.944242
+          ],
+          [
+            12.0700323,
+            46.9441838
+          ],
+          [
+            12.0700407,
+            46.9441026
+          ],
+          [
+            12.0700623,
+            46.9440041
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0720484,
+            46.9441617
+          ],
+          [
+            12.0720017,
+            46.9441052
+          ],
+          [
+            12.0719931,
+            46.9440951
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Bachertal - Via Bachertal",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0707788,
+            46.9441954
+          ],
+          [
+            12.0706135,
+            46.9442396
+          ],
+          [
+            12.0699336,
+            46.9442859
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0893289,
+            46.9399151
+          ],
+          [
+            12.0893426,
+            46.9400288
+          ],
+          [
+            12.089289,
+            46.9401506
+          ],
+          [
+            12.0891874,
+            46.9402165
+          ],
+          [
+            12.0889201,
+            46.9403071
+          ],
+          [
+            12.0873874,
+            46.9408199
+          ],
+          [
+            12.0861546,
+            46.9413546
+          ],
+          [
+            12.0858811,
+            46.94143
+          ],
+          [
+            12.085591,
+            46.941486
+          ],
+          [
+            12.0851958,
+            46.9415323
+          ],
+          [
+            12.0847866,
+            46.941617
+          ],
+          [
+            12.0844169,
+            46.9416885
+          ],
+          [
+            12.0842199,
+            46.9417328
+          ],
+          [
+            12.0841501,
+            46.9417735
+          ],
+          [
+            12.0838327,
+            46.9419587
+          ],
+          [
+            12.0830963,
+            46.9424836
+          ],
+          [
+            12.0826425,
+            46.9427541
+          ],
+          [
+            12.0822995,
+            46.9428931
+          ],
+          [
+            12.0816792,
+            46.9430731
+          ],
+          [
+            12.0814372,
+            46.9431474
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0733573,
+            46.9434375
+          ],
+          [
+            12.073467,
+            46.943564
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.073467,
+            46.943564
+          ],
+          [
+            12.0735755,
+            46.9437021
+          ],
+          [
+            12.0737947,
+            46.9438006
+          ],
+          [
+            12.0739576,
+            46.9438349
+          ],
+          [
+            12.0746794,
+            46.943716
+          ],
+          [
+            12.0751176,
+            46.9436937
+          ],
+          [
+            12.0753171,
+            46.943594
+          ],
+          [
+            12.0754455,
+            46.9435168
+          ],
+          [
+            12.0756306,
+            46.9434803
+          ],
+          [
+            12.0760572,
+            46.9434791
+          ],
+          [
+            12.0762718,
+            46.9434603
+          ],
+          [
+            12.0766463,
+            46.9433287
+          ],
+          [
+            12.0768802,
+            46.9432066
+          ],
+          [
+            12.0770303,
+            46.9427937
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0770613,
+            46.9426495
+          ],
+          [
+            12.0770707,
+            46.9426052
+          ],
+          [
+            12.0773247,
+            46.9423638
+          ],
+          [
+            12.0775399,
+            46.9422421
+          ],
+          [
+            12.0779,
+            46.94203
+          ],
+          [
+            12.07831,
+            46.94192
+          ],
+          [
+            12.07919,
+            46.94198
+          ],
+          [
+            12.07968,
+            46.94192
+          ],
+          [
+            12.08003,
+            46.94168
+          ],
+          [
+            12.08015,
+            46.94149
+          ],
+          [
+            12.08018,
+            46.94119
+          ],
+          [
+            12.08026,
+            46.94115
+          ],
+          [
+            12.08103,
+            46.94121
+          ],
+          [
+            12.08136,
+            46.94117
+          ],
+          [
+            12.08179,
+            46.94102
+          ],
+          [
+            12.08194,
+            46.9411
+          ],
+          [
+            12.08142,
+            46.94168
+          ],
+          [
+            12.0808,
+            46.94194
+          ],
+          [
+            12.07981,
+            46.94201
+          ],
+          [
+            12.07908,
+            46.94213
+          ],
+          [
+            12.07833,
+            46.94201
+          ],
+          [
+            12.07777,
+            46.94218
+          ],
+          [
+            12.0775699,
+            46.942348
+          ],
+          [
+            12.0773843,
+            46.9426627
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0700969,
+            46.9441459
+          ],
+          [
+            12.0699699,
+            46.9441451
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0872636,
+            46.9399137
+          ],
+          [
+            12.08728,
+            46.939867
+          ],
+          [
+            12.0872703,
+            46.9398314
+          ],
+          [
+            12.0872387,
+            46.9397975
+          ],
+          [
+            12.0871923,
+            46.9397688
+          ],
+          [
+            12.0871058,
+            46.9397642
+          ],
+          [
+            12.0869434,
+            46.9397844
+          ],
+          [
+            12.0867267,
+            46.9398217
+          ],
+          [
+            12.0860755,
+            46.9398365
+          ],
+          [
+            12.0856525,
+            46.9398668
+          ],
+          [
+            12.0855414,
+            46.9398536
+          ],
+          [
+            12.0854415,
+            46.9397889
+          ],
+          [
+            12.0854218,
+            46.939739
+          ],
+          [
+            12.0854412,
+            46.9396862
+          ],
+          [
+            12.0855084,
+            46.9396436
+          ],
+          [
+            12.0856323,
+            46.9396149
+          ],
+          [
+            12.0858402,
+            46.9395985
+          ],
+          [
+            12.0861004,
+            46.9396065
+          ],
+          [
+            12.0864294,
+            46.9396501
+          ],
+          [
+            12.0865625,
+            46.9396483
+          ],
+          [
+            12.0866713,
+            46.9396246
+          ],
+          [
+            12.0868711,
+            46.9395214
+          ],
+          [
+            12.0870213,
+            46.9393867
+          ],
+          [
+            12.0871543,
+            46.9393376
+          ],
+          [
+            12.087275,
+            46.9393466
+          ],
+          [
+            12.0873972,
+            46.9393734
+          ],
+          [
+            12.0878476,
+            46.939418
+          ],
+          [
+            12.0882354,
+            46.9394854
+          ],
+          [
+            12.0884389,
+            46.9395454
+          ],
+          [
+            12.0888418,
+            46.9395805
+          ],
+          [
+            12.0890234,
+            46.9395752
+          ],
+          [
+            12.0891137,
+            46.9395941
+          ],
+          [
+            12.0892092,
+            46.9396597
+          ],
+          [
+            12.0892927,
+            46.9397693
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0762617,
+            46.9441303
+          ],
+          [
+            12.0761201,
+            46.9442713
+          ],
+          [
+            12.0760974,
+            46.9445517
+          ],
+          [
+            12.0760886,
+            46.9447245
+          ],
+          [
+            12.0756873,
+            46.944993
+          ],
+          [
+            12.07447,
+            46.94548
+          ],
+          [
+            12.0740624,
+            46.9456066
+          ],
+          [
+            12.0735683,
+            46.9457101
+          ],
+          [
+            12.0732859,
+            46.945702
+          ],
+          [
+            12.07297,
+            46.94563
+          ],
+          [
+            12.0726424,
+            46.9454935
+          ],
+          [
+            12.0722097,
+            46.9453388
+          ],
+          [
+            12.0717808,
+            46.9453057
+          ],
+          [
+            12.0714595,
+            46.9451582
+          ],
+          [
+            12.0711782,
+            46.9449892
+          ],
+          [
+            12.0708307,
+            46.9448884
+          ],
+          [
+            12.0704262,
+            46.9448503
+          ],
+          [
+            12.0698558,
+            46.9449373
+          ],
+          [
+            12.0694811,
+            46.9450575
+          ],
+          [
+            12.0693,
+            46.94518
+          ],
+          [
+            12.06876,
+            46.94655
+          ],
+          [
+            12.068544,
+            46.9469447
+          ],
+          [
+            12.0680527,
+            46.9471499
+          ],
+          [
+            12.0676318,
+            46.9472155
+          ],
+          [
+            12.06734,
+            46.94731
+          ],
+          [
+            12.06726,
+            46.94737
+          ],
+          [
+            12.0671332,
+            46.9476356
+          ],
+          [
+            12.06681,
+            46.94814
+          ],
+          [
+            12.06668,
+            46.94821
+          ],
+          [
+            12.0665218,
+            46.9482042
+          ],
+          [
+            12.0664,
+            46.9481464
+          ],
+          [
+            12.0662768,
+            46.9479914
+          ],
+          [
+            12.0662192,
+            46.9479104
+          ],
+          [
+            12.0661204,
+            46.9478631
+          ],
+          [
+            12.0659686,
+            46.9478698
+          ],
+          [
+            12.0656603,
+            46.9479396
+          ],
+          [
+            12.0653982,
+            46.9479264
+          ],
+          [
+            12.0651459,
+            46.947859
+          ],
+          [
+            12.0643357,
+            46.9473507
+          ],
+          [
+            12.0643075,
+            46.9473128
+          ],
+          [
+            12.0642801,
+            46.9472594
+          ],
+          [
+            12.0642988,
+            46.9472159
+          ],
+          [
+            12.064422,
+            46.9471124
+          ],
+          [
+            12.0647444,
+            46.9470073
+          ],
+          [
+            12.0656072,
+            46.9467717
+          ],
+          [
+            12.0660836,
+            46.9466641
+          ],
+          [
+            12.0665075,
+            46.9464951
+          ],
+          [
+            12.0669727,
+            46.94628
+          ],
+          [
+            12.0674604,
+            46.9460264
+          ],
+          [
+            12.0676892,
+            46.9458446
+          ],
+          [
+            12.0677042,
+            46.9456781
+          ],
+          [
+            12.0675392,
+            46.9455706
+          ],
+          [
+            12.0670162,
+            46.9454452
+          ],
+          [
+            12.0663684,
+            46.9454248
+          ],
+          [
+            12.0654722,
+            46.9454972
+          ],
+          [
+            12.0650601,
+            46.9454015
+          ],
+          [
+            12.0647567,
+            46.9452481
+          ],
+          [
+            12.0645022,
+            46.9449702
+          ],
+          [
+            12.0644685,
+            46.9449123
+          ],
+          [
+            12.0644878,
+            46.9448552
+          ],
+          [
+            12.0645761,
+            46.9447685
+          ],
+          [
+            12.0646142,
+            46.9447031
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0700623,
+            46.9440041
+          ],
+          [
+            12.07026,
+            46.94376
+          ],
+          [
+            12.07043,
+            46.94361
+          ],
+          [
+            12.0705279,
+            46.9435919
+          ],
+          [
+            12.0708,
+            46.94357
+          ],
+          [
+            12.071981,
+            46.9435945
+          ],
+          [
+            12.0723326,
+            46.9435288
+          ],
+          [
+            12.0724606,
+            46.943444
+          ],
+          [
+            12.0725272,
+            46.9432412
+          ],
+          [
+            12.0726017,
+            46.9431587
+          ],
+          [
+            12.0727498,
+            46.9431038
+          ],
+          [
+            12.072939,
+            46.9431133
+          ],
+          [
+            12.0731164,
+            46.943183
+          ],
+          [
+            12.0732407,
+            46.9432831
+          ],
+          [
+            12.0733573,
+            46.9434375
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0699699,
+            46.9441451
+          ],
+          [
+            12.0697313,
+            46.9441393
+          ],
+          [
+            12.0689439,
+            46.9441203
+          ],
+          [
+            12.0682526,
+            46.9441638
+          ],
+          [
+            12.06715,
+            46.94428
+          ],
+          [
+            12.0668423,
+            46.9442801
+          ],
+          [
+            12.0664246,
+            46.9441924
+          ],
+          [
+            12.0662773,
+            46.944128
+          ],
+          [
+            12.0662595,
+            46.9441202
+          ],
+          [
+            12.0660283,
+            46.9439586
+          ],
+          [
+            12.0657876,
+            46.9438329
+          ],
+          [
+            12.0655091,
+            46.9437194
+          ],
+          [
+            12.065224,
+            46.9434998
+          ],
+          [
+            12.0648858,
+            46.943322
+          ],
+          [
+            12.0644958,
+            46.943168
+          ],
+          [
+            12.0637701,
+            46.9428816
+          ],
+          [
+            12.0635983,
+            46.9428701
+          ],
+          [
+            12.0634506,
+            46.942904
+          ],
+          [
+            12.06335,
+            46.94295
+          ],
+          [
+            12.0631467,
+            46.9432724
+          ],
+          [
+            12.0630857,
+            46.9433692
+          ],
+          [
+            12.0628715,
+            46.9436675
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0659598,
+            46.9443351
+          ],
+          [
+            12.0661207,
+            46.9443155
+          ],
+          [
+            12.0662257,
+            46.9442521
+          ],
+          [
+            12.066272,
+            46.9441942
+          ],
+          [
+            12.0662773,
+            46.944128
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0770303,
+            46.9427937
+          ],
+          [
+            12.0770613,
+            46.9426495
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.066349,
+            46.9437305
+          ],
+          [
+            12.0664299,
+            46.9436109
+          ],
+          [
+            12.066632,
+            46.9434309
+          ],
+          [
+            12.0666568,
+            46.9433583
+          ],
+          [
+            12.0666322,
+            46.9433071
+          ],
+          [
+            12.066556,
+            46.9432599
+          ],
+          [
+            12.0664135,
+            46.9432121
+          ],
+          [
+            12.0662104,
+            46.94319
+          ],
+          [
+            12.0660072,
+            46.9431798
+          ],
+          [
+            12.0650177,
+            46.9432142
+          ],
+          [
+            12.0647794,
+            46.9432107
+          ],
+          [
+            12.0644958,
+            46.943168
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "advanced",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0773903,
+            46.9428085
+          ],
+          [
+            12.0774429,
+            46.9430954
+          ],
+          [
+            12.07762,
+            46.94334
+          ],
+          [
+            12.0778939,
+            46.9434637
+          ],
+          [
+            12.0788182,
+            46.943397
+          ],
+          [
+            12.0790736,
+            46.9432838
+          ],
+          [
+            12.0794632,
+            46.9430097
+          ],
+          [
+            12.0795414,
+            46.9428415
+          ],
+          [
+            12.0795678,
+            46.9427465
+          ],
+          [
+            12.0796223,
+            46.9427108
+          ],
+          [
+            12.0796999,
+            46.9427007
+          ],
+          [
+            12.0797794,
+            46.9427137
+          ],
+          [
+            12.0799988,
+            46.9428135
+          ],
+          [
+            12.0801472,
+            46.9428341
+          ],
+          [
+            12.080557,
+            46.9427769
+          ],
+          [
+            12.0809734,
+            46.9428057
+          ],
+          [
+            12.0812559,
+            46.9426948
+          ],
+          [
+            12.0814937,
+            46.9425358
+          ],
+          [
+            12.0818614,
+            46.9423631
+          ],
+          [
+            12.0821571,
+            46.9422943
+          ],
+          [
+            12.082272,
+            46.9423052
+          ],
+          [
+            12.082394,
+            46.9423512
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            12.0662773,
+            46.944128
+          ],
+          [
+            12.0662449,
+            46.9440117
+          ],
+          [
+            12.0662533,
+            46.94395
+          ],
+          [
+            12.0663164,
+            46.9438238
+          ],
+          [
+            12.066349,
+            46.9437305
+          ],
+          [
+            12.0663164,
+            46.9436728
+          ],
+          [
+            12.0662113,
+            46.94361
+          ],
+          [
+            12.0660889,
+            46.9435899
+          ],
+          [
+            12.0656639,
+            46.9435722
+          ],
+          [
+            12.0654787,
+            46.9435528
+          ],
+          [
+            12.065224,
+            46.9434998
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "tauferer-ahrntal",
+        "name": "Loipenabschnitt",
+        "grooming": "classic;skating",
+        "difficulty": "intermediate",
+        "floodlit": false
+      }
+    }
+  ]
+}
