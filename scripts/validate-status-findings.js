@@ -8,22 +8,66 @@ const errors = [];
 
 function fail(message) { errors.push(message); }
 function readJson(file) { return JSON.parse(fs.readFileSync(path.resolve(root, file), 'utf8')); }
+function berlinOffsetMinutes(instant) {
+  const label = new Intl.DateTimeFormat('en', {
+    timeZone: 'Europe/Berlin',
+    timeZoneName: 'longOffset'
+  }).formatToParts(instant).find(part => part.type === 'timeZoneName')?.value || 'GMT+01:00';
+  const match = /^GMT([+-])(\d{2}):(\d{2})$/.exec(label);
+  if (!match) return label === 'GMT' ? 0 : 60;
+  const sign = match[1] === '-' ? -1 : 1;
+  return sign * (Number(match[2]) * 60 + Number(match[3]));
+}
 function parseGermanDate(value) {
   const match = /^(\d{2})\.(\d{2})\.(\d{4})(?:,\s*(\d{1,2}):(\d{2})\s*Uhr)?$/.exec(value || '');
   if (!match) return null;
-  const [, dd, mm, yyyy] = match;
-  const date = new Date(Date.UTC(Number(yyyy), Number(mm) - 1, Number(dd)));
-  if (date.getUTCFullYear() !== Number(yyyy) || date.getUTCMonth() !== Number(mm) - 1 || date.getUTCDate() !== Number(dd)) return null;
-  return date;
+  const [, dd, mm, yyyy, hourText, minuteText] = match;
+  const year = Number(yyyy);
+  const month = Number(mm);
+  const day = Number(dd);
+  const hour = Number(hourText || 0);
+  const minute = Number(minuteText || 0);
+  const dayNumber = Date.UTC(year, month - 1, day);
+  const date = new Date(dayNumber);
+  if (date.getUTCFullYear() !== year || date.getUTCMonth() !== month - 1 || date.getUTCDate() !== day || hour > 23 || minute > 59) return null;
+  const wallClockUtc = Date.UTC(year, month - 1, day, hour, minute);
+  const timestamp = wallClockUtc - berlinOffsetMinutes(new Date(wallClockUtc)) * 60000;
+  return { dayNumber, timestamp };
 }
-function normalizedHost(raw) {
-  try { return new URL(raw).hostname.toLowerCase().replace(/^www\./, ''); }
-  catch { return ''; }
+function normalizedUrl(raw) {
+  try {
+    const url = new URL(raw);
+    if (!['http:', 'https:'].includes(url.protocol) || url.username || url.password) return null;
+    return url;
+  } catch {
+    return null;
+  }
 }
-function sourceAllowed(feature, tier, url) {
-  const host = normalizedHost(url);
-  return Boolean(host && (feature.properties.sources || []).some(source =>
-    source.tier === tier && normalizedHost(source.url) === host));
+function isUnsafeStatusUrl(url) {
+  return /(?:^|\/)(?:api|rest|graphql|query)(?:\/|$)|\.json$/i.test(url.pathname)
+    || /(?:^|&)(?:f|format|output)=json(?:&|$)/i.test(url.search.slice(1));
+}
+function sourcePathMatches(registered, candidate) {
+  const basePath = registered.pathname.replace(/\/+$/, '') || '/';
+  const candidatePath = candidate.pathname.replace(/\/+$/, '') || '/';
+  if (basePath === '/') {
+    if (candidatePath === '/') return true;
+    return /(?:^|\/)(?:langlauf(?:en)?|loipen?|winter(?:sport)?|schneebericht|snowreport|trailstatus|loipenbericht|status)(?:\/|$)/i.test(candidatePath);
+  }
+  return candidatePath === basePath || candidatePath.startsWith(basePath + '/');
+}
+function sourceAllowed(feature, tier, rawUrl) {
+  const candidate = normalizedUrl(rawUrl);
+  if (!candidate || isUnsafeStatusUrl(candidate)) return false;
+  return (feature.properties.sources || []).some(source => {
+    if (tier !== null && source.tier !== tier) return false;
+    const registered = normalizedUrl(source.url);
+    if (!registered || registered.origin !== candidate.origin || isUnsafeStatusUrl(registered)) return false;
+    for (const [key, value] of registered.searchParams) {
+      if (candidate.searchParams.get(key) !== value) return false;
+    }
+    return sourcePathMatches(registered, candidate);
+  });
 }
 function loadResorts() {
   const regions = readJson('regions.json');
@@ -81,11 +125,7 @@ function main() {
     if (!assigned.has(preflight.resortId)) fail('preflight resortId must be assigned to this worker');
     const preflightFeature = regionResorts.get(preflight.resortId);
     if (preflightFeature && !sourceAllowed(preflightFeature, null, preflight.sourceUrl)) {
-      // Preflight can use any registered tier; the strict tier match is checked on findings.
-      const host = normalizedHost(preflight.sourceUrl);
-      if (!host || !(preflightFeature.properties.sources || []).some(source => normalizedHost(source.url) === host)) {
-        fail('preflight sourceUrl must match a registered source for its resort');
-      }
+      fail('preflight sourceUrl must match a registered status page for its resort');
     }
     if (!Number.isFinite(Date.parse(preflight.checkedAt || ''))) fail('preflight.checkedAt must be an ISO timestamp');
     const results = report.results || [];
@@ -105,10 +145,13 @@ function main() {
       if (!feature) { fail(item.id + ': resort is not registered in this region'); continue; }
       if (!['open', 'partial', 'closed'].includes(item.availability)) fail(item.id + ': invalid availability');
       if (![1, 2].includes(item.sourceTier)) fail(item.id + ': sourceTier must be 1 or 2');
-      if (!sourceAllowed(feature, item.sourceTier, item.sourceUrl)) fail(item.id + ': source URL host/tier is not registered in GeoJSON');
+      if (!sourceAllowed(feature, item.sourceTier, item.sourceUrl)) fail(item.id + ': source URL path/tier is not registered or a related status deep link');
       if (!item.evidenceQuote || item.evidenceQuote.trim().length < 8) fail(item.id + ': evidenceQuote must include the relevant source statement');
+      const checkedAt = Date.parse(item.checkedAt || '');
+      if (!Number.isFinite(checkedAt)) fail(item.id + ': checkedAt must be an ISO timestamp for this resort check');
       const evidenceDate = parseGermanDate(item.evidenceDate);
-      if (!evidenceDate || evidenceDate < new Date(Date.UTC(2026, 10, 1))) fail(item.id + ': evidenceDate must be a valid date from 01.11.2026 onward');
+      if (!evidenceDate || evidenceDate.dayNumber < Date.UTC(2026, 10, 1)) fail(item.id + ': evidenceDate must be a valid date from 01.11.2026 onward');
+      if (evidenceDate && Number.isFinite(checkedAt) && evidenceDate.timestamp > checkedAt) fail(item.id + ': evidenceDate cannot be in the future relative to checkedAt');
       if (!item.record || typeof item.record !== 'object') { fail(item.id + ': reportable result needs a complete record'); continue; }
       const required = ['id','availability','markerColor','markerRadius','displayOrder','ampel','sourceTier','status','details','updated','updatedDisplay','updatedCompact','freshnessLabel','freshnessClass','lastSnowfall','sourceName','sourceUrl','webcamUrl'];
       for (const key of required) if (!Object.hasOwn(item.record, key)) fail(item.id + ': record missing ' + key);
@@ -121,10 +164,24 @@ function main() {
       if (record.sourceTier === 2 && (record.availability === 'closed' || record.ampel === 'red' || record.ampel === 'green')) fail(item.id + ': Tier 2 cannot establish closure or green/red ampel');
       if (!['green','orange','red'].includes(record.ampel)) fail(item.id + ': invalid ampel');
       const updatedDate = parseGermanDate(record.updated);
-      if (!updatedDate || (evidenceDate && updatedDate.getTime() !== evidenceDate.getTime())) fail(item.id + ': record.updated must match evidenceDate and use DD.MM.YYYY with optional time');
+      if (!updatedDate || (evidenceDate && updatedDate.dayNumber !== evidenceDate.dayNumber)) fail(item.id + ': record.updated must match evidenceDate and use DD.MM.YYYY with optional time');
       if (typeof record.sourceName !== 'string' || record.sourceName.length > 21) fail(item.id + ': sourceName must be concise (max 21 characters)');
-      if (!Array.isArray(feature.properties.sources) || !feature.properties.sources.some(source => source.tier === item.sourceTier && normalizedHost(source.url) === normalizedHost(item.sourceUrl))) fail(item.id + ': registered source is missing');
       if (item.sourceName !== record.sourceName || item.updated !== record.updated) fail(item.id + ': finding metadata must match its proposed record');
+      if (updatedDate && Number.isFinite(checkedAt)) {
+        const ageMs = checkedAt - updatedDate.timestamp;
+        const isRecent = ageMs >= 0 && ageMs < 48 * 60 * 60 * 1000;
+        if (item.sourceTier === 1 && record.availability !== 'closed') {
+          const expectedAmpel = isRecent ? 'green' : 'orange';
+          const expectedFreshness = isRecent ? 'freshness-current' : 'freshness-older';
+          if (record.ampel !== expectedAmpel) fail(item.id + ': Tier 1 ampel must reflect the 48-hour source age (' + expectedAmpel + ')');
+          if (record.freshnessClass !== expectedFreshness) fail(item.id + ': freshnessClass must reflect the 48-hour source age (' + expectedFreshness + ')');
+        } else if (item.sourceTier === 1) {
+          const expectedFreshness = isRecent ? 'freshness-current' : 'freshness-older';
+          if (record.freshnessClass !== expectedFreshness) fail(item.id + ': freshnessClass must reflect the 48-hour source age (' + expectedFreshness + ')');
+        } else if (record.ampel !== 'orange' || record.freshnessClass !== 'freshness-older') {
+          fail(item.id + ': Tier 2 fallback must be orange and freshness-older');
+        }
+      }
     }
     for (const id of assigned) if (!seen.has(id)) fail('Missing result for assigned resort: ' + id);
   }

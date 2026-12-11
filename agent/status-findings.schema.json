@@ -118,6 +118,7 @@
         "sourceName",
         "sourceUrl",
         "updated",
+        "checkedAt",
         "evidenceQuote",
         "evidenceDate",
         "reason",
@@ -175,6 +176,10 @@
               "type": "null"
             }
           ]
+        },
+        "checkedAt": {
+          "type": "string",
+          "format": "date-time"
         }
       }
     }
