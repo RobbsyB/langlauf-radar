@@ -450,10 +450,10 @@
         "featureType": "resort",
         "name": "Langlaufgebiet Altenmarkt-Zauchensee",
         "sortOrder": 16,
-        "defaultUrl": "https://www.altenmarkt-zauchensee.at/de",
+        "defaultUrl": "https://www.altenmarkt-zauchensee.at/de/aktivitaeten/langlaufloipen.html",
         "sources": [
           {
-            "url": "https://www.altenmarkt-zauchensee.at/de",
+            "url": "https://www.altenmarkt-zauchensee.at/de/aktivitaeten/langlaufloipen.html",
             "tier": 1,
             "label": "Altenmarkt-Zauchensee"
           },
