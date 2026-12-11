@@ -107,6 +107,13 @@
     .desktop-filter-toolbar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 0 10px; background: #fff; }
     .desktop-filter-control { display: flex; align-items: center; min-width: 0; }
     .desktop-search-control { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .search-input-wrap { position: relative; flex: 0 1 auto; min-width: 0; }
+    .search-clear { position: absolute; top: 50%; right: 6px; z-index: 1; display: grid; place-items: center; width: 26px; height: 26px; padding: 0; transform: translateY(-50%); border: 0; border-radius: 50%; background: transparent; color: #64748b; font: inherit; font-size: 1.15rem; line-height: 1; cursor: pointer; }
+    .search-clear:hover { background: #e2e8f0; color: #0f172a; }
+    .search-clear:focus-visible { outline: 2px solid #60a5fa; outline-offset: 1px; }
+    .search-clear[hidden] { display: none !important; }
+    input[type="search"]::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; display: none; }
+    input[type="search"]::-ms-clear { display: none; }
     .desktop-search-label { color: #334155; font-size: 0.78rem; font-weight: 600; white-space: nowrap; }
     .table-pane.compact-filter-toolbar .desktop-search-label { display: none; }
     .table-pane.compact-filter-toolbar .filter-desktop-search { width: 170px; }
@@ -134,7 +141,7 @@
     .filter-region-wrap { display: block; }
     .filter-panel-body fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
     .filter-panel-body legend, .filter-section-label { display: block; margin-bottom: 7px; color: #334155; font-size: 0.78rem; font-weight: 700; }
-    .filter-desktop-search, .mobile-search-input { width: 220px; min-width: 0; height: 38px; padding: 8px 11px; border: 1px solid #cbd5e1; border-radius: 9px; background: #fff; color: #0f172a; font: inherit; font-size: 0.84rem; }
+    .filter-desktop-search, .mobile-search-input { width: 220px; min-width: 0; height: 38px; padding: 8px 34px 8px 11px; border: 1px solid #cbd5e1; border-radius: 9px; background: #fff; color: #0f172a; font: inherit; font-size: 0.84rem; }
     .mobile-search-input { width: 100%; }
     .filter-region-select { width: 100%; min-height: 40px; padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 9px; background: #fff; color: #1e293b; font: inherit; font-size: 0.84rem; }
     .filter-choice-group { display: flex; flex-wrap: wrap; gap: 7px; }
@@ -165,9 +172,10 @@
       .mobile-tab[aria-pressed="true"] { background: #fff; color: #0f172a; box-shadow: 0 1px 4px rgba(15,23,42,0.18); }
       .desktop-filter-toolbar { display: none; }
       .mobile-filter-toolbar { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; padding: 8px 12px 4px; background: #fff; }
-      .mobile-search-wrap { display: flex; flex: 1 1 auto; align-items: center; min-width: 0; min-height: 42px; padding: 0 10px; border: 1px solid #cbd5e1; border-radius: 10px; background: #f8fafc; color: #64748b; }
+      .mobile-search-wrap { position: relative; display: flex; flex: 1 1 auto; align-items: center; min-width: 0; min-height: 42px; padding: 0 10px; border: 1px solid #cbd5e1; border-radius: 10px; background: #f8fafc; color: #64748b; }
       .mobile-search-wrap > span { flex: 0 0 auto; margin-right: 7px; font-size: 1rem; }
-      .mobile-search-input { height: 40px; padding: 7px 0; border: 0; outline: 0; background: transparent; font-size: 0.82rem; }
+      .mobile-search-input { height: 40px; padding: 7px 30px 7px 0; border: 0; outline: 0; background: transparent; font-size: 0.82rem; }
+      .mobile-search-wrap .search-clear { right: 4px; }
       .mobile-search-input:focus-visible { outline: 0; }
       .mobile-filter-trigger { flex: 0 0 auto; min-height: 42px; padding: 7px 12px; }
       .active-filter-chips:not(:empty) { display: flex; flex: 0 0 auto; gap: 6px; overflow-x: auto; padding: 2px 12px 8px; background: #fff; scrollbar-width: none; }
@@ -287,10 +295,11 @@
 </section>
 
 <div class="mobile-filter-toolbar" role="search">
-  <label class="mobile-search-wrap">
+  <div class="mobile-search-wrap">
     <span aria-hidden="true">⌕</span>
     <input id="mobile-filter-search" class="mobile-search-input" type="search" placeholder="Gebiete suchen" aria-label="Gebiet oder Region suchen" autocomplete="off">
-  </label>
+    <button id="mobile-filter-clear" class="search-clear" type="button" aria-label="Suche löschen" title="Suche löschen" hidden>×</button>
+  </div>
   <button id="mobile-filter-toggle" class="filter-trigger mobile-filter-trigger" type="button" aria-expanded="false" aria-controls="resort-filter-panel">
     Filter <span id="mobile-filter-count" class="filter-count" hidden>0</span>
   </button>
@@ -347,10 +356,13 @@
           Filter <span id="desktop-filter-count" class="filter-count" hidden>0</span>
         </button>
       </div>
-      <label class="desktop-search-control" for="desktop-filter-search">
-        <span class="desktop-search-label">Gebiet suchen</span>
-        <input id="desktop-filter-search" class="filter-desktop-search" type="search" placeholder="Name oder Region" aria-label="Gebiet oder Region suchen" autocomplete="off">
-      </label>
+      <div class="desktop-search-control" role="search">
+        <label class="desktop-search-label" for="desktop-filter-search">Gebiet suchen</label>
+        <div class="search-input-wrap">
+          <input id="desktop-filter-search" class="filter-desktop-search" type="search" placeholder="Name oder Region" aria-label="Gebiet oder Region suchen" autocomplete="off">
+          <button id="desktop-filter-clear" class="search-clear" type="button" aria-label="Suche löschen" title="Suche löschen" hidden>×</button>
+        </div>
+      </div>
     </div>
     <table>
       <thead>
@@ -564,6 +576,8 @@
     const mobileFilterToggle = document.getElementById('mobile-filter-toggle');
     const desktopFilterSearch = document.getElementById('desktop-filter-search');
     const mobileFilterSearch = document.getElementById('mobile-filter-search');
+    const desktopFilterClear = document.getElementById('desktop-filter-clear');
+    const mobileFilterClear = document.getElementById('mobile-filter-clear');
     const filterRegion = document.getElementById('filter-region');
     const filterTrailsOnly = document.getElementById('filter-trails-only');
     const activeFilterChips = document.getElementById('active-filter-chips');
@@ -987,9 +1001,25 @@
     function syncFilterControls() {
       desktopFilterSearch.value = filterState.query;
       mobileFilterSearch.value = filterState.query;
+      updateSearchClearButtons();
       filterRegion.value = filterState.regionId;
       filterTrailsOnly.checked = filterState.trailsOnly;
       updateFilterChoiceButtons();
+    }
+
+    function updateSearchClearButtons() {
+      const isEmpty = !filterState.query;
+      desktopFilterClear.hidden = isEmpty;
+      mobileFilterClear.hidden = isEmpty;
+    }
+
+    function clearSearch(source) {
+      filterState.query = '';
+      desktopFilterSearch.value = '';
+      mobileFilterSearch.value = '';
+      updateSearchClearButtons();
+      applyFilters();
+      source.focus();
     }
 
     function matchesFilters(item) {
@@ -1116,10 +1146,13 @@
         filterState.query = value.trim();
         if (source !== desktopFilterSearch) desktopFilterSearch.value = filterState.query;
         if (source !== mobileFilterSearch) mobileFilterSearch.value = filterState.query;
+        updateSearchClearButtons();
         applyFilters();
       };
       desktopFilterSearch.addEventListener('input', () => setSearchQuery(desktopFilterSearch.value, desktopFilterSearch));
       mobileFilterSearch.addEventListener('input', () => setSearchQuery(mobileFilterSearch.value, mobileFilterSearch));
+      desktopFilterClear.addEventListener('click', () => clearSearch(desktopFilterSearch));
+      mobileFilterClear.addEventListener('click', () => clearSearch(mobileFilterSearch));
       filterRegion.addEventListener('change', () => {
         filterState.regionId = filterRegion.value;
         applyFilters({ fitMap: true });
