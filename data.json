@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "11.12.2026, 16:50 Uhr",
-  "changesSummary": "Italien Batch 1/2: fünf aktuelle Statusmeldungen übernommen; fünf Resorts ohne aktuellen belastbaren Status als „Kein Saison-Update“ markiert.",
+  "lastUpdated": "11.12.2026, 17:23 Uhr",
+  "changesSummary": "Leutasch als eigenes Gebiet ergänzt: 3/20 Loipen laut offiziellem Bericht in Betrieb; die Leutascher OSM-Spuren sind aus dem Sammelgebiet Seefeld herausgelöst.",
   "loipen": [
     {
       "id": "olympiaregion-seefeld",
@@ -11,7 +11,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Seekirchl 3,10/3,10 km und Snowfarmingloipe Leutasch 2,80/2,80 km geöffnet; Mösern 1,91/6,00 km teilgeöffnet; weitere Strecken geschlossen",
+      "details": "A1 Seekirchl 3,10/3,10 km und Nachtloipe 3,10/3,10 km geöffnet; B1 Mösern 1,91/6,00 km und C1 WM-Loipe 10,74/14,30 km teilgeöffnet; 4/9 Loipen in Betrieb",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -19,13 +19,13 @@
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Seefeld",
-      "sourceUrl": "https://www.seefeld.com/de/langlaufen.html",
+      "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html#seefeld",
       "webcamUrl": "",
-      "checkedAt": "2026-12-11T14:34:46Z",
-      "checkedAtDisplay": "11.12.2026, 15:34 Uhr"
+      "checkedAt": "2026-12-11T16:23:13Z",
+      "checkedAtDisplay": "11.12.2026, 17:23 Uhr"
     },
     {
-      "id": "ramsau-am-dachstein",
+      "id": "leutasch",
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
@@ -33,18 +33,18 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "4/25 Loipen geöffnet; Nachtloipe 2,8 km, Stadionloipe 6,3 km, Standardloipe West 6,2 km und Weltcuploipe 2,5 km geöffnet; übrige aufgeführte Loipen gesperrt",
+      "details": "3/20 Loipen in Betrieb; A2 Snowfarming 2,80/2,80 km und B14 Waldloipe Alpenbad 2,95/3,00 km geöffnet; A6 Alpenbad 0,886/5,20 km teilgeöffnet",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "Ramsau am Dachstein",
-      "sourceUrl": "https://www.schladming-dachstein.at/de/aktivitaeten/langlaufen/geoeffnete-loipen",
+      "sourceName": "Seefeld",
+      "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html#leutasch",
       "webcamUrl": "",
-      "checkedAt": "2026-12-11T14:34:46Z",
-      "checkedAtDisplay": "11.12.2026, 15:34 Uhr"
+      "checkedAt": "2026-12-11T16:23:13Z",
+      "checkedAtDisplay": "11.12.2026, 17:23 Uhr"
     },
     {
       "id": "davos-klosters",
@@ -91,11 +91,33 @@
       "checkedAtDisplay": "11.12.2026, 16:36 Uhr"
     },
     {
-      "id": "achensee",
+      "id": "ramsau-am-dachstein",
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 5,
+      "ampel": "unknown",
+      "sourceTier": 1,
+      "status": "Teilweise geöffnet",
+      "details": "4/25 Loipen geöffnet; Nachtloipe 2,8 km, Stadionloipe 6,3 km, Standardloipe West 6,2 km und Weltcuploipe 2,5 km geöffnet; übrige aufgeführte Loipen gesperrt",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "Ramsau am Dachstein",
+      "sourceUrl": "https://www.schladming-dachstein.at/de/aktivitaeten/langlaufen/geoeffnete-loipen",
+      "webcamUrl": "",
+      "checkedAt": "2026-12-11T14:34:46Z",
+      "checkedAtDisplay": "11.12.2026, 15:34 Uhr"
+    },
+    {
+      "id": "achensee",
+      "availability": "partial",
+      "markerColor": "#16a34a",
+      "markerRadius": 9,
+      "displayOrder": 6,
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
@@ -109,28 +131,6 @@
       "sourceName": "Achensee",
       "sourceUrl": "https://www.achensee.com/de/live/schneebericht/",
       "webcamUrl": ""
-    },
-    {
-      "id": "tannheimer-tal",
-      "availability": "partial",
-      "markerColor": "#16a34a",
-      "markerRadius": 9,
-      "displayOrder": 6,
-      "ampel": "unknown",
-      "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Skating 1/21 Loipen und 1,3/105,1 km offen; Klassisch 1/20 Loipen und 1,3/100,1 km offen",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "Tannheimer Tal",
-      "sourceUrl": "https://www.tannheimertal.com/de/erleben/winter/langlaufen/geoeffnete-loipen",
-      "webcamUrl": "",
-      "checkedAt": "2026-12-11T14:34:46Z",
-      "checkedAtDisplay": "11.12.2026, 15:34 Uhr"
     },
     {
       "id": "biathlon-arena-lenzerheide",
@@ -153,11 +153,33 @@
       "displayOrder": 7
     },
     {
-      "id": "rotbuehl",
+      "id": "tannheimer-tal",
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 8,
+      "ampel": "unknown",
+      "sourceTier": 1,
+      "status": "Teilweise geöffnet",
+      "details": "Skating 1/21 Loipen und 1,3/105,1 km offen; Klassisch 1/20 Loipen und 1,3/100,1 km offen",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "Tannheimer Tal",
+      "sourceUrl": "https://www.tannheimertal.com/de/erleben/winter/langlaufen/geoeffnete-loipen",
+      "webcamUrl": "",
+      "checkedAt": "2026-12-11T14:34:46Z",
+      "checkedAtDisplay": "11.12.2026, 15:34 Uhr"
+    },
+    {
+      "id": "rotbuehl",
+      "availability": "partial",
+      "markerColor": "#16a34a",
+      "markerRadius": 9,
+      "displayOrder": 9,
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise gespurt / offen",
@@ -171,28 +193,6 @@
       "sourceName": "SC Monte Kaolino",
       "sourceUrl": "https://sc-montekaolino.com/loipeninformation/",
       "webcamUrl": ""
-    },
-    {
-      "id": "pillerseetal",
-      "availability": "partial",
-      "markerColor": "#16a34a",
-      "markerRadius": 9,
-      "displayOrder": 9,
-      "ampel": "unknown",
-      "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Hochfilzen: L13 2,8 km und L13.1 1,7 km geöffnet; St. Ulrich: L11, L4 geöffnet und L2 teilweise geöffnet",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "Pillerseetal",
-      "sourceUrl": "https://www.kitzbueheler-alpen.com/de/pital/aktuelles/loipen-status.html",
-      "webcamUrl": "",
-      "checkedAt": "2026-12-11T14:34:46Z",
-      "checkedAtDisplay": "11.12.2026, 15:34 Uhr"
     },
     {
       "id": "biathlonzentrum-martelltal",
@@ -217,11 +217,33 @@
       "checkedAtDisplay": "11.12.2026, 16:36 Uhr"
     },
     {
+      "id": "pillerseetal",
+      "availability": "partial",
+      "markerColor": "#16a34a",
+      "markerRadius": 9,
+      "displayOrder": 11,
+      "ampel": "unknown",
+      "sourceTier": 1,
+      "status": "Teilweise geöffnet",
+      "details": "Hochfilzen: L13 2,8 km und L13.1 1,7 km geöffnet; St. Ulrich: L11, L4 geöffnet und L2 teilweise geöffnet",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "Pillerseetal",
+      "sourceUrl": "https://www.kitzbueheler-alpen.com/de/pital/aktuelles/loipen-status.html",
+      "webcamUrl": "",
+      "checkedAt": "2026-12-11T14:34:46Z",
+      "checkedAtDisplay": "11.12.2026, 15:34 Uhr"
+    },
+    {
       "id": "schlinig",
       "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
-      "displayOrder": 11,
+      "displayOrder": 12,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
@@ -243,7 +265,7 @@
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
-      "displayOrder": 12,
+      "displayOrder": 13,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
@@ -259,26 +281,6 @@
       "webcamUrl": "",
       "checkedAt": "2026-12-11T14:34:46Z",
       "checkedAtDisplay": "11.12.2026, 15:34 Uhr"
-    },
-    {
-      "id": "galtuer-paznaun",
-      "availability": "open",
-      "markerColor": "#16a34a",
-      "markerRadius": 9,
-      "displayOrder": 13,
-      "ampel": "green",
-      "sourceTier": 1,
-      "status": "Geöffnet",
-      "details": "9,7 km Langlaufloipen geöffnet; aufgeführte Loipen als geöffnet markiert",
-      "updated": "11.12.2026, 15:30 Uhr",
-      "updatedDisplay": "11.12.2026, 15:30 Uhr",
-      "updatedCompact": "11.12., 15:30",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
-      "freshnessClass": "freshness-current",
-      "lastSnowfall": "",
-      "sourceName": "Galtür",
-      "sourceUrl": "https://www.galtuer.com/de/winter/skigebiet-silvapark/geoeffnete-anlagen?type=cross-country",
-      "webcamUrl": ""
     },
     {
       "id": "tauferer-ahrntal",
@@ -301,11 +303,31 @@
       "webcamUrl": ""
     },
     {
-      "id": "ridnauntal",
+      "id": "galtuer-paznaun",
       "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 15,
+      "ampel": "green",
+      "sourceTier": 1,
+      "status": "Geöffnet",
+      "details": "9,7 km Langlaufloipen geöffnet; aufgeführte Loipen als geöffnet markiert",
+      "updated": "11.12.2026, 15:30 Uhr",
+      "updatedDisplay": "11.12.2026, 15:30 Uhr",
+      "updatedCompact": "11.12., 15:30",
+      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "freshnessClass": "freshness-current",
+      "lastSnowfall": "",
+      "sourceName": "Galtür",
+      "sourceUrl": "https://www.galtuer.com/de/winter/skigebiet-silvapark/geoeffnete-anlagen?type=cross-country",
+      "webcamUrl": ""
+    },
+    {
+      "id": "ridnauntal",
+      "availability": "open",
+      "markerColor": "#16a34a",
+      "markerRadius": 9,
+      "displayOrder": 16,
       "ampel": "orange",
       "sourceTier": 1,
       "status": "Geöffnet",
@@ -318,26 +340,6 @@
       "lastSnowfall": "",
       "sourceName": "Ratschings",
       "sourceUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
-      "webcamUrl": ""
-    },
-    {
-      "id": "obertilliach",
-      "availability": "partial",
-      "markerColor": "#16a34a",
-      "markerRadius": 9,
-      "displayOrder": 16,
-      "ampel": "green",
-      "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Biathlonzentrum Wettkampf-/Trainingsloipe 4,2 km geöffnet; Aufwärmrunde, Langlauf- und Biathlonzentrum Osttirol sowie Schwalenrunde offen; mehrere andere Loipen geschlossen",
-      "updated": "11.12.2026, 13:26 Uhr",
-      "updatedDisplay": "11.12.2026, 13:26 Uhr",
-      "updatedCompact": "11.12., 13:26",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
-      "freshnessClass": "freshness-current",
-      "lastSnowfall": "",
-      "sourceName": "Osttirol",
-      "sourceUrl": "https://www.osttirol.com/aktiv-outdoor/langlaufen-und-biathlon/alle-loipen",
       "webcamUrl": ""
     },
     {
@@ -361,11 +363,31 @@
       "webcamUrl": ""
     },
     {
-      "id": "virgental",
+      "id": "obertilliach",
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 18,
+      "ampel": "green",
+      "sourceTier": 1,
+      "status": "Teilweise geöffnet",
+      "details": "Biathlonzentrum Wettkampf-/Trainingsloipe 4,2 km geöffnet; Aufwärmrunde, Langlauf- und Biathlonzentrum Osttirol sowie Schwalenrunde offen; mehrere andere Loipen geschlossen",
+      "updated": "11.12.2026, 13:26 Uhr",
+      "updatedDisplay": "11.12.2026, 13:26 Uhr",
+      "updatedCompact": "11.12., 13:26",
+      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "freshnessClass": "freshness-current",
+      "lastSnowfall": "",
+      "sourceName": "Osttirol",
+      "sourceUrl": "https://www.osttirol.com/aktiv-outdoor/langlaufen-und-biathlon/alle-loipen",
+      "webcamUrl": ""
+    },
+    {
+      "id": "virgental",
+      "availability": "partial",
+      "markerColor": "#16a34a",
+      "markerRadius": 9,
+      "displayOrder": 19,
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
@@ -379,28 +401,6 @@
       "sourceName": "Osttirol",
       "sourceUrl": "https://www.osttirol.com/aktiv-outdoor/langlaufen-und-biathlon/alle-loipen",
       "webcamUrl": ""
-    },
-    {
-      "id": "sportgastein",
-      "availability": "partial",
-      "markerColor": "#16a34a",
-      "markerRadius": 9,
-      "displayOrder": 19,
-      "ampel": "unknown",
-      "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Bernhard-Gruber-Olympialoipe und Schareckrunde geöffnet; Übungsbereich und Nassfelder Runde geschlossen",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "Gastein",
-      "sourceUrl": "https://www.gastein.com/ski-berge/langlaufen/",
-      "webcamUrl": "",
-      "checkedAt": "2026-12-11T14:30:25Z",
-      "checkedAtDisplay": "11.12.2026, 15:30 Uhr"
     },
     {
       "id": "passo-rolle-san-martino",
@@ -425,11 +425,33 @@
       "checkedAtDisplay": "11.12.2026, 16:39 Uhr"
     },
     {
-      "id": "livigno",
+      "id": "sportgastein",
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 21,
+      "ampel": "unknown",
+      "sourceTier": 1,
+      "status": "Teilweise geöffnet",
+      "details": "Bernhard-Gruber-Olympialoipe und Schareckrunde geöffnet; Übungsbereich und Nassfelder Runde geschlossen",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "Gastein",
+      "sourceUrl": "https://www.gastein.com/ski-berge/langlaufen/",
+      "webcamUrl": "",
+      "checkedAt": "2026-12-11T14:30:25Z",
+      "checkedAtDisplay": "11.12.2026, 15:30 Uhr"
+    },
+    {
+      "id": "livigno",
+      "availability": "partial",
+      "markerColor": "#16a34a",
+      "markerRadius": 9,
+      "displayOrder": 22,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
@@ -451,7 +473,7 @@
       "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
-      "displayOrder": 22,
+      "displayOrder": 23,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
@@ -467,26 +489,6 @@
       "webcamUrl": "",
       "checkedAt": "2026-12-11T15:39:35Z",
       "checkedAtDisplay": "11.12.2026, 16:39 Uhr"
-    },
-    {
-      "id": "bregenzerwald",
-      "availability": "open",
-      "markerColor": "#16a34a",
-      "markerRadius": 9,
-      "displayOrder": 23,
-      "ampel": "green",
-      "sourceTier": 1,
-      "status": "Loipen geöffnet",
-      "details": "Au-Schoppernau: 1,4 km Skating gespurt; Warth-Schröcken: 5,8 km klassisch und Skating, Zustand sehr gut",
-      "updated": "11.12.2026, 12:01 Uhr",
-      "updatedDisplay": "11.12.2026, 12:01 Uhr",
-      "updatedCompact": "11.12., 12:01",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
-      "freshnessClass": "freshness-current",
-      "lastSnowfall": "",
-      "sourceName": "Bregenzerwald",
-      "sourceUrl": "https://www.bregenzerwald.at/berichte/loipenbericht/",
-      "webcamUrl": ""
     },
     {
       "id": "arosa",
@@ -531,26 +533,24 @@
       "checkedAtDisplay": "11.12.2026, 16:39 Uhr"
     },
     {
-      "id": "bad-mitterndorf-tauplitzalm",
-      "availability": "partial",
+      "id": "bregenzerwald",
+      "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 26,
-      "ampel": "unknown",
+      "ampel": "green",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Tauplitzalm: Sturzhahn Loipe (5,0 km) und Lärchwald Loipe (6,0 km) geöffnet; Blaa Alm Runde und weitere Loipen geschlossen",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
+      "status": "Loipen geöffnet",
+      "details": "Au-Schoppernau: 1,4 km Skating gespurt; Warth-Schröcken: 5,8 km klassisch und Skating, Zustand sehr gut",
+      "updated": "11.12.2026, 12:01 Uhr",
+      "updatedDisplay": "11.12.2026, 12:01 Uhr",
+      "updatedCompact": "11.12., 12:01",
+      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
-      "sourceName": "Ausseerland",
-      "sourceUrl": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Region/Winterfrische/Langlaufen/Loipenbericht-Ausseerland",
-      "webcamUrl": "",
-      "checkedAt": "2026-12-11T14:34:30Z",
-      "checkedAtDisplay": "11.12.2026, 15:34 Uhr"
+      "sourceName": "Bregenzerwald",
+      "sourceUrl": "https://www.bregenzerwald.at/berichte/loipenbericht/",
+      "webcamUrl": ""
     },
     {
       "id": "nordic-surselva-sedrun",
@@ -573,24 +573,26 @@
       "webcamUrl": ""
     },
     {
-      "id": "joglland-st-jakob-im-walde",
+      "id": "bad-mitterndorf-tauplitzalm",
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 28,
-      "ampel": "orange",
+      "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise gespurt / offen",
-      "details": "27,2 km klassisch und 19,7 km skating gespurt; Sport-Loipe 4/5,2 km klassisch und 5,7/6 km skating; Joglland-Loipe 8,2 km bis zur 10-km-Wende gespurt",
-      "updated": "09.12.2026, 06:58 Uhr",
-      "updatedDisplay": "09.12.2026, 06:58 Uhr",
-      "updatedCompact": "09.12., 06:58",
-      "freshnessLabel": "Tier 1 · älter",
-      "freshnessClass": "freshness-older",
+      "status": "Teilweise geöffnet",
+      "details": "Tauplitzalm: Sturzhahn Loipe (5,0 km) und Lärchwald Loipe (6,0 km) geöffnet; Blaa Alm Runde und weitere Loipen geschlossen",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "Orthofer",
-      "sourceUrl": "https://www.orthofer.at/at/natur-bewegen/langlaufen/schneebericht",
-      "webcamUrl": ""
+      "sourceName": "Ausseerland",
+      "sourceUrl": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Region/Winterfrische/Langlaufen/Loipenbericht-Ausseerland",
+      "webcamUrl": "",
+      "checkedAt": "2026-12-11T14:34:30Z",
+      "checkedAtDisplay": "11.12.2026, 15:34 Uhr"
     },
     {
       "id": "arena-paruzzi-tarvisio",
@@ -613,23 +615,23 @@
       "webcamUrl": ""
     },
     {
-      "id": "kaiserwinkl",
-      "availability": "closed",
-      "markerColor": "#dc2626",
-      "markerRadius": 6,
+      "id": "joglland-st-jakob-im-walde",
+      "availability": "partial",
+      "markerColor": "#16a34a",
+      "markerRadius": 9,
       "displayOrder": 30,
-      "ampel": "red",
+      "ampel": "orange",
       "sourceTier": 1,
-      "status": "Geschlossen",
-      "details": "Alle aufgeführten Loipen geschlossen; die beschneiten Loipen Walchsee und Kössen ebenfalls geschlossen",
-      "updated": "11.12.2026, 15:30 Uhr",
-      "updatedDisplay": "11.12.2026, 15:30 Uhr",
-      "updatedCompact": "11.12., 15:30",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
-      "freshnessClass": "freshness-current",
+      "status": "Teilweise gespurt / offen",
+      "details": "27,2 km klassisch und 19,7 km skating gespurt; Sport-Loipe 4/5,2 km klassisch und 5,7/6 km skating; Joglland-Loipe 8,2 km bis zur 10-km-Wende gespurt",
+      "updated": "09.12.2026, 06:58 Uhr",
+      "updatedDisplay": "09.12.2026, 06:58 Uhr",
+      "updatedCompact": "09.12., 06:58",
+      "freshnessLabel": "Tier 1 · älter",
+      "freshnessClass": "freshness-older",
       "lastSnowfall": "",
-      "sourceName": "Kaiserwinkl",
-      "sourceUrl": "https://www.kaiserwinkl.com/de/langlaufen-tirol/geoeffnete-loipen.html",
+      "sourceName": "Orthofer",
+      "sourceUrl": "https://www.orthofer.at/at/natur-bewegen/langlaufen/schneebericht",
       "webcamUrl": ""
     },
     {
@@ -653,11 +655,31 @@
       "webcamUrl": ""
     },
     {
-      "id": "schwedentritt-einsiedeln",
+      "id": "kaiserwinkl",
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
       "displayOrder": 32,
+      "ampel": "red",
+      "sourceTier": 1,
+      "status": "Geschlossen",
+      "details": "Alle aufgeführten Loipen geschlossen; die beschneiten Loipen Walchsee und Kössen ebenfalls geschlossen",
+      "updated": "11.12.2026, 15:30 Uhr",
+      "updatedDisplay": "11.12.2026, 15:30 Uhr",
+      "updatedCompact": "11.12., 15:30",
+      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "freshnessClass": "freshness-current",
+      "lastSnowfall": "",
+      "sourceName": "Kaiserwinkl",
+      "sourceUrl": "https://www.kaiserwinkl.com/de/langlaufen-tirol/geoeffnete-loipen.html",
+      "webcamUrl": ""
+    },
+    {
+      "id": "schwedentritt-einsiedeln",
+      "availability": "closed",
+      "markerColor": "#dc2626",
+      "markerRadius": 6,
+      "displayOrder": 33,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -690,14 +712,14 @@
       "sourceName": "Kammloipe",
       "sourceUrl": "https://kammloipe.com/die-kammloipe/loipenbericht",
       "webcamUrl": "",
-      "displayOrder": 33
+      "displayOrder": 34
     },
     {
       "id": "bayrischzell",
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 34,
+      "displayOrder": 35,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -730,7 +752,7 @@
       "sourceName": "Notschrei",
       "sourceUrl": "https://www.notschrei-loipe.de/",
       "webcamUrl": "",
-      "displayOrder": 35
+      "displayOrder": 36
     },
     {
       "id": "bernau_schwarzwald",
@@ -750,30 +772,10 @@
       "sourceName": "Loipenzentrum",
       "sourceUrl": "https://www.loipenzentrum.de/schneebericht/",
       "webcamUrl": "",
-      "displayOrder": 36
+      "displayOrder": 37
     },
     {
       "id": "lappersdorf",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 37,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Ohne Datenstand",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
-      "webcamUrl": ""
-    },
-    {
-      "id": "engadin-st-moritz",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -793,7 +795,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "nordic-arena-toblach",
+      "id": "engadin-st-moritz",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -813,7 +815,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "hemau",
+      "id": "nordic-arena-toblach",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -833,7 +835,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "parsberg",
+      "id": "hemau",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -853,7 +855,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "nordisches-zentrum-goms",
+      "id": "parsberg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -873,7 +875,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "suedtirol-arena-antholzertal",
+      "id": "nordisches-zentrum-goms",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -893,7 +895,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "riedenburg",
+      "id": "suedtirol-arena-antholzertal",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -913,7 +915,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "seiser-alm",
+      "id": "riedenburg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -933,7 +935,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "neumarkt",
+      "id": "seiser-alm",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -953,7 +955,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "koasalauf-st-johann-tirol",
+      "id": "neumarkt",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1013,7 +1015,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "engstligenalp",
+      "id": "koasalauf-st-johann-tirol",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1033,7 +1035,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "fahrenberg",
+      "id": "engstligenalp",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1053,7 +1055,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "kandersteg",
+      "id": "fahrenberg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1073,7 +1075,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "gstaad-saanenland",
+      "id": "kandersteg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1093,7 +1095,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "langtaufers",
+      "id": "gstaad-saanenland",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1113,7 +1115,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "schoensee",
+      "id": "langtaufers",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1133,7 +1135,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "lenk-im-simmental",
+      "id": "schoensee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1153,7 +1155,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "rusel",
+      "id": "lenk-im-simmental",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1173,7 +1175,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "nauders-reschenpass",
+      "id": "rusel",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1233,7 +1235,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "ratschings-jaufental",
+      "id": "nauders-reschenpass",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1253,7 +1255,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "studen-ybrig",
+      "id": "ratschings-jaufental",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1273,7 +1275,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "alta-badia-armentarola",
+      "id": "studen-ybrig",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1293,7 +1295,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "bretterschachten",
+      "id": "alta-badia-armentarola",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1313,7 +1315,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "pinzga-loipe-zell-am-see-kaprun",
+      "id": "bretterschachten",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1393,7 +1395,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "saalfelden-leogang",
+      "id": "pinzga-loipe-zell-am-see-kaprun",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1473,7 +1475,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "espace-nordique-col-des-mosses",
+      "id": "saalfelden-leogang",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1493,7 +1495,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "ochsenkopf",
+      "id": "espace-nordique-col-des-mosses",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1513,7 +1515,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "altenmarkt-zauchensee",
+      "id": "ochsenkopf",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1573,7 +1575,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "faistenau",
+      "id": "altenmarkt-zauchensee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1633,7 +1635,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "sappada",
+      "id": "faistenau",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1653,7 +1655,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "bozidar",
+      "id": "sappada",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1673,7 +1675,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "gais",
+      "id": "bozidar",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1693,7 +1695,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "oberhof",
+      "id": "gais",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1713,7 +1715,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "ruhpolding",
+      "id": "oberhof",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1733,7 +1735,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "oberstdorf_nordic_zentrum",
+      "id": "ruhpolding",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1753,7 +1755,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "balderschwang",
+      "id": "oberstdorf_nordic_zentrum",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1773,7 +1775,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "hochhaedrich",
+      "id": "balderschwang",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1793,7 +1795,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "nesselwang_pfronten",
+      "id": "hochhaedrich",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1813,7 +1815,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "fuessen_schwangau",
+      "id": "nesselwang_pfronten",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1833,7 +1835,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "kaltenbrunn",
+      "id": "fuessen_schwangau",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1853,7 +1855,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "alpenwelt_karwendel",
+      "id": "kaltenbrunn",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1873,7 +1875,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "lenggries_jachenau",
+      "id": "alpenwelt_karwendel",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1893,7 +1895,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "tegernsee_kreuth",
+      "id": "lenggries_jachenau",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1913,7 +1915,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "aschauerweiher",
+      "id": "tegernsee_kreuth",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1933,7 +1935,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "schonach_schoenwald",
+      "id": "aschauerweiher",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1953,7 +1955,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "hinterzarten_titisee",
+      "id": "schonach_schoenwald",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1973,7 +1975,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "lenzkirch_schluchsee",
+      "id": "hinterzarten_titisee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1993,7 +1995,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "torfhaus_oderbrueck",
+      "id": "lenzkirch_schluchsee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2013,7 +2015,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "altenau_dammhaus",
+      "id": "torfhaus_oderbrueck",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2033,7 +2035,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "westfeld",
+      "id": "altenau_dammhaus",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2053,7 +2055,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "willingen",
+      "id": "westfeld",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2073,11 +2075,31 @@
       "webcamUrl": ""
     },
     {
-      "id": "rotes_moor",
+      "id": "willingen",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
       "displayOrder": 103,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "rotes_moor",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 104,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",
