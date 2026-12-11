@@ -23,6 +23,7 @@ try {
 }
 
 const resorts = new Map();
+const regionOrder = new Map(regions.map((region, index) => [region.id, index]));
 for (const region of regions) {
   let collection;
   try {
@@ -37,7 +38,7 @@ for (const region of regions) {
     if (properties.featureType !== 'resort') continue;
     const id = properties.id;
     report(!resorts.has(id), `Duplicate resort id in GeoJSON: ${id}`);
-    if (!resorts.has(id)) resorts.set(id, { region, feature, properties });
+    if (!resorts.has(id)) resorts.set(id, { region, regionOrder: regionOrder.get(region.id), feature, properties });
   }
 }
 
@@ -58,6 +59,7 @@ const allowedAmpel = new Set(['green', 'orange', 'red', 'unknown']);
 const allowedFreshnessClass = new Set(['freshness-current', 'freshness-older', 'freshness-none']);
 
 let previousRank = -1;
+let previousRegionOrder = -Infinity;
 let previousSortOrder = -Infinity;
 for (let index = 0; index < data.loipen.length; index += 1) {
   const item = data.loipen[index];
@@ -84,13 +86,22 @@ for (let index = 0; index < data.loipen.length; index += 1) {
 
   if (Object.hasOwn(availabilityRank, item.availability)) {
     const rank = availabilityRank[item.availability];
+    const resortRegionOrder = resort?.regionOrder ?? Infinity;
     const resortSortOrder = resort?.properties.sortOrder ?? Infinity;
     report(rank >= previousRank, `${label}: groups must be ordered open/partial, closed, unknown`);
     if (rank === previousRank) {
-      report(resortSortOrder >= previousSortOrder, `${label}: resort sortOrder is out of order within its group`);
+      report(
+        resortRegionOrder > previousRegionOrder ||
+          (resortRegionOrder === previousRegionOrder && resortSortOrder >= previousSortOrder),
+        `${label}: resort region/sortOrder is out of order within its group`
+      );
     }
-    if (rank !== previousRank) previousSortOrder = -Infinity;
+    if (rank !== previousRank) {
+      previousRegionOrder = -Infinity;
+      previousSortOrder = -Infinity;
+    }
     previousRank = rank;
+    previousRegionOrder = resortRegionOrder;
     previousSortOrder = resortSortOrder;
   }
 
@@ -149,7 +160,7 @@ for (let index = 0; index < data.loipen.length; index += 1) {
 
   const evidenceText = `${item.status} ${item.details}`.toLocaleLowerCase('de-DE');
   if (item.availability === 'open') {
-    report(!/keine\s+(?:strecke|loipe|loipen)\s+gespurt|\b0\s*\/\s*\d+\s*(?:loipen|strecken)\b|\b0\s*km\b|geschlossen|nicht befahrbar/.test(evidenceText), `${label}: open conflicts with an explicit negative/zero/closure statement`);
+    report(!/keine\s+(?:strecke|loipe|loipen)\s+gespurt|\b0\s*\/\s*\d+\s*(?:loipen|strecken)\b|(?:^|[^\d,])0(?:[.,]0+)?\s*km\b|geschlossen|nicht befahrbar/.test(evidenceText), `${label}: open conflicts with an explicit negative/zero/closure statement`);
   }
 
   if (resort) {
