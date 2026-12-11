@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "11.12.2026, 19:30 Uhr",
-  "changesSummary": "Neun Loipenmeldungen aktualisiert: Ratschings, Engadin, Studen, Campra, Realp, Goms, Kandersteg, Gstaad und Col des Mosses; Engstligenalp bleibt ohne eindeutigen aktuellen Loipenstatus.",
+  "lastUpdated": "11.12.2026, 23:45 Uhr",
+  "changesSummary": "Italien (Batch 11–20): 6 aktuelle Statusmeldungen übernommen; 4 Gebiete ohne verlässlichen Saisonstatus.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -721,37 +721,15 @@
       "webcamUrl": ""
     },
     {
-      "id": "ratschings-jaufental",
-      "availability": "open",
-      "markerColor": "#16a34a",
-      "markerRadius": 9,
-      "displayOrder": 35,
-      "ampel": "orange",
-      "sourceTier": 1,
-      "status": "Geöffnet",
-      "details": "Rundloipe Ridnauntal präpariert (6,0 km); Start in Maiern",
-      "updated": "04.12.2026, 16:25 Uhr",
-      "updatedDisplay": "04.12.2026, 16:25 Uhr",
-      "updatedCompact": "04.12., 16:25",
-      "freshnessLabel": "Tier 1 · älter",
-      "freshnessClass": "freshness-older",
-      "lastSnowfall": "",
-      "sourceName": "Ratschings",
-      "sourceUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
-      "webcamUrl": "",
-      "checkedAt": "2026-12-11T18:25:18Z",
-      "checkedAtDisplay": "12.11.2026, 18:25 Uhr"
-    },
-    {
       "id": "passo-rolle-san-martino",
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
-      "displayOrder": 36,
+      "displayOrder": 35,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Passo Rolle: 1,5/2 km geöffnet; die übrigen im Bericht gelisteten Langlaufzentren zeigen jeweils 0 km offen",
+      "details": "Passo Rolle: 1,5 von 2 km geöffnet",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -761,19 +739,19 @@
       "sourceName": "San Martino",
       "sourceUrl": "https://www.sanmartino.com/it/cosa-fare/skiarea/sci-nordico",
       "webcamUrl": "",
-      "checkedAt": "2026-12-11T15:39:35Z",
-      "checkedAtDisplay": "11.12.2026, 16:39 Uhr"
+      "checkedAt": "2026-12-11T22:40:23Z",
+      "checkedAtDisplay": "11.12.2026, 23:40 Uhr"
     },
     {
       "id": "livigno",
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
-      "displayOrder": 37,
+      "displayOrder": 36,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "9 von 32 km verfügbar; Anello tecnico autunnale und Anello tecnico autunnale Teola geöffnet, weitere Zonen geschlossen",
+      "details": "18 von 32 km verfügbar; Zonen 1–3 geöffnet, Zone 4 und Chiesa Pemont geschlossen",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -783,19 +761,19 @@
       "sourceName": "Livigno",
       "sourceUrl": "https://www.livigno.eu/sci-fondo",
       "webcamUrl": "",
-      "checkedAt": "2026-12-11T15:39:35Z",
-      "checkedAtDisplay": "11.12.2026, 16:39 Uhr"
+      "checkedAt": "2026-12-11T22:40:23Z",
+      "checkedAtDisplay": "11.12.2026, 23:40 Uhr"
     },
     {
       "id": "santa-caterina-valfurva",
       "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
-      "displayOrder": 38,
+      "displayOrder": 37,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "6 km touristische Loipe und 4 km Wettkampfloipe als geöffnet ausgewiesen; Öffnungszeiten 08:30–17:00 Uhr",
+      "details": "6 km touristische Loipe geöffnet; 4 km Wettkampfloipe geöffnet; Öffnungszeiten 08:30–17:00 Uhr",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -805,19 +783,19 @@
       "sourceName": "Bormio",
       "sourceUrl": "https://www.bormio.eu/it/cosa-fare/ski/sci-fondo",
       "webcamUrl": "",
-      "checkedAt": "2026-12-11T15:39:35Z",
-      "checkedAtDisplay": "11.12.2026, 16:39 Uhr"
+      "checkedAt": "2026-12-11T22:40:23Z",
+      "checkedAtDisplay": "11.12.2026, 23:40 Uhr"
     },
     {
       "id": "cogne",
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
-      "displayOrder": 39,
+      "displayOrder": 38,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Cogne: 1,5 km offen; Lillaz: 10 km und Valnontey: 5 km offen; weitere gelistete Runden einschließlich der 40-km-Marcia-Gran-Paradiso-Strecke geschlossen",
+      "details": "Cogne-Runde: 1,5 km offen; Lillaz: 10 km und Valnontey: 5 km offen; weitere gelistete Runden einschließlich der 40-km-Marcia-Gran-Paradiso-Strecke geschlossen",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -827,15 +805,15 @@
       "sourceName": "Cogne",
       "sourceUrl": "https://www.visitcogne.it/outdoor/sci-nordico-nella-valle-di-cogne/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-11T15:39:35Z",
-      "checkedAtDisplay": "11.12.2026, 16:39 Uhr"
+      "checkedAt": "2026-12-11T22:40:23Z",
+      "checkedAtDisplay": "11.12.2026, 23:40 Uhr"
     },
     {
       "id": "arena-paruzzi-tarvisio",
       "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
-      "displayOrder": 40,
+      "displayOrder": 39,
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise gespurt / offen",
@@ -855,7 +833,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 41,
+      "displayOrder": 40,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -888,7 +866,7 @@
       "sourceName": "Kammloipe",
       "sourceUrl": "https://kammloipe.com/die-kammloipe/loipenbericht",
       "webcamUrl": "",
-      "displayOrder": 42
+      "displayOrder": 41
     },
     {
       "id": "notschrei",
@@ -908,7 +886,7 @@
       "sourceName": "Notschrei",
       "sourceUrl": "https://www.notschrei-loipe.de/",
       "webcamUrl": "",
-      "displayOrder": 43
+      "displayOrder": 42
     },
     {
       "id": "bernau_schwarzwald",
@@ -928,14 +906,14 @@
       "sourceName": "Loipenzentrum",
       "sourceUrl": "https://www.loipenzentrum.de/schneebericht/",
       "webcamUrl": "",
-      "displayOrder": 44
+      "displayOrder": 43
     },
     {
       "id": "bayrischzell",
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 45,
+      "displayOrder": 44,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -955,7 +933,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 46,
+      "displayOrder": 45,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -975,7 +953,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 47,
+      "displayOrder": 46,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -995,7 +973,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 48,
+      "displayOrder": 47,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -1017,7 +995,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 49,
+      "displayOrder": 48,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -1031,6 +1009,28 @@
       "sourceName": "Vallée de Joux",
       "sourceUrl": "https://www.myvalleedejoux.ch/info-neige-et-etat-des-pistes/#Bloc-ski-de-fond",
       "webcamUrl": ""
+    },
+    {
+      "id": "plaetzwiese-prags",
+      "availability": "closed",
+      "markerColor": "#dc2626",
+      "markerRadius": 6,
+      "displayOrder": 49,
+      "ampel": "unknown",
+      "sourceTier": 1,
+      "status": "Geschlossen",
+      "details": "Höhenloipe Plätzwiese (5,7 km): Momentan geschlossen; Skiwanderweg Schluderbach–Plätzwiese (7 km): Momentan geschlossen; Skiwanderweg nur skating, keine Spuren",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "Dolomiti NordicSki",
+      "sourceUrl": "https://www.dolomitinordicski.com/de/loipen?region=6",
+      "webcamUrl": "",
+      "checkedAt": "2026-12-11T22:40:23Z",
+      "checkedAtDisplay": "11.12.2026, 23:40 Uhr"
     },
     {
       "id": "lappersdorf",
@@ -2053,7 +2053,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "alta-badia-armentarola",
+      "id": "ratschings-jaufental",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2073,7 +2073,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "groeden-wolkenstein",
+      "id": "alta-badia-armentarola",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2093,7 +2093,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "plaetzwiese-prags",
+      "id": "groeden-wolkenstein",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
