@@ -171,7 +171,9 @@
           {
             "url": "https://www.nordic-drei.com/de/loipenbericht.html",
             "tier": 1,
-            "label": "nordic³ Loipenbericht"
+            "label": "nordic³ Loipenbericht",
+            "requiresBrowser": true,
+            "allowsUndatedClosure": true
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.5167411&mlon=10.7264435#map=16/46.5167411/10.7264435",
@@ -200,7 +202,9 @@
           {
             "url": "https://www.nordic-drei.com/de/loipenbericht.html",
             "tier": 1,
-            "label": "nordic³ Loipenbericht"
+            "label": "nordic³ Loipenbericht",
+            "requiresBrowser": true,
+            "allowsUndatedClosure": true
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.7063501&mlon=10.4679685#map=16/46.7063501/10.4679685",
@@ -229,7 +233,9 @@
           {
             "url": "https://www.nordic-drei.com/de/loipenbericht.html",
             "tier": 1,
-            "label": "nordic³ Loipenbericht"
+            "label": "nordic³ Loipenbericht",
+            "requiresBrowser": true,
+            "allowsUndatedClosure": true
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.8371480&mlon=10.6553485#map=16/46.8371480/10.6553485",

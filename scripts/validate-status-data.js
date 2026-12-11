@@ -143,9 +143,19 @@ for (let index = 0; index < data.loipen.length; index += 1) {
     && item.sourceName === matchedRegisteredSource.label
     && (() => { try { const url = new URL(item.sourceUrl); return url.pathname === '/de/loipen' && url.searchParams.get('region') === '6'; } catch { return false; } })()
     && /momentan geschlossen/i.test(item.details);
+  const explicitUndatedRenderedClosure = item.freshnessClass === 'freshness-none'
+    && item.sourceTier === 1
+    && matchedRegisteredSource?.requiresBrowser === true
+    && matchedRegisteredSource?.allowsUndatedClosure === true
+    && item.sourceName === matchedRegisteredSource.label
+    && typeof item.checkedAt === 'string'
+    && !Number.isNaN(Date.parse(item.checkedAt))
+    && (/alle\s+(?:\d+|vier)\b[^.]*\bloipen\b[^.]*geschlossen/i.test(item.details)
+      || /\b0\s+(?:aktive[nr]?|offene[nr]?|geöffnete[nr]?)\s+loipen\b/i.test(item.details));
+  const explicitUndatedClosure = explicitUndatedMapClosure || explicitUndatedRenderedClosure;
   if (item.sourceTier !== null && item.freshnessClass === 'freshness-none') {
     report(item.sourceTier === 1, `${label}: unknown source timestamp is allowed only for Tier 1 live status`);
-    report(item.availability === 'open' || item.availability === 'partial' || explicitUndatedMapClosure, `${label}: undated status requires open/partial availability or explicit Momentan geschlossen map evidence from an authorized source`);
+    report(item.availability === 'open' || item.availability === 'partial' || explicitUndatedClosure, `${label}: undated status requires open/partial availability or complete explicit closure evidence from an authorized source`);
     report(item.ampel === 'unknown', `${label}: an unknown source timestamp requires unknown ampel`);
     report(item.updated === '', `${label}: unknown source timestamp must leave updated empty`);
     report(item.updatedDisplay === 'Update-Datum unbekannt', `${label}: unknown source timestamp needs the explicit display label`);
@@ -157,7 +167,7 @@ for (let index = 0; index < data.loipen.length; index += 1) {
   if (item.availability === 'closed') {
     report(item.sourceTier === 1, `${label}: only a Tier 1 source may set closed availability`);
     if (item.freshnessClass === 'freshness-none') {
-      report(explicitUndatedMapClosure && item.ampel === 'unknown', `${label}: undated closure requires explicit Momentan geschlossen map evidence and unknown ampel`);
+      report(explicitUndatedClosure && item.ampel === 'unknown', `${label}: undated closure requires complete explicit closure evidence from an authorized source and unknown ampel`);
     } else {
       report(item.ampel === 'red', `${label}: dated Tier 1 closure must have red ampel`);
     }

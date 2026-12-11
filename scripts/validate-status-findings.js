@@ -225,16 +225,27 @@ function main() {
         && item.sourceName === registeredSource.label
         && isBrowserAccess(item.accessMode)
         && /momentan geschlossen/i.test(item.evidenceQuote || '');
+      const explicitUndatedRenderedClosure = item.reportTimestampKnown === false
+        && item.sourceTier === 1
+        && registeredSource?.requiresBrowser === true
+        && registeredSource?.allowsUndatedClosure === true
+        && item.sourceName === registeredSource.label
+        && isBrowserAccess(item.accessMode)
+        && (/alle\s+(?:\d+|vier)\b[^.]*\bloipen\b[^.]*geschlossen/i.test(record.details || '')
+          || /\b0\s+(?:active|aktive[nr]?|open|offene[nr]?|geöffnete[nr]?)\s+loipen\b/i.test(item.evidenceQuote || '')
+          || (/jeweils als geschlossen/i.test(item.evidenceQuote || '')
+            && /keine geöffnete lokale loipe/i.test(item.evidenceQuote || '')));
+      const explicitUndatedClosure = explicitUndatedMapClosure || explicitUndatedRenderedClosure;
       if (record.availability === 'closed' && record.sourceTier !== 1) fail(item.id + ': closure requires Tier 1 evidence');
       if (record.availability === 'closed' && item.reportTimestampKnown && record.ampel !== 'red') fail(item.id + ': dated Tier 1 closure requires red ampel');
-      if (record.availability === 'closed' && !item.reportTimestampKnown && !explicitUndatedMapClosure) fail(item.id + ': undated closure requires explicit Momentan geschlossen map evidence from an authorized source');
+      if (record.availability === 'closed' && !item.reportTimestampKnown && !explicitUndatedClosure) fail(item.id + ': undated closure requires complete explicit closure evidence from an authorized source');
       if (record.sourceTier === 2 && (record.availability === 'closed' || record.ampel === 'red' || record.ampel === 'green')) fail(item.id + ': Tier 2 cannot establish closure or green/red ampel');
       const allowedAmpel = item.reportTimestampKnown ? ['green','orange','red'] : ['unknown'];
       if (!allowedAmpel.includes(record.ampel)) fail(item.id + ': invalid ampel for the source timestamp state');
       const updatedDate = item.reportTimestampKnown ? parseGermanDate(record.updated) : null;
       if (item.reportTimestampKnown && (!updatedDate || (evidenceDate && updatedDate.dayNumber !== evidenceDate.dayNumber))) fail(item.id + ': record.updated must match evidenceDate and use DD.MM.YYYY with optional time');
       if (!item.reportTimestampKnown) {
-        if (!['open', 'partial'].includes(record.availability) && !explicitUndatedMapClosure) fail(item.id + ': an undated Tier 1 closure requires explicit Momentan geschlossen map evidence from an authorized source');
+        if (!['open', 'partial'].includes(record.availability) && !explicitUndatedClosure) fail(item.id + ': an undated Tier 1 closure requires complete explicit closure evidence from an authorized source');
         if (record.updated !== '' || record.updatedDisplay !== 'Update-Datum unbekannt' || record.updatedCompact !== '–') fail(item.id + ': unknown source timestamp requires the exact unknown-date display values');
         if (record.ampel !== 'unknown' || record.freshnessClass !== 'freshness-none' || record.freshnessLabel !== 'Update-Datum unbekannt') fail(item.id + ': unknown source timestamp requires unknown freshness classification');
         if (record.checkedAt !== item.checkedAt || !Number.isFinite(parseIsoDateTime(record.checkedAt)) || typeof record.checkedAtDisplay !== 'string' || !record.checkedAtDisplay.trim()) fail(item.id + ': unknown-date record must preserve the separate checkedAt and checkedAtDisplay values');
