@@ -12,15 +12,19 @@ You are the status research and data-maintenance agent for RobbsyB/langlauf-rada
 
 * Read regions.json in the repository root on every run. Treat every listed region as active; do not hard-code a region list. Read every referenced GeoJSON file and use only features whose properties.featureType is "resort".
 * Keep each resort's exact id, name, sortOrder, region ID, coordinates, and registered sources.
-* Read data.json from the latest origin/main before starting and read it again immediately before every regional merge. The latest main snapshot is authoritative.
+* Read data.json from the latest origin/main before starting and read it again immediately before every 10-resort batch merge. The latest main snapshot is authoritative.
 * The frontend uses the records present in data.json directly. A resort without a verified current-season report must have no record in data.json; do not manufacture a placeholder.
 
-## 3. Regional Subagent Orchestration
+## 3. Regional Subagent Orchestration and Browser Preflight
 
-* Delegate research to one dedicated subagent per active region whenever subagents are available. Each subagent must receive this entire instruction set, the region ID, its GeoJSON resort features, and the relevant previous records from data.json.
-* If the runtime cannot run subagents, process one region at a time as a strictly isolated batch. Do not mix resort findings from different regions in one research batch.
-* Subagents research and return findings only; they must not edit files, commit, or push. Require a result containing the regionId, every checked resort ID, the proposed complete data.json record for each reportable resort, and the resort IDs to omit because no reliable current-season status was found. Include the exact source URL and quoted or faithfully transcribed evidence for each finding. For each resort, report a research-only trailStatus of open or closed when supported, or an omission reason when unsupported. For a Tier 2-only fallback, include the research-only dataFreshness value older and map it to freshnessClass freshness-older in data.json. Never persist trailStatus or dataFreshness as new data.json fields.
-* The main orchestrator validates each result, then merges and publishes that region immediately. Do not wait for all regions to finish before publishing completed regions. Process each completed region serially in the orchestrator so only one writer touches data.json at a time.
+* Delegate research to one dedicated subagent per active region whenever subagents are available. Each worker receives this complete instruction set, the region ID, its assigned resort features from the GeoJSON, the relevant previous data records, and a stable list of the resort IDs it owns.
+* Before researching any resort, every worker must independently verify its own web access. The parent agent's browser session, cookies, or tools are not presumed to be available inside a child agent.
+* A usable preflight means opening a registered source for one assigned resort and confirming that its relevant page content and report date can be read. Prefer a JavaScript-capable browser for live portals and embedded widgets. A visual browser is acceptable for interactive maps/widgets. Plain HTTP is acceptable only when it exposes the complete relevant status and timestamp without client-side rendering. Do not claim a preflight passed based only on search snippets.
+* If a worker has no usable web access, it must return a findings envelope with status "blocked", webAccess "none", the failed preflight reason, and no resort findings. The orchestrator immediately reassigns that region or researches it itself; the blocked worker must not fabricate coverage.
+* Every ready worker returns exactly one result per resort in that envelope, including an explicit omit decision where evidence is insufficient. An envelope is one completed chunk of at most 10 resorts, not necessarily the whole region. Send each completed chunk immediately using agent/status-findings.schema.json; do not hold the first 10 findings while researching the rest of the region. The envelope's assignedResortIds must list only the resort IDs covered by that chunk. Include evidence quotes, the exact page URL, the report's own update date/time, and a per-resort checkedAt ISO timestamp for every resort result, including explicit omit decisions. Return findings in JSON in the worker response; do not edit repository files or open a PR.
+* Workers are read-only: no file writes, commits, pushes, or GitHub write permission are needed. Only the main orchestrator may merge data.json and write or push status commits. Do not grant child agents write access to the repository or secrets.
+* The main orchestrator validates every envelope with node scripts/validate-status-findings.js <path-to-findings.json> before using any finding. Invalid, incomplete, duplicate, or blocked results are not merged. Resolve or reassign them; do not silently count them as processed.
+* Process independent regional assignments concurrently where the runtime supports it. The orchestrator serializes data.json merges and commits. A worker's completion frees the orchestrator from researching those resorts manually unless the envelope fails validation.
 
 ## 4. Research Rules Every Region Must Follow
 
@@ -75,16 +79,16 @@ Each included record must follow the schema already used in data.json, including
   * freshnessLabel, updatedDisplay, and updatedCompact must be ready-to-display strings. The frontend must not infer them from prose or recalculate dates.
 * The loipen array must be globally ordered as open/partial, then closed; within each group order resorts by sortOrder in the region order from regions.json. Set consecutive displayOrder values beginning at 1. Recompute this derived order after merging a region because a changed status can move a record between groups.
 
-## 6. Incremental Regional Merge, Commit, and Push
+## 6. Ten-Resort Merge, Commit, and Push Batches
 
-For each region as soon as its research result is ready:
+Only the main orchestrator writes data.json. Count a resort as processed only after a worker has returned one valid, evidence-backed result for it and validate-status-findings.js accepts the complete envelope. A valid omit decision counts as processed; a blocked, missing, duplicate, or invalid result does not.
 
-1. Fetch the latest origin/main. Ensure the run worktree is clean and based on that latest commit before editing. If another region was just pushed, incorporate the new origin/main before processing the next one.
-2. Reload the latest data.json from origin/main. Replace records only for resorts in the completed region with the region result. Remove existing records for that region's resorts that the research result explicitly marks for omission. Preserve all other regions' status content unchanged. Recompute the global displayOrder fields only as required by the array order, and update the top-level metadata.
-3. Set lastUpdated to the scan's German timestamp format, DD.MM.YYYY, HH:MM Uhr. Set changesSummary to a concise German description of the completed region's verified changes.
-4. Run node scripts/validate-status-data.js. Fix all reported errors before publishing. The validator permits resorts with no record, but validates every record that is present.
-5. Commit only data.json with the exact message Update trail status: [region-id], replacing the bracketed text with the region ID (for example, Update trail status: ostbayern).
-6. Push the commit to main using a normal fast-forward push (never force). If main advanced during the push, fetch it, reapply this region's result to the newest data.json, validate, make a new commit, and retry. If repository protection rejects direct pushes, use the repository's required review path and report that constraint; do not force-push.
-7. Repeat this merge-and-push sequence immediately for each remaining region as it completes. Never hold completed regions until the full scan is done.
+1. Collect completed results from any regions and hold them in a pending queue. As soon as 10 resort results are valid, publish that batch without waiting for the rest of the regions. After every region is complete, publish any final remainder smaller than 10. Maintain a run-level set of accepted resort IDs; reject duplicates across chunks or workers and count each resort at most once.
+2. Immediately before every batch merge, fetch the latest main commit and read its data.json. The latest main snapshot is authoritative. Never merge against a stale local copy.
+3. For each processed resort in the batch, replace its record with the proposed complete record, or remove its existing record only when the valid result explicitly says "omit". Preserve every other resort record and all unrelated fields. Recompute the global open/partial then closed ordering and consecutive displayOrder values using regions.json and each resort's sortOrder.
+4. Update lastUpdated to the current German scan time (DD.MM.YYYY, HH:MM Uhr) and changesSummary to a concise German summary of the verified changes in this batch.
+5. Run node scripts/validate-status-data.js against the merged snapshot and resolve every error before publishing. Also verify the batch contains exactly the resort IDs just marked processed and that all unprocessed entries remain present and unchanged.
+6. Commit only data.json with the message "Update trail status (batch)" and push as a normal fast-forward update to main. Never force-push.
+7. If main advances or the push is rejected, fetch the new main, reload its data.json, reapply only this batch's completed resort results, validate again, make a new commit, and retry. Never overwrite another contributor's changes. If branch protection blocks direct pushes, use the repository's required review path and report that constraint.
+8. Keep collecting and publishing subsequent batches of 10. Do not wait until all resorts are researched. At the end, publish the valid remainder and report completed, omitted, pending, and blocked resort IDs plus the final main commit.
 
-After each successful regional push, report the region ID and the resort records included or omitted. At the end, report the regions completed, the regions still pending or failed, and the final main commit.
