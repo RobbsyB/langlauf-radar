@@ -135,6 +135,8 @@ function main() {
       if (!assigned.has(item.id)) fail('Result is outside assignedResortIds: ' + item.id);
       if (seen.has(item.id)) fail('Duplicate result id: ' + item.id);
       seen.add(item.id);
+      const checkedAt = Date.parse(item.checkedAt || '');
+      if (!Number.isFinite(checkedAt)) fail(item.id + ': checkedAt must be an ISO timestamp for this resort check');
       if (!['reportable', 'omit'].includes(item.decision)) fail(item.id + ': decision must be reportable or omit');
       if (item.decision === 'omit') {
         if (!item.reason || !item.reason.trim()) fail(item.id + ': omit decision requires a reason');
@@ -147,8 +149,6 @@ function main() {
       if (![1, 2].includes(item.sourceTier)) fail(item.id + ': sourceTier must be 1 or 2');
       if (!sourceAllowed(feature, item.sourceTier, item.sourceUrl)) fail(item.id + ': source URL path/tier is not registered or a related status deep link');
       if (!item.evidenceQuote || item.evidenceQuote.trim().length < 8) fail(item.id + ': evidenceQuote must include the relevant source statement');
-      const checkedAt = Date.parse(item.checkedAt || '');
-      if (!Number.isFinite(checkedAt)) fail(item.id + ': checkedAt must be an ISO timestamp for this resort check');
       const evidenceDate = parseGermanDate(item.evidenceDate);
       if (!evidenceDate || evidenceDate.dayNumber < Date.UTC(2026, 10, 1)) fail(item.id + ': evidenceDate must be a valid date from 01.11.2026 onward');
       if (evidenceDate && Number.isFinite(checkedAt) && evidenceDate.timestamp > checkedAt) fail(item.id + ': evidenceDate cannot be in the future relative to checkedAt');
