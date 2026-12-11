@@ -1,0 +1,1417 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7270803,
+            46.5158786
+          ],
+          [
+            10.7270116,
+            46.5158285
+          ],
+          [
+            10.7268996,
+            46.5158266
+          ],
+          [
+            10.726817,
+            46.5158998
+          ],
+          [
+            10.7268044,
+            46.5159885
+          ],
+          [
+            10.7269192,
+            46.5161764
+          ],
+          [
+            10.7270158,
+            46.5163229
+          ],
+          [
+            10.7271195,
+            46.516429
+          ],
+          [
+            10.7272287,
+            46.5164502
+          ],
+          [
+            10.7273282,
+            46.5164107
+          ],
+          [
+            10.7273618,
+            46.5163181
+          ],
+          [
+            10.727338,
+            46.5162343
+          ],
+          [
+            10.7270803,
+            46.5158786
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Biathlon - Rollerbahn - Sommer- und Wintertraining",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7276967,
+            46.5166153
+          ],
+          [
+            10.7275887,
+            46.5163991
+          ],
+          [
+            10.7274318,
+            46.5161321
+          ],
+          [
+            10.7272189,
+            46.5158169
+          ],
+          [
+            10.7270609,
+            46.5157017
+          ],
+          [
+            10.7269192,
+            46.5155923
+          ],
+          [
+            10.7268142,
+            46.5155413
+          ],
+          [
+            10.7267595,
+            46.515576
+          ],
+          [
+            10.7267301,
+            46.5157061
+          ],
+          [
+            10.7266811,
+            46.5158362
+          ],
+          [
+            10.7266517,
+            46.5159442
+          ],
+          [
+            10.7267693,
+            46.5161552
+          ],
+          [
+            10.7269864,
+            46.5164656
+          ],
+          [
+            10.7271307,
+            46.516668
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7313864,
+            46.5180542
+          ],
+          [
+            10.7313556,
+            46.517927
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7270116,
+            46.5158285
+          ],
+          [
+            10.7270609,
+            46.5157017
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7272287,
+            46.5164502
+          ],
+          [
+            10.7272745,
+            46.5165471
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7313556,
+            46.517927
+          ],
+          [
+            10.731352,
+            46.5178865
+          ],
+          [
+            10.7313278,
+            46.5178477
+          ],
+          [
+            10.7312554,
+            46.5178034
+          ],
+          [
+            10.7311603,
+            46.517771
+          ],
+          [
+            10.7310543,
+            46.5177462
+          ],
+          [
+            10.7309463,
+            46.5177283
+          ],
+          [
+            10.7307975,
+            46.5176884
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7269864,
+            46.5164656
+          ],
+          [
+            10.7271307,
+            46.5165109
+          ],
+          [
+            10.7272745,
+            46.5165471
+          ],
+          [
+            10.7275653,
+            46.5166203
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7315719,
+            46.518575
+          ],
+          [
+            10.7316189,
+            46.5186065
+          ],
+          [
+            10.7317324,
+            46.5186489
+          ],
+          [
+            10.7318304,
+            46.5186421
+          ],
+          [
+            10.731871,
+            46.5186152
+          ],
+          [
+            10.7318878,
+            46.5185226
+          ],
+          [
+            10.7318542,
+            46.5184012
+          ],
+          [
+            10.7318206,
+            46.5183251
+          ],
+          [
+            10.7317211,
+            46.5182431
+          ],
+          [
+            10.7315587,
+            46.5181689
+          ],
+          [
+            10.7314424,
+            46.5181342
+          ],
+          [
+            10.7314004,
+            46.5180995
+          ],
+          [
+            10.7313864,
+            46.5180542
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Langlaufzentrum Martelltal - Centro Ski da fondo Val Martello - Langlaufloipen",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7304784,
+            46.518191
+          ],
+          [
+            10.7309071,
+            46.5181557
+          ],
+          [
+            10.7314424,
+            46.5181342
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7299228,
+            46.5182242
+          ],
+          [
+            10.7299213,
+            46.518276
+          ],
+          [
+            10.7299198,
+            46.5183281
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7313691,
+            46.5185504
+          ],
+          [
+            10.7310937,
+            46.5184831
+          ],
+          [
+            10.7308316,
+            46.5183198
+          ],
+          [
+            10.7304784,
+            46.518191
+          ],
+          [
+            10.7299228,
+            46.5182242
+          ],
+          [
+            10.7295843,
+            46.5181269
+          ],
+          [
+            10.729212,
+            46.5178905
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7325926,
+            46.5186599
+          ],
+          [
+            10.7325354,
+            46.5185105
+          ],
+          [
+            10.732421,
+            46.5183413
+          ],
+          [
+            10.7323083,
+            46.5181955
+          ],
+          [
+            10.7322037,
+            46.5180866
+          ],
+          [
+            10.7320213,
+            46.5179814
+          ],
+          [
+            10.7317692,
+            46.5178338
+          ],
+          [
+            10.7315493,
+            46.5177009
+          ],
+          [
+            10.7314485,
+            46.517617
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Marteller Talweg - Sentiero della Val Martello",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7307975,
+            46.5176884
+          ],
+          [
+            10.7307139,
+            46.5176342
+          ],
+          [
+            10.7307018,
+            46.5175719
+          ],
+          [
+            10.730723,
+            46.5175261
+          ],
+          [
+            10.7307803,
+            46.5174742
+          ],
+          [
+            10.7308558,
+            46.517441
+          ],
+          [
+            10.7309766,
+            46.5174347
+          ],
+          [
+            10.7312272,
+            46.5174929
+          ],
+          [
+            10.7314485,
+            46.517617
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7312574,
+            46.5186834
+          ],
+          [
+            10.7311638,
+            46.5186709
+          ],
+          [
+            10.7309141,
+            46.5186992
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7303455,
+            46.5187291
+          ],
+          [
+            10.7304569,
+            46.5185262
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.729567,
+            46.5182528
+          ],
+          [
+            10.7299198,
+            46.5183281
+          ],
+          [
+            10.7300285,
+            46.5184008
+          ],
+          [
+            10.7302218,
+            46.5184694
+          ],
+          [
+            10.7304569,
+            46.5185262
+          ],
+          [
+            10.7307381,
+            46.5185941
+          ],
+          [
+            10.7308709,
+            46.5186647
+          ],
+          [
+            10.7309141,
+            46.5186992
+          ],
+          [
+            10.7311758,
+            46.5189078
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7289465,
+            46.5180899
+          ],
+          [
+            10.7292756,
+            46.518194
+          ],
+          [
+            10.729567,
+            46.5182528
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Langlaufzentrum Martelltal - Centro Ski da fondo Val Martello - Langlaufloipen",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7303455,
+            46.5187291
+          ],
+          [
+            10.7305358,
+            46.5188579
+          ],
+          [
+            10.7307139,
+            46.5191093
+          ],
+          [
+            10.7306958,
+            46.5192132
+          ],
+          [
+            10.7305629,
+            46.5193004
+          ],
+          [
+            10.7302429,
+            46.5194376
+          ],
+          [
+            10.7302097,
+            46.5194937
+          ],
+          [
+            10.7302218,
+            46.519583
+          ],
+          [
+            10.7303003,
+            46.5196287
+          ],
+          [
+            10.730892,
+            46.5197097
+          ],
+          [
+            10.7309615,
+            46.5197741
+          ],
+          [
+            10.7309313,
+            46.5198614
+          ],
+          [
+            10.7308437,
+            46.5198926
+          ],
+          [
+            10.7304875,
+            46.5198822
+          ],
+          [
+            10.7295817,
+            46.519662
+          ],
+          [
+            10.7294156,
+            46.5195311
+          ],
+          [
+            10.7294156,
+            46.5194667
+          ],
+          [
+            10.7294911,
+            46.5193732
+          ],
+          [
+            10.7297658,
+            46.5191945
+          ],
+          [
+            10.730104,
+            46.5189639
+          ],
+          [
+            10.7303455,
+            46.5187291
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7319911,
+            46.5191654
+          ],
+          [
+            10.731517,
+            46.5189078
+          ],
+          [
+            10.7312996,
+            46.5187914
+          ],
+          [
+            10.7312423,
+            46.5187291
+          ],
+          [
+            10.7312574,
+            46.5186834
+          ],
+          [
+            10.7313027,
+            46.5186335
+          ],
+          [
+            10.7313691,
+            46.5185504
+          ],
+          [
+            10.7314717,
+            46.5185608
+          ],
+          [
+            10.7315719,
+            46.518575
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7311758,
+            46.5189078
+          ],
+          [
+            10.7317465,
+            46.5193254
+          ],
+          [
+            10.7318582,
+            46.5193836
+          ],
+          [
+            10.7319609,
+            46.5194043
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7336124,
+            46.5202312
+          ],
+          [
+            10.7341559,
+            46.5206031
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.732293,
+            46.5205678
+          ],
+          [
+            10.7322296,
+            46.5204265
+          ],
+          [
+            10.7322115,
+            46.5202541
+          ],
+          [
+            10.7321964,
+            46.5199964
+          ],
+          [
+            10.7322024,
+            46.5198552
+          ],
+          [
+            10.7323836,
+            46.519369
+          ],
+          [
+            10.7325889,
+            46.5190823
+          ],
+          [
+            10.7326312,
+            46.5189473
+          ],
+          [
+            10.7325926,
+            46.5186599
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7319911,
+            46.5191654
+          ],
+          [
+            10.731979,
+            46.5192464
+          ],
+          [
+            10.7319609,
+            46.5194043
+          ],
+          [
+            10.7318401,
+            46.5200359
+          ],
+          [
+            10.7318492,
+            46.5202333
+          ],
+          [
+            10.7319277,
+            46.5204327
+          ],
+          [
+            10.7320729,
+            46.5205347
+          ],
+          [
+            10.732293,
+            46.5205678
+          ],
+          [
+            10.7324228,
+            46.5206467
+          ],
+          [
+            10.7325587,
+            46.5207381
+          ],
+          [
+            10.7326795,
+            46.5207797
+          ],
+          [
+            10.7329633,
+            46.5207984
+          ],
+          [
+            10.7340714,
+            46.5207485
+          ],
+          [
+            10.7341619,
+            46.5207215
+          ],
+          [
+            10.7341891,
+            46.5206779
+          ],
+          [
+            10.7341831,
+            46.5206405
+          ],
+          [
+            10.7341559,
+            46.5206031
+          ],
+          [
+            10.7334343,
+            46.5206675
+          ],
+          [
+            10.7329572,
+            46.5207049
+          ],
+          [
+            10.7327097,
+            46.5206758
+          ],
+          [
+            10.7325345,
+            46.520601
+          ],
+          [
+            10.732444,
+            46.5205512
+          ],
+          [
+            10.7324198,
+            46.5204868
+          ],
+          [
+            10.7324198,
+            46.5200172
+          ],
+          [
+            10.7324711,
+            46.5199507
+          ],
+          [
+            10.7326372,
+            46.519903
+          ],
+          [
+            10.7328425,
+            46.5199175
+          ],
+          [
+            10.7330237,
+            46.5200442
+          ],
+          [
+            10.7331474,
+            46.5203579
+          ],
+          [
+            10.7332078,
+            46.5204431
+          ],
+          [
+            10.7332863,
+            46.5204888
+          ],
+          [
+            10.7334252,
+            46.5204971
+          ],
+          [
+            10.7335128,
+            46.5204743
+          ],
+          [
+            10.7336034,
+            46.5204099
+          ],
+          [
+            10.7336094,
+            46.5203351
+          ],
+          [
+            10.7336124,
+            46.5202312
+          ],
+          [
+            10.7335369,
+            46.520146
+          ],
+          [
+            10.7328848,
+            46.5197492
+          ],
+          [
+            10.7327127,
+            46.5196453
+          ],
+          [
+            10.7324923,
+            46.5194272
+          ],
+          [
+            10.7323836,
+            46.519369
+          ],
+          [
+            10.7322174,
+            46.5192557
+          ],
+          [
+            10.7319911,
+            46.5191654
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7281243,
+            46.516869
+          ],
+          [
+            10.7283527,
+            46.5168981
+          ],
+          [
+            10.7284477,
+            46.5169266
+          ],
+          [
+            10.7285869,
+            46.516993
+          ],
+          [
+            10.7286523,
+            46.5170771
+          ],
+          [
+            10.7288824,
+            46.5175464
+          ],
+          [
+            10.7290018,
+            46.5177243
+          ],
+          [
+            10.729212,
+            46.5178905
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7271307,
+            46.516668
+          ],
+          [
+            10.7273282,
+            46.516909
+          ],
+          [
+            10.7277686,
+            46.5172824
+          ],
+          [
+            10.7284676,
+            46.5178964
+          ],
+          [
+            10.7285521,
+            46.5179458
+          ],
+          [
+            10.7289465,
+            46.5180899
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7276967,
+            46.5166153
+          ],
+          [
+            10.7281243,
+            46.516869
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7275653,
+            46.5166203
+          ],
+          [
+            10.7276967,
+            46.5166153
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Marteller Talweg",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.72687,
+            46.5154704
+          ],
+          [
+            10.7266303,
+            46.5153682
+          ],
+          [
+            10.7264897,
+            46.5152905
+          ],
+          [
+            10.7262896,
+            46.5150847
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.72687,
+            46.5154704
+          ],
+          [
+            10.7270609,
+            46.5157017
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7266517,
+            46.5159442
+          ],
+          [
+            10.7264843,
+            46.515685
+          ],
+          [
+            10.7264019,
+            46.5156439
+          ],
+          [
+            10.7263195,
+            46.5156361
+          ],
+          [
+            10.7262371,
+            46.5156458
+          ],
+          [
+            10.7261234,
+            46.515728
+          ],
+          [
+            10.726041,
+            46.5157475
+          ],
+          [
+            10.7259899,
+            46.5157241
+          ],
+          [
+            10.7259416,
+            46.515685
+          ],
+          [
+            10.7258848,
+            46.5152665
+          ],
+          [
+            10.7259075,
+            46.5151687
+          ],
+          [
+            10.7259558,
+            46.5150905
+          ],
+          [
+            10.726024,
+            46.5150514
+          ],
+          [
+            10.7261547,
+            46.5150553
+          ],
+          [
+            10.7262896,
+            46.5150847
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "biathlonzentrum-martelltal",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false
+      }
+    }
+  ]
+}
