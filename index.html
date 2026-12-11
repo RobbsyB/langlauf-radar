@@ -163,20 +163,20 @@
       .legend-title { margin-bottom: 4px; font-size: 0.74rem; }
       .legend-item { gap: 3px; margin: 3px 0; }
       .legend .dot { width: 16px; height: 16px; margin-right: 0; }
-      .map-pane.mobile-info-open .legend { display: none; }
-      .mobile-info-panel { position: absolute; z-index: 1100; right: 0; bottom: 0; left: 0; display: none; height: 200px; overflow: hidden; padding: 6px 10px; background: #fff; box-shadow: 0 -2px 10px rgba(0,0,0,0.15); }
+      .map-pane.mobile-info-open .legend { bottom: 186px; }
+      .mobile-info-panel { position: absolute; z-index: 1100; right: 0; bottom: 0; left: 0; display: none; height: 176px; overflow: hidden; padding: 6px 10px; background: #fff; box-shadow: 0 -2px 10px rgba(0,0,0,0.15); }
       .mobile-info-panel.is-open { display: flex; flex-direction: column; }
       .leaflet-popup { display: none !important; }
-      .mobile-info-header { display: flex; flex: 0 0 auto; align-items: flex-start; justify-content: space-between; gap: 10px; }
+      .mobile-info-header { display: flex; flex: 0 0 auto; align-items: flex-start; justify-content: flex-start; gap: 10px; }
       .mobile-info-title { min-width: 0; }
       .mobile-info-name { font-size: 0.92rem; }
       .mobile-info-status { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: 2px; font-size: 0.78rem; }
       .mobile-info-status .badge { padding: 2px 6px; font-size: 0.7rem; }
-      .mobile-info-close { flex: 0 0 38px; width: 38px; height: 38px; border: 0; border-radius: 8px; background: #f1f5f9; color: #0f172a; font-size: 1.1rem; cursor: pointer; }
       .mobile-info-details { flex: 0 0 auto; margin: 2px 0; font-size: 0.68rem; line-height: 1.08; }
       .mobile-info-details .details-list { margin-top: 2px; padding-left: 16px; line-height: 1.15; }
       .mobile-info-details .details-list li { margin-bottom: 1px; }
-      .mobile-info-weather { flex: 0 0 auto; margin-top: 2px; }
+      .mobile-info-weather { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; margin-top: 2px; }
+      .mobile-info-forecast { flex: 1 1 auto; min-width: 0; }
       .mobile-info-weather .weather-days { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
       .mobile-info-weather .weather-day { flex-direction: column; justify-content: center; gap: 1px; }
       .mobile-info-weather .weather-day-label { min-width: 0; text-align: center; font-size: 0.64rem; }
@@ -184,7 +184,7 @@
       .mobile-info-weather .weather-temp, .mobile-info-weather .weather-precip { font-size: 0.64rem; }
       .mobile-info-weather .mobile-day-label { display: none; }
       .mobile-info-weather .panel-day-label { display: inline; }
-      .mobile-info-all-details { align-self: flex-end; flex: 0 0 32px; min-height: 32px; margin-top: auto; padding: 5px 10px; border: 0; border-radius: 8px; background: #0f172a; color: #fff; font-size: 0.78rem; font-weight: 700; cursor: pointer; }
+      .mobile-info-all-details { flex: 0 0 auto; align-self: center; min-height: 30px; padding: 5px 8px; border: 0; border-radius: 8px; background: #0f172a; color: #fff; font-size: 0.72rem; font-weight: 700; white-space: nowrap; cursor: pointer; }
     }
     @media (min-width: 769px) {
       .table-pane { flex: 0 0 var(--desktop-table-width, 55%); width: var(--desktop-table-width, 55%); min-width: 320px; border-right: 0; }
@@ -452,20 +452,8 @@
         mobileInfoPanel.innerHTML = buildMobileInfoPanel(item);
         mobileInfoPanel.classList.add('is-open');
         mapPane.classList.add('mobile-info-open');
-        mobileInfoPanel.querySelector('[data-close-mobile-info]').addEventListener('click', () => this.close());
         const detailsButton = mobileInfoPanel.querySelector('[data-show-details]');
-        if (detailsButton) {
-          detailsButton.addEventListener('click', () => {
-            this.close();
-            setMobileView('list');
-            const row = document.getElementById('row-' + item.id);
-            if (!row) return;
-            requestAnimationFrame(() => {
-              this.openListRow?.(item.id);
-              row.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            });
-          });
-        }
+        if (detailsButton) detailsButton.addEventListener('click', () => setMobileView('list'));
       },
       refresh(item) {
         if (this.selectedItem === item) this.show(item);
@@ -479,8 +467,7 @@
           }
         });
       },
-      close() {
-        this.selectedItem = null;
+      hide() {
         mobileInfoPanel.classList.remove('is-open');
         mapPane.classList.remove('mobile-info-open');
       }
@@ -491,11 +478,25 @@
       if (view === 'map') requestAnimationFrame(() => {
         map.invalidateSize();
         if (window.innerWidth <= 768) {
-          if (options.restoreView === false) options.afterMapShown?.();
-          else map.setView(savedCenter, savedZoom, { animate: false });
+          if (options.restoreView === false) {
+            options.afterMapShown?.();
+          } else {
+            map.setView(savedCenter, savedZoom, { animate: false });
+            if (mobileInfo.selectedItem) {
+              loadResortTrails(mobileInfo.selectedItem.id);
+              mobileInfo.show(mobileInfo.selectedItem);
+            }
+          }
         }
       });
-      else mobileInfo.close();
+      else {
+        mobileInfo.hide();
+        const selectedItem = mobileInfo.selectedItem;
+        if (selectedItem) requestAnimationFrame(() => {
+          mobileInfo.openListRow?.(selectedItem.id);
+          document.getElementById('row-' + selectedItem.id)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+      }
     }
     mobileTabs.forEach(tab => tab.addEventListener('click', () => setMobileView(tab.dataset.mobileView)));
     map.on('moveend', () => {
@@ -720,6 +721,10 @@
       if (row) row.setAttribute('aria-expanded', 'false');
       if (detailRow) detailRow.hidden = true;
       if (expandedRowId === resortId) expandedRowId = null;
+      if (window.innerWidth <= 768 && mobileInfo.selectedItem?.id === resortId) {
+        mobileInfo.selectedItem = null;
+        mobileInfo.hide();
+      }
       if (selectedAreaId === resortId && window.innerWidth > 768) clearSelectedArea();
     }
     map.on('click', clearMapSelection);
@@ -732,6 +737,11 @@
       expandedRowId = item.id;
       row.setAttribute('aria-expanded', 'true');
       detailRow.hidden = false;
+      if (window.innerWidth <= 768) {
+        mobileInfo.selectedItem = item;
+        savedCenter = L.latLng(item.lat, item.lng);
+        savedZoom = 13;
+      }
       if (focusMap && window.innerWidth > 768) {
         loadResortTrails(item.id);
         pinSelectedArea(item, true);
@@ -789,8 +799,10 @@
 
       marker.on('click', () => {
         loadResortTrails(item.id);
-        if (window.innerWidth <= 768) mobileInfo.show(item);
-        else {
+        if (window.innerWidth <= 768) {
+          openAccordion(item, { focusMap: false });
+          mobileInfo.show(item);
+        } else {
           openAccordion(item, { focusMap: false });
           pinSelectedArea(item);
           rows[item.id]?.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -1008,9 +1020,8 @@
 
   function buildMobileInfoPanel(item) {
     const areaTitle = `<strong class="mobile-info-name">${escapeHtml(item.name)}</strong>`;
-    const closeButton = '<button class="mobile-info-close" type="button" data-close-mobile-info aria-label="Details schließen">✕</button>';
     const weather = item.liveWeatherHtml || 'Live-Wetter wird geladen …';
-    return `<div class="mobile-info-header"><div class="mobile-info-title">${areaTitle}<div class="mobile-info-status"><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(item.freshnessLabel)}</span><strong>${escapeHtml(item.status)}</strong></div></div>${closeButton}</div><div class="mobile-info-details"><strong>Schnee:</strong> ${formatDetails(item.details)}</div><div class="mobile-info-weather">${weather}</div><button class="mobile-info-all-details" type="button" data-show-details>Alle Details →</button>`;
+    return `<div class="mobile-info-header"><div class="mobile-info-title">${areaTitle}<div class="mobile-info-status"><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(item.freshnessLabel)}</span><strong>${escapeHtml(item.status)}</strong></div></div></div><div class="mobile-info-details"><strong>Schnee:</strong> ${formatDetails(item.details)}</div><div class="mobile-info-weather"><div class="mobile-info-forecast">${weather}</div><button class="mobile-info-all-details" type="button" data-show-details>Alle Details</button></div>`;
   }
 
   function escapeHtml(value) {
