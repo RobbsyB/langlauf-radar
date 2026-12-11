@@ -15,10 +15,10 @@
         "featureType": "resort",
         "name": "Langlaufregion Engadin St. Moritz",
         "sortOrder": 1,
-        "defaultUrl": "https://www.engadin.ch/de/guide/aktivitaeten/langlauf",
+        "defaultUrl": "https://www.engadin.ch/de/berichte/schneesportberichte?tab=trails",
         "sources": [
           {
-            "url": "https://www.engadin.ch/de/guide/aktivitaeten/langlauf",
+            "url": "https://www.engadin.ch/de/berichte/schneesportberichte?tab=trails",
             "tier": 1,
             "label": "Engadin"
           },
@@ -78,10 +78,10 @@
         "featureType": "resort",
         "name": "Nordisches Zentrum Goms",
         "sortOrder": 3,
-        "defaultUrl": "https://www.goms.ch/langlauf",
+        "defaultUrl": "https://www.goms.ch/wintersportbericht",
         "sources": [
           {
-            "url": "https://www.goms.ch/langlauf",
+            "url": "https://www.goms.ch/wintersportbericht",
             "tier": 1,
             "label": "Goms"
           },
@@ -165,10 +165,10 @@
         "featureType": "resort",
         "name": "Höhenloipe Engstligenalp",
         "sortOrder": 6,
-        "defaultUrl": "https://engstligenalp.ch/winter/erleben/langlauf/",
+        "defaultUrl": "https://engstligenalp.ch/winter/betriebsinfo/",
         "sources": [
           {
-            "url": "https://engstligenalp.ch/winter/erleben/langlauf/",
+            "url": "https://engstligenalp.ch/winter/betriebsinfo/",
             "tier": 1,
             "label": "Engstligenalp"
           },
@@ -194,12 +194,12 @@
         "featureType": "resort",
         "name": "Langlaufgebiet Kandersteg",
         "sortOrder": 7,
-        "defaultUrl": "https://www.kandersteg.ch",
+        "defaultUrl": "https://www.infosnow.ch/~apgmontagne/?id=394&tab=web-wi&cat=1",
         "sources": [
           {
-            "url": "https://www.kandersteg.ch",
+            "url": "https://www.infosnow.ch/~apgmontagne/?id=394&tab=web-wi&cat=1",
             "tier": 1,
-            "label": "Kandersteg Tourismus"
+            "label": "Kandersteg"
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.4898536&mlon=7.6714949#map=16/46.4898536/7.6714949",
@@ -339,10 +339,10 @@
         "featureType": "resort",
         "name": "Langlaufzentrum Studen Ybrig",
         "sortOrder": 12,
-        "defaultUrl": "https://www.ybrig.ch/winter/langlauf/",
+        "defaultUrl": "https://www.studen-sz.ch/#entdecken",
         "sources": [
           {
-            "url": "https://www.ybrig.ch/winter/langlauf/",
+            "url": "https://www.studen-sz.ch/#entdecken",
             "tier": 1,
             "label": "Ybrig"
           },
