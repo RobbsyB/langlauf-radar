@@ -1,5 +1,6 @@
 {
   "availableTrails": [
+    "achensee",
     "arrach",
     "bayrischzell",
     "bozidar",
@@ -9,13 +10,20 @@
     "finsterau",
     "haidmuehle",
     "hohenzollern",
+    "kaiserwinkl",
     "klingenthal",
+    "koasalauf-st-johann-tirol",
+    "niederthai",
     "oberhof",
     "ochsenkopf",
+    "olympiaregion-seefeld",
+    "pillerseetal",
+    "ramsau-am-dachstein",
     "rotbuehl",
     "ruhpolding",
     "rusel",
     "silberhuette",
+    "tannheimer-tal",
     "zeleznaruda"
   ]
 }
