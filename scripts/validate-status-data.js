@@ -65,6 +65,7 @@ for (let index = 0; index < data.loipen.length; index += 1) {
   const item = data.loipen[index];
   const label = `loipen[${index}] (${item.id || 'missing id'})`;
   const resort = resorts.get(item.id);
+  let matchedRegisteredSource = null;
 
   report(Boolean(resort), `${label}: id is not a resort feature in regions.json`);
   report(!seen.has(item.id), `${label}: duplicate data id`);
@@ -124,7 +125,7 @@ for (let index = 0; index < data.loipen.length; index += 1) {
       } catch {
         errors.push(`${label}: sourceUrl is not an absolute URL`);
       }
-      const sourceMatch = (resort.properties.sources || []).some(source => {
+      matchedRegisteredSource = (resort.properties.sources || []).find(source => {
         try {
           const sourceHost = new URL(source.url).hostname.toLowerCase().replace(/^www\./, '');
           return source.tier === item.sourceTier && sourceHost === host;
@@ -132,13 +133,19 @@ for (let index = 0; index < data.loipen.length; index += 1) {
           return false;
         }
       });
-      report(sourceMatch, `${label}: sourceTier/sourceUrl do not match a registered GeoJSON source`);
+      report(Boolean(matchedRegisteredSource), `${label}: sourceTier/sourceUrl do not match a registered GeoJSON source`);
     }
   }
 
+  const explicitUndatedMapClosure = item.freshnessClass === 'freshness-none'
+    && item.sourceTier === 1
+    && matchedRegisteredSource?.allowsUndatedClosure === true
+    && item.sourceName === matchedRegisteredSource.label
+    && (() => { try { const url = new URL(item.sourceUrl); return url.pathname === '/de/loipen' && url.searchParams.get('region') === '6'; } catch { return false; } })()
+    && /momentan geschlossen/i.test(item.details);
   if (item.sourceTier !== null && item.freshnessClass === 'freshness-none') {
     report(item.sourceTier === 1, `${label}: unknown source timestamp is allowed only for Tier 1 live status`);
-    report(item.availability === 'open' || item.availability === 'partial', `${label}: undated live status may only show open or partial availability`);
+    report(item.availability === 'open' || item.availability === 'partial' || explicitUndatedMapClosure, `${label}: undated status requires open/partial availability or explicit Momentan geschlossen map evidence from an authorized source`);
     report(item.ampel === 'unknown', `${label}: an unknown source timestamp requires unknown ampel`);
     report(item.updated === '', `${label}: unknown source timestamp must leave updated empty`);
     report(item.updatedDisplay === 'Update-Datum unbekannt', `${label}: unknown source timestamp needs the explicit display label`);
@@ -149,7 +156,11 @@ for (let index = 0; index < data.loipen.length; index += 1) {
   }
   if (item.availability === 'closed') {
     report(item.sourceTier === 1, `${label}: only a Tier 1 source may set closed availability`);
-    report(item.ampel === 'red', `${label}: Tier 1 closure must have red ampel`);
+    if (item.freshnessClass === 'freshness-none') {
+      report(explicitUndatedMapClosure && item.ampel === 'unknown', `${label}: undated closure requires explicit Momentan geschlossen map evidence and unknown ampel`);
+    } else {
+      report(item.ampel === 'red', `${label}: dated Tier 1 closure must have red ampel`);
+    }
   }
   if (item.ampel === 'red') {
     report(item.sourceTier === 1 && item.availability === 'closed', `${label}: red ampel requires a Tier 1 closure`);

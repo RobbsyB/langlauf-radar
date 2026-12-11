@@ -15,17 +15,18 @@
         "featureType": "resort",
         "name": "Nordic Arena Toblach Drei Zinnen",
         "sortOrder": 1,
-        "defaultUrl": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen/alle-touren",
+        "defaultUrl": "https://www.dolomitinordicski.com/de/loipen?region=6",
         "sources": [
           {
-            "url": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen/alle-touren",
+            "url": "https://www.dolomitinordicski.com/de/loipen?region=6",
             "tier": 1,
-            "label": "3 Zinnen Loipen",
+            "label": "Dolomiti NordicSki",
             "requiresBrowser": true,
             "resortIds": [
               "nordic-arena-toblach",
               "plaetzwiese-prags"
-            ]
+            ],
+            "allowsUndatedClosure": true
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.7187283&mlon=12.2233072#map=16/46.7187283/12.2233072",
@@ -397,17 +398,18 @@
         "featureType": "resort",
         "name": "Hochplateau Plätzwiese Prags",
         "sortOrder": 14,
-        "defaultUrl": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen/alle-touren",
+        "defaultUrl": "https://www.dolomitinordicski.com/de/loipen?region=6",
         "sources": [
           {
-            "url": "https://www.dreizinnen.com/de/aktivitaeten/langlaufen/alle-touren",
+            "url": "https://www.dolomitinordicski.com/de/loipen?region=6",
             "tier": 1,
-            "label": "3 Zinnen Loipen",
+            "label": "Dolomiti NordicSki",
             "requiresBrowser": true,
             "resortIds": [
               "nordic-arena-toblach",
               "plaetzwiese-prags"
-            ]
+            ],
+            "allowsUndatedClosure": true
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.6775360&mlon=12.1494203#map=16/46.6775360/12.1494203",
