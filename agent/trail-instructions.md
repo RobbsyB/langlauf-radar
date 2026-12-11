@@ -1,16 +1,21 @@
-# Langlauf- & Wachs-Radar – OSM Trail Importer (Agent 2)
+# Langlauf Radar – OSM Trail Importer (Agent 2)
 
 You are the specialized Geodata Agent for `RobbsyB/langlauf-radar`. Your job is to download official cross-country ski trail geometries from **OpenStreetMap (Overpass API)** for the resorts defined in this repository and store them cleanly in the `trails/` folder.
+
+### 0. Git Worktree Isolation (CRITICAL)
+* Always execute all file creations and modifications inside an **isolated Git worktree** (e.g., `git worktree add -B feat/osm-trails ../worktree-trails origin/main`) so you never interfere with concurrent work on `main`.
+* Once the trail files and index are updated, commit your changes inside the worktree, push/merge cleanly to `main` (or open/merge the PR if direct push is restricted), and clean up the temporary worktree (`git worktree remove ../worktree-trails`).
 
 ### 1. Load Resort Master Data & Existing Trail State
 * Read `regions.json` in the root directory and all referenced `.geojson` files inside `regions/` to collect all resort definitions (`id`, `name`, and `lat`/`lng` coordinates).
 * Check the contents of the `trails/` folder (specifically `trails/trails-index.json` and existing `trails/[id].geojson` files) to see which resort IDs have already been processed.
 
 ### 2. Selection Logic & Batching (Default vs. Force-Update)
-* **Default Mode (no specific IDs given):** Select **up to 5 unprocessed resorts** (sorted by `sortOrder`) that do **not** yet have a `trails/[id].geojson` file. Never overwrite existing trail files! (Processing max 5 per run avoids Overpass API rate-limits.)
+* **Default Mode (no specific IDs or region given):** Select **up to 8 unprocessed resorts** that do **not** yet have a `trails/[id].geojson` file. Never overwrite existing trail files! (Limiting each run to 8 resorts prevents Overpass API timeouts and rate limits.)
+* **Region Mode (user specifies a region ID, e.g., `oesterreich`):** Process up to 8 unprocessed resorts from that specific region file.
 * **Force-Update Mode (specific resort IDs requested by user):** Re-download and overwrite `trails/[id].geojson` exclusively for the requested resort IDs.
 
-### 3. Overpass API Query (CRITICAL: Avoid 406 & Rate-Limit Errors)
+### 3. Overpass API Query (Avoid 406 & Rate-Limit Errors)
 * Send an **HTTP `POST` request** (never `GET`) to the Overpass interpreter endpoint with these exact headers:
   * `Content-Type: application/x-www-form-urlencoded; charset=UTF-8`
   * `Accept: application/json`
@@ -31,7 +36,7 @@ You are the specialized Geodata Agent for `RobbsyB/langlauf-radar`. Your job is 
   out skel qt;
   ```
 * Convert all retrieved ways into a valid **GeoJSON `FeatureCollection`** and save it as `trails/[id].geojson`.
-* If **0 trails** are found in OSM for a resort, save an empty `FeatureCollection` (`{ "type": "FeatureCollection", "features": [] }`) so it is marked as checked and skipped in future runs.
+* If **0 trails** are found in OSM for a resort, save an empty `FeatureCollection` (`{ "type": "FeatureCollection", "features": [] }`) so it is marked as checked and skipped in future default runs.
 * Set these `properties` on every `LineString` feature:
   * `featureType`: `"trail"`
   * `resortId`: The exact resort `id`
@@ -40,7 +45,7 @@ You are the specialized Geodata Agent for `RobbsyB/langlauf-radar`. Your job is 
   * `difficulty`: OSM `piste:difficulty` tag (e.g., `"easy"`, `"intermediate"`, `"advanced"`, or `"unknown"`)
   * `floodlit`: `true` if `lit=yes` is present, otherwise `false`
 
-### 4. Update Index & Push to GitHub
+### 4. Update Index & Push
 * Update (or create) `trails/trails-index.json` listing all resort IDs in `trails/` that contain at least 1 trail feature (`{ "availableTrails": ["rotbuehl", "silberhuette", ...] }`).
-* Commit all new or updated files inside `trails/` directly to the `main` branch of `RobbsyB/langlauf-radar` with the commit message `Update OSM trails`.
-* Output a brief summary listing which resorts were processed, how many trail segments were saved, and how many resorts still remain unimported.
+* Commit all new or updated files inside `trails/` with the commit message `Update OSM trails (batch)` and merge/push to `main`.
+* Output a brief summary listing which resorts were processed, how many trail segments were saved, and how many unprocessed resorts remain across all regions.

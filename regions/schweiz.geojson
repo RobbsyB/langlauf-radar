@@ -1,0 +1,585 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.9042965,
+          46.489993
+        ]
+      },
+      "properties": {
+        "id": "engadin-st-moritz",
+        "featureType": "resort",
+        "name": "Langlaufregion Engadin St. Moritz",
+        "sortOrder": 1,
+        "defaultUrl": "https://www.engadin.ch/de/guide/aktivitaeten/langlauf",
+        "sources": [
+          {
+            "url": "https://www.engadin.ch/de/guide/aktivitaeten/langlauf",
+            "tier": 1,
+            "label": "Engadin"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.489993&mlon=9.9042965#map=16/46.489993/9.9042965",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.8343971,
+          46.7984694
+        ]
+      },
+      "properties": {
+        "id": "davos-klosters",
+        "featureType": "resort",
+        "name": "Langlaufzentrum Davos Klosters",
+        "sortOrder": 2,
+        "defaultUrl": "https://www.davos.ch/aktivitaeten/schneesport/langlauf",
+        "sources": [
+          {
+            "url": "https://www.davos.ch/aktivitaeten/schneesport/langlauf",
+            "tier": 1,
+            "label": "Davos Klosters"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.7984694&mlon=9.8343971#map=16/46.7984694/9.8343971",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.3049713,
+          46.5065607
+        ]
+      },
+      "properties": {
+        "id": "nordisches-zentrum-goms",
+        "featureType": "resort",
+        "name": "Nordisches Zentrum Goms",
+        "sortOrder": 3,
+        "defaultUrl": "https://www.goms.ch/langlauf",
+        "sources": [
+          {
+            "url": "https://www.goms.ch/langlauf",
+            "tier": 1,
+            "label": "Goms"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.5065607&mlon=8.3049713#map=16/46.5065607/8.3049713",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.5568325,
+          46.6927512
+        ]
+      },
+      "properties": {
+        "id": "biathlon-arena-lenzerheide",
+        "featureType": "resort",
+        "name": "Biathlon Arena Lenzerheide",
+        "sortOrder": 4,
+        "defaultUrl": "https://arosalenzerheide.swiss/de/Lenzerheide/Winter/Langlaufen",
+        "sources": [
+          {
+            "url": "https://arosalenzerheide.swiss/de/Lenzerheide/Winter/Langlaufen",
+            "tier": 1,
+            "label": "Lenzerheide"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.6927512&mlon=9.5568325#map=16/46.6927512/9.5568325",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3355555,
+          46.6266097
+        ]
+      },
+      "properties": {
+        "id": "val-muestair",
+        "featureType": "resort",
+        "name": "Loipengebiet Val Müstair",
+        "sortOrder": 5,
+        "defaultUrl": "https://www.val-muestair.ch/de/erleben/wintersport/langlaufen",
+        "sources": [
+          {
+            "url": "https://www.val-muestair.ch/de/erleben/wintersport/langlaufen",
+            "tier": 1,
+            "label": "Val Müstair"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.6266097&mlon=10.3355555#map=16/46.6266097/10.3355555",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.5651476,
+          46.4494571
+        ]
+      },
+      "properties": {
+        "id": "engstligenalp",
+        "featureType": "resort",
+        "name": "Höhenloipe Engstligenalp",
+        "sortOrder": 6,
+        "defaultUrl": "https://engstligenalp.ch/winter/erleben/langlauf/",
+        "sources": [
+          {
+            "url": "https://engstligenalp.ch/winter/erleben/langlauf/",
+            "tier": 1,
+            "label": "Engstligenalp"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.4494571&mlon=7.5651476#map=16/46.4494571/7.5651476",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.6714949,
+          46.4898536
+        ]
+      },
+      "properties": {
+        "id": "kandersteg",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Kandersteg",
+        "sortOrder": 7,
+        "defaultUrl": "https://www.kandersteg.ch",
+        "sources": [
+          {
+            "url": "https://www.kandersteg.ch",
+            "tier": 1,
+            "label": "Kandersteg Tourismus"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.4898536&mlon=7.6714949#map=16/46.4898536/7.6714949",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2908891,
+          46.5043881
+        ]
+      },
+      "properties": {
+        "id": "gstaad-saanenland",
+        "featureType": "resort",
+        "name": "Langlaufregion Gstaad Saanenland",
+        "sortOrder": 8,
+        "defaultUrl": "https://www.gstaad.ch/winter/erleben-geniessen/langlauf/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.gstaad.ch/winter/erleben-geniessen/langlauf/loipenbericht",
+            "tier": 1,
+            "label": "Gstaad"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.5043881&mlon=7.2908891#map=16/46.5043881/7.2908891",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4761954,
+          46.4268133
+        ]
+      },
+      "properties": {
+        "id": "lenk-im-simmental",
+        "featureType": "resort",
+        "name": "Nordic Zentrum Lenk im Simmental",
+        "sortOrder": 9,
+        "defaultUrl": "https://www.lenk-simmental.ch/loipenwelt",
+        "sources": [
+          {
+            "url": "https://www.lenk-simmental.ch/loipenwelt",
+            "tier": 1,
+            "label": "Lenk-Simmental"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.4268133&mlon=7.4761954#map=16/46.4268133/7.4761954",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.5020509,
+          46.5988457
+        ]
+      },
+      "properties": {
+        "id": "realp-andermatt",
+        "featureType": "resort",
+        "name": "Langlaufzentrum Realp Andermatt",
+        "sortOrder": 10,
+        "defaultUrl": "https://www.andermatt-sedrun-disentis.ch/de/pages/langlaufen",
+        "sources": [
+          {
+            "url": "https://www.andermatt-sedrun-disentis.ch/de/pages/langlaufen",
+            "tier": 1,
+            "label": "Andermatt-Urserntal"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.5988457&mlon=8.5020509#map=16/46.5988457/8.5020509",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7544506,
+          47.1290551
+        ]
+      },
+      "properties": {
+        "id": "schwedentritt-einsiedeln",
+        "featureType": "resort",
+        "name": "Schwedentritt Einsiedeln",
+        "sortOrder": 11,
+        "defaultUrl": "https://www.schwedentritt.ch",
+        "sources": [
+          {
+            "url": "https://www.schwedentritt.ch",
+            "tier": 1,
+            "label": "Schwedentritt"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.1290551&mlon=8.7544506#map=16/47.1290551/8.7544506",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.8362961,
+          47.0742334
+        ]
+      },
+      "properties": {
+        "id": "studen-ybrig",
+        "featureType": "resort",
+        "name": "Langlaufzentrum Studen Ybrig",
+        "sortOrder": 12,
+        "defaultUrl": "https://www.ybrig.ch/winter/langlauf/",
+        "sources": [
+          {
+            "url": "https://www.ybrig.ch/winter/langlauf/",
+            "tier": 1,
+            "label": "Ybrig"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.0742334&mlon=8.8362961#map=16/47.0742334/8.8362961",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.8831986,
+          46.5184382
+        ]
+      },
+      "properties": {
+        "id": "centro-nordico-campra",
+        "featureType": "resort",
+        "name": "Centro Nordico Campra",
+        "sortOrder": 13,
+        "defaultUrl": "https://www.campra.ch",
+        "sources": [
+          {
+            "url": "https://www.campra.ch",
+            "tier": 1,
+            "label": "Campra Nordic"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.5184382&mlon=8.8831986#map=16/46.5184382/8.8831986",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.2123361,
+          46.5839591
+        ]
+      },
+      "properties": {
+        "id": "espace-nordique-vallee-de-joux",
+        "featureType": "resort",
+        "name": "Espace Nordique Vallée de Joux",
+        "sortOrder": 14,
+        "defaultUrl": "https://www.myvalleedejoux.ch/fr/ski-de-fond",
+        "sources": [
+          {
+            "url": "https://www.myvalleedejoux.ch/fr/ski-de-fond",
+            "tier": 1,
+            "label": "Vallée de Joux Tourisme"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.5839591&mlon=6.2123361#map=16/46.5839591/6.2123361",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1026303,
+          46.3989758
+        ]
+      },
+      "properties": {
+        "id": "espace-nordique-col-des-mosses",
+        "featureType": "resort",
+        "name": "Espace Nordique Col des Mosses",
+        "sortOrder": 15,
+        "defaultUrl": "https://www.alpesvaudoises.ch/de/G2599/col-des-mosses/skilanglaufloipe-im-espace-nordique-des-alpes-vaudoises",
+        "sources": [
+          {
+            "url": "https://www.alpesvaudoises.ch/de/G2599/col-des-mosses/skilanglaufloipe-im-espace-nordique-des-alpes-vaudoises",
+            "tier": 1,
+            "label": "Alpes Vaudoises"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.3989758&mlon=7.1026303#map=16/46.3989758/7.1026303",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4670312,
+          46.304419
+        ]
+      },
+      "properties": {
+        "id": "crans-montana",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Crans-Montana",
+        "sortOrder": 16,
+        "defaultUrl": "https://www.crans-montana.ch/fr/activites/ski_de_fond",
+        "sources": [
+          {
+            "url": "https://www.crans-montana.ch/fr/activites/ski_de_fond",
+            "tier": 1,
+            "label": "Crans-Montana"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.304419&mlon=7.4670312#map=16/46.304419/7.4670312",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2854053,
+          47.0887811
+        ]
+      },
+      "properties": {
+        "id": "flumserberg",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Flumserberg",
+        "sortOrder": 17,
+        "defaultUrl": "https://www.flumserberg.ch/en/Experience-winter/Flumserberg-ski-resort/Cross-country-skiing",
+        "sources": [
+          {
+            "url": "https://www.flumserberg.ch/en/Experience-winter/Flumserberg-ski-resort/Cross-country-skiing",
+            "tier": 1,
+            "label": "Flumserberg"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.0887811&mlon=9.2854053#map=16/47.0887811/9.2854053",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.6781356,
+          46.7797248
+        ]
+      },
+      "properties": {
+        "id": "arosa",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Arosa",
+        "sortOrder": 18,
+        "defaultUrl": "https://arosalenzerheide.swiss/de/Arosa/Winter/Langlaufen",
+        "sources": [
+          {
+            "url": "https://arosalenzerheide.swiss/de/Arosa/Winter/Langlaufen",
+            "tier": 1,
+            "label": "Arosa"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.7797248&mlon=9.6781356#map=16/46.7797248/9.6781356",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.7428271,
+          46.6699431
+        ]
+      },
+      "properties": {
+        "id": "nordic-surselva-sedrun",
+        "featureType": "resort",
+        "name": "Nordic Surselva Sedrun",
+        "sortOrder": 19,
+        "defaultUrl": "https://www.nordic-surselva.ch",
+        "sources": [
+          {
+            "url": "https://www.nordic-surselva.ch",
+            "tier": 1,
+            "label": "Nordic Surselva"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.6699431&mlon=8.7428271#map=16/46.6699431/8.7428271",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.4542517,
+          47.3625034
+        ]
+      },
+      "properties": {
+        "id": "gais",
+        "featureType": "resort",
+        "name": "Langlaufzentrum Gais",
+        "sortOrder": 20,
+        "defaultUrl": "https://www.gais.ch",
+        "sources": [
+          {
+            "url": "https://www.gais.ch",
+            "tier": 1,
+            "label": "Gemeinde Gais"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.3625034&mlon=9.4542517#map=16/47.3625034/9.4542517",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    }
+  ]
+}
