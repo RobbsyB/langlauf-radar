@@ -34,6 +34,36 @@ function parseGermanDate(value) {
   const timestamp = wallClockUtc - berlinOffsetMinutes(new Date(wallClockUtc)) * 60000;
   return { dayNumber, timestamp };
 }
+function validateCommunityReportDate(item, source, checkedAt) {
+  if (item.reportTimestampKnown !== true) {
+    fail(item.id + ': community candidates require a visible source report date');
+    return null;
+  }
+  const date = parseGermanDate(item.evidenceDate);
+  if (!date) {
+    fail(item.id + ': community evidenceDate must be a valid German report date');
+    return null;
+  }
+  if (date.dayNumber < Date.UTC(2026, 10, 1)) fail(item.id + ': evidenceDate must be from 01.11.2026 onward');
+  if (Number.isFinite(checkedAt) && date.timestamp > checkedAt) fail(item.id + ': evidenceDate cannot be in the future relative to checkedAt');
+  if (item.updated !== item.evidenceDate) fail(item.id + ': community updated must exactly match evidenceDate, including time precision');
+  const dateIncludesTime = /,\s*\d{1,2}:\d{2}\s*Uhr$/.test(item.evidenceDate);
+  const isOutsideLookback = Number.isFinite(checkedAt) && (dateIncludesTime
+    ? checkedAt - date.timestamp >= source.lookbackDays * 24 * 60 * 60 * 1000
+    : Math.floor((berlinCalendarDayNumber(checkedAt) - date.dayNumber) / (24 * 60 * 60 * 1000)) >= source.lookbackDays);
+  if (isOutsideLookback) fail(item.id + ': community report is outside its registered seven-day lookback window');
+  return date;
+}
+function berlinCalendarDayNumber(timestamp) {
+  const parts = new Intl.DateTimeFormat('en', {
+    timeZone: 'Europe/Berlin',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit'
+  }).formatToParts(new Date(timestamp));
+  const values = Object.fromEntries(parts.map(part => [part.type, part.value]));
+  return Date.UTC(Number(values.year), Number(values.month) - 1, Number(values.day));
+}
 function parseIsoDateTime(value) {
   const match = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2}):(\d{2})(?:\.\d+)?(Z|([+-])(\d{2}):(\d{2}))$/.exec(value || '');
   if (!match) return NaN;
@@ -64,8 +94,10 @@ function normalizedUrl(raw) {
   }
 }
 function isUnsafeStatusUrl(url) {
-  return /(?:^|\/)(?:api|rest|graphql|query)(?:\/|$)|\.json$/i.test(url.pathname)
-    || /(?:^|&)(?:f|format|output)=json(?:&|$)/i.test(url.search.slice(1));
+  let pathname = url.pathname;
+  try { pathname = decodeURIComponent(pathname); } catch { return true; }
+  return /(?:^|\/)(?:api|rest|graphql|query|wp-json)(?:\/|$)|\.json(?:$|\/)/i.test(pathname)
+    || [...url.searchParams].some(([key, value]) => ['f', 'format', 'output'].includes(key.toLowerCase()) && value.toLowerCase() === 'json');
 }
 function sourcePathMatches(registered, candidate) {
   const basePath = registered.pathname.replace(/\/+$/, '') || '/';
@@ -76,10 +108,10 @@ function sourcePathMatches(registered, candidate) {
   }
   return candidatePath === basePath || candidatePath.startsWith(basePath + '/');
 }
-function matchingSource(feature, tier, rawUrl) {
+function matchingSource(feature, tier, rawUrl, communityPortals) {
   const candidate = normalizedUrl(rawUrl);
   if (!candidate || isUnsafeStatusUrl(candidate)) return null;
-  return (feature.properties.sources || []).find(source => {
+  const resortSource = (feature.properties.sources || []).find(source => {
     if (tier !== null && source.tier !== tier) return false;
     if (source.resortIds !== undefined
         && (!Array.isArray(source.resortIds) || !source.resortIds.includes(feature.properties.id))) return false;
@@ -89,13 +121,34 @@ function matchingSource(feature, tier, rawUrl) {
       if (candidate.searchParams.get(key) !== value) return false;
     }
     return sourcePathMatches(registered, candidate);
-  }) || null;
+  });
+  if (resortSource) return resortSource;
+  return (communityPortals || []).find(portal =>
+    (tier === null || portal.tier === tier) && portal.origins.includes(candidate.origin)
+  ) || null;
 }
 function isBrowserAccess(mode) {
   return mode === 'headless-js' || mode === 'visual-browser';
 }
 function loadResorts() {
   const regions = readJson('regions.json');
+  const communityPortalRegistry = readJson('agent/community-sources.json');
+  if (communityPortalRegistry.version !== 1 || !Array.isArray(communityPortalRegistry.portals)) {
+    throw new Error('agent/community-sources.json must contain portal registry version 1');
+  }
+  const communityPortals = communityPortalRegistry.portals;
+  for (const portal of communityPortals) {
+    if (portal.tier !== 2 || !portal.id || !portal.label || !Array.isArray(portal.origins) || portal.origins.length === 0
+        || !Number.isInteger(portal.lookbackDays) || portal.lookbackDays < 1 || typeof portal.requiresBrowser !== 'boolean') {
+      throw new Error('Invalid community portal registry entry: ' + (portal.id || '<unknown>'));
+    }
+    for (const origin of portal.origins) {
+      const parsed = normalizedUrl(origin);
+      if (!parsed || parsed.protocol !== 'https:' || parsed.origin !== origin || parsed.pathname !== '/' || parsed.search || parsed.hash) {
+        throw new Error('Community portal origins must be bare HTTPS origins: ' + origin);
+      }
+    }
+  }
   const byId = new Map();
   const byRegion = new Map();
   for (const region of regions) {
@@ -108,7 +161,7 @@ function loadResorts() {
       byId.set(feature.properties.id, feature);
     }
   }
-  return { regions, byId, byRegion };
+  return { regions, byId, byRegion, communityPortals };
 }
 function main() {
   const file = process.argv[2];
@@ -149,7 +202,7 @@ function main() {
     if (preflight.status !== 'passed' || preflight.opened !== true || preflight.relevantContentVisible !== true) fail('ready envelope requires a passed page-content preflight');
     if (!assigned.has(preflight.resortId)) fail('preflight resortId must be assigned to this worker');
     const preflightFeature = regionResorts.get(preflight.resortId);
-    const preflightSource = preflightFeature ? matchingSource(preflightFeature, null, preflight.sourceUrl) : null;
+    const preflightSource = preflightFeature ? matchingSource(preflightFeature, null, preflight.sourceUrl, catalog.communityPortals) : null;
     if (!preflightSource) {
       fail('preflight sourceUrl must match a registered status page for its resort');
     } else if (preflightSource.requiresBrowser && !isBrowserAccess(access)) {
@@ -158,6 +211,8 @@ function main() {
     if (!Number.isFinite(parseIsoDateTime(preflight.checkedAt))) fail('preflight.checkedAt must be an ISO date-time with an explicit timezone');
     const results = report.results || [];
     const seen = new Set();
+    const communityResultPortalIds = new Set();
+    let communityResultCount = 0;
     for (const item of results) {
       if (!item || typeof item !== 'object') { fail('Each result must be an object'); continue; }
       if (!assigned.has(item.id)) fail('Result is outside assignedResortIds: ' + item.id);
@@ -170,8 +225,15 @@ function main() {
       const feature = regionResorts.get(item.id);
       if (!feature) { fail(item.id + ': resort is not registered in this region'); continue; }
       if (![1, 2].includes(item.sourceTier)) fail(item.id + ': sourceTier must be 1 or 2');
-      const registeredSource = matchingSource(feature, item.sourceTier, item.sourceUrl);
+      const registeredSource = matchingSource(feature, item.sourceTier, item.sourceUrl, catalog.communityPortals);
       if (!registeredSource) fail(item.id + ': source URL/tier is not registered for this resort');
+      if (registeredSource?.lookbackDays && item.sourceName !== registeredSource.label) {
+        fail(item.id + ': community sourceName must match its registered portal label');
+      }
+      if (registeredSource?.lookbackDays) {
+        communityResultCount += 1;
+        communityResultPortalIds.add(registeredSource.id);
+      }
       const allowedModes = ['headless-js', 'visual-browser', 'http-only', 'none'];
       if (!allowedModes.includes(item.accessMode)) fail(item.id + ': accessMode must identify the method used for this resort');
       if (item.decision !== 'blocked' && item.accessMode === 'none') fail(item.id + ': reportable/omit decisions require usable web access');
@@ -195,6 +257,10 @@ function main() {
         }
         continue;
       }
+      let evidenceDate = null;
+      if (registeredSource?.lookbackDays && item.decision === 'reportable') {
+        evidenceDate = validateCommunityReportDate(item, registeredSource, checkedAt);
+      }
       if (item.decision === 'omit') {
         if (!item.reason || !item.reason.trim()) fail(item.id + ': omit decision requires a reason');
         if (item.record !== null || item.availability !== null) fail(item.id + ': omitted result must have null record and availability');
@@ -202,9 +268,8 @@ function main() {
       }
       if (!['open', 'partial', 'closed'].includes(item.availability)) fail(item.id + ': invalid availability');
       if (!item.evidenceQuote || item.evidenceQuote.trim().length < 8) fail(item.id + ': evidenceQuote must include the relevant source statement');
-      let evidenceDate = null;
       if (item.reportTimestampKnown) {
-        evidenceDate = parseGermanDate(item.evidenceDate);
+        evidenceDate = evidenceDate || parseGermanDate(item.evidenceDate);
         if (!evidenceDate || evidenceDate.dayNumber < Date.UTC(2026, 10, 1)) fail(item.id + ': evidenceDate must be a valid date from 01.11.2026 onward');
         if (evidenceDate && Number.isFinite(checkedAt) && evidenceDate.timestamp > checkedAt) fail(item.id + ': evidenceDate cannot be in the future relative to checkedAt');
       } else {
@@ -218,6 +283,9 @@ function main() {
       if (record.id !== item.id) fail(item.id + ': record id mismatch');
       if (record.availability !== item.availability) fail(item.id + ': record availability mismatch');
       if (record.sourceTier !== item.sourceTier || record.sourceUrl !== item.sourceUrl) fail(item.id + ': record source differs from finding');
+      if (registeredSource?.lookbackDays && item.evidenceDate !== record.updated) {
+        fail(item.id + ': community record.updated must exactly match evidenceDate, including time precision');
+      }
       if (!['open', 'partial', 'closed'].includes(record.availability)) fail(item.id + ': invalid record availability');
       const explicitUndatedMapClosure = item.reportTimestampKnown === false
         && item.sourceTier === 1
@@ -269,6 +337,16 @@ function main() {
       }
     }
     for (const id of assigned) if (!seen.has(id)) fail('Missing result for assigned resort: ' + id);
+    if (preflightSource?.lookbackDays && communityResultCount !== results.length) {
+      fail('a community envelope must contain only results from its preflight portal');
+    }
+    if (communityResultCount > 0 && preflightSource?.lookbackDays
+        && (communityResultPortalIds.size !== 1 || !communityResultPortalIds.has(preflightSource.id))) {
+      fail('community results must use the same portal as their preflight');
+    }
+    if (communityResultCount === results.length && communityResultCount > 0 && !preflightSource?.lookbackDays) {
+      fail('a community-only findings envelope requires a preflight from that registered portal');
+    }
   }
 
   if (errors.length) {
@@ -283,7 +361,7 @@ function main() {
     return;
   }
   const blockedCount = report.results.filter(item => item.decision === 'blocked').length;
-  const processedCount = report.results.length - blockedCount;
-  console.log('Status findings valid for ' + report.regionId + ': ' + processedCount + ' processable, ' + blockedCount + ' blocked/pending out of ' + report.results.length + ' assigned resorts.');
+  const validCount = report.results.length - blockedCount;
+  console.log('Status findings valid for ' + report.regionId + ': ' + validCount + ' valid results, ' + blockedCount + ' blocked/pending out of ' + report.results.length + ' assigned resorts.');
 }
 main();

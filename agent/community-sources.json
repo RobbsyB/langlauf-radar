@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "portals": [
+    {
+      "id": "loipenberichte",
+      "label": "loipenberichte.de",
+      "tier": 2,
+      "origins": [
+        "https://loipenberichte.de",
+        "https://www.loipenberichte.de"
+      ],
+      "lookbackDays": 7,
+      "requiresBrowser": true
+    },
+    {
+      "id": "xc-ski",
+      "label": "xc-ski.de",
+      "tier": 2,
+      "origins": [
+        "https://xc-ski.de",
+        "https://www.xc-ski.de"
+      ],
+      "lookbackDays": 7,
+      "requiresBrowser": true
+    }
+  ]
+}
