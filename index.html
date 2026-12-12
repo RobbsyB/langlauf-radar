@@ -126,7 +126,7 @@
     .filter-empty-state-content button { min-height: 30px; padding: 5px 9px; border: 0; border-radius: 8px; background: #eff6ff; color: #1d4ed8; font-size: 0.76rem; font-weight: 700; cursor: pointer; }
     .filter-trigger { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 38px; padding: 7px 12px; border: 1px solid #cbd5e1; border-radius: 9px; background: #fff; color: #0f172a; font-size: 0.84rem; font-weight: 700; cursor: pointer; }
     .filter-trigger:hover, .filter-trigger[aria-expanded="true"] { border-color: #94a3b8; background: #f8fafc; }
-    .filter-trigger:focus-visible, .filter-panel button:focus-visible, .filter-panel select:focus-visible, .mobile-filter-toolbar input:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
+    .filter-trigger:focus-visible, .filter-panel button:focus-visible, .filter-panel select:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
     .filter-count { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 999px; background: #dbeafe; color: #1d4ed8; font-size: 0.72rem; }
     .filter-count[hidden] { display: none; }
     .mobile-filter-toolbar, .active-filter-chips { display: none; }
@@ -176,7 +176,7 @@
       .mobile-search-wrap > span { flex: 0 0 auto; margin-right: 7px; font-size: 1rem; }
       .mobile-search-input { height: 40px; padding: 7px 30px 7px 0; border: 0; outline: 0; background: transparent; font-size: 0.82rem; }
       .mobile-search-wrap .search-clear { right: 4px; }
-      .mobile-search-input:focus-visible { outline: 0; }
+      .mobile-search-wrap:focus-within { border-color: #60a5fa; box-shadow: 0 0 0 3px #bfdbfe; }
       .mobile-filter-trigger { flex: 0 0 auto; min-height: 42px; padding: 7px 12px; }
       .active-filter-chips:not(:empty) { display: flex; flex: 0 0 auto; gap: 6px; overflow-x: auto; padding: 2px 12px 8px; background: #fff; scrollbar-width: none; }
       .active-filter-chips:not(:empty)::-webkit-scrollbar { display: none; }
@@ -639,8 +639,12 @@
       clearSelectedArea();
       if (expandedRowId === previousId) closeAccordion(previousId);
     }
-    map.createPane('markersPane');
-    map.getPane('markersPane').style.zIndex = '650';
+    map.createPane('grayMarkersPane');
+    map.getPane('grayMarkersPane').style.zIndex = '630';
+    map.createPane('redMarkersPane');
+    map.getPane('redMarkersPane').style.zIndex = '640';
+    map.createPane('greenMarkersPane');
+    map.getPane('greenMarkersPane').style.zIndex = '650';
     map.getPane('tooltipPane').style.zIndex = '660';
     let savedCenter = map.getCenter();
     let savedZoom = map.getZoom();
@@ -1285,9 +1289,14 @@
     merged.forEach(item => {
       const gmapsUrl = `https://${mapsHost}/maps/dir/?api=1&destination=${item.lat},${item.lng}`;
 
+      const markerPane = item.markerColor === '#16a34a'
+        ? 'greenMarkersPane'
+        : item.markerColor === '#dc2626'
+          ? 'redMarkersPane'
+          : 'grayMarkersPane';
       const marker = L.circleMarker([item.lat, item.lng], {
         className: 'resort-marker',
-        pane: 'markersPane',
+        pane: markerPane,
         radius: item.markerRadius,
         fillColor: item.markerColor,
         color: "#fff",
