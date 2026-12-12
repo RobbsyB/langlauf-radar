@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "12.12.2026, 10:40 Uhr",
-  "changesSummary": "Alpen: 1 Gebiet offen, 3 geschlossen, 6 ohne verifizierten Saisonstatus; 10 Gebiete geprüft.",
+  "lastUpdated": "12.12.2026, 10:42 Uhr",
+  "changesSummary": "Ostbayern: Rotbühl offen, St. Englmar geschlossen; 8 Gebiete ohne verifizierten Saisonstatus; 10 Gebiete geprüft.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -11,7 +11,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Gespurt / offen",
-      "details": "30 cm Schnee; 1-km-Runde klassisch & skating gespurt; Nachtloipe Mo/Do bis 20 Uhr",
+      "details": "30 cm Schnee; 1-km-Runde klassisch und skating gespurt; öffentliche Nachtloipe Mo/Do bis 20 Uhr",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -21,8 +21,8 @@
       "sourceName": "SC Monte Kaolino",
       "sourceUrl": "https://sc-montekaolino.com/loipeninformation/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-12T07:33:09Z",
-      "checkedAtDisplay": "12.12.2026, 08:33 Uhr"
+      "checkedAt": "2026-12-12T10:36:00+01:00",
+      "checkedAtDisplay": "12.12.2026, 10:36 Uhr"
     },
     {
       "id": "silberhuette",
@@ -985,16 +985,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "0 km klassisch und skating gespurt; Loipenbetrieb nicht möglich; 20 cm Schnee im Tal und 40 cm am Berg",
-      "updated": "12.12.2026, 08:27 Uhr",
-      "updatedDisplay": "12.12.2026, 08:27 Uhr",
-      "updatedCompact": "12.12., 08:27",
+      "details": "0 km klassisch und skating gespurt; Loipenbetrieb geschlossen; 10 cm Schnee im Tal und 40 cm am Berg",
+      "updated": "12.12.2026, 08:46 Uhr",
+      "updatedDisplay": "12.12.2026, 08:46 Uhr",
+      "updatedCompact": "12.12., 08:46",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
-      "lastSnowfall": "10.12.2026",
+      "lastSnowfall": "",
       "sourceName": "St. Englmar",
       "sourceUrl": "https://www.urlaubsregion-sankt-englmar.de/informieren/ferienplanung/schnee-und-loipenbericht.html",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-12T10:36:00+01:00",
+      "checkedAtDisplay": "12.12.2026, 10:36 Uhr"
     },
     {
       "id": "hinterzarten_titisee",
