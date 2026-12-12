@@ -1,0 +1,56 @@
+{
+  "protocolVersion": 2,
+  "status": "ready",
+  "regionId": "mittelgebirge",
+  "assignedResortIds": ["ochsenkopf"],
+  "worker": {
+    "webAccess": "visual-browser",
+    "preflight": {
+      "status": "passed",
+      "resortId": "ochsenkopf",
+      "sourceUrl": "https://xc-ski.de/loipen/loipenbericht/ochsenkopf-2026-12-11",
+      "checkedAt": "2026-12-12T10:00:00+01:00",
+      "opened": true,
+      "relevantContentVisible": true,
+      "reportUpdateText": "Bericht vom 11.12.2026",
+      "reason": "Der Wochenbericht samt Veröffentlichungsdatum ist sichtbar."
+    }
+  },
+  "results": [
+    {
+      "id": "ochsenkopf",
+      "decision": "reportable",
+      "availability": "open",
+      "sourceTier": 2,
+      "sourceName": "xc-ski.de",
+      "sourceUrl": "https://xc-ski.de/loipen/loipenbericht/ochsenkopf-2026-12-11",
+      "reportTimestampKnown": true,
+      "updated": "11.12.2026",
+      "checkedAt": "2026-12-12T10:00:00+01:00",
+      "evidenceQuote": "Am Ochsenkopf sind die beschneite Trainingsrunde und die kleine Loipe gespurt.",
+      "evidenceDate": "11.12.2026",
+      "reason": "Datierter positiver Wochenbericht mit eindeutiger Zuordnung zum Ochsenkopf.",
+      "record": {
+        "id": "ochsenkopf",
+      "availability": "open",
+        "markerColor": "#16a34a",
+        "markerRadius": 9,
+        "displayOrder": 1,
+        "ampel": "orange",
+        "sourceTier": 2,
+        "status": "Gespurt / offen",
+        "details": "Beschneite Trainingsrunde und kleine Loipe gespurt; Community-Bericht vom 11.12.2026",
+        "updated": "11.12.2026",
+        "updatedDisplay": "11.12.2026",
+        "updatedCompact": "11.12.",
+        "freshnessLabel": "Tier 2 · Community",
+        "freshnessClass": "freshness-older",
+        "lastSnowfall": "",
+        "sourceName": "xc-ski.de",
+        "sourceUrl": "https://xc-ski.de/loipen/loipenbericht/ochsenkopf-2026-12-11",
+        "webcamUrl": ""
+      },
+      "accessMode": "visual-browser"
+    }
+  ]
+}

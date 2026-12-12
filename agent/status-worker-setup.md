@@ -12,6 +12,14 @@ Dieses Dokument trennt die Recherchefähigkeit von den GitHub-Schreibrechten. Su
 * Reiner HTTP-/Fetch-Zugriff ist nur dann ausreichend, wenn die konkrete Statusseite samt Zeitstempel vollständig lesbar ist und keine nachgeladene Tabelle/Widget-Interaktion benötigt.
 * Der Worker braucht nur Leserechte auf Repository-Dateien und öffentliche Webquellen. Keine GitHub-Schreibrechte, keine Zugangsdaten/Secrets und kein Push-Zugriff.
 
+## Community- und Portal-Agent (Agent 3)
+
+* Agent 3 scannt die in `agent/community-sources.json` registrierten Portale `loipenberichte.de` und `xc-ski.de` nach datierten Meldungen der letzten sieben Tage und liefert ausschließlich strukturierte Kandidaten nach `agent/status-findings.schema.json`.
+* Jeder Portal-Worker führt ein eigenes Browser-Preflight aus. Einzelberichte können auf beliebigen öffentlichen Artikelpfaden der registrierten HTTPS-Origins liegen; API- und JSON-Endpunkte sind ausgeschlossen.
+* Agent 3 ist ein read-only Research-Worker. Er merged keine Findings selbst und erhält keine Schreibrechte für `data.json`, Status-Commits oder Pushes. Der Hauptorchestrator prüft die Findings gegen den neuesten Datensatz und dieselben Quellen-, Frische- und Validator-Regeln.
+* Community-`omit` bedeutet „Kandidat nicht übernehmen“ und erhält den vorhandenen Datenrecord. Es löst nicht die Agent-1-Regel für Unknown-Platzhalter aus. Tier-2-Negativmeldungen dürfen keinen `closed`-Status setzen.
+* Dieses Repository definiert keinen Zeitplan. Eine regelmäßige Ausführung von Agent 3 muss durch den aufrufenden Agenten oder eine separate Scheduler-Konfiguration gestartet werden.
+
 ## Orchestrator-Rechte
 
 * Der Hauptagent benötigt Repository-Leserechte plus die vom Benutzer autorisierte Möglichkeit, den vereinbarten Schreibpfad auszuführen (Status-Branch/PR oder direkter Push, je nach Repository-Schutz).

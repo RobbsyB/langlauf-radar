@@ -1,0 +1,37 @@
+{
+  "protocolVersion": 2,
+  "status": "ready",
+  "regionId": "mittelgebirge",
+  "assignedResortIds": ["ochsenkopf"],
+  "worker": {
+    "webAccess": "visual-browser",
+    "preflight": {
+      "status": "passed",
+      "resortId": "ochsenkopf",
+      "sourceUrl": "https://loipenberichte.de/berichte/ochsenkopf-2026-12-11",
+      "checkedAt": "2026-12-12T10:00:00+01:00",
+      "opened": true,
+      "relevantContentVisible": true,
+      "reportUpdateText": "Bericht vom 11.12.2026",
+      "reason": "Der datierte Bericht mit negativer Schneemeldung ist sichtbar."
+    }
+  },
+  "results": [
+    {
+      "id": "ochsenkopf",
+      "decision": "omit",
+      "availability": null,
+      "sourceTier": 2,
+      "sourceName": "loipenberichte.de",
+      "sourceUrl": "https://loipenberichte.de/berichte/ochsenkopf-2026-12-11",
+      "reportTimestampKnown": true,
+      "updated": "11.12.2026",
+      "checkedAt": "2026-12-12T10:00:00+01:00",
+      "evidenceQuote": "Für Langlauf liegt derzeit zu wenig Schnee.",
+      "evidenceDate": "11.12.2026",
+      "reason": "Negative Community-Meldung; sie darf den bestehenden Status nicht ersetzen.",
+      "record": null,
+      "accessMode": "visual-browser"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "protocolVersion": 2,
+  "status": "ready",
+  "regionId": "mittelgebirge",
+  "assignedResortIds": ["ochsenkopf"],
+  "worker": {
+    "webAccess": "visual-browser",
+    "preflight": {
+      "status": "passed",
+      "resortId": "ochsenkopf",
+      "sourceUrl": "https://www.loipenberichte.de/berichte/ochsenkopf-2026-12-11",
+      "checkedAt": "2026-12-12T10:00:00+01:00",
+      "opened": true,
+      "relevantContentVisible": true,
+      "reportUpdateText": "Bericht vom 11.12.2026",
+      "reason": "Der Berichtseintrag samt Veröffentlichungsdatum ist sichtbar."
+    }
+  },
+  "results": [
+    {
+      "id": "ochsenkopf",
+      "decision": "reportable",
+      "availability": "open",
+      "sourceTier": 2,
+      "sourceName": "loipenberichte.de",
+      "sourceUrl": "https://www.loipenberichte.de/berichte/ochsenkopf-2026-12-11",
+      "reportTimestampKnown": true,
+      "updated": "11.12.2026, 16:30 Uhr",
+      "checkedAt": "2026-12-12T10:00:00+01:00",
+      "evidenceQuote": "Die Loipe am Ochsenkopf wurde heute gespurt und ist geöffnet.",
+      "evidenceDate": "11.12.2026, 16:30 Uhr",
+      "reason": "Datierter positiver Bericht mit eindeutiger Zuordnung zum Ochsenkopf.",
+      "record": {
+        "id": "ochsenkopf",
+        "availability": "open",
+        "markerColor": "#16a34a",
+        "markerRadius": 9,
+        "displayOrder": 1,
+        "ampel": "orange",
+        "sourceTier": 2,
+        "status": "Gespurt / offen",
+        "details": "Loipe am Ochsenkopf gespurt und geöffnet; Community-Bericht vom 11.12.2026",
+        "updated": "11.12.2026, 16:30 Uhr",
+        "updatedDisplay": "11.12.2026, 16:30 Uhr",
+        "updatedCompact": "11.12., 16:30",
+        "freshnessLabel": "Tier 2 · Community",
+        "freshnessClass": "freshness-older",
+        "lastSnowfall": "",
+        "sourceName": "loipenberichte.de",
+        "sourceUrl": "https://www.loipenberichte.de/berichte/ochsenkopf-2026-12-11",
+        "webcamUrl": ""
+      },
+      "accessMode": "visual-browser"
+    }
+  ]
+}
