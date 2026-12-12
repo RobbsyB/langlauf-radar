@@ -634,6 +634,40 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1866104,
+          47.3618845
+        ]
+      },
+      "properties": {
+        "id": "moesern-buchen-scharnitz-reith",
+        "featureType": "resort",
+        "name": "Mösern – Buchen – Scharnitz – Reith",
+        "sortOrder": 22,
+        "defaultUrl": "https://www.seefeld.com/de/loipenbericht.html",
+        "sources": [
+          {
+            "url": "https://www.seefeld.com/de/loipenbericht.html",
+            "tier": 1,
+            "label": "Loipenbericht Seefeld",
+            "requiresBrowser": true,
+            "allowsUndatedClosure": true,
+            "resortIds": [
+              "moesern-buchen-scharnitz-reith"
+            ]
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.3618845&mlon=11.1866104#map=16/47.3618845/11.1866104",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
     }
   ]
 }

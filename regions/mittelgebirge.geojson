@@ -397,12 +397,112 @@
         "featureType": "resort",
         "name": "Loipenzentrum Rotes Moor",
         "sortOrder": 43,
-        "defaultUrl": "https://www.rhoen.info/wintersportbericht-loipen",
+        "defaultUrl": "https://loipenpark.de/loipentabellen/",
         "sources": [
+          {
+            "url": "https://loipenpark.de/loipentabellen/",
+            "tier": 1,
+            "label": "Loipenpark"
+          },
           {
             "url": "https://www.rhoen.info/wintersportbericht-loipen",
             "tier": 1,
             "label": "Rhön"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6432467,
+          50.2780483
+        ]
+      },
+      "properties": {
+        "id": "doebraberg",
+        "featureType": "resort",
+        "name": "Skizentrum Döbraberg",
+        "sortOrder": 44,
+        "defaultUrl": "https://www.frankenwald-tourismus.de/draussen/winter/skilanglauf",
+        "sources": [
+          {
+            "url": "https://www.frankenwald-tourismus.de/draussen/winter/skilanglauf",
+            "tier": 1,
+            "label": "Frankenwald",
+            "requiresBrowser": true,
+            "resortIds": [
+              "doebraberg"
+            ]
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=50.2780483&mlon=11.6432467#map=16/50.2780483/11.6432467",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6431878,
+          50.2293296
+        ]
+      },
+      "properties": {
+        "id": "goesmes-walberngruen",
+        "featureType": "resort",
+        "name": "Loipengebiet Gösmes-Walberngrün",
+        "sortOrder": 45,
+        "defaultUrl": "https://www.frankenwald-tourismus.de/draussen/winter/skilanglauf",
+        "sources": [
+          {
+            "url": "https://www.frankenwald-tourismus.de/draussen/winter/skilanglauf",
+            "tier": 1,
+            "label": "Frankenwald",
+            "requiresBrowser": true,
+            "resortIds": [
+              "goesmes-walberngruen"
+            ]
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=50.2293296&mlon=11.6431878#map=16/50.2293296/11.6431878",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.3971058,
+          48.4419477
+        ]
+      },
+      "properties": {
+        "id": "freudenstadt",
+        "featureType": "resort",
+        "name": "Loipen Freudenstadt",
+        "sortOrder": 46,
+        "defaultUrl": "https://www.freudenstadt-loipen.de/",
+        "sources": [
+          {
+            "url": "https://www.freudenstadt-loipen.de/",
+            "tier": 1,
+            "label": "Loipenverein FDS"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=48.4419477&mlon=8.3971058#map=16/48.4419477/8.3971058",
+            "tier": 2,
+            "label": "OpenStreetMap"
           }
         ]
       }
