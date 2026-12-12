@@ -421,6 +421,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          13.3815091,
+          48.9077789
+        ]
+      },
+      "properties": {
+        "id": "st-oswald-riedlhuette",
+        "featureType": "resort",
+        "name": "Loipengebiet St. Oswald - Riedlhütte",
+        "sortOrder": 16,
+        "defaultUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+            "tier": 1,
+            "label": "Bayerischer Wald",
+            "requiresBrowser": true,
+            "resortIds": [
+              "st-oswald-riedlhuette",
+              "lohberg-scheiben"
+            ]
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=48.9077789&mlon=13.3815091#map=15/48.9077789/13.3815091",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           13.5748674,
           48.9410565
         ]
@@ -470,6 +504,40 @@
             "url": "https://www.snow-online.de/loipenbericht/langlauf/loipenparadies-haidmuehle-bischofsreut-frauenberg.html",
             "tier": 2,
             "label": "Snow-Online"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.1546158,
+          49.1593927
+        ]
+      },
+      "properties": {
+        "id": "lohberg-scheiben",
+        "featureType": "resort",
+        "name": "Langlaufzentrum Lohberg-Scheiben",
+        "sortOrder": 20,
+        "defaultUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+            "tier": 1,
+            "label": "Bayerischer Wald",
+            "requiresBrowser": true,
+            "resortIds": [
+              "st-oswald-riedlhuette",
+              "lohberg-scheiben"
+            ]
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=49.1593927&mlon=13.1546158#map=15/49.1593927/13.1546158",
+            "tier": 2,
+            "label": "OpenStreetMap"
           }
         ]
       }
