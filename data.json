@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "12.12.2026, 10:52 Uhr",
-  "changesSummary": "Silberhütte teilweise offen (Tier 1); Bretterschachten und Finsterau teilweise offen (Tier 2). Vier Gebiete ohne verifizierten Saisonstatus; vier weitere Gebiete zurückgestellt/ohne Update.",
+  "lastUpdated": "12.12.2026, 11:07 Uhr",
+  "changesSummary": "Österreich (weiterer Batch): 7 Gebiete mit verifiziertem Status, darunter Joglland mit älterem Bericht; 3 ohne verifizierten Saisonstatus. Saalfelden-Leogang bleibt wegen gesperrtem Bergfex-Zugriff unverändert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -145,7 +145,7 @@
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
+      "lastSnowfall": "11.12.2026",
       "sourceName": "Loipenbericht Seefeld",
       "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html",
       "webcamUrl": "",
@@ -330,14 +330,14 @@
     },
     {
       "id": "obertilliach",
-      "availability": "partial",
+      "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 16,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Biathlonzentrum-Wettkampf- und Trainingsloipe 4,2 km klassisch & skating geöffnet; Höhenloipe Golzentipp geschlossen",
+      "status": "Gespurt / Offen",
+      "details": "Biathlonzentrum Wettkampf- und Trainingsloipe 4,2 km geöffnet; Klassisch & Skating",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -347,8 +347,8 @@
       "sourceName": "Osttirol",
       "sourceUrl": "https://www.osttirol.com/aktiv-outdoor/langlaufen-und-biathlon/alle-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-12T08:03:00Z",
-      "checkedAtDisplay": "12.12.2026, 09:03 Uhr"
+      "checkedAt": "2026-12-12T10:48:00+01:00",
+      "checkedAtDisplay": "Geprüft 12.12.2026, 10:48 Uhr"
     },
     {
       "id": "virgental",
@@ -359,7 +359,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Blusenrunde Prägraten 1,4 km geöffnet; Übungsrunde Peterer Feld und Iselloipe Prägraten geschlossen; Habererfeldloipe und Iselloipe Virgen geschlossen",
+      "details": "Blusenrunde Prägraten 1,4 km geöffnet; Übungsrunde Peterer Feld gesperrt",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -369,8 +369,8 @@
       "sourceName": "Osttirol",
       "sourceUrl": "https://www.osttirol.com/aktiv-outdoor/langlaufen-und-biathlon/alle-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-12T08:03:00Z",
-      "checkedAtDisplay": "12.12.2026, 09:03 Uhr"
+      "checkedAt": "2026-12-12T10:48:00+01:00",
+      "checkedAtDisplay": "Geprüft 12.12.2026, 10:48 Uhr"
     },
     {
       "id": "sportgastein",
@@ -380,8 +380,8 @@
       "displayOrder": 18,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Geöffnet",
-      "details": "Schareckrunde 1,7 km geöffnet; Nassfelder Runde 6,2 km geöffnet; Bernhard Gruber Olympia Loipe 2,2 km geöffnet",
+      "status": "Gespurt / Offen",
+      "details": "Nassfelder Runde 6,2 km geöffnet; Schareckrunde 1,7 km geöffnet; Bernhard-Gruber-Olympialoipe 2,2 km geöffnet",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -391,8 +391,8 @@
       "sourceName": "Gastein",
       "sourceUrl": "https://www.gastein.com/ski-berge/langlaufen/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-12T08:03:00Z",
-      "checkedAtDisplay": "12.12.2026, 09:03 Uhr"
+      "checkedAt": "2026-12-12T10:48:00+01:00",
+      "checkedAtDisplay": "Geprüft 12.12.2026, 10:48 Uhr"
     },
     {
       "id": "faistenau",
@@ -403,36 +403,40 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Tiefbrunnau-Loipe 1,5 von 20 km geöffnet",
-      "updated": "11.12.2026, 16:37 Uhr",
-      "updatedDisplay": "11.12.2026, 16:37 Uhr",
-      "updatedCompact": "11.12., 16:37",
+      "details": "Tiefbrunnau-Loipe 1,5 von 20 km befahrbar; Kunstschneeloipe 1 von 2 km",
+      "updated": "12.12.2026, 09:05 Uhr",
+      "updatedDisplay": "12.12.2026, 09:05 Uhr",
+      "updatedCompact": "12.12., 09:05",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Faistenau",
       "sourceUrl": "https://www.langlaufdorf.at/news.html",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-12T10:48:00+01:00",
+      "checkedAtDisplay": "Geprüft 12.12.2026, 10:48 Uhr"
     },
     {
       "id": "bregenzerwald",
-      "availability": "partial",
+      "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 20,
       "ampel": "green",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Warth-Schröcken 5,8 km klassisch & skating gespurt; Au-Schoppernau als Betrieb geschlossen gemeldet; Warth-Schneequalität sehr gut",
-      "updated": "12.12.2026, 08:18 Uhr",
-      "updatedDisplay": "12.12.2026, 08:18 Uhr",
-      "updatedCompact": "12.12., 08:18",
+      "status": "Gespurt / Offen",
+      "details": "Warth-Schröcken 5,8 km Klassisch gespurt; 5,8 km Skating gespurt; Zustand sehr gut",
+      "updated": "11.12.2026, 08:05 Uhr",
+      "updatedDisplay": "11.12.2026, 08:05 Uhr",
+      "updatedCompact": "11.12., 08:05",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Bregenzerwald Loipen",
       "sourceUrl": "https://www.bregenzerwald.at/berichte/loipenbericht/",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-12T10:48:00+01:00",
+      "checkedAtDisplay": "Geprüft 12.12.2026, 10:48 Uhr"
     },
     {
       "id": "bad-mitterndorf-tauplitzalm",
@@ -443,7 +447,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Lärchwald Loipe 6 km und Sturzhahn Loipe 5 km auf der Tauplitzalm geöffnet; Kunstschnee Loipe M4 0,5 km geöffnet; Verbindungsloipe V8 und Thermen Loipe geschlossen",
+      "details": "Lärchwald Loipe Tauplitzalm 6,0 km geöffnet; Kunstschneeloipe M4 0,5 km geöffnet; Thermenloipe M6 geschlossen",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -453,8 +457,8 @@
       "sourceName": "Ausseerland",
       "sourceUrl": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Region/Winterfrische/Langlaufen/Loipenbericht-Ausseerland",
       "webcamUrl": "",
-      "checkedAt": "2026-12-12T08:03:00Z",
-      "checkedAtDisplay": "12.12.2026, 09:03 Uhr"
+      "checkedAt": "2026-12-12T10:48:00+01:00",
+      "checkedAtDisplay": "Geprüft 12.12.2026, 10:48 Uhr"
     },
     {
       "id": "joglland-st-jakob-im-walde",
@@ -465,18 +469,18 @@
       "ampel": "orange",
       "sourceTier": 1,
       "status": "Teilweise gespurt / offen",
-      "details": "27,2 km klassisch und 19,7 km skating gespurt; Sport-Loipe 4/5,2 km klassisch und 5,7/6 km skating; Joglland-Loipe 8,2 km bis zur 10-km-Wende gespurt",
+      "details": "27,2 km Klassisch gespurt (sehr gut); 19,7 km Skating gespurt (sehr gut); Flutlichtbetrieb seit 08.12.2026",
       "updated": "09.12.2026, 06:58 Uhr",
       "updatedDisplay": "09.12.2026, 06:58 Uhr",
       "updatedCompact": "09.12., 06:58",
-      "freshnessLabel": "Tier 1 · älter",
+      "freshnessLabel": "Tier 1 · älter (≥ 48 h)",
       "freshnessClass": "freshness-older",
-      "lastSnowfall": "",
+      "lastSnowfall": "26.11.2026",
       "sourceName": "Orthofer",
       "sourceUrl": "https://www.orthofer.at/at/natur-bewegen/langlaufen/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-12T08:03:00Z",
-      "checkedAtDisplay": "12.12.2026, 09:03 Uhr"
+      "checkedAt": "2026-12-12T10:48:00+01:00",
+      "checkedAtDisplay": "Geprüft 12.12.2026, 10:48 Uhr"
     },
     {
       "id": "engadin-st-moritz",
