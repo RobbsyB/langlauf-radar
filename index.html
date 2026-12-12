@@ -36,7 +36,14 @@
     #locate-btn:hover { background: #f8fafc; }
     #locate-btn:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
     #locate-btn[aria-pressed="true"] { border-color: #2563eb; background: #dbeafe; color: #1d4ed8; }
+    #webcam-toggle { position: absolute; top: 58px; right: 10px; z-index: 1000; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; color: #1e293b; box-shadow: 0 2px 8px rgba(15,23,42,0.2); cursor: pointer; touch-action: manipulation; }
+    .webcam-camera-icon { display: block; width: 20px; height: 20px; flex: 0 0 auto; }
+    #webcam-toggle:hover { background: #f8fafc; }
+    #webcam-toggle:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
+    #webcam-toggle[aria-pressed="true"] { border-color: #1e3a5f; background: #1e3a5f; color: #fff; }
+    #webcam-toggle[hidden] { display: none; }
     .locate-status { position: absolute; top: 58px; right: 10px; z-index: 1000; max-width: min(260px, calc(100% - 20px)); padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; color: #334155; box-shadow: 0 2px 8px rgba(15,23,42,0.16); font-size: 0.78rem; }
+    body.has-webcam-layer .locate-status { top: 104px; }
     .locate-status[hidden] { display: none; }
     table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 0.85rem; }
     th { background: #f1f5f9; position: sticky; top: 0; text-align: left; padding: 10px 8px; border-bottom: 2px solid #cbd5e1; z-index: 10; }
@@ -62,8 +69,15 @@
     .accordion-detail-row[hidden] { display: none !important; }
     .accordion-detail-row td { padding: 0 10px 12px !important; border-bottom: 1px solid #e2e8f0; }
     .accordion-content { padding: 12px; border: 1px solid #e2e8f0; border-radius: 0 0 10px 10px; background: #fff; }
-    .accordion-panels { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(220px,0.9fr) minmax(220px,0.95fr); gap: 16px; }
+    .accordion-panels { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,0.9fr); grid-template-areas: "details status" "weather weather"; gap: 10px 14px; }
+    .accordion-panels.has-webcams { grid-template-areas: "details status" "weather webcams"; }
     .accordion-section { min-width: 0; }
+    .accordion-details { grid-area: details; }
+    .accordion-status { grid-area: status; }
+    .accordion-weather { grid-area: weather; }
+    .accordion-webcams { display: flex; grid-area: webcams; min-width: 0; flex-direction: column; }
+    .accordion-weather { display: flex; flex-direction: column; }
+    .accordion-weather > div { display: flex; flex: 1 1 auto; min-height: 0; }
     .accordion-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
     .accordion-section h3 { margin: 0 0 6px; color: #334155; font-size: 0.8rem; }
     .accordion-heading h3 { margin: 0; }
@@ -71,13 +85,62 @@
     .accordion-heading .desktop-route { display: inline-flex; }
     .accordion-heading .mobile-route { display: none; }
     .accordion-section .details-list { font-size: 0.82rem; }
-    .accordion-weather .weather-days { display: flex; }
+    .accordion-weather .weather-days { display: flex; flex: 1 1 auto; align-items: stretch; gap: 6px; }
+    .accordion-weather .weather-day { justify-content: space-between; padding: 7px 4px; border: 1px solid #e2e8f0; border-radius: 8px; background: #f8fafc; }
+    .accordion-weather .weather-day-label, .accordion-weather .weather-precip { font-size: 0.64rem; }
+    .accordion-weather .weather-temp { font-size: 0.62rem; }
     .accordion-data { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; color: #475569; font-size: 0.8rem; }
     .freshness-badge { display: inline-flex; align-items: center; padding: 3px 7px; border-radius: 999px; font-size: 0.73rem; font-weight: 700; }
     .freshness-current { background: #dcfce7; color: #166534; }
     .freshness-older { background: #ffedd5; color: #9a3412; }
     .freshness-none { background: #e2e8f0; color: #475569; }
     .accordion-source { display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
+    .accordion-webcams h3 { margin: 0 0 6px; color: #334155; font-size: 0.8rem; }
+    .webcam-gallery { position: relative; display: flex; flex: 1 1 auto; min-height: 0; max-width: 100%; }
+    .webcam-viewport { display: flex; flex: 1 1 auto; min-width: 0; overflow: hidden; }
+    .webcam-track { display: flex; align-items: stretch; width: 100%; height: 100%; gap: 8px; transition: transform 220ms ease; will-change: transform; }
+    .webcam-card { position: relative; display: flex; flex: 0 0 calc((100% - 8px) / 2); min-width: 0; height: 100%; flex-direction: column; overflow: hidden; border: 1px solid #dbe3eb; border-radius: 10px; background: #fff; box-shadow: 0 1px 3px rgba(15,23,42,0.08); transition: border-color 140ms ease, box-shadow 140ms ease; }
+    .webcam-card:hover { border-color: #93c5fd; box-shadow: 0 3px 9px rgba(30,58,95,0.14); }
+    .webcam-carousel-button { position: absolute; z-index: 2; top: calc(50% - 9px); display: grid; place-items: center; width: 30px; height: 30px; padding: 0; transform: translateY(-50%); border: 1px solid rgba(255,255,255,0.9); border-radius: 50%; background: rgba(255,255,255,0.9); color: #1e3a5f; box-shadow: 0 2px 8px rgba(15,23,42,0.24); backdrop-filter: blur(6px); cursor: pointer; transition: background-color 140ms ease, color 140ms ease, transform 140ms ease; }
+    .webcam-carousel-button svg { display: block; width: 17px; height: 17px; }
+    .webcam-carousel-button:hover:not(:disabled) { transform: translateY(-50%) scale(1.06); background: #1e3a5f; color: #fff; }
+    .webcam-carousel-button:active:not(:disabled) { transform: translateY(-50%) scale(0.94); }
+    .webcam-carousel-button:focus-visible { outline: 2px solid #60a5fa; outline-offset: 2px; }
+    .webcam-carousel-button:disabled { opacity: 0.5; cursor: default; }
+    .webcam-carousel-button[hidden] { display: none; }
+    .webcam-carousel-previous { left: 5px; }
+    .webcam-carousel-next { right: 5px; }
+    .webcam-preview { position: relative; display: block; flex: 1 1 auto; width: 100%; min-height: 0; overflow: hidden; padding: 0; border: 0; background: #fff; cursor: zoom-in; }
+    .webcam-preview-placeholder { background: #e2e8f0; cursor: default; }
+    .webcam-preview-placeholder .webcam-image-caption { background: transparent; color: #334155; }
+    .webcam-preview-placeholder .webcam-image-caption strong { text-shadow: none; }
+    .webcam-preview img { display: block; width: 100%; height: 100%; object-fit: contain; }
+    .webcam-image-caption { position: absolute; right: 0; bottom: 0; left: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 1px; padding: 16px 6px 5px; background: linear-gradient(transparent,rgba(15,23,42,0.86)); color: #fff; text-align: left; pointer-events: none; }
+    .webcam-image-caption strong { display: block; max-width: 100%; overflow: hidden; font-size: 0.62rem; font-weight: 700; line-height: 1.15; text-overflow: ellipsis; text-shadow: 0 1px 2px #0008; white-space: nowrap; }
+    .webcam-image-caption small { display: block; color: #e2e8f0; font-size: 0.54rem; line-height: 1.1; }
+    .webcam-card-footer { display: flex; min-height: 18px; align-items: center; padding: 0 5px 3px; }
+    .webcam-page-link { display: inline-flex; align-items: center; min-height: 15px; padding: 1px 0; color: #1d4ed8; font-size: 0.58rem; font-weight: 700; line-height: 1; text-decoration: none; white-space: nowrap; }
+    .webcam-page-link:hover { color: #1e3a8a; text-decoration: underline; }
+    .webcam-page-link:focus-visible { border-radius: 3px; outline: 2px solid #60a5fa; outline-offset: 2px; }
+    .webcam-marker-icon { display: grid; place-items: center; width: 31px; height: 31px; border: 2px solid #fff; border-radius: 50%; background: #1e3a5f; box-shadow: 0 2px 7px #0f172a66; color: #fff; line-height: 1; }
+    .webcam-marker-icon .webcam-camera-icon { width: 16px; height: 16px; }
+    .webcam-marker-shell { border: 0; background: transparent; }
+    .webcam-popup { width: 190px; }
+    .webcam-popup img { display: block; width: 100%; aspect-ratio: 16 / 9; margin-bottom: 6px; border-radius: 5px; object-fit: cover; }
+    .webcam-popup strong, .webcam-popup span { display: block; }
+    .webcam-popup strong { font-size: 0.8rem; }
+    .webcam-popup span { margin-top: 2px; color: #64748b; font-size: 0.7rem; }
+    .webcam-popup button { margin-top: 6px; padding: 0; border: 0; background: transparent; color: #1d4ed8; font: inherit; font-size: 0.7rem; cursor: pointer; }
+    .webcam-popup-preview { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+    .webcam-popup a { display: inline-block; margin-top: 6px; font-size: 0.7rem; }
+    .webcam-lightbox[hidden] { display: none !important; }
+    .webcam-lightbox { position: fixed; inset: 0; z-index: 2500; display: grid; place-items: center; padding: 20px; background: rgba(15,23,42,0.78); }
+    .webcam-lightbox-dialog { position: relative; width: min(800px, 100%); overflow: hidden; border-radius: 12px; background: #fff; box-shadow: 0 15px 50px #0006; }
+    .webcam-lightbox img { display: block; width: 100%; max-height: 75vh; object-fit: contain; background: #e2e8f0; }
+    .webcam-lightbox-caption { padding: 10px 14px; color: #334155; font-size: 0.85rem; }
+    .webcam-lightbox-caption small { display: block; margin-top: 3px; color: #64748b; }
+    .webcam-lightbox-close { position: absolute; top: 8px; right: 8px; display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid #fff; border-radius: 50%; background: #0f172acc; color: #fff; font-size: 1.3rem; cursor: pointer; }
+    .webcam-lightbox-close:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
     .show-on-map-mobile { display: none; align-items: center; justify-content: center; width: fit-content; min-height: 36px; margin: 12px auto 0; padding: 7px 11px; border: 0; border-radius: 8px; background: #0f172a; color: #fff; font-size: 0.8rem; font-weight: 700; cursor: pointer; }
     .details-list { margin: 0; padding-left: 17px; line-height: 1.35; }
     .details-list li { margin: 0 0 3px; }
@@ -150,6 +213,11 @@
     .filter-choice[aria-pressed="true"] { border-color: #93c5fd; background: #eff6ff; color: #1d4ed8; }
     .filter-switch { display: flex; align-items: center; gap: 9px; padding: 10px 11px; border: 1px solid #e2e8f0; border-radius: 10px; background: #f8fafc; font-size: 0.82rem; }
     .filter-switch input { width: 18px; height: 18px; accent-color: #0284c7; }
+    .filter-panel-body fieldset.filter-feature-group { min-width: 0; margin: 0; padding: 7px 8px 8px; border: 1px solid #cbd5e1; border-radius: 10px; }
+    .filter-feature-group legend { padding: 0 5px; margin-bottom: 3px; }
+    .filter-feature-switches { display: grid; grid-template-columns: minmax(0,1fr); gap: 6px; }
+    .filter-feature-switches .filter-switch { min-width: 0; gap: 6px; padding: 4px 2px; border: 0; border-radius: 0; background: transparent; }
+    .filter-feature-switches .filter-switch input { flex: 0 0 auto; }
     .filter-panel-footer { display: flex; flex: 0 0 auto; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 14px; border-top: 1px solid #e2e8f0; background: #fff; }
     .filter-reset { min-height: 40px; padding: 8px 10px; border: 0; border-radius: 8px; background: transparent; color: #475569; font-size: 0.82rem; font-weight: 700; cursor: pointer; }
     .filter-reset:hover { background: #f1f5f9; }
@@ -215,20 +283,28 @@
       tr.accordion-detail-row { display: block; margin: -6px 0 8px; }
       tr.accordion-detail-row td { display: block; width: 100%; padding: 0 6px 8px !important; border: 0; }
       .accordion-content { padding: 10px; border-radius: 0 0 9px 9px; }
-      .accordion-panels { grid-template-columns: minmax(0,1fr); gap: 12px; }
+      .accordion-panels { grid-template-columns: minmax(0,1fr); grid-template-areas: "details" "status" "weather"; gap: 12px; }
+      .accordion-panels.has-webcams { grid-template-areas: "details" "status" "weather" "webcams"; }
+      .accordion-webcams { display: block; }
+      .webcam-gallery { display: block; }
+      .webcam-viewport { display: block; }
+      .webcam-track { width: 100%; height: auto; }
+      .webcam-card { height: auto; flex-basis: 100%; }
+      .webcam-preview { height: 72px; flex: 0 0 72px; }
+      .webcam-carousel-button { top: calc(50% - 9px); }
       .accordion-section h3 { margin-bottom: 4px; }
       .accordion-section .details-list { font-size: 0.78rem; }
       .accordion-heading .desktop-route { display: none; }
       .accordion-heading .mobile-route { display: inline-flex; }
       .show-on-map-mobile { display: flex; }
-      .accordion-weather .weather-days { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 6px; }
+      .accordion-weather .weather-days { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 6px; }
       .accordion-weather .weather-day { min-width: 0; }
       .accordion-data { gap: 6px; font-size: 0.76rem; }
       .details-list { padding-left: 16px; }
       .mobile-day-label { display: inline; }
       .desktop-day-label { display: none; }
       .weather-cell { justify-self: end; padding: 0 !important; border-radius: 0 !important; background: transparent !important; }
-      .weather-days { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+      .weather-days { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 6px; }
       .weather-day { min-width: 0; }
       .weather-temp { font-size: 0.76rem; }
       .card-footer-cell { padding-top: 8px !important; border-top: 1px solid #e2e8f0 !important; color: #475569; font-size: 0.78rem; }
@@ -254,7 +330,7 @@
       .mobile-info-details .details-list li { margin-bottom: 1px; }
       .mobile-info-weather { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; margin-top: 2px; }
       .mobile-info-forecast { flex: 1 1 auto; min-width: 0; }
-      .mobile-info-weather .weather-days { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+      .mobile-info-weather .weather-days { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
       .mobile-info-weather .weather-day { flex-direction: column; justify-content: center; gap: 1px; }
       .mobile-info-weather .weather-day-label { min-width: 0; text-align: center; font-size: 0.64rem; }
       .mobile-info-weather .weather-icon { font-size: 0.92rem; }
@@ -264,7 +340,7 @@
       .mobile-info-all-details { flex: 0 0 auto; align-self: center; min-height: 30px; padding: 5px 8px; border: 0; border-radius: 8px; background: #0f172a; color: #fff; font-size: 0.72rem; font-weight: 700; white-space: nowrap; cursor: pointer; }
     }
     @media (min-width: 769px) {
-      .table-pane { flex: 0 0 var(--desktop-table-width, 55%); width: var(--desktop-table-width, 55%); min-width: 320px; padding-top: 0; border-right: 0; }
+      .table-pane { flex: 0 0 var(--desktop-table-width, 50%); width: var(--desktop-table-width, 50%); min-width: 320px; padding-top: 0; border-right: 0; }
       .desktop-filter-toolbar { top: 0; z-index: 30; min-height: 63px; padding-top: 15px; }
       .table-pane thead th { top: 63px; z-index: 20; }
       .desktop-splitter { display: block; flex: 0 0 6px; width: 6px; background: #e2e8f0; cursor: col-resize; touch-action: none; }
@@ -337,10 +413,19 @@
         <button class="filter-choice" type="button" data-filter-group="freshness" data-filter-value="freshness-none" aria-pressed="false">Ohne Datenstand</button>
       </div>
     </fieldset>
-    <label class="filter-switch">
-      <input id="filter-trails-only" type="checkbox">
-      <span>Nur Gebiete mit OSM-Loipen</span>
-    </label>
+    <fieldset class="filter-feature-group">
+      <legend>Weitere Merkmale</legend>
+      <div class="filter-feature-switches">
+        <label class="filter-switch">
+          <input id="filter-trails-only" type="checkbox">
+          <span>Gebiete mit Loipenverlauf</span>
+        </label>
+        <label class="filter-switch">
+          <input id="filter-webcams-only" type="checkbox">
+          <span>Gebiete mit Webcams</span>
+        </label>
+      </div>
+    </fieldset>
   </div>
   <footer class="filter-panel-footer">
     <button id="filter-reset" class="filter-reset" type="button">Zurücksetzen</button>
@@ -388,6 +473,7 @@
   <div class="map-pane">
     <div id="map"></div>
     <button id="locate-btn" type="button" aria-label="Live-Standort aktivieren" aria-pressed="false" title="Live-Standort aktivieren">📍</button>
+    <button id="webcam-toggle" type="button" aria-label="Webcam-Kartenlayer einschalten" aria-pressed="false" title="Webcams ein- oder ausblenden" hidden><svg class="webcam-camera-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4h-5L8 7H4v13h16V7h-4l-1.5-3Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><circle cx="12" cy="13" r="3" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
     <div id="locate-status" class="locate-status" role="status" aria-live="polite" hidden></div>
     <section id="mobile-info-panel" class="mobile-info-panel" aria-live="polite" aria-label="Loipen-Details"></section>
     <div class="legend">
@@ -396,6 +482,14 @@
       <div class="legend-item"><span class="dot" style="background:#dc2626;"></span><strong>Geschlossen</strong></div>
       <div class="legend-item"><span class="dot" style="background:#94a3b8;"></span><strong>Kein Saison-Update</strong></div>
     </div>
+  </div>
+</div>
+
+<div id="webcam-lightbox" class="webcam-lightbox" role="dialog" aria-modal="true" aria-label="Webcam-Bild" hidden>
+  <div class="webcam-lightbox-dialog">
+    <button class="webcam-lightbox-close" type="button" aria-label="Webcam-Bild schließen">×</button>
+    <img id="webcam-lightbox-image" alt="">
+    <div class="webcam-lightbox-caption"><strong id="webcam-lightbox-title"></strong><small id="webcam-lightbox-subtitle"></small></div>
   </div>
 </div>
 
@@ -464,8 +558,10 @@
     const merged = liveData.loipen.map(update => {
       const base = resortMetadataById.get(update.id);
       if (!base) throw new Error(`Kein GeoJSON-Resort für Daten-ID ${update.id}`);
-      return { ...base, ...update };
+      const webcams = Array.isArray(base.webcams) ? base.webcams : [];
+      return { ...base, ...update, webcams };
     });
+    if (merged.some(item => item.webcams?.length)) document.body.classList.add('has-webcam-layer');
     const resortById = Object.fromEntries(merged.map(item => [item.id, item]));
 
     const tbody = document.getElementById('table-body');
@@ -555,6 +651,14 @@
     const markers = {};
     const rows = {};
     const detailRows = {};
+    const webcamMarkers = [];
+    const webcamLayerGroup = L.layerGroup();
+    const webcamToggleButton = document.getElementById('webcam-toggle');
+    const webcamLightbox = document.getElementById('webcam-lightbox');
+    const webcamLightboxImage = document.getElementById('webcam-lightbox-image');
+    const webcamLookup = new Map();
+    let webcamsEnabled = false;
+    let lastWebcamTrigger = null;
     let selectedAreaId = null;
     let expandedRowId = null;
     const trailDataCache = new Map();
@@ -562,12 +666,148 @@
     const trailLayerGroup = L.layerGroup();
     const availableTrailIds = new Set(availableTrails);
     let visibleResortIds = new Set(merged.map(item => item.id));
+    webcamToggleButton.hidden = !merged.some(item => item.webcams?.length);
+    webcamToggleButton.setAttribute('aria-pressed', String(webcamsEnabled));
+    function safeHttpUrl(value) {
+      try {
+        const url = new URL(String(value || ''), window.location.href);
+        return ['http:', 'https:'].includes(url.protocol) ? url.href : '';
+      } catch {
+        return '';
+      }
+    }
+    function webcamImageUrl(webcam) {
+      const value = String(webcam.imageUrl || '');
+      const safeUrl = safeHttpUrl(value);
+      if (!safeUrl || (!webcam.cacheBustParam && !webcam.cacheBustAppend)) return safeUrl;
+      const url = new URL(safeUrl);
+      const currentTime = String(Math.floor(Date.now() / 1000));
+      if (webcam.cacheBustParam) url.searchParams.set(webcam.cacheBustParam, currentTime);
+      else url.search += `${url.search ? '&' : '?'}${currentTime}`;
+      return url.href;
+    }
+    function webcamPageUrl(webcam) {
+      return safeHttpUrl(webcam.pageUrl || '');
+    }
+    function webcamKey(item, webcam, index) {
+      return `${item.id}:${webcam.id || index}`;
+    }
+    function openWebcamLightbox(item, webcam, trigger) {
+      const imageUrl = webcamImageUrl(webcam);
+      if (!imageUrl) return;
+      lastWebcamTrigger = trigger || document.activeElement;
+      webcamLightboxImage.src = imageUrl;
+      webcamLightboxImage.alt = webcam.name || `Webcam ${item.name}`;
+      document.getElementById('webcam-lightbox-title').textContent = webcam.name || `Webcam ${item.name}`;
+      const elevation = Number.isFinite(Number(webcam.altitudeM)) ? ` · ${Math.round(Number(webcam.altitudeM))} m` : '';
+      document.getElementById('webcam-lightbox-subtitle').textContent = `${item.name}${elevation}`;
+      webcamLightbox.hidden = false;
+      webcamLightbox.querySelector('.webcam-lightbox-close').focus();
+    }
+    function closeWebcamLightbox() {
+      webcamLightbox.hidden = true;
+      webcamLightboxImage.removeAttribute('src');
+      if (lastWebcamTrigger?.isConnected) lastWebcamTrigger.focus();
+      lastWebcamTrigger = null;
+    }
+    webcamLightbox.querySelector('.webcam-lightbox-close').addEventListener('click', closeWebcamLightbox);
+    webcamLightbox.addEventListener('click', event => {
+      if (event.target === webcamLightbox) closeWebcamLightbox();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !webcamLightbox.hidden) closeWebcamLightbox();
+    });
+    function updateWebcamLayerVisibility() {
+      webcamLayerGroup.clearLayers();
+      const shouldShow = webcamsEnabled && map.getZoom() >= 12;
+      if (shouldShow) {
+        const bounds = map.getBounds();
+        webcamMarkers.forEach(({ item, marker }) => {
+          if (visibleResortIds.has(item.id) && bounds.contains(marker.getLatLng())) {
+            webcamLayerGroup.addLayer(marker);
+          }
+        });
+        if (!map.hasLayer(webcamLayerGroup)) webcamLayerGroup.addTo(map);
+      } else if (map.hasLayer(webcamLayerGroup)) {
+        map.removeLayer(webcamLayerGroup);
+      }
+      webcamToggleButton.setAttribute('aria-pressed', String(webcamsEnabled));
+      webcamToggleButton.setAttribute('aria-label', webcamsEnabled ? 'Webcam-Kartenlayer ausschalten' : 'Webcam-Kartenlayer einschalten');
+      webcamToggleButton.title = webcamsEnabled
+        ? (map.getZoom() < 12 ? 'Webcams sind ab Zoom 12 sichtbar' : 'Webcam-Kartenlayer ausschalten')
+        : 'Webcam-Kartenlayer einschalten';
+    }
+    function renderWebcamGallery(item) {
+      const webcams = Array.isArray(item.webcams) ? item.webcams : [];
+      if (!webcams.length) return '';
+      const cards = webcams.map((webcam, index) => {
+        const key = webcamKey(item, webcam, index);
+        const imageUrl = webcamImageUrl(webcam);
+        const pageUrl = webcamPageUrl(webcam);
+        webcamLookup.set(key, { item, webcam });
+        const elevation = Number.isFinite(Number(webcam.altitudeM)) ? `${Math.round(Number(webcam.altitudeM))} m` : '';
+        const caption = `<span class="webcam-image-caption"><strong>${escapeHtml(webcam.name || item.name)}</strong>${elevation ? `<small>${escapeHtml(elevation)}</small>` : ''}</span>`;
+        const preview = imageUrl
+          ? `<button class="webcam-preview" type="button" data-webcam-preview="${escapeHtml(key)}" aria-label="Webcam-Bild vergrößern: ${escapeHtml(webcam.name || item.name)}"><img src="${escapeHtml(imageUrl)}" alt="${escapeHtml(webcam.name || item.name)}" loading="lazy">${caption}</button>`
+          : `<div class="webcam-preview webcam-preview-placeholder" role="img" aria-label="${escapeHtml(webcam.name || item.name)}">${caption}</div>`;
+        const pageLink = pageUrl
+          ? `<a class="webcam-page-link" href="${escapeHtml(pageUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Webcam-Seite öffnen: ${escapeHtml(webcam.name || item.name)}" title="Webcam-Seite öffnen">Zur Webcam ↗</a>`
+          : '';
+        return `<article class="webcam-card">${preview}<div class="webcam-card-footer">${pageLink}</div></article>`;
+      }).join('');
+      return `<section class="accordion-webcams"><h3>📷 Webcams <span style="color:#64748b;font-weight:500">(${webcams.length})</span></h3><div class="webcam-gallery" data-webcam-carousel="${escapeHtml(item.id)}"><button class="webcam-carousel-button webcam-carousel-previous" type="button" data-webcam-carousel-nav="previous" aria-label="Vorherige Webcam"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg></button><div class="webcam-viewport"><div class="webcam-track">${cards}</div></div><button class="webcam-carousel-button webcam-carousel-next" type="button" data-webcam-carousel-nav="next" aria-label="Nächste Webcam"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg></button></div></section>`;
+    }
+    function initializeWebcamCarousel(gallery) {
+      const track = gallery.querySelector('.webcam-track');
+      const cards = Array.from(track.querySelectorAll('.webcam-card'));
+      const previous = gallery.querySelector('[data-webcam-carousel-nav="previous"]');
+      const next = gallery.querySelector('[data-webcam-carousel-nav="next"]');
+      let firstVisible = 0;
+      const visibleCount = () => window.innerWidth <= 768 ? 1 : 2;
+      const refresh = () => {
+        const capacity = visibleCount();
+        const maxStart = Math.max(0, cards.length - capacity);
+        const needsNavigation = cards.length > capacity;
+        firstVisible = Math.min(firstVisible, maxStart);
+        const cardWidth = cards[0]?.getBoundingClientRect().width || 0;
+        const trackStyles = window.getComputedStyle(track);
+        const gap = Number.parseFloat(trackStyles.columnGap || trackStyles.gap) || 0;
+        if (cardWidth) track.style.transform = `translateX(-${firstVisible * (cardWidth + gap)}px)`;
+        previous.hidden = !needsNavigation;
+        next.hidden = !needsNavigation;
+        previous.disabled = firstVisible === 0;
+        next.disabled = firstVisible >= maxStart;
+      };
+      previous.addEventListener('click', () => { firstVisible = Math.max(0, firstVisible - 1); refresh(); });
+      next.addEventListener('click', () => { firstVisible = Math.min(cards.length - visibleCount(), firstVisible + 1); refresh(); });
+      gallery.refreshWebcamCarousel = refresh;
+      window.addEventListener('resize', refresh);
+      if ('ResizeObserver' in window) new ResizeObserver(refresh).observe(gallery);
+      refresh();
+    }
+    function renderWebcamPopup(item, webcam, key) {
+      const imageUrl = webcamImageUrl(webcam);
+      const elevation = Number.isFinite(Number(webcam.altitudeM)) ? ` · ${Math.round(Number(webcam.altitudeM))} m` : '';
+      const preview = imageUrl
+        ? `<button class="webcam-popup-preview" type="button" data-webcam-preview="${escapeHtml(key)}" aria-label="Webcam-Bild vergrößern"><img src="${escapeHtml(imageUrl)}" alt="${escapeHtml(webcam.name || 'Webcam')}" loading="lazy"></button>`
+        : '';
+      const pageUrl = webcamPageUrl(webcam);
+      const link = pageUrl
+        ? `<a href="${escapeHtml(pageUrl)}" target="_blank" rel="noopener noreferrer">Webcam-Seite ↗</a>`
+        : '';
+      return `<div class="webcam-popup">${preview}<strong>${escapeHtml(webcam.name || 'Webcam')}</strong><span>${escapeHtml(item.name)}${escapeHtml(elevation)}</span>${link}</div>`;
+    }
+    webcamToggleButton.addEventListener('click', () => {
+      webcamsEnabled = !webcamsEnabled;
+      updateWebcamLayerVisibility();
+    });
     const filterState = {
       query: '',
       regionId: '',
       availability: new Set(),
       freshness: new Set(),
-      trailsOnly: false
+      trailsOnly: false,
+      webcamsOnly: false
     };
     let pendingFilteredMapFit = false;
     const filterPanel = document.getElementById('resort-filter-panel');
@@ -580,6 +820,7 @@
     const mobileFilterClear = document.getElementById('mobile-filter-clear');
     const filterRegion = document.getElementById('filter-region');
     const filterTrailsOnly = document.getElementById('filter-trails-only');
+    const filterWebcamsOnly = document.getElementById('filter-webcams-only');
     const activeFilterChips = document.getElementById('active-filter-chips');
     const filterEmptyState = document.getElementById('filter-empty-state');
     const availabilityValues = ['open', 'partial', 'closed', 'unknown'];
@@ -645,6 +886,8 @@
     map.getPane('redMarkersPane').style.zIndex = '640';
     map.createPane('greenMarkersPane');
     map.getPane('greenMarkersPane').style.zIndex = '650';
+    map.createPane('webcamMarkersPane');
+    map.getPane('webcamMarkersPane').style.zIndex = '655';
     map.getPane('tooltipPane').style.zIndex = '660';
     let savedCenter = map.getCenter();
     let savedZoom = map.getZoom();
@@ -956,7 +1199,7 @@
     function getActiveFilterCount() {
       return Number(Boolean(filterState.query)) + Number(Boolean(filterState.regionId)) +
         Number(filterState.availability.size > 0) + Number(filterState.freshness.size > 0) +
-        Number(filterState.trailsOnly);
+        Number(filterState.trailsOnly) + Number(filterState.webcamsOnly);
     }
 
     function renderActiveFilterChips() {
@@ -979,8 +1222,12 @@
         clear: () => filterState.freshness.clear()
       });
       if (filterState.trailsOnly) chips.push({
-        label: 'Mit OSM-Loipen',
+        label: 'Mit Loipenverlauf',
         clear: () => { filterState.trailsOnly = false; }
+      });
+      if (filterState.webcamsOnly) chips.push({
+        label: 'Mit Webcams',
+        clear: () => { filterState.webcamsOnly = false; }
       });
 
       chips.forEach(({ label, clear, fitMap = false }) => {
@@ -1008,6 +1255,7 @@
       updateSearchClearButtons();
       filterRegion.value = filterState.regionId;
       filterTrailsOnly.checked = filterState.trailsOnly;
+      filterWebcamsOnly.checked = filterState.webcamsOnly;
       updateFilterChoiceButtons();
     }
 
@@ -1034,6 +1282,7 @@
       if (filterState.availability.size && !filterState.availability.has(item.availability)) return false;
       if (filterState.freshness.size && !filterState.freshness.has(item.freshnessClass)) return false;
       if (filterState.trailsOnly && !availableTrailIds.has(item.id)) return false;
+      if (filterState.webcamsOnly && !item.webcams?.length) return false;
       return true;
     }
 
@@ -1091,6 +1340,7 @@
         else if (!regionVisible && map.hasLayer(layer)) map.removeLayer(layer);
       });
       updateTrailLayerVisibility();
+      updateWebcamLayerVisibility();
       updateFilterCounts(filteredItems);
       filterEmptyState.hidden = filteredItems.length > 0;
       if (fitMap) {
@@ -1165,6 +1415,10 @@
         filterState.trailsOnly = filterTrailsOnly.checked;
         applyFilters();
       });
+      filterWebcamsOnly.addEventListener('change', () => {
+        filterState.webcamsOnly = filterWebcamsOnly.checked;
+        applyFilters();
+      });
       filterPanel.addEventListener('click', event => {
         const button = event.target.closest('[data-filter-group][data-filter-value]');
         if (!button) return;
@@ -1193,6 +1447,7 @@
         filterState.availability.clear();
         filterState.freshness.clear();
         filterState.trailsOnly = false;
+        filterState.webcamsOnly = false;
         syncFilterControls();
         applyFilters({ fitMap: true });
       };
@@ -1247,6 +1502,7 @@
       expandedRowId = item.id;
       row.setAttribute('aria-expanded', 'true');
       detailRow.hidden = false;
+      detailRow.querySelectorAll('[data-webcam-carousel]').forEach(gallery => gallery.refreshWebcamCarousel?.());
       if (window.innerWidth <= 768) {
         mobileInfo.selectedItem = item;
         savedCenter = L.latLng(item.lat, item.lng);
@@ -1312,6 +1568,33 @@
       });
 
       markers[item.id] = marker;
+      (Array.isArray(item.webcams) ? item.webcams : []).forEach((webcam, index) => {
+        const key = webcamKey(item, webcam, index);
+        webcamLookup.set(key, { item, webcam });
+        const latitude = Number(webcam.lat);
+        const longitude = Number(webcam.lng);
+        const position = Number.isFinite(latitude) && latitude >= -90 && latitude <= 90 && Number.isFinite(longitude) && longitude >= -180 && longitude <= 180
+          ? [latitude, longitude]
+          : [item.lat, item.lng];
+        const webcamMarker = L.marker(position, {
+          pane: 'webcamMarkersPane',
+          icon: L.divIcon({ className: 'webcam-marker-shell', html: '<span class="webcam-marker-icon" aria-hidden="true"><svg class="webcam-camera-icon" viewBox="0 0 24 24"><path d="M14.5 4h-5L8 7H4v13h16V7h-4l-1.5-3Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><circle cx="12" cy="13" r="3" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>', iconSize: [31, 31], iconAnchor: [15.5, 15.5] }),
+          title: webcam.name || `Webcam ${item.name}`,
+          keyboard: true
+        });
+        webcamMarker.bindPopup(renderWebcamPopup(item, webcam, key), { maxWidth: 220, closeButton: true });
+        webcamMarker.on('popupopen', event => {
+          const previewButton = event.popup.getElement()?.querySelector('[data-webcam-preview]');
+          if (previewButton) {
+            previewButton.querySelector('img')?.addEventListener('error', () => { previewButton.hidden = true; }, { once: true });
+            previewButton.addEventListener('click', () => openWebcamLightbox(item, webcam, previewButton));
+          }
+        });
+        webcamMarker.on('click', () => {
+          if (window.innerWidth <= 768) openWebcamLightbox(item, webcam, webcamMarker.getElement() || webcamToggleButton);
+        });
+        webcamMarkers.push({ item, marker: webcamMarker });
+      });
 
       marker.on('click', () => {
         loadResortTrails(item.id);
@@ -1367,9 +1650,7 @@
         .sort((a, b) => Number(a.tier || 99) - Number(b.tier || 99))[0];
       const sourceName = item.sourceName || fallbackSource?.label || '';
       const sourceUrl = item.sourceUrl || fallbackSource?.url || '';
-      const webcamHtml = item.webcamUrl
-        ? `<a href="${escapeHtml(item.webcamUrl)}" target="_blank" rel="noopener noreferrer">Webcam</a>`
-        : '';
+      const webcamGalleryHtml = renderWebcamGallery(item);
       const sourceHtml = sourceName && sourceUrl
         ? `<span><strong>Quelle:</strong> <a class="accordion-source" href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(sourceName)}</a></span>`
         : '';
@@ -1382,15 +1663,17 @@
       detailRow.innerHTML = `
         <td class="accordion-detail-cell" colspan="2">
           <div class="accordion-content">
-            <div class="accordion-panels">
-              <section class="accordion-section"><div class="accordion-heading"><h3>Alle Details &amp; Schneeinfo</h3><a class="nav-link mobile-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div>${detailList}</section>
-              <section class="accordion-section accordion-weather"><h3>3-Tage-Wetter</h3><div id="weather-full-${item.id}">${item.liveWeatherHtml || 'Live-Wetter wird geladen …'}</div></section>
-              <section class="accordion-section"><div class="accordion-heading"><h3>Datenstatus &amp; Links</h3><a class="nav-link desktop-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div><div class="accordion-data"><span><strong>Status:</strong> ${escapeHtml(item.status)}</span><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(item.freshnessLabel)}</span><span><strong>Update:</strong> ${escapeHtml(updatedFull)}</span>${checkedAtDisplay ? `<span><strong>Geprüft:</strong> ${escapeHtml(checkedAtDisplay)}</span>` : ''}${snowfall ? `<span>❄️ Schneefall: ${escapeHtml(snowfall)}</span>` : ''}${sourceHtml}${webcamHtml ? `<span>${webcamHtml}</span>` : ''}</div></section>
+            <div class="accordion-panels${item.webcams?.length ? ' has-webcams' : ''}">
+              <section class="accordion-section accordion-details"><div class="accordion-heading"><h3>Alle Details &amp; Schneeinfo</h3><a class="nav-link mobile-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div>${detailList}</section>
+              <section class="accordion-section accordion-status"><div class="accordion-heading"><h3>Datenstatus &amp; Links</h3><a class="nav-link desktop-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div><div class="accordion-data"><span><strong>Status:</strong> ${escapeHtml(item.status)}</span><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(item.freshnessLabel)}</span><span><strong>Update:</strong> ${escapeHtml(updatedFull)}</span>${checkedAtDisplay ? `<span><strong>Geprüft:</strong> ${escapeHtml(checkedAtDisplay)}</span>` : ''}${snowfall ? `<span>❄️ Schneefall: ${escapeHtml(snowfall)}</span>` : ''}${sourceHtml}</div></section>
+      <section class="accordion-section accordion-weather"><h3>Loipen-Wetter</h3><div id="weather-full-${item.id}">${item.liveWeatherHtml || 'Live-Wetter wird geladen …'}</div></section>
+              ${webcamGalleryHtml}
             </div>
             <button class="show-on-map-mobile" type="button" data-show-on-map="${escapeHtml(item.id)}">🗺️ Auf Karte zeigen</button>
           </div>
         </td>
       `;
+      detailRow.querySelectorAll('[data-webcam-carousel]').forEach(initializeWebcamCarousel);
 
       tr.addEventListener('mouseenter', () => {
         loadResortTrails(item.id);
@@ -1426,6 +1709,13 @@
           pinSelectedArea(item, true);
         }
       });
+      detailRow.querySelectorAll('[data-webcam-preview]').forEach(button => {
+        button.querySelector('img')?.addEventListener('error', () => { button.hidden = true; }, { once: true });
+        button.addEventListener('click', () => {
+          const camera = webcamLookup.get(button.dataset.webcamPreview);
+          if (camera) openWebcamLightbox(camera.item, camera.webcam, button);
+        });
+      });
 
       tbody.appendChild(tr);
       tbody.appendChild(detailRow);
@@ -1455,6 +1745,7 @@
     fitVisibleBounds();
     map.on('zoomend', () => {
       updateTrailLayerVisibility();
+      updateWebcamLayerVisibility();
       if (map.getZoom() < 11) return;
       const bounds = map.getBounds();
       merged.forEach(item => {
@@ -1462,7 +1753,9 @@
         if (marker && map.hasLayer(marker) && bounds.contains(marker.getLatLng())) loadResortTrails(item.id);
       });
     });
+    map.on('moveend', updateWebcamLayerVisibility);
     if (map.getZoom() >= 11) map.fire('zoomend');
+    updateWebcamLayerVisibility();
     loadLiveWeather(merged, markers, mobileInfo);
   }
 
@@ -1487,7 +1780,7 @@
       longitude: items.map(item => item.lng).join(','),
       daily: 'weather_code,temperature_2m_min,temperature_2m_max,precipitation_sum',
       timezone: 'Europe/Berlin',
-      forecast_days: '3'
+      forecast_days: '4'
     });
     const url = `https://api.open-meteo.com/v1/forecast?${params.toString()}`;
 
@@ -1511,7 +1804,7 @@
           }
 
           const daily = weather.daily;
-          if (!Array.isArray(daily.time) || daily.time.length < 3) {
+          if (!Array.isArray(daily.time) || daily.time.length < 4) {
             item.liveWeatherHtml = 'Live-Wetter nicht verfügbar';
             if (todayCell) todayCell.textContent = '–';
             if (fullCell) fullCell.textContent = 'Live-Wetter nicht verfügbar';
@@ -1519,7 +1812,7 @@
             return;
           }
 
-          const daysMarkup = daily.time.slice(0, 3).map((date, dayIndex) => {
+          const daysMarkup = daily.time.slice(0, 4).map((date, dayIndex) => {
             const min = formatTemperature(daily.temperature_2m_min?.[dayIndex]);
             const max = formatTemperature(daily.temperature_2m_max?.[dayIndex]);
             const precipitation = formatMillimeters(daily.precipitation_sum?.[dayIndex]);
