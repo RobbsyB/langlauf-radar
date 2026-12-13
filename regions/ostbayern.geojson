@@ -575,6 +575,39 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.035818,
+          49.879583
+        ]
+      },
+      "properties": {
+        "id": "steinwald",
+        "featureType": "resort",
+        "name": "Skilanglaufzentrum Steinwald",
+        "sortOrder": 21,
+        "defaultUrl": "https://steinwald-urlaub.de/langlauf",
+        "sources": [
+          {
+            "url": "https://steinwald-urlaub.de/langlauf",
+            "tier": 1,
+            "label": "Steinwald Urlaub",
+            "requiresBrowser": true,
+            "resortIds": [
+              "steinwald"
+            ]
+          },
+          {
+            "url": "https://www.loipenberichte.de/oberpfalz/berichte/steinwald",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
     }
   ]
 }

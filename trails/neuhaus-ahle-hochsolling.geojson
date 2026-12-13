@@ -1,0 +1,981 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.5517272,
+            51.7705026
+          ],
+          [
+            9.5517668,
+            51.7705728
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "neuhaus-ahle-hochsolling",
+        "name": "Mittelbergstraße",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.5671214,
+            51.7986684
+          ],
+          [
+            9.5670032,
+            51.7987295
+          ],
+          [
+            9.5665574,
+            51.7988364
+          ],
+          [
+            9.5664524,
+            51.7988616
+          ],
+          [
+            9.5663241,
+            51.7988923
+          ],
+          [
+            9.564857,
+            51.7992283
+          ],
+          [
+            9.5646134,
+            51.7992592
+          ],
+          [
+            9.5641726,
+            51.7993152
+          ],
+          [
+            9.5636963,
+            51.7993523
+          ],
+          [
+            9.5631762,
+            51.7993725
+          ],
+          [
+            9.5626299,
+            51.7993647
+          ],
+          [
+            9.5622227,
+            51.7993451
+          ],
+          [
+            9.5618132,
+            51.7992859
+          ],
+          [
+            9.5612563,
+            51.799133
+          ],
+          [
+            9.5606306,
+            51.7989153
+          ],
+          [
+            9.5603974,
+            51.7988048
+          ],
+          [
+            9.5602701,
+            51.7987517
+          ],
+          [
+            9.5589506,
+            51.7967178
+          ],
+          [
+            9.5583438,
+            51.7957658
+          ],
+          [
+            9.5576672,
+            51.7948591
+          ],
+          [
+            9.5563008,
+            51.7930935
+          ],
+          [
+            9.5551181,
+            51.7915492
+          ],
+          [
+            9.5539415,
+            51.7900625
+          ],
+          [
+            9.5522683,
+            51.7884443
+          ],
+          [
+            9.5521058,
+            51.7882915
+          ],
+          [
+            9.5505975,
+            51.7868726
+          ],
+          [
+            9.5492153,
+            51.7855625
+          ],
+          [
+            9.5477525,
+            51.7841761
+          ],
+          [
+            9.5448436,
+            51.7814246
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "neuhaus-ahle-hochsolling",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.5455506,
+            51.7811217
+          ],
+          [
+            9.5458145,
+            51.7810845
+          ],
+          [
+            9.5460642,
+            51.7810671
+          ],
+          [
+            9.5462818,
+            51.7810886
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "neuhaus-ahle-hochsolling",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.570231,
+            51.7966319
+          ],
+          [
+            9.5697801,
+            51.7969374
+          ],
+          [
+            9.568731,
+            51.7976008
+          ],
+          [
+            9.5672376,
+            51.7986187
+          ],
+          [
+            9.5671214,
+            51.7986684
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "neuhaus-ahle-hochsolling",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.5599164,
+            51.7869567
+          ],
+          [
+            9.5600908,
+            51.7870916
+          ],
+          [
+            9.5602524,
+            51.7871917
+          ],
+          [
+            9.5613808,
+            51.7879987
+          ],
+          [
+            9.5634024,
+            51.7895294
+          ],
+          [
+            9.5639586,
+            51.7898526
+          ],
+          [
+            9.5644966,
+            51.7902003
+          ],
+          [
+            9.5652175,
+            51.7908319
+          ],
+          [
+            9.5656281,
+            51.7912493
+          ],
+          [
+            9.5661373,
+            51.7921067
+          ],
+          [
+            9.5667347,
+            51.7927258
+          ],
+          [
+            9.5670872,
+            51.7930029
+          ],
+          [
+            9.5676151,
+            51.7932795
+          ],
+          [
+            9.5684008,
+            51.7937012
+          ],
+          [
+            9.5690493,
+            51.7941834
+          ],
+          [
+            9.569712,
+            51.7951021
+          ],
+          [
+            9.5701661,
+            51.7957881
+          ],
+          [
+            9.5701894,
+            51.7958234
+          ],
+          [
+            9.570231,
+            51.7966319
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "neuhaus-ahle-hochsolling",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.5462818,
+            51.7810886
+          ],
+          [
+            9.5465889,
+            51.7811904
+          ],
+          [
+            9.5477001,
+            51.7817016
+          ],
+          [
+            9.5480445,
+            51.7818053
+          ],
+          [
+            9.5484192,
+            51.7818979
+          ],
+          [
+            9.5489659,
+            51.7820534
+          ],
+          [
+            9.5498606,
+            51.78244
+          ],
+          [
+            9.5503163,
+            51.7826234
+          ],
+          [
+            9.5525121,
+            51.7835073
+          ],
+          [
+            9.5526544,
+            51.7835646
+          ],
+          [
+            9.5545328,
+            51.7843871
+          ],
+          [
+            9.5556625,
+            51.7849071
+          ],
+          [
+            9.5578493,
+            51.7858492
+          ],
+          [
+            9.5589206,
+            51.7863066
+          ],
+          [
+            9.5590426,
+            51.7863904
+          ],
+          [
+            9.5594826,
+            51.7866656
+          ],
+          [
+            9.5597172,
+            51.786816
+          ],
+          [
+            9.5599164,
+            51.7869567
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "neuhaus-ahle-hochsolling",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.5519754,
+            51.7710311
+          ],
+          [
+            9.5519982,
+            51.7710811
+          ],
+          [
+            9.5521091,
+            51.7714533
+          ],
+          [
+            9.5522188,
+            51.7717127
+          ],
+          [
+            9.5523655,
+            51.7719313
+          ],
+          [
+            9.5525346,
+            51.7721428
+          ],
+          [
+            9.5530059,
+            51.7725726
+          ],
+          [
+            9.553983,
+            51.7734483
+          ],
+          [
+            9.5542565,
+            51.7737097
+          ],
+          [
+            9.554355,
+            51.7737857
+          ],
+          [
+            9.5549239,
+            51.7746378
+          ],
+          [
+            9.555397,
+            51.7753397
+          ],
+          [
+            9.5566292,
+            51.7770715
+          ],
+          [
+            9.5577781,
+            51.777928
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "neuhaus-ahle-hochsolling",
+        "name": "Mittelbergstraße",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.5518258,
+            51.7707024
+          ],
+          [
+            9.5519754,
+            51.7710311
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "neuhaus-ahle-hochsolling",
+        "name": "Mittelbergstraße",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.5517668,
+            51.7705728
+          ],
+          [
+            9.5518258,
+            51.7707024
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "neuhaus-ahle-hochsolling",
+        "name": "Mittelbergstraße",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.5810977,
+            51.7742505
+          ],
+          [
+            9.581144,
+            51.7741392
+          ],
+          [
+            9.5814895,
+            51.7739677
+          ],
+          [
+            9.5840093,
+            51.7733927
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "neuhaus-ahle-hochsolling",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.5810977,
+            51.7742505
+          ],
+          [
+            9.581482,
+            51.774392
+          ],
+          [
+            9.58242,
+            51.774789
+          ],
+          [
+            9.582835,
+            51.775012
+          ],
+          [
+            9.583152,
+            51.775278
+          ],
+          [
+            9.58327,
+            51.775401
+          ],
+          [
+            9.583363,
+            51.775532
+          ],
+          [
+            9.583452,
+            51.775712
+          ],
+          [
+            9.583536,
+            51.775973
+          ],
+          [
+            9.583674,
+            51.776925
+          ],
+          [
+            9.583675,
+            51.777258
+          ],
+          [
+            9.583757,
+            51.777943
+          ],
+          [
+            9.583804,
+            51.779441
+          ],
+          [
+            9.5839004,
+            51.7800946
+          ],
+          [
+            9.583939,
+            51.780356
+          ],
+          [
+            9.5840156,
+            51.7807536
+          ],
+          [
+            9.5839485,
+            51.780971
+          ],
+          [
+            9.583903,
+            51.7811087
+          ],
+          [
+            9.5839271,
+            51.7813244
+          ],
+          [
+            9.5839807,
+            51.7816231
+          ],
+          [
+            9.5839432,
+            51.7820761
+          ],
+          [
+            9.5838761,
+            51.78232
+          ],
+          [
+            9.5836946,
+            51.7829928
+          ],
+          [
+            9.5834154,
+            51.7838849
+          ],
+          [
+            9.583396,
+            51.783947
+          ],
+          [
+            9.583301,
+            51.784306
+          ],
+          [
+            9.5832217,
+            51.7846281
+          ],
+          [
+            9.5831992,
+            51.784947
+          ],
+          [
+            9.5832257,
+            51.7852205
+          ],
+          [
+            9.5832726,
+            51.7854014
+          ],
+          [
+            9.5834215,
+            51.7856395
+          ],
+          [
+            9.5836481,
+            51.7859389
+          ],
+          [
+            9.5837487,
+            51.7860592
+          ],
+          [
+            9.5839003,
+            51.7861887
+          ],
+          [
+            9.5841765,
+            51.786401
+          ],
+          [
+            9.584485,
+            51.7865977
+          ],
+          [
+            9.584863,
+            51.786826
+          ],
+          [
+            9.586104,
+            51.787515
+          ],
+          [
+            9.586367,
+            51.787669
+          ],
+          [
+            9.586565,
+            51.787812
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "neuhaus-ahle-hochsolling",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.5806591,
+            51.77418
+          ],
+          [
+            9.5809283,
+            51.7742082
+          ],
+          [
+            9.5810977,
+            51.7742505
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "neuhaus-ahle-hochsolling",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.5840093,
+            51.7733927
+          ],
+          [
+            9.5861613,
+            51.7769893
+          ],
+          [
+            9.5863447,
+            51.7772957
+          ],
+          [
+            9.5868608,
+            51.778667
+          ],
+          [
+            9.5870875,
+            51.7797954
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "neuhaus-ahle-hochsolling",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.586565,
+            51.787812
+          ],
+          [
+            9.5878779,
+            51.7881831
+          ],
+          [
+            9.589473,
+            51.7883021
+          ],
+          [
+            9.5899155,
+            51.7883471
+          ],
+          [
+            9.5900841,
+            51.7883414
+          ],
+          [
+            9.5902387,
+            51.7883133
+          ],
+          [
+            9.5908547,
+            51.7880491
+          ],
+          [
+            9.5911588,
+            51.7879425
+          ],
+          [
+            9.5915441,
+            51.7877916
+          ],
+          [
+            9.5916746,
+            51.7877402
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "neuhaus-ahle-hochsolling",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.5972304,
+            51.7855521
+          ],
+          [
+            9.5933044,
+            51.7839761
+          ],
+          [
+            9.5931108,
+            51.7838656
+          ],
+          [
+            9.5930886,
+            51.7838444
+          ],
+          [
+            9.5929081,
+            51.783672
+          ],
+          [
+            9.5913425,
+            51.7817279
+          ],
+          [
+            9.5912308,
+            51.7815892
+          ],
+          [
+            9.5905211,
+            51.7810362
+          ],
+          [
+            9.589406,
+            51.780216
+          ],
+          [
+            9.5892088,
+            51.779682
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "neuhaus-ahle-hochsolling",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.5870875,
+            51.7797954
+          ],
+          [
+            9.5871477,
+            51.7797897
+          ],
+          [
+            9.5887765,
+            51.7796348
+          ],
+          [
+            9.5892134,
+            51.7796101
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "neuhaus-ahle-hochsolling",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.5916746,
+            51.7877402
+          ],
+          [
+            9.5926205,
+            51.7873677
+          ],
+          [
+            9.5938125,
+            51.7868982
+          ],
+          [
+            9.5938908,
+            51.7868674
+          ],
+          [
+            9.5972304,
+            51.7855521
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "neuhaus-ahle-hochsolling",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    }
+  ]
+}

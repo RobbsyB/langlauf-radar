@@ -668,6 +668,176 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.770411,
+          46.986551
+        ]
+      },
+      "properties": {
+        "id": "hoehenloipe-schoenfeld",
+        "featureType": "resort",
+        "name": "Höhenloipen Schönfeld",
+        "sortOrder": 23,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus"
+            ]
+          },
+          {
+            "url": "https://www.loipenberichte.de/salzburg/berichte/hoehenloipen-schoenfeld-perfekt",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.857226,
+          47.184982
+        ]
+      },
+      "properties": {
+        "id": "prebersee-hohenloipe",
+        "featureType": "resort",
+        "name": "Höhenloipe Preber",
+        "sortOrder": 24,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus"
+            ]
+          },
+          {
+            "url": "https://www.loipenberichte.de/salzburg/berichte/prebersee-hoehenloipe",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.731037,
+          47.187468
+        ]
+      },
+      "properties": {
+        "id": "hoehenloipe-lignitz",
+        "featureType": "resort",
+        "name": "Beschneite Höhenloipe Lignitz",
+        "sortOrder": 25,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus"
+            ]
+          },
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenuebersicht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "allowsUndatedClosure": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus"
+            ]
+          },
+          {
+            "url": "https://www.loipenberichte.de/salzburg/berichte/hoehenloipe-lignitz-schwaechelt",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.507516,
+          47.151952
+        ]
+      },
+      "properties": {
+        "id": "murtalloipe-zederhaus",
+        "featureType": "resort",
+        "name": "Murtalloipe und Zederhauser Loipe",
+        "sortOrder": 26,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus"
+            ]
+          },
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenuebersicht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "allowsUndatedClosure": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus"
+            ]
+          },
+          {
+            "url": "https://www.loipenberichte.de/salzburg/berichte/murtalloipe-richtung-zederhaus",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
     }
   ]
 }

@@ -379,6 +379,35 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.039524,
+          47.69201
+        ]
+      },
+      "properties": {
+        "id": "isnyer-skistadion",
+        "featureType": "resort",
+        "name": "Langlaufstadion Isny",
+        "sortOrder": 34,
+        "defaultUrl": "https://www.isny.de/freizeit-urlaub/wintersport/schneehoehen-loipenbericht.html",
+        "sources": [
+          {
+            "url": "https://www.isny.de/freizeit-urlaub/wintersport/schneehoehen-loipenbericht.html",
+            "tier": 1,
+            "label": "Isny Loipenbericht"
+          },
+          {
+            "url": "https://www.loipenberichte.de/allgaeu/berichte/top-bedingungen-im-isnyer-skistadion",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
     }
   ]
 }

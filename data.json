@@ -1465,7 +1465,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "ochsenkopf",
+      "id": "steinwald",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1485,7 +1485,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "notschrei",
+      "id": "ochsenkopf",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1505,7 +1505,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "schonach_schoenwald",
+      "id": "notschrei",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1525,7 +1525,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "hinterzarten_titisee",
+      "id": "schonach_schoenwald",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1545,7 +1545,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "bernau_schwarzwald",
+      "id": "hinterzarten_titisee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1565,7 +1565,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "lenzkirch_schluchsee",
+      "id": "bernau_schwarzwald",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1585,7 +1585,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "torfhaus_oderbrueck",
+      "id": "lenzkirch_schluchsee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1605,7 +1605,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "altenau_dammhaus",
+      "id": "torfhaus_oderbrueck",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1625,7 +1625,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "westfeld",
+      "id": "altenau_dammhaus",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1645,7 +1645,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "willingen",
+      "id": "westfeld",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1665,7 +1665,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "rotes_moor",
+      "id": "willingen",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1685,7 +1685,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "doebraberg",
+      "id": "rotes_moor",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1705,7 +1705,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "goesmes-walberngruen",
+      "id": "doebraberg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1725,7 +1725,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "freudenstadt",
+      "id": "goesmes-walberngruen",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1745,7 +1745,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "oberstdorf_nordic_zentrum",
+      "id": "freudenstadt",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1765,7 +1765,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "balderschwang",
+      "id": "sonnenberg-harz",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1785,7 +1785,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "hochhaedrich",
+      "id": "neuhaus-ahle-hochsolling",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1805,7 +1805,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "nesselwang_pfronten",
+      "id": "reisenbach",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1825,7 +1825,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "fuessen_schwangau",
+      "id": "hoher-meissner",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1845,7 +1845,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "lenggries_jachenau",
+      "id": "heubergloipen",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1865,7 +1865,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "tegernsee_kreuth",
+      "id": "golfplatz-loipe-sonnenbuehl",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1885,7 +1885,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "aschauerweiher",
+      "id": "taufstein-loipen",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1905,7 +1905,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "nauders-reschenpass",
+      "id": "aulemer-kreuz-loipe",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1925,7 +1925,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "pinzga-loipe-zell-am-see-kaprun",
+      "id": "stuebenwasenspur",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1945,7 +1945,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "saalfelden-leogang",
+      "id": "albrechtsplatz",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1965,7 +1965,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "altenmarkt-zauchensee",
+      "id": "hesseberg-loipe",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1985,7 +1985,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "joglland-st-jakob-im-walde",
+      "id": "hohe-poehn-usseln",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2005,7 +2005,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "nordisches-zentrum-goms",
+      "id": "oberstdorf_nordic_zentrum",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2025,7 +2025,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "val-muestair",
+      "id": "balderschwang",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2045,7 +2045,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "engstligenalp",
+      "id": "hochhaedrich",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2065,7 +2065,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "gstaad-saanenland",
+      "id": "nesselwang_pfronten",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2085,7 +2085,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "lenk-im-simmental",
+      "id": "fuessen_schwangau",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2105,7 +2105,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "realp-andermatt",
+      "id": "lenggries_jachenau",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2125,7 +2125,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "studen-ybrig",
+      "id": "tegernsee_kreuth",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2145,7 +2145,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "espace-nordique-col-des-mosses",
+      "id": "aschauerweiher",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2165,11 +2165,371 @@
       "webcamUrl": ""
     },
     {
-      "id": "crans-montana",
+      "id": "isnyer-skistadion",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
       "displayOrder": 104,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "nauders-reschenpass",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 105,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "pinzga-loipe-zell-am-see-kaprun",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 106,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "saalfelden-leogang",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 107,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "altenmarkt-zauchensee",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 108,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "joglland-st-jakob-im-walde",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 109,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "hoehenloipe-schoenfeld",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 110,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "prebersee-hohenloipe",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 111,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "hoehenloipe-lignitz",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 112,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "murtalloipe-zederhaus",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 113,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "nordisches-zentrum-goms",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 114,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "val-muestair",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 115,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "engstligenalp",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 116,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "gstaad-saanenland",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 117,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "lenk-im-simmental",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 118,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "realp-andermatt",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 119,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "studen-ybrig",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 120,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "espace-nordique-col-des-mosses",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 121,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "crans-montana",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 122,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",
@@ -2191,7 +2551,7 @@
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
-      "displayOrder": 105,
+      "displayOrder": 123,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",
@@ -2211,7 +2571,7 @@
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
-      "displayOrder": 106,
+      "displayOrder": 124,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",
@@ -2231,7 +2591,7 @@
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
-      "displayOrder": 107,
+      "displayOrder": 125,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",
@@ -2251,7 +2611,7 @@
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
-      "displayOrder": 108,
+      "displayOrder": 126,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",
@@ -2271,7 +2631,7 @@
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
-      "displayOrder": 109,
+      "displayOrder": 127,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",
@@ -2291,7 +2651,7 @@
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
-      "displayOrder": 110,
+      "displayOrder": 128,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",

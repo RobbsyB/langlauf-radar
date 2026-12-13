@@ -555,6 +555,304 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.514079,
+          51.760554
+        ]
+      },
+      "properties": {
+        "id": "sonnenberg-harz",
+        "featureType": "resort",
+        "name": "Langlaufzentrum Sonnenberg",
+        "sortOrder": 47,
+        "defaultUrl": "https://www.loipenberichte.de/harz/berichte/llz-sonnenberg-c5fa2598-8982-4675-8344-7eba82e3253e",
+        "sources": [
+          {
+            "url": "https://www.loipenberichte.de/harz/berichte/llz-sonnenberg-c5fa2598-8982-4675-8344-7eba82e3253e",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.521305,
+          51.755353
+        ]
+      },
+      "properties": {
+        "id": "neuhaus-ahle-hochsolling",
+        "featureType": "resort",
+        "name": "Ahle-Loipe 6 Neuhaus",
+        "sortOrder": 48,
+        "defaultUrl": "https://www.loipenberichte.de/hochsolling/berichte/neuhaus-ahle-loipe-6-ein-traum-in-weiss-blau",
+        "sources": [
+          {
+            "url": "https://www.loipenberichte.de/hochsolling/berichte/neuhaus-ahle-loipe-6-ein-traum-in-weiss-blau",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.124648,
+          49.504233
+        ]
+      },
+      "properties": {
+        "id": "reisenbach",
+        "featureType": "resort",
+        "name": "Langlaufloipen Reisenbach",
+        "sortOrder": 49,
+        "defaultUrl": "https://tv-reisenbach.de/langlauf",
+        "sources": [
+          {
+            "url": "https://tv-reisenbach.de/langlauf",
+            "tier": 1,
+            "label": "TV Reisenbach"
+          },
+          {
+            "url": "https://www.loipenberichte.de/odenwald/berichte/reisenbach-erneut-ganz-gut",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.856249,
+          51.209194
+        ]
+      },
+      "properties": {
+        "id": "hoher-meissner",
+        "featureType": "resort",
+        "name": "Frau-Holle-Loipe Hoher Meißner",
+        "sortOrder": 50,
+        "defaultUrl": "https://naturparkfrauholle.land/tourismus/aktiv-unterwegs-sein/wintersport/schneebericht",
+        "sources": [
+          {
+            "url": "https://naturparkfrauholle.land/tourismus/aktiv-unterwegs-sein/wintersport/schneebericht",
+            "tier": 1,
+            "label": "Frau-Holle-Land"
+          },
+          {
+            "url": "https://www.loipenberichte.de/hoher-meissner/berichte/hoher-meissner-ganz-gemuetlich",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.89068,
+          48.112953
+        ]
+      },
+      "properties": {
+        "id": "heubergloipen",
+        "featureType": "resort",
+        "name": "Heubergloipen",
+        "sortOrder": 51,
+        "defaultUrl": "https://www.loipenberichte.de/schwaebische-alb/berichte/heubergloipen",
+        "sources": [
+          {
+            "url": "https://www.loipenberichte.de/schwaebische-alb/berichte/heubergloipen",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.21608,
+          48.384781
+        ]
+      },
+      "properties": {
+        "id": "golfplatz-loipe-sonnenbuehl",
+        "featureType": "resort",
+        "name": "Golfplatzloipe Sonnenbühl",
+        "sortOrder": 52,
+        "defaultUrl": "https://www.loipenberichte.de/schwaebische-alb/berichte/golfplatz-loipe-sonnenbuehl-schwaebische-alb",
+        "sources": [
+          {
+            "url": "https://www.loipenberichte.de/schwaebische-alb/berichte/golfplatz-loipe-sonnenbuehl-schwaebische-alb",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.238383,
+          50.517206
+        ]
+      },
+      "properties": {
+        "id": "taufstein-loipen",
+        "featureType": "resort",
+        "name": "Taufsteinloipen",
+        "sortOrder": 53,
+        "defaultUrl": "https://www.loipenberichte.de/vogelsberg/berichte/taufstein-loipen",
+        "sources": [
+          {
+            "url": "https://www.loipenberichte.de/vogelsberg/berichte/taufstein-loipen",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.087797,
+          47.827075
+        ]
+      },
+      "properties": {
+        "id": "aulemer-kreuz-loipe",
+        "featureType": "resort",
+        "name": "Äulemer-Kreuz-Loipe",
+        "sortOrder": 54,
+        "defaultUrl": "https://www.loipenberichte.de/schwarzwald/berichte/aeulemer-kreuz-loipe-und-verbindung-zum-caritashaus",
+        "sources": [
+          {
+            "url": "https://www.loipenberichte.de/schwarzwald/berichte/aeulemer-kreuz-loipe-und-verbindung-zum-caritashaus",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.971567,
+          47.867402
+        ]
+      },
+      "properties": {
+        "id": "stuebenwasenspur",
+        "featureType": "resort",
+        "name": "Stübenwasenspur",
+        "sortOrder": 55,
+        "defaultUrl": "https://www.loipenberichte.de/schwarzwald/berichte/stuebenwasenspur-bildernachtrag",
+        "sources": [
+          {
+            "url": "https://www.loipenberichte.de/schwarzwald/berichte/stuebenwasenspur-bildernachtrag",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.426126,
+          51.139747
+        ]
+      },
+      "properties": {
+        "id": "albrechtsplatz",
+        "featureType": "resort",
+        "name": "Albrechtsplatzloipe",
+        "sortOrder": 56,
+        "defaultUrl": "https://www.loipenberichte.de/sauerland/berichte/gute-bedingungen-am-albrechtsplatz",
+        "sources": [
+          {
+            "url": "https://www.loipenberichte.de/sauerland/berichte/gute-bedingungen-am-albrechtsplatz",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.660639,
+          51.208417
+        ]
+      },
+      "properties": {
+        "id": "hesseberg-loipe",
+        "featureType": "resort",
+        "name": "Hesseberg-Loipe",
+        "sortOrder": 57,
+        "defaultUrl": "https://www.loipenberichte.de/sauerland/berichte/hesseberg-loipe-gut-in-schuss",
+        "sources": [
+          {
+            "url": "https://www.loipenberichte.de/sauerland/berichte/hesseberg-loipe-gut-in-schuss",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.665754,
+          51.281577
+        ]
+      },
+      "properties": {
+        "id": "hohe-poehn-usseln",
+        "featureType": "resort",
+        "name": "Hohe-Pöhn-Loipe",
+        "sortOrder": 58,
+        "defaultUrl": "https://www.loipenberichte.de/sauerland/berichte/hohe-poehn-usseln-upland",
+        "sources": [
+          {
+            "url": "https://www.loipenberichte.de/sauerland/berichte/hohe-poehn-usseln-upland",
+            "tier": 2,
+            "label": "Loipenberichte"
+          }
+        ]
+      }
     }
   ]
 }
