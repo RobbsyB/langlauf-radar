@@ -170,7 +170,8 @@
           {
             "url": "https://engstligenalp.ch/winter/betriebsinfo/",
             "tier": 1,
-            "label": "Engstligenalp"
+            "label": "Engstligenalp",
+            "requiresBrowser": true
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.4494571&mlon=7.5651476#map=16/46.4494571/7.5651476",
@@ -344,7 +345,8 @@
           {
             "url": "https://www.studen-sz.ch/#entdecken",
             "tier": 1,
-            "label": "Ybrig"
+            "label": "Ybrig",
+            "requiresBrowser": true
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=47.0742334&mlon=8.8362961#map=16/47.0742334/8.8362961",
