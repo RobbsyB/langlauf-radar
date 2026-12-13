@@ -293,7 +293,8 @@
           {
             "url": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
             "tier": 1,
-            "label": "Ratschings"
+            "label": "Ratschings",
+            "requiresBrowser": true
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.9229216&mlon=11.2805885#map=16/46.9229216/11.2805885",
@@ -322,7 +323,9 @@
           {
             "url": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
             "tier": 1,
-            "label": "Ratschings"
+            "label": "Ratschings",
+            "requiresBrowser": true,
+            "allowsUndatedClosure": true
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.8679103&mlon=11.2542012#map=16/46.8679103/11.2542012",
@@ -473,7 +476,8 @@
           {
             "url": "https://www.livigno.eu/sci-fondo",
             "tier": 1,
-            "label": "Livigno"
+            "label": "Livigno",
+            "requiresBrowser": true
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.5366839&mlon=10.1371027#map=16/46.5366839/10.1371027",
