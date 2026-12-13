@@ -16,6 +16,29 @@
         "name": "Ruhpolding - Reit im Winkl - Inzell",
         "sortOrder": 22,
         "defaultUrl": "https://www.chiemsee-chiemgau.info/schneebericht",
+        "webcams": [
+          {
+            "id": "chiemgau-arena-ruhpolding",
+            "name": "Ruhpolding - Chiemgau Arena",
+            "lat": 47.7147222,
+            "lng": 12.6461111,
+            "pageUrl": "https://de.worldcam.eu/webcams/europe/germany/8487-ruhpolding-chiemgau-arena",
+            "coordinateSourceUrl": "https://de.worldcam.eu/webcams/europe/germany/8487-ruhpolding-chiemgau-arena",
+            "cameraEvidence": "Ruhpolding - Chiemgau Arena",
+            "coordinateEvidence": "Koordinaten 47°42'53\" N 12°38'46\" E"
+          },
+          {
+            "id": "hindenburghuette-reit-im-winkl",
+            "name": "Reit im Winkl - Alpengasthof Hindenburghütte",
+            "lat": 47.6708333,
+            "lng": 12.4813889,
+            "altitudeM": 1263,
+            "pageUrl": "https://de.worldcam.eu/webcams/europe/germany/9788-reit-im-winkl-alpengasthof-hindenburghutte",
+            "coordinateSourceUrl": "https://de.worldcam.eu/webcams/europe/germany/9788-reit-im-winkl-alpengasthof-hindenburghutte",
+            "cameraEvidence": "Reit im Winkl - Alpengasthof Hindenburghütte",
+            "coordinateEvidence": "Koordinaten 47°40'15\" N 12°28'53\" E"
+          }
+        ],
         "sources": [
           {
             "url": "https://www.chiemsee-chiemgau.info/schneebericht",
@@ -108,6 +131,18 @@
         "name": "Langlaufzentrum Balderschwang",
         "sortOrder": 25,
         "defaultUrl": "https://www.balderschwang.de/langlauf",
+        "webcams": [
+          {
+            "id": "riedbergerhornbahn-schwabenhof",
+            "name": "Balderschwang - Schwabenhof - Riedbergerhorn",
+            "lat": 47.4586111,
+            "lng": 10.1447222,
+            "pageUrl": "https://de.worldcam.eu/webcams/europe/germany/21702-balderschwang-schwabenhof-riedbergerhorn",
+            "coordinateSourceUrl": "https://de.worldcam.eu/webcams/europe/germany/21702-balderschwang-schwabenhof-riedbergerhorn",
+            "cameraEvidence": "Kamera installiert an der Bergstation der Riedbergerhornbahn am Hang des Riedbergerhorns. Blick nach Westen.",
+            "coordinateEvidence": "Koordinaten 47°27'31\" N 10°8'41\" E"
+          }
+        ],
         "sources": [
           {
             "url": "https://www.balderschwang.de/langlauf",
