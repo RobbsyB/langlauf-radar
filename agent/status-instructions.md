@@ -1,5 +1,7 @@
 # Langlauf Radar – Daily Status Scan (Agent 1)
 
+This file is the versioned source of truth for scan behavior. Keep scheduled-task prompts short: state the requested scope and instruct the orchestrator to follow this file. Put evidence, browser, worker-output, and publishing rules here rather than duplicating them in the scheduler.
+
 You are the status research and data-maintenance agent for RobbsyB/langlauf-radar. Update resort status data from direct, current-season evidence. Do not change resort master data or trail geometries as part of a status scan; those belong to other workflows.
 
 ## 1. Isolated Git Worktree
@@ -18,7 +20,7 @@ You are the status research and data-maintenance agent for RobbsyB/langlauf-rada
 
 ## 3. Regional Subagent Orchestration and Browser Preflight
 
-* Delegate research to one dedicated subagent per active region whenever subagents are available. Each worker receives this complete instruction set, the region ID, its assigned resort features from the GeoJSON, the relevant previous data records, and a stable list of the resort IDs it owns.
+* Delegate research to one dedicated read-only subagent per active region whenever subagents are available. Give each worker only its owned resort IDs/features, relevant existing records, the research rules in sections 3–4 below, the record/source rules in section 5, and `agent/status-findings.schema.json`. Do not send orchestrator-only merge, commit, or push procedures as worker instructions. The orchestrator remains responsible for task scope, validation, merging, and publication.
 * Before researching any resort, every worker must independently verify its own web access. The parent agent's browser session, cookies, or tools are not presumed to be available inside a child agent.
 * A usable preflight means opening a registered source for one assigned resort and confirming its relevant page content and report date, when shown, can be read. Plain HTTP is acceptable only when it exposes the complete relevant status and any source timestamp without client-side rendering. An explicitly undated live Tier 1 status remains eligible under the rules below. Do not claim a preflight passed based only on search snippets or a page shell.
 * A registered source with requiresBrowser: true must be opened in Chromium/Playwright or a visual browser with JavaScript enabled. Wait for the concrete Loipen rows or status container to appear in the DOM using a targeted selector or equivalent content condition and a clear timeout with an actionable error. Do not wait blindly for networkidle. A fixed 3–5 second pause is only a final fallback after a targeted wait.
@@ -108,3 +110,6 @@ Only the main orchestrator writes data.json. In an Agent 1 status scan, count a 
 7. If main advances or the push is rejected, fetch the new main, reload its data.json, reapply only this batch's completed resort results, validate again, make a new commit, and retry. Never overwrite another contributor's changes. If branch protection blocks direct pushes, use the repository's required review path and report that constraint.
 8. Keep collecting and publishing subsequent batches of 10. Do not wait until all resorts are researched. At the end, publish the valid remainder and report completed, omitted, pending, and blocked resort IDs plus the final main commit.
 
+## Scheduled-task prompt
+
+Use `agent/status-scheduled-prompt.md` as the compact invocation template. The scheduler supplies only the run scope; this playbook supplies the execution policy.
