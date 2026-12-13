@@ -128,6 +128,16 @@
             "tier": 1,
             "label": "Loipenplan Neumarkt"
           }
+        ],
+        "webcams": [
+          {
+            "id": "jura-golf-hilzhofen",
+            "name": "Pilsach: Jura Golf e.V. Hilzhofen",
+            "lat": 49.302996303297824,
+            "lng": 11.588449731293064,
+            "pageUrl": "https://www.juragolf.de/clubs/jura-golf-ev-hilzhofen/platz/webcam.html",
+            "altitudeM": 525
+          }
         ]
       }
     },
@@ -402,6 +412,16 @@
             "url": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
             "tier": 2,
             "label": "TourInfra"
+          }
+        ],
+        "webcams": [
+          {
+            "id": "hohenzollern-skistadion-north",
+            "name": "Hohenzollern Skistadion (North)",
+            "lat": 49.10203,
+            "lng": 13.16104,
+            "pageUrl": "https://www.outdooractive.com/de/webcam/bayerisch-eisenstein-north-hohenzollern-skistadion/812006369/",
+            "altitudeM": 971
           }
         ]
       }

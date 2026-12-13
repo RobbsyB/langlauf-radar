@@ -198,6 +198,15 @@
             "tier": 1,
             "label": "Nesselwang"
           }
+        ],
+        "webcams": [
+          {
+            "id": "nesselwang-alpspitzbahn",
+            "name": "Nesselwang - Alpspitzbahn",
+            "lat": 47.598889,
+            "lng": 10.503889,
+            "pageUrl": "https://de.worldcam.eu/webcams/europe/germany/6155-nesselwang-alpspitzbahn"
+          }
         ]
       }
     },
