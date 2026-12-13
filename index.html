@@ -306,7 +306,7 @@
       .webcam-track { width: 100%; height: auto; }
       .webcam-card { height: auto; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
       .webcam-card:hover { border: 0; box-shadow: none; }
-      .webcam-preview { height: 72px; flex: 0 0 72px; border-radius: 8px; }
+      .webcam-preview { height: auto; flex: 0 0 auto; aspect-ratio: var(--webcam-source-aspect, 16 / 9); border-radius: 8px; }
       .webcam-card-footer { min-height: 0; padding: 2px 0 0; }
       .webcam-carousel-button { top: calc(50% - 9px); }
       .accordion-section h3 { margin-bottom: 4px; }
@@ -1855,7 +1855,15 @@
         }
       });
       detailRow.querySelectorAll('[data-webcam-preview]').forEach(button => {
-        button.querySelector('img')?.addEventListener('error', () => { button.hidden = true; }, { once: true });
+        const image = button.querySelector('img');
+        const updatePreviewAspectRatio = () => {
+          if (image?.naturalWidth && image.naturalHeight) {
+            button.style.setProperty('--webcam-source-aspect', `${image.naturalWidth} / ${image.naturalHeight}`);
+          }
+        };
+        image?.addEventListener('load', updatePreviewAspectRatio, { once: true });
+        image?.addEventListener('error', () => { button.hidden = true; }, { once: true });
+        if (image?.complete) updatePreviewAspectRatio();
         button.addEventListener('click', () => {
           const camera = webcamLookup.get(button.dataset.webcamPreview);
           if (camera) openWebcamLightbox(camera.item, camera.webcam, button);
