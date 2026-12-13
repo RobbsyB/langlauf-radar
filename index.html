@@ -32,7 +32,8 @@
     .table-pane { flex: 0 0 55%; width: 55%; overflow: auto; padding: 15px; background: #fff; border-right: 1px solid #cbd5e1; }
     .map-pane { flex: 0 0 45%; width: 45%; height: 100%; position: relative; }
     #map { width: 100%; height: 100%; }
-    #locate-btn { position: absolute; top: 10px; right: 10px; z-index: 1000; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; color: #1e293b; box-shadow: 0 2px 8px rgba(15,23,42,0.2); font-size: 20px; cursor: pointer; touch-action: manipulation; }
+    #locate-btn { position: absolute; top: 10px; right: 10px; z-index: 1000; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; color: #1e293b; box-shadow: 0 2px 8px rgba(15,23,42,0.2); cursor: pointer; touch-action: manipulation; }
+    .map-control-icon { display: block; width: 20px; height: 20px; flex: 0 0 auto; }
     #locate-btn:hover { background: #f8fafc; }
     #locate-btn:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
     #locate-btn[aria-pressed="true"] { border-color: #2563eb; background: #dbeafe; color: #1d4ed8; }
@@ -245,9 +246,10 @@
       .header-actions { display: contents; }
       #last-run { grid-area: stamp; font-size: 0.72rem; line-height: 1.15; }
       .changes-button { grid-area: changes; align-self: start; min-height: 36px; padding: 6px 10px; font-size: 0.78rem; }
-      .mobile-tabs { display: flex; flex: 0 0 auto; gap: 4px; padding: 4px 6px; background: #e2e8f0; border-bottom: 1px solid #cbd5e1; }
-      .mobile-tab { flex: 1 1 0; min-height: 36px; border: 0; border-radius: 8px; background: transparent; color: #334155; font-size: 0.88rem; font-weight: 700; cursor: pointer; }
-      .mobile-tab[aria-pressed="true"] { background: #fff; color: #0f172a; box-shadow: 0 1px 4px rgba(15,23,42,0.18); }
+      .mobile-tabs { display: flex; flex: 0 0 auto; gap: 4px; padding: 4px 8px; background: #f1f5f9; border-bottom: 1px solid #e2e8f0; }
+      .mobile-tab { display: flex; flex: 1 1 0; align-items: center; justify-content: center; gap: 7px; min-height: 40px; padding: 6px 8px; border: 0; border-radius: 8px; background: transparent; color: #475569; font-size: 0.86rem; font-weight: 650; cursor: pointer; }
+      .mobile-tab[aria-pressed="true"] { background: #fff; color: #0f172a; box-shadow: 0 1px 4px rgba(15,23,42,0.12); }
+      .mobile-tab-icon { display: block; width: 18px; height: 18px; flex: 0 0 18px; }
       .desktop-filter-toolbar { display: none; }
       .mobile-filter-toolbar { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; padding: 8px 12px 4px; background: #fff; }
       .mobile-search-wrap { position: relative; display: flex; flex: 1 1 auto; align-items: center; min-width: 0; min-height: 42px; padding: 0 10px; border: 1px solid #cbd5e1; border-radius: 10px; background: #f8fafc; color: #64748b; }
@@ -380,8 +382,8 @@
 </header>
 
 <nav class="mobile-tabs" aria-label="Ansicht wählen">
-  <button class="mobile-tab" type="button" data-mobile-view="list" aria-pressed="true">📋 Liste</button>
-  <button class="mobile-tab" type="button" data-mobile-view="map" aria-pressed="false">🗺️ Karte</button>
+  <button class="mobile-tab" type="button" data-mobile-view="list" aria-pressed="true"><svg class="mobile-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1" fill="currentColor" stroke="none"/></svg><span>Liste</span></button>
+  <button class="mobile-tab" type="button" data-mobile-view="map" aria-pressed="false"><svg class="mobile-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 6-2 6 2 6-2v14l-6 2-6-2-6 2V6Z"/><path d="M9 4v14m6-12v14"/></svg><span>Karte</span></button>
 </nav>
 
 <section id="changes-panel" aria-label="Änderungen zum letzten Check" hidden>
@@ -495,8 +497,8 @@
   <div class="desktop-splitter" role="separator" aria-label="Listenbreite anpassen" aria-orientation="vertical" aria-valuemin="320" aria-valuenow="320" tabindex="0"></div>
   <div class="map-pane">
     <div id="map"></div>
-    <button id="locate-btn" type="button" aria-label="Live-Standort aktivieren" aria-pressed="false" title="Live-Standort aktivieren">📍</button>
-    <button id="webcam-toggle" type="button" aria-label="Webcam-Kartenlayer einschalten" aria-pressed="false" title="Webcams ein- oder ausblenden" hidden><svg class="webcam-camera-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4h-5L8 7H4v13h16V7h-4l-1.5-3Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><circle cx="12" cy="13" r="3" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    <button id="locate-btn" type="button" aria-label="Live-Standort aktivieren" aria-pressed="false" title="Live-Standort aktivieren"><svg class="map-control-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="2.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22"/></svg></button>
+    <button id="webcam-toggle" type="button" aria-label="Webcam-Kartenlayer ausschalten" aria-pressed="true" title="Webcams ein- oder ausblenden" hidden><svg class="webcam-camera-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 7.5h3l1.6-2h5.8l1.6 2h3a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1h-14a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/><circle cx="12" cy="12.5" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
     <div id="locate-status" class="locate-status" role="status" aria-live="polite" hidden></div>
     <section id="mobile-info-panel" class="mobile-info-panel" aria-live="polite" aria-label="Loipen-Details"></section>
     <div class="legend">
@@ -680,7 +682,7 @@
     const webcamLightbox = document.getElementById('webcam-lightbox');
     const webcamLightboxImage = document.getElementById('webcam-lightbox-image');
     const webcamLookup = new Map();
-    let webcamsEnabled = false;
+    let webcamsEnabled = true;
     let lastWebcamTrigger = null;
     let selectedAreaId = null;
     let expandedRowId = null;
