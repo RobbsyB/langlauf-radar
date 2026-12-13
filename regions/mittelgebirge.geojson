@@ -16,6 +16,18 @@
         "name": "Loipengebiet Ochsenkopf",
         "sortOrder": 16,
         "defaultUrl": "https://www.fichtelgebirge.bayern/natur/wintersport/schneebericht-langlauf",
+        "webcams": [
+          {
+              "id": "ochsenkopf-sender-bamberg",
+              "name": "Fichtelgebirge - Ochsenkopf",
+              "lat": 50.0302778,
+              "lng": 11.8088889,
+              "pageUrl": "https://de.worldcam.eu/webcams/europe/germany/20657-fichtelgebirge-ochsenkopf",
+              "coordinateSourceUrl": "https://de.worldcam.eu/webcams/europe/germany/20657-fichtelgebirge-ochsenkopf",
+              "cameraEvidence": "A view from the Sender Bamberg transmission tower at the top of Ochsenkopf.",
+              "coordinateEvidence": "Koordinaten 50°1'49\" N 11°48'32\" E"
+            }
+        ],
         "sources": [
           {
             "url": "https://www.fichtelgebirge.bayern/natur/wintersport/schneebericht-langlauf",
@@ -190,6 +202,18 @@
         "name": "Loipengebiet Hinterzarten-Titisee",
         "sortOrder": 36,
         "defaultUrl": "https://www.schwarzwald-tourismus.info/erleben/winterurlaub/schneebericht",
+        "webcams": [
+          {
+              "id": "skistadion-hinterzarten",
+              "name": "Hinterzarten - Skistadion",
+              "lat": 47.8994444,
+              "lng": 8.1111111,
+              "pageUrl": "https://de.worldcam.eu/webcams/europe/germany/10336-hinterzarten-skistadion",
+              "coordinateSourceUrl": "https://de.worldcam.eu/webcams/europe/germany/10336-hinterzarten-skistadion",
+              "cameraEvidence": "Hinterzarten - Skistadion",
+              "coordinateEvidence": "Koordinaten 47°53'58\" N 08°6'40\" E"
+            }
+        ],
         "sources": [
           {
             "url": "https://www.schwarzwald-tourismus.info/erleben/winterurlaub/schneebericht",
@@ -282,6 +306,18 @@
         "name": "Langlaufgebiet Torfhaus-Oderbrück",
         "sortOrder": 39,
         "defaultUrl": "https://www.harzinfo.de/erlebnisse/wintersport/langlauf",
+        "webcams": [
+          {
+              "id": "harzresort-torfhaus",
+              "name": "Torfhaus - Harzresort",
+              "lat": 51.8011111,
+              "lng": 10.5377778,
+              "pageUrl": "https://de.worldcam.eu/webcams/europe/germany/11060-torfhaus-harzresort",
+              "coordinateSourceUrl": "https://de.worldcam.eu/webcams/europe/germany/11060-torfhaus-harzresort",
+              "cameraEvidence": "Torfhaus ist eine kleine Siedlung auf 800 Metern Höhe im Harz ... Hier beginnen zahlreiche Wander- und Langlaufloipen.",
+              "coordinateEvidence": "Koordinaten 51°48'4\" N 10°32'16\" E"
+            }
+        ],
         "sources": [
           {
             "url": "https://www.harzinfo.de/erlebnisse/wintersport/langlauf",
@@ -364,6 +400,18 @@
         "name": "Loipengebiet Willingen",
         "sortOrder": 42,
         "defaultUrl": "https://www.willingen.de/ski-langlauf",
+        "webcams": [
+          {
+              "id": "ettelsberg-willingen",
+              "name": "Willingen - Ettelsberg",
+              "lat": 51.2783333,
+              "lng": 8.5969444,
+              "pageUrl": "https://de.worldcam.eu/webcams/europe/germany/34771-willingen-ettelsberg",
+              "coordinateSourceUrl": "https://de.worldcam.eu/webcams/europe/germany/34771-willingen-ettelsberg",
+              "cameraEvidence": "Die auf dem Dach der K1 Willingen Bergstation auf dem Ettelsberg installierte 360-Grad-Kamera zeigt den Hochheideturm umgeben von einer grandiosen Berglandschaft.",
+              "coordinateEvidence": "Koordinaten 51°16'42\" N 08°35'49\" E"
+            }
+        ],
         "sources": [
           {
             "url": "https://www.willingen.de/ski-langlauf",

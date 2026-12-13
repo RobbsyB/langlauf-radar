@@ -339,6 +339,18 @@
         "name": "Langlaufzentrum Bretterschachten",
         "sortOrder": 13,
         "defaultUrl": "https://www.bodenmais.de/schneebericht",
+        "webcams": [
+          {
+              "id": "chamer-huette-bretterschachten",
+              "name": "Bodenmais - Chamer Hütte",
+              "lat": 49.1133333,
+              "lng": 13.115,
+              "pageUrl": "https://de.worldcam.eu/webcams/europe/germany/25117-bodenmais-chamer-hutte",
+              "coordinateSourceUrl": "https://de.worldcam.eu/webcams/europe/germany/25117-bodenmais-chamer-hutte",
+              "cameraEvidence": "Blick auf die Wälder rund um die Chamer Hütte.",
+              "coordinateEvidence": "Koordinaten 49°6'48\" N 13°6'54\" E"
+            }
+        ],
         "sources": [
           {
             "url": "https://www.bodenmais.de/schneebericht",
