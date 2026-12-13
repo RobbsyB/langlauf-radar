@@ -304,8 +304,10 @@
       .webcam-gallery { display: block; }
       .webcam-viewport { display: block; }
       .webcam-track { width: 100%; height: auto; }
-      .webcam-card { height: auto; }
-      .webcam-preview { height: 72px; flex: 0 0 72px; }
+      .webcam-card { height: auto; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+      .webcam-card:hover { border: 0; box-shadow: none; }
+      .webcam-preview { height: 72px; flex: 0 0 72px; border-radius: 8px; }
+      .webcam-card-footer { min-height: 0; padding: 2px 0 0; }
       .webcam-carousel-button { top: calc(50% - 9px); }
       .accordion-section h3 { margin-bottom: 4px; }
       .accordion-section .details-list { font-size: 0.78rem; }
