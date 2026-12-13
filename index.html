@@ -906,6 +906,50 @@
       'freshness-older': 'Älter',
       'freshness-none': 'Update-Zeit unbekannt'
     };
+    const FILTERS_STORAGE_KEY = 'langlauf-radar:filters:v1';
+    let filterStorageWarningShown = false;
+    function warnFilterStorage(error) {
+      if (filterStorageWarningShown) return;
+      filterStorageWarningShown = true;
+      console.warn('Filtereinstellungen konnten in diesem Browser nicht gespeichert werden:', error);
+    }
+    function restoreFilterState() {
+      try {
+        const stored = JSON.parse(window.localStorage.getItem(FILTERS_STORAGE_KEY) || 'null');
+        if (!stored || typeof stored !== 'object' || Array.isArray(stored)) return;
+        filterState.query = typeof stored.query === 'string' ? stored.query.trim() : '';
+        filterState.regionId = typeof stored.regionId === 'string' &&
+          regions.some(region => region.id === stored.regionId) ? stored.regionId : '';
+        filterState.availability.clear();
+        (Array.isArray(stored.availability) ? stored.availability : [])
+          .filter(value => availabilityValues.includes(value))
+          .forEach(value => filterState.availability.add(value));
+        filterState.freshness.clear();
+        (Array.isArray(stored.freshness) ? stored.freshness : [])
+          .filter(value => freshnessValues.includes(value))
+          .forEach(value => filterState.freshness.add(value));
+        filterState.favoritesOnly = stored.favoritesOnly === true;
+        filterState.trailsOnly = stored.trailsOnly === true;
+        filterState.webcamsOnly = stored.webcamsOnly === true;
+      } catch (error) {
+        warnFilterStorage(error);
+      }
+    }
+    function persistFilterState() {
+      try {
+        window.localStorage.setItem(FILTERS_STORAGE_KEY, JSON.stringify({
+          query: filterState.query,
+          regionId: filterState.regionId,
+          availability: availabilityValues.filter(value => filterState.availability.has(value)),
+          freshness: freshnessValues.filter(value => filterState.freshness.has(value)),
+          favoritesOnly: filterState.favoritesOnly,
+          trailsOnly: filterState.trailsOnly,
+          webcamsOnly: filterState.webcamsOnly
+        }));
+      } catch (error) {
+        warnFilterStorage(error);
+      }
+    }
     let activeFilterTrigger = null;
     const mapsHost = 'www.google.com';
     function updateTrailLayerVisibility() {
@@ -1387,6 +1431,7 @@
     }
 
     function applyFilters({ fitMap = false } = {}) {
+      persistFilterState();
       const filteredItems = merged.filter(matchesFilters);
       const nextVisibleIds = new Set(filteredItems.map(item => item.id));
 
@@ -1485,6 +1530,7 @@
         filterRegion.append(option);
       });
 
+      restoreFilterState();
       const setSearchQuery = (value, source) => {
         filterState.query = value.trim();
         if (source !== desktopFilterSearch) desktopFilterSearch.value = filterState.query;
