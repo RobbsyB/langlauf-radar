@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "13.12.2026, 17:38 Uhr",
-  "changesSummary": "Ratschings: Zuordnung korrigiert; Ridnauntal offen, Platschjoch und Talloipe Ratschingstal gesperrt.",
+  "lastUpdated": "13.12.2026, 17:43 Uhr",
+  "changesSummary": "Ratschings korrigiert; Bretterschachten teilweise offen (13/18 Loipen).",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -70,25 +70,25 @@
     },
     {
       "id": "bretterschachten",
-      "availability": "open",
+      "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 4,
-      "ampel": "unknown",
+      "ampel": "green",
       "sourceTier": 1,
-      "status": "Gespurt / offen",
-      "details": "Langlaufsaison gestartet; Loipen am Bretterschachten sind gespurt",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
+      "status": "Teilweise geöffnet",
+      "details": "13 von 18 Loipen offen; 25 cm Schneehöhe",
+      "updated": "13.12.2026, 09:48 Uhr",
+      "updatedDisplay": "13.12.2026, 09:48 Uhr",
+      "updatedCompact": "13.12., 09:48",
+      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Bodenmais",
       "sourceUrl": "https://www.bodenmais.de/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-13T13:28:47Z",
-      "checkedAtDisplay": "13.12.2026, 14:28 Uhr"
+      "checkedAt": "2026-12-13T16:43:00Z",
+      "checkedAtDisplay": "Geprüft: 13.12.2026, 17:43 Uhr"
     },
     {
       "id": "zeleznaruda",
