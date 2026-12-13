@@ -26,6 +26,14 @@ Dieses Dokument trennt die Recherchefähigkeit von den GitHub-Schreibrechten. Su
 * Vor Änderungen an `data.json` muss der Hauptagent die vollständigen Finding-Envelopes validieren und die neueste Ziel-Branch-Version erneut lesen.
 * Repository-Instruktionen können keine ChatGPT-/Codex-Desktop-Berechtigung erteilen oder ein Browser-Tool in eine Agent-Laufzeit injizieren. Diese Freigabe muss durch die Host-/Workspace-Konfiguration erfolgen. Wenn die Host-Konfiguration pro Agent keine Browserfreigabe erlaubt, muss ein Worker mit `webAccess: "none"` sofort blockiert melden; der Orchestrator kann die Recherche übernehmen oder einen Browser-fähigen Worker verwenden.
 
+## Geteilte Aufgabenverteilung
+
+- **Hauptagent / Orchestrator:** liest den Run-Scope und den neuesten Ziel-Branch-Stand, lädt Regionen und bestehende Datensätze, teilt Resort-IDs zu, validiert Findings, führt die 10er-Batches seriell zusammen und publiziert sie. Nur dieser Agent darf `data.json` ändern.
+- **Regionale Recherche-Subagents:** erhalten disjunkte Resort-ID-Batches und ausschließlich die für Recherche und Rückgabe benötigten Regeln. Sie prüfen Quellen, liefern Findings nach `agent/status-findings.schema.json` und bleiben read-only.
+- **Community-/Portal-Agent (Agent 3):** folgt zusätzlich den eigenen engeren Regeln aus `agent/community-instructions.md`; seine Tier-2-Kandidaten werden vom Hauptagenten nach den zentralen Merge-Regeln geprüft.
+
+Der Scheduled Task soll nur Scope und Verweis auf `agent/status-instructions.md` enthalten. Fähigkeiten und Laufzeitrechte (insbesondere Browserzugriff pro Subagent) werden durch die Codex-/Host-Konfiguration bereitgestellt; dieses Dokument kann sie nicht erteilen.
+
 ## Prüfung vor dem nächsten Scan
 
 1. Starte einen einzelnen Test-Subagenten mit Leserechten und einem unabhängigen Browser.
