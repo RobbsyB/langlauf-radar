@@ -112,7 +112,8 @@
           {
             "url": "https://arosalenzerheide.swiss/de/Lenzerheide/Winter/Langlaufen",
             "tier": 1,
-            "label": "Lenzerheide"
+            "label": "Lenzerheide",
+            "requiresBrowser": true
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.6927512&mlon=9.5568325#map=16/46.6927512/9.5568325",
@@ -520,7 +521,8 @@
           {
             "url": "https://arosalenzerheide.swiss/de/Arosa/Winter/Langlaufen",
             "tier": 1,
-            "label": "Arosa"
+            "label": "Arosa",
+            "requiresBrowser": true
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.7797248&mlon=9.6781356#map=16/46.7797248/9.6781356",
