@@ -356,7 +356,8 @@
           {
             "url": "https://www.bodenmais.de/schneebericht",
             "tier": 1,
-            "label": "Bodenmais"
+            "label": "Bodenmais",
+            "requiresBrowser": true
           },
           {
             "url": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
