@@ -59,13 +59,23 @@
     .area-cell { min-width: 0; }
     .summary-area { display: flex; align-items: center; gap: 7px; min-width: 0; }
     .status-dot-small { flex: 0 0 10px; width: 10px; height: 10px; border-radius: 50%; box-shadow: 0 0 0 1px rgba(15,23,42,0.12); }
-    .summary-area .area-name { min-width: 0; overflow: hidden; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+    .summary-area .area-name { flex: 1 1 auto; min-width: 0; overflow: hidden; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+    .favorite-heading { padding-right: 2px; padding-left: 2px; text-align: center; }
+    .favorite-heading svg { display: block; width: 17px; height: 17px; margin: auto; color: #ca8a04; }
+    .favorite-cell { padding-right: 2px; padding-left: 2px; text-align: center; vertical-align: middle; }
+    .favorite-toggle { display: inline-grid; flex: 0 0 auto; place-items: center; width: 32px; height: 32px; padding: 0; border: 1px solid transparent; border-radius: 8px; background: transparent; color: #64748b; cursor: pointer; touch-action: manipulation; transition: background-color 140ms ease, color 140ms ease; }
+    .favorite-toggle svg { display: block; width: 17px; height: 17px; }
+    .favorite-toggle path { fill: none; }
+    .favorite-toggle:hover { background: #fffbeb; color: #b45309; }
+    .favorite-toggle[aria-pressed="true"] { color: #ca8a04; }
+    .favorite-toggle[aria-pressed="true"] path { fill: currentColor; }
+    .favorite-toggle:focus-visible { outline: 3px solid #93c5fd; outline-offset: 1px; }
     .weather-today { display: inline-block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     tr.loipe-row[aria-expanded="true"] { grid-template-columns: minmax(0,1fr); }
     tr.loipe-row[aria-expanded="true"] .weather-cell { display: none; }
     .desktop-splitter { display: none; }
     .table-pane.compact-hide-weather .loipe-row .weather-cell,
-    .table-pane.compact-hide-weather th:nth-child(2) { display: none; }
+    .table-pane.compact-hide-weather th:nth-child(3) { display: none; }
     .accordion-detail-row[hidden] { display: none !important; }
     .accordion-detail-row td { padding: 0 10px 12px !important; border-bottom: 1px solid #e2e8f0; }
     .accordion-content { padding: 12px; border: 1px solid #e2e8f0; border-radius: 0 0 10px 10px; background: #fff; }
@@ -267,11 +277,16 @@
       #map { height: 100%; }
       .leaflet-interactive.resort-marker:focus { outline: none; }
       .leaflet-interactive.resort-marker:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
+      .row-favorite-toggle { width: 40px; height: 40px; }
       table, tbody { display: block; width: 100%; }
       thead { display: none; }
       .filter-empty-state { display: block; margin: 0 0 8px; }
       .filter-empty-state td { display: block; width: 100%; }
-      tr.loipe-row { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: center; gap: 8px; margin: 0 0 6px; padding: 8px; border: 1px solid #e2e8f0; border-radius: 9px; background: #fff; box-shadow: 0 1px 4px rgba(15,23,42,0.06); }
+      tr.loipe-row { display: grid; grid-template-columns: minmax(0,1fr) auto auto; grid-template-areas: "area favorite weather"; align-items: center; gap: 8px; margin: 0 0 6px; padding: 8px; border: 1px solid #e2e8f0; border-radius: 9px; background: #fff; box-shadow: 0 1px 4px rgba(15,23,42,0.06); }
+      .loipe-row .area-cell { grid-area: area; }
+      .loipe-row .favorite-cell { display: flex; grid-area: favorite; align-items: center; justify-content: center; padding: 0 !important; }
+      .loipe-row .weather-cell { grid-area: weather; }
+      tr.loipe-row[aria-expanded="true"] { grid-template-columns: minmax(0,1fr) auto; grid-template-areas: "area favorite"; }
       tr.loipe-row:hover { background: #fff !important; }
       tr.loipe-row.active-highlight { background: #fef08a !important; border-color: #eab308; }
       tr.loipe-row td { display: block; width: auto; min-width: 0; padding: 0; border: 0; }
@@ -320,8 +335,9 @@
       .mobile-info-panel { position: absolute; z-index: 1100; right: 0; bottom: 0; left: 0; display: none; height: 176px; overflow: hidden; padding: 6px 10px; background: #fff; box-shadow: 0 -2px 10px rgba(0,0,0,0.15); }
       .mobile-info-panel.is-open { display: flex; flex-direction: column; }
       .leaflet-popup { display: none !important; }
-      .mobile-info-header { display: flex; flex: 0 0 auto; align-items: flex-start; justify-content: flex-start; gap: 10px; }
-      .mobile-info-title { min-width: 0; }
+      .mobile-info-header { display: flex; flex: 0 0 auto; align-items: flex-start; justify-content: space-between; gap: 8px; }
+      .mobile-info-title { flex: 1 1 auto; min-width: 0; }
+      .mobile-info-favorite { width: 36px; height: 36px; margin: -2px -3px 0 0; border-color: #e2e8f0; background: #fff; }
       .mobile-info-name { font-size: 0.92rem; }
       .mobile-info-status { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: 2px; font-size: 0.78rem; }
       .mobile-info-status .badge { padding: 2px 6px; font-size: 0.7rem; }
@@ -417,6 +433,10 @@
       <legend>Weitere Merkmale</legend>
       <div class="filter-feature-switches">
         <label class="filter-switch">
+          <input id="filter-favorites-only" type="checkbox">
+          <span>Nur Favoriten</span>
+        </label>
+        <label class="filter-switch">
           <input id="filter-trails-only" type="checkbox">
           <span>Gebiete mit Loipenverlauf</span>
         </label>
@@ -452,13 +472,14 @@
     <table>
       <thead>
         <tr>
-          <th style="width:68%;">Gebiet</th>
+          <th style="width:calc(68% - 36px);">Gebiet</th>
+          <th class="favorite-heading" scope="col" style="width:36px;" title="Favorit" aria-label="Favorit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.75 2.86 5.8 6.4.93-4.63 4.52 1.09 6.37L12 17.36l-5.72 3.01 1.09-6.37-4.63-4.52 6.4-.93L12 2.75Z" fill="currentColor"/></svg></th>
           <th style="width:32%;">Wetter heute</th>
         </tr>
       </thead>
       <tbody id="table-body">
         <tr id="filter-empty-state" class="filter-empty-state" hidden>
-          <td colspan="2">
+          <td colspan="3">
             <div class="filter-empty-state-content">
               <strong>Keine Gebiete gefunden</strong>
               <span>Ändere die Filter oder setze sie zurück.</span>
@@ -806,9 +827,57 @@
       regionId: '',
       availability: new Set(),
       freshness: new Set(),
+      favoritesOnly: false,
       trailsOnly: false,
       webcamsOnly: false
     };
+    const FAVORITES_STORAGE_KEY = 'langlauf-radar:favorites:v1';
+    const FAVORITE_MARKER_OUTLINE = '#eab308';
+    const knownResortIds = new Set(merged.map(item => item.id));
+    function loadFavoriteIds() {
+      try {
+        const stored = JSON.parse(window.localStorage.getItem(FAVORITES_STORAGE_KEY) || '[]');
+        return new Set(Array.isArray(stored)
+          ? stored.filter(id => typeof id === 'string' && knownResortIds.has(id))
+          : []);
+      } catch (error) {
+        console.warn('Favoriten konnten nicht aus diesem Browser geladen werden:', error);
+        return new Set();
+      }
+    }
+    const favoriteIds = loadFavoriteIds();
+    function favoriteToggleMarkup(item, extraClass = '') {
+      const isFavorite = favoriteIds.has(item.id);
+      const action = isFavorite ? 'Aus Favoriten entfernen' : 'Zu Favoriten hinzufügen';
+      return `<button class="favorite-toggle ${extraClass}" type="button" data-favorite-toggle="${escapeHtml(item.id)}" aria-label="${action}: ${escapeHtml(item.name)}" title="${action}" aria-pressed="${isFavorite}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.75 2.86 5.8 6.4.93-4.63 4.52 1.09 6.37L12 17.36l-5.72 3.01 1.09-6.37-4.63-4.52 6.4-.93L12 2.75Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/></svg></button>`;
+    }
+    function syncFavoriteUI(item) {
+      const isFavorite = favoriteIds.has(item.id);
+      const action = isFavorite ? 'Aus Favoriten entfernen' : 'Zu Favoriten hinzufügen';
+      const row = rows[item.id];
+      const panel = document.getElementById('mobile-info-panel');
+      [row, panel].filter(Boolean).forEach(container => {
+        container.querySelectorAll(`[data-favorite-toggle="${item.id}"]`).forEach(button => {
+          button.setAttribute('aria-pressed', String(isFavorite));
+          button.setAttribute('aria-label', `${action}: ${item.name}`);
+          button.title = action;
+        });
+      });
+      markers[item.id]?.setStyle({ color: isFavorite ? FAVORITE_MARKER_OUTLINE : '#fff' });
+    }
+    function toggleFavorite(resortId) {
+      const item = resortById[resortId];
+      if (!item) return;
+      if (favoriteIds.has(resortId)) favoriteIds.delete(resortId);
+      else favoriteIds.add(resortId);
+      try {
+        window.localStorage.setItem(FAVORITES_STORAGE_KEY, JSON.stringify(Array.from(favoriteIds)));
+      } catch (error) {
+        console.warn('Favoriten werden nur für diese Sitzung gespeichert:', error);
+      }
+      syncFavoriteUI(item);
+      if (filterState.favoritesOnly) applyFilters();
+    }
     let pendingFilteredMapFit = false;
     const filterPanel = document.getElementById('resort-filter-panel');
     const filterBackdrop = document.getElementById('filter-backdrop');
@@ -819,6 +888,7 @@
     const desktopFilterClear = document.getElementById('desktop-filter-clear');
     const mobileFilterClear = document.getElementById('mobile-filter-clear');
     const filterRegion = document.getElementById('filter-region');
+    const filterFavoritesOnly = document.getElementById('filter-favorites-only');
     const filterTrailsOnly = document.getElementById('filter-trails-only');
     const filterWebcamsOnly = document.getElementById('filter-webcams-only');
     const activeFilterChips = document.getElementById('active-filter-chips');
@@ -849,11 +919,11 @@
       selectedAreaId = null;
       if (!previousId) return;
       const previousItem = resortById[previousId];
-      const previousMarker = markers[previousId];
       if (rows[previousId]) rows[previousId].classList.remove('selected-row');
-      if (previousMarker) {
-        if (previousItem) previousMarker.setRadius(previousItem.markerRadius);
-      }
+      if (previousItem) setResortMarkerRadius(previousItem, previousItem.markerRadius);
+    }
+    function setResortMarkerRadius(item, radius) {
+      markers[item.id]?.setRadius(radius);
     }
     function pinSelectedArea(item, flyTo = false) {
       if (selectedAreaId !== item.id) clearSelectedArea();
@@ -862,7 +932,7 @@
       if (rows[item.id]) rows[item.id].classList.add('selected-row');
       const marker = markers[item.id];
       if (marker) {
-        marker.setRadius(14);
+        setResortMarkerRadius(item, 14);
         if (flyTo) map.flyTo([item.lat, item.lng], 13);
       }
     }
@@ -897,9 +967,13 @@
       selectedItem: null,
       show(item) {
         this.selectedItem = item;
-        mobileInfoPanel.innerHTML = buildMobileInfoPanel(item);
+        mobileInfoPanel.innerHTML = buildMobileInfoPanel(item, favoriteToggleMarkup(item, 'mobile-info-favorite'));
         mobileInfoPanel.classList.add('is-open');
         mapPane.classList.add('mobile-info-open');
+        mobileInfoPanel.querySelector('[data-favorite-toggle]')?.addEventListener('click', event => {
+          event.stopPropagation();
+          toggleFavorite(item.id);
+        });
         const detailsButton = mobileInfoPanel.querySelector('[data-show-details]');
         if (detailsButton) detailsButton.addEventListener('click', () => setMobileView('list'));
       },
@@ -1199,7 +1273,7 @@
     function getActiveFilterCount() {
       return Number(Boolean(filterState.query)) + Number(Boolean(filterState.regionId)) +
         Number(filterState.availability.size > 0) + Number(filterState.freshness.size > 0) +
-        Number(filterState.trailsOnly) + Number(filterState.webcamsOnly);
+        Number(filterState.favoritesOnly) + Number(filterState.trailsOnly) + Number(filterState.webcamsOnly);
     }
 
     function renderActiveFilterChips() {
@@ -1220,6 +1294,10 @@
       if (filterState.freshness.size) chips.push({
         label: `Datenstand: ${freshnessValues.filter(value => filterState.freshness.has(value)).map(value => freshnessLabels[value]).join(' + ')}`,
         clear: () => filterState.freshness.clear()
+      });
+      if (filterState.favoritesOnly) chips.push({
+        label: 'Favoriten',
+        clear: () => { filterState.favoritesOnly = false; }
       });
       if (filterState.trailsOnly) chips.push({
         label: 'Mit Loipenverlauf',
@@ -1254,6 +1332,7 @@
       mobileFilterSearch.value = filterState.query;
       updateSearchClearButtons();
       filterRegion.value = filterState.regionId;
+      filterFavoritesOnly.checked = filterState.favoritesOnly;
       filterTrailsOnly.checked = filterState.trailsOnly;
       filterWebcamsOnly.checked = filterState.webcamsOnly;
       updateFilterChoiceButtons();
@@ -1281,6 +1360,7 @@
       if (filterState.regionId && item.regionId !== filterState.regionId) return false;
       if (filterState.availability.size && !filterState.availability.has(item.availability)) return false;
       if (filterState.freshness.size && !filterState.freshness.has(item.freshnessClass)) return false;
+      if (filterState.favoritesOnly && !favoriteIds.has(item.id)) return false;
       if (filterState.trailsOnly && !availableTrailIds.has(item.id)) return false;
       if (filterState.webcamsOnly && !item.webcams?.length) return false;
       return true;
@@ -1343,6 +1423,15 @@
       updateWebcamLayerVisibility();
       updateFilterCounts(filteredItems);
       filterEmptyState.hidden = filteredItems.length > 0;
+      const emptyTitle = filterEmptyState.querySelector('strong');
+      const emptyMessage = filterEmptyState.querySelector('span');
+      if (filterState.favoritesOnly && favoriteIds.size === 0) {
+        emptyTitle.textContent = 'Noch keine Favoriten gespeichert';
+        emptyMessage.textContent = 'Markiere Gebiete mit dem Stern, um sie hier zu sammeln.';
+      } else {
+        emptyTitle.textContent = 'Keine Gebiete gefunden';
+        emptyMessage.textContent = 'Ändere die Filter oder setze sie zurück.';
+      }
       if (fitMap) {
         if (mapPane.clientWidth && mapPane.clientHeight) fitFilteredResortBounds(filteredItems);
         else pendingFilteredMapFit = true;
@@ -1411,6 +1500,10 @@
         filterState.regionId = filterRegion.value;
         applyFilters({ fitMap: true });
       });
+      filterFavoritesOnly.addEventListener('change', () => {
+        filterState.favoritesOnly = filterFavoritesOnly.checked;
+        applyFilters();
+      });
       filterTrailsOnly.addEventListener('change', () => {
         filterState.trailsOnly = filterTrailsOnly.checked;
         applyFilters();
@@ -1446,6 +1539,7 @@
         filterState.regionId = '';
         filterState.availability.clear();
         filterState.freshness.clear();
+        filterState.favoritesOnly = false;
         filterState.trailsOnly = false;
         filterState.webcamsOnly = false;
         syncFilterControls();
@@ -1555,7 +1649,7 @@
         pane: markerPane,
         radius: item.markerRadius,
         fillColor: item.markerColor,
-        color: "#fff",
+        color: favoriteIds.has(item.id) ? FAVORITE_MARKER_OUTLINE : '#fff',
         weight: 2,
         fillOpacity: 0.9,
         bubblingMouseEvents: false
@@ -1611,7 +1705,7 @@
       marker.on('mouseover', function() {
         loadResortTrails(item.id);
         if (window.innerWidth <= 768) return;
-        this.setRadius(14);
+        setResortMarkerRadius(item, 14);
         document.querySelectorAll('tr.loipe-row.active-highlight').forEach(row => row.classList.remove('active-highlight'));
         const row = rows[item.id];
         if (row && item.id !== selectedAreaId) {
@@ -1622,7 +1716,7 @@
 
       marker.on('mouseout', function() {
         if (window.innerWidth <= 768) return;
-        this.setRadius(selectedAreaId === item.id ? 14 : item.markerRadius);
+        setResortMarkerRadius(item, selectedAreaId === item.id ? 14 : item.markerRadius);
         const row = rows[item.id];
         if (row) row.classList.remove('active-highlight');
       });
@@ -1657,11 +1751,12 @@
 
       tr.innerHTML = `
         <td class="area-cell"><span class="summary-area"><span class="status-dot-small" style="background:${escapeHtml(item.markerColor)}" role="img" aria-label="${escapeHtml(item.status)}"></span><strong class="area-name">${escapeHtml(item.name)}</strong></span></td>
+        <td class="favorite-cell">${favoriteToggleMarkup(item, 'row-favorite-toggle')}</td>
         <td class="weather-cell"><span id="weather-today-${item.id}" class="weather-today">Wetter …</span></td>
       `;
 
       detailRow.innerHTML = `
-        <td class="accordion-detail-cell" colspan="2">
+        <td class="accordion-detail-cell" colspan="3">
           <div class="accordion-content">
             <div class="accordion-panels${item.webcams?.length ? ' has-webcams' : ''}">
               <section class="accordion-section accordion-details"><div class="accordion-heading"><h3>Alle Details &amp; Schneeinfo</h3><a class="nav-link mobile-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div>${detailList}</section>
@@ -1678,22 +1773,24 @@
       tr.addEventListener('mouseenter', () => {
         loadResortTrails(item.id);
         if (window.innerWidth <= 768) return;
-        const marker = markers[item.id];
-        if (marker) {
-          marker.setRadius(14);
-        }
+        if (markers[item.id]) setResortMarkerRadius(item, 14);
       });
       tr.addEventListener('mouseleave', () => {
         if (window.innerWidth <= 768) return;
-        const marker = markers[item.id];
-        if (marker) marker.setRadius(selectedAreaId === item.id ? 14 : item.markerRadius);
+        if (markers[item.id]) setResortMarkerRadius(item, selectedAreaId === item.id ? 14 : item.markerRadius);
       });
       tr.addEventListener('click', event => {
+        const favoriteToggle = event.target.closest('[data-favorite-toggle]');
+        if (favoriteToggle) {
+          event.stopPropagation();
+          toggleFavorite(favoriteToggle.dataset.favoriteToggle);
+          return;
+        }
         if (event.target.closest('a')) return;
         toggleAccordion(item);
       });
       tr.addEventListener('keydown', event => {
-        if (event.target.closest('a') || !['Enter', ' '].includes(event.key)) return;
+        if (event.target.closest('a, button') || !['Enter', ' '].includes(event.key)) return;
         event.preventDefault();
         toggleAccordion(item);
       });
@@ -1844,10 +1941,10 @@
       });
   }
 
-  function buildMobileInfoPanel(item) {
+  function buildMobileInfoPanel(item, favoriteToggle) {
     const areaTitle = `<strong class="mobile-info-name">${escapeHtml(item.name)}</strong>`;
     const weather = item.liveWeatherHtml || 'Live-Wetter wird geladen …';
-    return `<div class="mobile-info-header"><div class="mobile-info-title">${areaTitle}<div class="mobile-info-status"><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(item.freshnessLabel)}</span><strong>${escapeHtml(item.status)}</strong></div></div></div><div class="mobile-info-details"><strong>Schnee:</strong> ${formatDetails(item.details)}</div><div class="mobile-info-weather"><div class="mobile-info-forecast">${weather}</div><button class="mobile-info-all-details" type="button" data-show-details>Alle Details</button></div>`;
+    return `<div class="mobile-info-header"><div class="mobile-info-title">${areaTitle}<div class="mobile-info-status"><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(item.freshnessLabel)}</span><strong>${escapeHtml(item.status)}</strong></div></div>${favoriteToggle}</div><div class="mobile-info-details"><strong>Schnee:</strong> ${formatDetails(item.details)}</div><div class="mobile-info-weather"><div class="mobile-info-forecast">${weather}</div><button class="mobile-info-all-details" type="button" data-show-details>Alle Details</button></div>`;
   }
 
   function escapeHtml(value) {
