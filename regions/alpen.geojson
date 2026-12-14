@@ -37,7 +37,8 @@
             "coordinateSourceUrl": "https://de.worldcam.eu/webcams/europe/germany/9788-reit-im-winkl-alpengasthof-hindenburghutte",
             "cameraEvidence": "Reit im Winkl - Alpengasthof Hindenburghütte",
             "coordinateEvidence": "Koordinaten 47°40'15\" N 12°28'53\" E",
-            "imageUrl": "https://www.reitimwinkl.de/fileadmin/reitimwinkl/ftp/webcams/hindenburghuette.jpg"
+            "imageUrl": "https://www.reitimwinkl.de/fileadmin/reitimwinkl/ftp/webcams/hindenburghuette.jpg",
+            "imageRightsStatus": "pending"
           }
         ],
         "sources": [

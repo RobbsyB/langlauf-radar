@@ -359,7 +359,8 @@
             "coordinateSourceUrl": "https://de.worldcam.eu/webcams/europe/germany/25117-bodenmais-chamer-hutte",
             "cameraEvidence": "Blick auf die Wälder rund um die Chamer Hütte.",
             "coordinateEvidence": "Koordinaten 49°6'48\" N 13°6'54\" E",
-            "imageUrl": "https://wtvpict.feratel.com/picture/44/3089.jpeg?design=noxdesign&dcsdesign=feratel4"
+            "imageUrl": "https://wtvpict.feratel.com/picture/44/3089.jpeg?design=noxdesign&dcsdesign=feratel4",
+            "imageRightsStatus": "pending"
           }
         ],
         "sources": [
