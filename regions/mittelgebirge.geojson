@@ -409,7 +409,9 @@
             "pageUrl": "https://de.worldcam.eu/webcams/europe/germany/34771-willingen-ettelsberg",
             "coordinateSourceUrl": "https://de.worldcam.eu/webcams/europe/germany/34771-willingen-ettelsberg",
             "cameraEvidence": "Die auf dem Dach der K1 Willingen Bergstation auf dem Ettelsberg installierte 360-Grad-Kamera zeigt den Hochheideturm umgeben von einer grandiosen Berglandschaft.",
-            "coordinateEvidence": "Koordinaten 51°16'42\" N 08°35'49\" E"
+            "coordinateEvidence": "Koordinaten 51°16'42\" N 08°35'49\" E",
+            "imageUrl": "https://ettelsberg.panocloud.webcam/big_current1.jpg",
+            "imageRightsStatus": "pending"
           }
         ],
         "sources": [
