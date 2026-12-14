@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "14.12.2026, 16:34 Uhr",
-  "changesSummary": "Loipe Gadmen: teilweise geöffnet (15 von 20 km offen; Bericht 14.12.2026, 08:05 Uhr).",
+  "lastUpdated": "14.12.2026, 18:22 Uhr",
+  "changesSummary": "Statuslauf: 10 Gebiete geprüft; 8 Statusberichte übernommen, Livigno teilweise geöffnet, St. Johann ohne verifizierten Saisonstatus.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -231,7 +231,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "4/9 Loipen geöffnet; A1 Seekirchl und A1 Nachtloipe je 3,10/3,10 km offen; B1 Mösern 1,91/6,00 km und C1 WM-Loipe 2019 12,20/14,30 km teilgeöffnet; übrige Loipen geschlossen",
+      "details": "A1 Seekirchl und A1 Nachtloipe je 3,10 km offen; C1 WM-Loipe 2019 teilweise geöffnet (12,20/14,30 km); A3, B3, B9, C2 und C5 geschlossen",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -241,8 +241,8 @@
       "sourceName": "Loipenbericht Seefeld",
       "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T13:12:09Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-14T17:00:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 18:00 Uhr"
     },
     {
       "id": "leutasch",
@@ -253,7 +253,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "6/20 Loipen geöffnet; Snowfarmingloipe 2,80 km, A6 Alpenbad 5,19/5,20 km, A7 Gasse 4,70/4,70 km und B14 Waldloipe Alpenbad 2,95/3,00 km offen; A5 Obern 1,76/5,30 km und A10 Weidach 1,17/2,50 km teilgeöffnet",
+      "details": "6/20 Anlagen geöffnet; Snowfarming 2,80 km, A6 Alpenbad 5,19/5,20 km, A7 Gasse 4,70/4,70 km und B14 Waldloipe Alpenbad 2,95/3,00 km offen; A5 Obern und A10 Weidach teilweise gespurt",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -263,8 +263,8 @@
       "sourceName": "Loipenbericht Seefeld",
       "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html#leutasch",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T13:12:09Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-14T17:00:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 18:00 Uhr"
     },
     {
       "id": "ramsau-am-dachstein",
@@ -275,7 +275,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "7/25 Loipen der lokalen Ramsau-Gruppe geöffnet: Nachtloipe 2,8 km, Heroldloipe 2,7 km, Stadionloipe 6,3 km, Kulmberg-Waldloipe 4,4 km, Halserloipe 7,3 km, Standardloipe-West 6,2 km und Weltcup-Loipe 2,5 km; übrige Loipen geschlossen",
+      "details": "7/25 Loipen geöffnet; Stadionrunde mit Tunnelverbindung ca. 3,7 km offen; touristische Loipe am 14.12.2026 von 12:00–15:00 wegen Aufbauarbeiten gesperrt",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -285,8 +285,8 @@
       "sourceName": "Ramsau Loipenbericht",
       "sourceUrl": "https://www.schladming-dachstein.at/de/aktivitaeten/langlaufen/geoeffnete-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T13:12:09Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-14T17:00:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 18:00 Uhr"
     },
     {
       "id": "achensee",
@@ -297,16 +297,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "7/24 Loipen geöffnet; Achenkirch: A2 2/2 km; Pertisau: P1 3,5/3,5 km, P2 2/2 km, P3 14/14 km, P4 10/10 km, P5 7/7 km, P6 1,5/1,5 km; übrige Bereiche ohne geöffnete Loipe.",
-      "updated": "14.12.2026, 14:16 Uhr",
-      "updatedDisplay": "14.12.2026, 14:16 Uhr",
-      "updatedCompact": "14.12, 14:16",
+      "details": "7/24 Loipen geöffnet; Pertisau P1 3,5 km, P2 2 km, P3 14 km, P4 10 km, P5 7 km und P6 1,5 km geöffnet; übrige Gebiete ohne offene Loipe",
+      "updated": "14.12.2026, 17:46 Uhr",
+      "updatedDisplay": "14.12.2026, 17:46 Uhr",
+      "updatedCompact": "14.12., 17:46",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Achensee",
       "sourceUrl": "https://www.achensee.com/de/live/schneebericht/",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-14T17:00:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 18:00 Uhr"
     },
     {
       "id": "tannheimer-tal",
@@ -317,7 +319,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "2/29 Loipen geöffnet; insgesamt 1,3/100,1 km klassisch und 1,3/105,1 km skating gespurt; eine Loipe mittlerer Qualität, 20 Loipen geschlossen; TourInfra meldet Daten aktuell, aber ohne Zeitstempel",
+      "details": "2 von 29 Loipen geöffnet",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -327,8 +329,8 @@
       "sourceName": "Tannheimer Loipen",
       "sourceUrl": "https://www.tannheimertal.com/de/erleben/winter/langlaufen/geoeffnete-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T13:12:09Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-14T17:00:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 18:00 Uhr"
     },
     {
       "id": "pillerseetal",
@@ -339,7 +341,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Hochfilzen: Warmingloipe 3,5 km, Dominik Landertinger 4,9 km, Pass Grießen 9,7 km und Dorfloipe 2,8 km geöffnet; St. Ulrich: Au Loipe 5,5 km und St. Ulrich Loipe 8,8 km geöffnet; Fieberbrunn Bodenfeld 2,0 km und Weißachloipen geschlossen; Waidring Loipen geschlossen",
+      "details": "Hochfilzen Warmingloipe 3,5 km, Dominik Landertinger 4,9 km, Pass Grießen 9,7 km, Dorfloipe 2,8 km und beleuchtete Dorfloipe 1,7 km offen; Loipen in St. Ulrich und St. Jakob offen; Fieberbrunn Bodenfeld/Weißach und Waidring geschlossen",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -349,8 +351,8 @@
       "sourceName": "Pillerseetal Loipen",
       "sourceUrl": "https://www.kitzbueheler-alpen.com/de/pital/aktuelles/loipen-status.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-13T14:45:00+01:00",
-      "checkedAtDisplay": "Geprüft 13.12.2026, 14:45 Uhr"
+      "checkedAt": "2026-12-14T17:00:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 18:00 Uhr"
     },
     {
       "id": "niederthai",
@@ -383,18 +385,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Offen",
-      "details": "Aktuelles Update 14.12.2026, 14:05 Uhr: lokale Galtür-Loipen einschließlich Dorfloipe, Mathon, Waldloipe, Tschafein, Galtür–Wirl, FIS-Loipen sowie Silvretta/Bielerhöhe-Loipen einschließlich Madlenerhaus geöffnet; Samnauner Nachbarloipen nicht zugerechnet",
-      "updated": "14.12.2026, 14:05 Uhr",
-      "updatedDisplay": "14.12.2026, 14:05 Uhr",
-      "updatedCompact": "14.12., 14:05",
+      "details": "Update 14.12.2026, 17:50 Uhr: lokale Galtür-/Ischgl-Routen offen, darunter Dorfloipe 1,43 km, Ischgl 5 km, Mathon 5,5 km, Waldloipe 5 km, Tschafein 3,3 km, Galtür-Wirl 5,5 km und FIS-Loipen",
+      "updated": "14.12.2026, 17:50 Uhr",
+      "updatedDisplay": "14.12.2026, 17:50 Uhr",
+      "updatedCompact": "14.12., 17:50",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Galtür Loipenstatus",
       "sourceUrl": "https://www.galtuer.com/de/winter/skigebiet-silvapark/geoeffnete-anlagen?type=cross-country",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T13:12:09Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-14T17:00:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 18:00 Uhr"
     },
     {
       "id": "nauders-reschenpass",
@@ -1025,7 +1027,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "18 km von 32 km verfügbar; Zonen 1–3 geöffnet; Zone 4 und Zone Chiesa Pemont geschlossen",
+      "details": "18 von 32 km verfügbar; Zonen 1–3 und zwei technische Ringe geöffnet; Zone 4 Hotel Forcola–Alpe Vago und Kirchenbereich Pemont geschlossen",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1035,8 +1037,8 @@
       "sourceName": "Livigno",
       "sourceUrl": "https://www.livigno.eu/sci-fondo",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T13:12:09Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-14T16:59:26Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 17:59 Uhr"
     },
     {
       "id": "santa-caterina-valfurva",
@@ -1217,16 +1219,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle im Statusbericht gelisteten Loipen in Kössen, Walchsee und Schwendt sind geschlossen.",
-      "updated": "14.12.2026, 14:15 Uhr",
-      "updatedDisplay": "14.12.2026, 14:15 Uhr",
-      "updatedCompact": "14.12, 14:15",
+      "details": "Alle 20 im Statusbericht gelisteten Loipen in Kössen, Walchsee und Schwendt geschlossen",
+      "updated": "14.12.2026, 17:45 Uhr",
+      "updatedDisplay": "14.12.2026, 17:45 Uhr",
+      "updatedCompact": "14.12., 17:45",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Kaiserwinkl",
       "sourceUrl": "https://www.kaiserwinkl.com/de/langlaufen-tirol/geoeffnete-loipen.html",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-14T17:00:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 18:00 Uhr"
     },
     {
       "id": "moesern-buchen-scharnitz-reith",
