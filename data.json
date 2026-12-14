@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "14.12.2026, 19:50 Uhr",
-  "changesSummary": "Zehn Gebiete geprüft: eine Loipe geschlossen, eine offen, zwei teilweise geöffnet; sechs ohne belastbares Saison-Update.",
+  "lastUpdated": "14.12.2026, 20:04 Uhr",
+  "changesSummary": "Zehn Gebiete geprüft: ein Gebiet teilweise geöffnet und eines geschlossen; acht ohne belastbares Saison-Update.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -65,8 +65,8 @@
       "sourceName": "Bodenmais",
       "sourceUrl": "https://www.bodenmais.de/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T09:34:00Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 10:34 Uhr"
+      "checkedAt": "2026-12-14T19:02:00Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 20:02 Uhr"
     },
     {
       "id": "zeleznaruda",
@@ -1102,7 +1102,9 @@
       "lastSnowfall": "",
       "sourceName": "Kammloipe",
       "sourceUrl": "https://kammloipe.com/die-kammloipe/loipenbericht",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-14T19:02:00Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 20:02 Uhr"
     },
     {
       "id": "freudenstadt",
