@@ -364,6 +364,9 @@
     }
     @media (min-width: 769px) {
       .table-pane { flex: 0 0 var(--desktop-table-width, 50%); width: var(--desktop-table-width, 50%); min-width: 320px; padding-top: 0; border-right: 0; }
+      .table-pane .loipe-row .favorite-cell,
+      .table-pane .loipe-row .weather-cell { vertical-align: middle; }
+      .table-pane .loipe-row .weather-today { display: inline-flex; min-height: 32px; align-items: center; }
       .desktop-filter-toolbar { top: 0; z-index: 30; min-height: 63px; padding-top: 15px; }
       .table-pane thead th { top: 63px; z-index: 20; }
       .desktop-splitter { display: block; flex: 0 0 6px; width: 6px; background: #e2e8f0; cursor: col-resize; touch-action: none; }
