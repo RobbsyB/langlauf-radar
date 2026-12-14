@@ -61,6 +61,16 @@
             "tier": 2,
             "label": "OpenStreetMap"
           }
+        ],
+        "webcams": [
+          {
+            "id": "davos-langlaufzentrum",
+            "name": "Davos: Langlaufzentrum Davos",
+            "lat": 46.79868,
+            "lng": 9.83424,
+            "pageUrl": "https://www.outdooractive.com/en/webcam/davos-langlaufzentrum-davos/809750372/",
+            "altitudeM": 1540
+          }
         ]
       }
     },
@@ -89,6 +99,16 @@
             "url": "https://www.openstreetmap.org/?mlat=46.5065607&mlon=8.3049713#map=16/46.5065607/8.3049713",
             "tier": 2,
             "label": "OpenStreetMap"
+          }
+        ],
+        "webcams": [
+          {
+            "id": "nordisches-zentrum-goms",
+            "name": "Nordisches Zentrum Goms",
+            "lat": 46.500597,
+            "lng": 8.301919,
+            "pageUrl": "https://obergoms.roundshot.com/ulrichen/#/",
+            "altitudeM": 1340
           }
         ]
       }
@@ -119,6 +139,16 @@
             "url": "https://www.openstreetmap.org/?mlat=46.6927512&mlon=9.5568325#map=16/46.6927512/9.5568325",
             "tier": 2,
             "label": "OpenStreetMap"
+          }
+        ],
+        "webcams": [
+          {
+            "id": "roland-arena-roundshot",
+            "name": "Roland Arena",
+            "lat": 46.692836,
+            "lng": 9.556124,
+            "pageUrl": "https://biathlonarena.roundshot.com/#/",
+            "altitudeM": 1398
           }
         ]
       }
@@ -207,6 +237,16 @@
             "url": "https://www.openstreetmap.org/?mlat=46.4898536&mlon=7.6714949#map=16/46.4898536/7.6714949",
             "tier": 2,
             "label": "OpenStreetMap"
+          }
+        ],
+        "webcams": [
+          {
+            "id": "langlauf-zentrum-kandersteg-roundshot",
+            "name": "Langlauf-Zentrum Kandersteg",
+            "lat": 46.491163,
+            "lng": 7.672965,
+            "pageUrl": "https://kandersteg.roundshot.com/#/",
+            "altitudeM": 1170
           }
         ]
       }
@@ -412,6 +452,16 @@
             "tier": 2,
             "label": "OpenStreetMap"
           }
+        ],
+        "webcams": [
+          {
+            "id": "lac-de-joux",
+            "name": "Lac de Joux",
+            "lat": 46.622848,
+            "lng": 6.251923,
+            "pageUrl": "https://valleedejoux.roundshot.com/lacdejoux/#/",
+            "altitudeM": 1007
+          }
         ]
       }
     },
@@ -440,6 +490,16 @@
             "url": "https://www.openstreetmap.org/?mlat=46.3989758&mlon=7.1026303#map=16/46.3989758/7.1026303",
             "tier": 2,
             "label": "OpenStreetMap"
+          }
+        ],
+        "webcams": [
+          {
+            "id": "col-des-mosses-roundshot",
+            "name": "Col des Mosses",
+            "lat": 46.39848,
+            "lng": 7.10282,
+            "pageUrl": "https://coldesmosses.roundshot.com/#/",
+            "altitudeM": 1460
           }
         ]
       }
@@ -528,6 +588,16 @@
             "url": "https://www.openstreetmap.org/?mlat=46.7797248&mlon=9.6781356#map=16/46.7797248/9.6781356",
             "tier": 2,
             "label": "OpenStreetMap"
+          }
+        ],
+        "webcams": [
+          {
+            "id": "alp-maran-golfhaus-arosa",
+            "name": "Alp Maran - Golfhaus Arosa",
+            "lat": 46.779999,
+            "lng": 9.678056,
+            "pageUrl": "https://www.bergfex.ch/graubuenden/langlaufen/arosa/webcams/c18270/",
+            "altitudeM": 1830
           }
         ]
       }

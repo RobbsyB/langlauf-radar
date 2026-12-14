@@ -120,6 +120,16 @@
             "tier": 2,
             "label": "OpenStreetMap"
           }
+        ],
+        "webcams": [
+          {
+            "id": "seiser-alm-compatsch",
+            "name": "Seiser Alm - Compatsch",
+            "lat": 46.5425,
+            "lng": 11.6166666667,
+            "pageUrl": "https://seiseralm.panomax.com/",
+            "altitudeM": 1800
+          }
         ]
       }
     },
