@@ -1254,7 +1254,16 @@
       const grooming = groomingLabels.length
         ? `<br><strong>Laufstil:</strong> ${escapeHtml([...new Set(groomingLabels)].join(' & '))}`
         : '';
-      return `<strong>${name}</strong>${grooming}`;
+      let source = '';
+      if (properties.sourceName && properties.sourceUrl) {
+        try {
+          const sourceUrl = new URL(properties.sourceUrl, window.location.href);
+          if (['http:', 'https:'].includes(sourceUrl.protocol)) {
+            source = `<br><a href="${escapeHtml(sourceUrl.href)}" target="_blank" rel="noopener noreferrer">Quelle: ${escapeHtml(properties.sourceName)}</a>`;
+          }
+        } catch {}
+      }
+      return `<strong>${name}</strong>${grooming}${source}`;
     }
 
     function loadResortTrails(resortId) {
