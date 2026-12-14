@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <title>Datenschutzerklärung – Langlauf-Radar</title>
+  <style>body{max-width:860px;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#1e293b}h1{line-height:1.2}h2{margin-top:2rem;font-size:1.25rem}.draft{padding:1rem;border:2px solid #b45309;background:#fffbeb;color:#78350f}.placeholder{font-weight:700;color:#9a3412}a{color:#1d4ed8}li{margin:.35rem 0}</style>
+</head>
+<body>
+  <p><a href="index.html">← Zurück zum Langlauf-Radar</a></p>
+  <h1>Datenschutzerklärung</h1>
+  <p class="draft"><strong>Entwurf – Betreiberangaben und rechtliche Einordnung noch zu bestätigen:</strong> Die markierten Angaben zu Verantwortlichem, Rechtsgrundlagen, Hosting-Protokollen und Aufbewahrung müssen vor Veröffentlichung vom Betreiber ergänzt bzw. geprüft werden.</p>
+
+  <h2>1. Verantwortlicher</h2>
+  <p>Verantwortlich für die Verarbeitung personenbezogener Daten ist:</p>
+  <p class="placeholder">[BITTE ERGÄNZEN: vollständiger Name bzw. vollständige juristische Bezeichnung, ladungsfähige Anschrift und E-Mail-Kontakt des Verantwortlichen; Angaben mit dem Impressum abgleichen.]</p>
+  <p class="placeholder">[BETREIBERENTSCHEIDUNG: Falls ein Datenschutzbeauftragter bestellt ist oder bestellt werden muss, dessen Kontaktdaten ergänzen.]</p>
+
+  <h2>2. Aufruf der Website und Hosting</h2>
+  <p>Die Website wird als statische Website über GitHub Pages bereitgestellt. Beim Aufruf ruft der Browser HTML, JavaScript, Regions-, Status- und Geometriedateien vom Hosting ab. Dabei werden technische Verbindungsdaten (insbesondere IP-Adresse und Informationen, die bei einer HTTP-Anfrage üblich sind) an GitHub als Hostinganbieter übermittelt. Zweck ist die Auslieferung der Website und ihrer Dateien.</p>
+  <p>Welche Serverprotokolle GitHub für diese konkrete Website führt, wer darauf zugreifen kann und wie lange sie gespeichert werden, ist aus dem Repository nicht feststellbar. <span class="placeholder">[BETREIBER MUSS ERGÄNZEN/BESTÄTIGEN: aktuelle Hostingkonfiguration, anwendbare GitHub-Vertrags-/Datenschutzbedingungen, Protokollierung und Speicherfristen sowie eine gegebenenfalls nötige Information zu Drittlandübermittlungen.]</span> Informationen: <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages" rel="noopener noreferrer">GitHub Pages</a> und <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" rel="noopener noreferrer">GitHub-Datenschutzerklärung</a>.</p>
+
+  <h2>3. Leaflet-Dateien über cdnjs / Cloudflare</h2>
+  <p>Beim Laden der Seite bezieht der Browser die JavaScript- und CSS-Dateien der Kartenbibliothek Leaflet 1.9.4 von <code>cdnjs.cloudflare.com</code>, einem CDN von Cloudflare. Cloudflare erhält dadurch die für die Auslieferung erforderlichen Verbindungsdaten, etwa IP-Adresse und Anfrageinformationen. Die konkrete Protokollierung und Speicherdauer für diese Anfragen können wir aus dem Website-Code nicht bestimmen. Weitere Informationen: <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener noreferrer">Cloudflare Privacy Policy</a>.</p>
+
+  <h2>4. Kartenkacheln von OpenStreetMap</h2>
+  <p>Die Kartenansicht lädt Kacheln direkt vom OpenStreetMap-Kartendienst unter <code>tile.openstreetmap.org</code>. Dafür werden Kartenkachel-Adressen angefragt, die den sichtbaren Kartenausschnitt und Zoom enthalten. OpenStreetMap Foundation (OSMF) erhält dabei die Verbindungsdaten des Browsers und die angefragten Kacheln. Die Website verwendet die offizielle HTTPS-Adresse und beachtet die <a href="https://operations.osmfoundation.org/policies/tiles/" rel="noopener noreferrer">OSMF Tile Usage Policy</a>. Die genauen Logdaten und deren Aufbewahrungsdauer ergeben sich nicht aus unserem Code; siehe auch die <a href="https://osmfoundation.org/wiki/Privacy_Policy" rel="noopener noreferrer">Datenschutzhinweise der OSM Foundation</a>.</p>
+  <p>Kartendaten: <a href="https://www.openstreetmap.org/copyright" rel="noopener noreferrer">© OpenStreetMap contributors</a> (Open Database License).</p>
+
+  <h2>5. Wetterdaten von Open-Meteo</h2>
+  <p>Beim Laden der Seite fragt der Browser die API <code>api.open-meteo.com/v1/forecast</code> direkt ab. Die Anfrage enthält die in den Gebietsdaten gespeicherten Breiten- und Längengrade der angezeigten Langlaufgebiete sowie die angeforderten Tageswerte für Wettercode, minimale und maximale Temperatur und Niederschlag für vier Tage (Zeitzone Europe/Berlin). Die Standortposition des Website-Nutzers wird dabei nicht verwendet. Open-Meteo erhält die API-Anfrage und die üblichen Verbindungsdaten des Browsers.</p>
+  <p>Die Website zeigt Open-Meteo-Wetterdaten; die kostenlose API ist laut Anbieterbedingungen auf nichtkommerzielle Nutzung begrenzt und die API-Daten stehen unter CC BY 4.0. Der Betreiber muss bestätigen, dass die tatsächliche Nutzung nichtkommerziell ist und die aktuellen Bedingungen eingehalten werden. Quellen: <a href="https://open-meteo.com/en/terms" rel="noopener noreferrer">Open-Meteo Terms</a> und <a href="https://open-meteo.com/en/licence" rel="noopener noreferrer">Lizenzhinweise</a>. Eine konkrete Speicher- oder Protokollfrist für diese Anfragen ist aus dem Website-Code nicht ableitbar.</p>
+
+  <h2>6. Browser-Standortfunktion</h2>
+  <p>Erst nach Betätigung der Schaltfläche „Live-Standort aktivieren“ fordert die Website über die Geolocation-Funktion des Browsers den Standort an. Der Browser bzw. das Betriebssystem kann dafür eine Berechtigung abfragen. Der Seiten-Code zeigt die Position an und setzt den Kartenausschnitt, sendet die exakten Koordinaten aber nicht als API-Wert an einen Server. Weil die Karte anschließend den entsprechenden Ausschnitt anzeigt, fordert der Browser passende Kartenkacheln bei OpenStreetMap an; aus diesen Kachelanfragen kann der Kartendienst den ungefähren angezeigten Bereich ableiten. Die Ortung läuft bis zum Beenden der Funktion oder bis zu einem Fehler.</p>
+
+  <h2>7. Lokale Speicherung von Favoriten und Filtern</h2>
+  <p>Die Website speichert Einstellungen mit <code>localStorage</code> im Browser und auf diesem Gerät unter dem Website-Ursprung. Es findet laut Implementierung keine Übertragung dieser Werte an den Betreiber oder einen Server statt. Gespeichert werden:</p>
+  <ul>
+    <li>unter <code>langlauf-radar:favorites:v1</code>: eine Liste der IDs der als Favorit markierten Gebiete;</li>
+    <li>unter <code>langlauf-radar:filters:v1</code>: Suchtext, Region, ausgewählte Status- und Aktualitätsfilter sowie die Schalter „Nur Favoriten“, „Gebiete mit Loipenverlauf“ und „Gebiete mit Webcams“.</li>
+  </ul>
+  <p>Die Werte bleiben im jeweiligen Browserprofil, bis sie durch die Website, die Browserfunktionen zum Löschen von Website-Daten oder den Nutzer entfernt werden; eine automatische Ablaufzeit setzt der Code nicht. Sie werden nicht zwischen Geräten synchronisiert. Die Website implementiert keine Analyse- oder Werbetracker und schreibt selbst keine Cookies.</p>
+  <p><strong>Einordnung nach § 25 TDDDG:</strong> Die Speicherung dient den vom Nutzer verwendeten Favoriten- und Filterfunktionen. Ob diese Speicherung im konkreten Angebot als unbedingt erforderlich für einen ausdrücklich gewünschten digitalen Dienst unter § 25 Abs. 2 Nr. 2 TDDDG fällt, ist vom Betreiber zu entscheiden und bei Bedarf rechtlich zu prüfen. Aus dem bloßen Einsatz von <code>localStorage</code> folgt keine pauschale Einwilligungspflicht; diese Einordnung ist dennoch zu dokumentieren. Ein allgemeines Cookie-Banner wird durch die vorliegende Implementierung nicht begründet.</p>
+
+  <h2>8. Webcam-Bilder</h2>
+  <p>Die Regionsdateien enthalten Webcam-Infoseiten und derzeit keine aktiven Webcam-Bildeinbettungen. Drei zuvor eingetragene direkte Bildquellen für Reit im Winkl (<code>www.reitimwinkl.de</code>), Ettelsberg (<code>ettelsberg.panocloud.webcam</code>) und die Chamer Hütte (<code>wtvpict.feratel.com</code>) wurden bis zur Rechteklärung aus der Einbettung entfernt. Im Repository ist für diese Bilder keine Lizenz oder Erlaubnis zur Einbettung dokumentiert; es wird daher keine Berechtigung unterstellt. Die Webcam-Seiten bleiben als externe Links erreichbar. Werden künftig Bild-URLs ergänzt, ruft der Browser das jeweilige Bild beim Anzeigen direkt beim dort genannten Anbieter ab. Vorher müssen Bildquelle, Nutzungsrecht und die nötigen Angaben zu Empfängern/Datenschutz dokumentiert werden.</p>
+
+  <h2>9. Statusquellen und externe Links</h2>
+  <p>Die Loipenstatuswerte und Aktualisierungsangaben stammen aus den in der Website jeweils verlinkten Quellen. Beim bloßen Anzeigen werden diese Quellseiten nicht automatisch geladen. Erst wenn ein Quellenlink angeklickt wird, ruft der Browser die betreffende externe Website auf; deren Datenschutzbedingungen gelten dann. Die Statuswerte können sich ändern. „Kein Saison-Update“ bedeutet nicht „geschlossen“. Wetterdaten sind kein Loipenbericht.</p>
+
+  <h2>10. Rechtsgrundlagen und Speicherdauer – Betreiberprüfung</h2>
+  <p>Der Code belegt die oben beschriebenen Zwecke und Übermittlungswege, legt aber keine Rechtsgrundlagen nach Art. 6 DSGVO fest. <span class="placeholder">[BETREIBER MUSS FESTLEGEN: Rechtsgrundlage je Verarbeitung, insbesondere Hosting/Bereitstellung, externe Karten- und Wetterdienste sowie browserseitige Standortfunktion; Erforderlichkeit einer Datenschutz-Folgenabschätzung oder weiterer Maßnahmen prüfen.]</span></p>
+  <p>Für die lokalen Favoriten und Filter gilt die oben beschriebene Speicherung bis zur Löschung im Browser. Für Server- und CDN-Protokolle der Hosting- und Drittanbieter können wir aus dem Code keine konkrete Speicherdauer angeben. <span class="placeholder">[BETREIBER MUSS ERGÄNZEN: verfügbare Anbieterangaben bzw. Vertragsinformationen, tatsächliche Fristen und eigene Löschpraxis.]</span></p>
+
+  <h2>11. Rechte betroffener Personen</h2>
+  <p>Soweit die DSGVO anwendbar ist, können betroffene Personen nach Maßgabe der gesetzlichen Voraussetzungen insbesondere Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit verlangen, einer Verarbeitung widersprechen, wenn die gesetzlichen Voraussetzungen vorliegen, und sich bei einer Datenschutz-Aufsichtsbehörde beschweren. Soweit eine Verarbeitung auf Einwilligung beruht, kann die Einwilligung mit Wirkung für die Zukunft widerrufen werden. Für Anfragen: <span class="placeholder">[BITTE ERGÄNZEN: Kontaktadresse des Verantwortlichen]</span>. <span class="placeholder">[BETREIBER MUSS ERGÄNZEN: für den Verantwortlichen zuständige Datenschutz-Aufsichtsbehörde und deren Kontakt-/Beschwerdeweg.]</span></p>
+
+  <h2>12. Änderungen</h2>
+  <p>Diese Erklärung muss angepasst werden, wenn Hosting, eingebundene Dienste, Datenflüsse oder lokale Speicherwerte geändert werden. Stand des Entwurfs: 14. Dezember 2026.</p>
+  <p><a href="impressum.html">Impressum</a></p>
+</body>
+</html>
