@@ -245,12 +245,11 @@
     .source-links { display: inline; }
     @media (max-width: 768px) {
       body { height: 100vh; height: 100dvh; min-height: 0; overflow: hidden; }
-      header { display: grid; flex: 0 0 auto; grid-template-columns: minmax(0, 1fr) auto auto; grid-template-areas: "title about changes" "stamp about changes"; align-items: start; column-gap: 8px; row-gap: 1px; padding: 7px 12px 8px; }
+      header { display: grid; flex: 0 0 auto; grid-template-columns: minmax(0, 1fr); grid-template-areas: "title" "actions"; align-items: start; row-gap: 5px; padding: 7px 12px 8px; }
       header h1 { grid-area: title; min-width: 0; font-size: 0.92rem; line-height: 1.2; }
-      .header-actions { display: contents; }
-      #last-run { grid-area: stamp; font-size: 0.72rem; line-height: 1.15; }
-      .changes-button { grid-area: changes; align-self: start; min-height: 36px; padding: 6px 10px; font-size: 0.78rem; }
-      .about-button { grid-area: about; align-self: start; min-height: 36px; padding: 6px 9px; font-size: 0.78rem; }
+      .header-actions { display: flex; grid-area: actions; width: 100%; min-width: 0; align-items: center; gap: 6px; margin-left: 0; }
+      #last-run { flex: 1 1 auto; min-width: 0; overflow: hidden; font-size: 0.72rem; line-height: 1.15; text-overflow: ellipsis; white-space: nowrap; }
+      .changes-button, .about-button { flex: 0 0 auto; min-height: 36px; padding: 6px 9px; font-size: 0.78rem; }
       .mobile-tabs { display: flex; flex: 0 0 auto; gap: 4px; padding: 4px 8px; background: #f1f5f9; border-bottom: 1px solid #e2e8f0; }
       .mobile-tab { display: flex; flex: 1 1 0; align-items: center; justify-content: center; gap: 7px; min-height: 40px; padding: 6px 8px; border: 0; border-radius: 8px; background: transparent; color: #475569; font-size: 0.86rem; font-weight: 650; cursor: pointer; }
       .mobile-tab[aria-pressed="true"] { background: #fff; color: #0f172a; box-shadow: 0 1px 4px rgba(15,23,42,0.12); }
@@ -383,8 +382,8 @@
   <h1>❄️ Langlauf-Radar</h1>
   <div class="header-actions">
     <span id="last-run">Lade Daten...</span>
-    <a class="about-button" href="rechtliches.html">About</a>
     <button id="changes-toggle" class="changes-button" type="button" aria-expanded="false" aria-controls="changes-panel">Änderungen</button>
+    <a class="about-button" href="rechtliches.html">About</a>
   </div>
 </header>
 
