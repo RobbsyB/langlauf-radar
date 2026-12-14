@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "14.12.2026, 20:10 Uhr",
-  "changesSummary": "Saalfelden-Leogang teilweise geöffnet: 9,5 km gespurt; Ritzensee Runde vollständig geöffnet.",
+  "lastUpdated": "14.12.2026, 20:16 Uhr",
+  "changesSummary": "Zehn Mittelgebirgsgebiete geprüft: Freudenstadt geschlossen; neun Gebiete ohne belastbaren aktuellen Betriebsstatus.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -1115,16 +1115,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Der Vereinsbericht (06.12., 0 cm) listet alle 12 Loipen als geschlossen; zum Präparieren reicht die Schneemenge nicht.",
+      "details": "Vereinsbericht 06.12.2026, 10:22 Uhr: alle zwölf gelisteten Loipen als geschlossen markiert. Schneehöhe 0 cm; laut Hinweis reicht die technische Beschneiung noch nicht zum Präparieren.",
       "updated": "06.12.2026, 10:22 Uhr",
       "updatedDisplay": "06.12.2026, 10:22 Uhr",
       "updatedCompact": "06.12., 10:22",
-      "freshnessLabel": "Tier 1 · älter (≥ 48 h)",
+      "freshnessLabel": "Tier 1 · älter als 48 h",
       "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "Loipenverein FDS",
       "sourceUrl": "https://www.freudenstadt-loipen.de/",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-14T19:14:00Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 20:14 Uhr"
     },
     {
       "id": "bayrischzell",
