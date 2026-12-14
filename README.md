@@ -27,3 +27,6 @@ Ein Dienst wie [GoatCounter](https://www.goatcounter.com/) erfasst Seitenaufrufe
 
 ### 8. Loipen nach Präparierungsstand einfärben
 Die Karte zeigt anhand der gemeldeten Präparierungsdaten, welche Loipen frisch präpariert wurden oder für welche keine Angaben vorliegen. Eine Legende erklärt die Farben.
+
+### 9. Logo und Favicon
+Ein eigenes Logo macht Langlauf-Radar auf der Website wiedererkennbar. Eine vereinfachte Version des Logos dient als Favicon im Browser-Tab.
