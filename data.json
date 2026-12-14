@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "14.12.2026, 11:08 Uhr",
-  "changesSummary": "Isnyer Skistadion: 2 km Waldloipe sehr gut gespurt; neun Gebiete ohne verifizierten Saisonstatus unbekannt.",
+  "lastUpdated": "14.12.2026, 14:12 Uhr",
+  "changesSummary": "10 Gebiete live geprüft: Galtür offen; acht Gebiete teilweise geöffnet; Mösern–Buchen–Scharnitz–Reith geschlossen.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -231,18 +231,18 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "4/9 Loipen geöffnet; A1 Seekirchl 3,10/3,10 km offen; B1 Mösern 1,91/6,00 km teilgeöffnet; C1 WM-Loipe 2019 12,20/14,30 km teilgeöffnet; übrige Loipen geschlossen",
+      "details": "4/9 Loipen geöffnet; A1 Seekirchl und A1 Nachtloipe je 3,10/3,10 km offen; B1 Mösern 1,91/6,00 km und C1 WM-Loipe 2019 12,20/14,30 km teilgeöffnet; übrige Loipen geschlossen",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
-      "lastSnowfall": "11.12.2026",
+      "lastSnowfall": "14.12.2026",
       "sourceName": "Loipenbericht Seefeld",
       "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-13T14:45:00+01:00",
-      "checkedAtDisplay": "Geprüft 13.12.2026, 14:45 Uhr"
+      "checkedAt": "2026-12-14T13:12:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
     },
     {
       "id": "leutasch",
@@ -253,7 +253,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "6/20 Loipen geöffnet; Snowfarmingloipe 2,80 km offen; A5 Obern 1,76/5,30 km teilweise; A6 Alpenbad 5,19/5,20 km offen; A7 Gasse 4,70/4,70 km offen; A10 Weidach 1,17/2,50 km teilweise; B14 Waldloipe Alpenbad 2,95/3,00 km offen",
+      "details": "6/20 Loipen geöffnet; Snowfarmingloipe 2,80 km, A6 Alpenbad 5,19/5,20 km, A7 Gasse 4,70/4,70 km und B14 Waldloipe Alpenbad 2,95/3,00 km offen; A5 Obern 1,76/5,30 km und A10 Weidach 1,17/2,50 km teilgeöffnet",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -263,8 +263,8 @@
       "sourceName": "Loipenbericht Seefeld",
       "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html#leutasch",
       "webcamUrl": "",
-      "checkedAt": "2026-12-13T14:45:00+01:00",
-      "checkedAtDisplay": "Geprüft 13.12.2026, 14:45 Uhr"
+      "checkedAt": "2026-12-14T13:12:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
     },
     {
       "id": "ramsau-am-dachstein",
@@ -275,7 +275,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "7/25 Loipen geöffnet; Stadionrunde mit Tunnelverbindung ca. 3,7 km geöffnet",
+      "details": "7/25 Loipen der lokalen Ramsau-Gruppe geöffnet: Nachtloipe 2,8 km, Heroldloipe 2,7 km, Stadionloipe 6,3 km, Kulmberg-Waldloipe 4,4 km, Halserloipe 7,3 km, Standardloipe-West 6,2 km und Weltcup-Loipe 2,5 km; übrige Loipen geschlossen",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -285,8 +285,8 @@
       "sourceName": "Ramsau Loipenbericht",
       "sourceUrl": "https://www.schladming-dachstein.at/de/aktivitaeten/langlaufen/geoeffnete-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-13T14:45:00+01:00",
-      "checkedAtDisplay": "Geprüft 13.12.2026, 14:45 Uhr"
+      "checkedAt": "2026-12-14T13:12:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
     },
     {
       "id": "achensee",
@@ -319,7 +319,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "2/29 Loipen geöffnet",
+      "details": "2/29 Loipen geöffnet; insgesamt 1,3/100,1 km klassisch und 1,3/105,1 km skating gespurt; eine Loipe mittlerer Qualität, 20 Loipen geschlossen; TourInfra meldet Daten aktuell, aber ohne Zeitstempel",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -329,8 +329,8 @@
       "sourceName": "Tannheimer Loipen",
       "sourceUrl": "https://www.tannheimertal.com/de/erleben/winter/langlaufen/geoeffnete-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-13T14:45:00+01:00",
-      "checkedAtDisplay": "Geprüft 13.12.2026, 14:45 Uhr"
+      "checkedAt": "2026-12-14T13:12:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
     },
     {
       "id": "koasalauf-st-johann-tirol",
@@ -385,7 +385,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "6,6 von 14,3 km geöffnet",
+      "details": "Biathlonloipe Umhausen–Niederthai, 1,05 km, als geöffnet ausgewiesen; für die übrigen Loipen kein aktueller lokaler Status verifiziert",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -395,30 +395,30 @@
       "sourceName": "Ötztal",
       "sourceUrl": "https://www.oetztal.com/de/live-infos/loipenstatus",
       "webcamUrl": "",
-      "checkedAt": "2026-12-12T10:42:00+01:00",
-      "checkedAtDisplay": "Geprüft 12.12.2026, 10:42 Uhr"
+      "checkedAt": "2026-12-14T13:12:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
     },
     {
       "id": "galtuer-paznaun",
-      "availability": "partial",
+      "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 19,
       "ampel": "green",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Dorfloipe Galtür 1,43 km, Ischgl Loipe 5 km, Mathon Loipe 5,5 km, Waldloipe 5 km, Tschafein Loipe 3,3 km und Galtür-Wirl 5,5 km geöffnet; Madlenerhaus-Loipen geschlossen",
-      "updated": "13.12.2026, 14:45 Uhr",
-      "updatedDisplay": "13.12.2026, 14:45 Uhr",
-      "updatedCompact": "13.12., 14:45",
+      "status": "Offen",
+      "details": "Aktuelles Update 14.12.2026, 14:05 Uhr: lokale Galtür-Loipen einschließlich Dorfloipe, Mathon, Waldloipe, Tschafein, Galtür–Wirl, FIS-Loipen sowie Silvretta/Bielerhöhe-Loipen einschließlich Madlenerhaus geöffnet; Samnauner Nachbarloipen nicht zugerechnet",
+      "updated": "14.12.2026, 14:05 Uhr",
+      "updatedDisplay": "14.12.2026, 14:05 Uhr",
+      "updatedCompact": "14.12., 14:05",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Galtür Loipenstatus",
       "sourceUrl": "https://www.galtuer.com/de/winter/skigebiet-silvapark/geoeffnete-anlagen?type=cross-country",
       "webcamUrl": "",
-      "checkedAt": "2026-12-13T14:45:00+01:00",
-      "checkedAtDisplay": "Geprüft 13.12.2026, 14:45 Uhr"
+      "checkedAt": "2026-12-14T13:12:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
     },
     {
       "id": "obertilliach",
@@ -473,18 +473,18 @@
       "ampel": "orange",
       "sourceTier": 2,
       "status": "Teilweise geöffnet",
-      "details": "Ritzensee Runde (S1): 1,4 km Klassisch und 1,4 km Skating geöffnet; übrige Loipen ohne Zustandsmeldung",
-      "updated": "12.12.2026, 09:19 Uhr",
-      "updatedDisplay": "12.12.2026, 09:19 Uhr",
-      "updatedCompact": "12.12., 09:19",
+      "details": "9,5 km klassisch und skating gespurt; Ritzensee Runde 1,4/1,4 km je Stil geöffnet, Grießen 7,6/7,6 km je Stil geöffnet, Nachtloipe 0,5/1,7 km je Stil gespurt; übrige Loipen ohne Statusmeldung",
+      "updated": "14.12.2026, 10:44 Uhr",
+      "updatedDisplay": "14.12.2026, 10:44 Uhr",
+      "updatedCompact": "14.12., 10:44",
       "freshnessLabel": "Tier 2 · älter / Aggregator",
       "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "Bergfex",
       "sourceUrl": "https://www.bergfex.at/salzburg/langlaufen/saalfelden/loipen/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T07:53:13+01:00",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 07:53 Uhr"
+      "checkedAt": "2026-12-14T13:12:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
     },
     {
       "id": "sportgastein",
@@ -862,19 +862,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 40,
-      "ampel": "green",
+      "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise gespurt / offen",
-      "details": "Rein in Taufers ca. 7/16 km präpariert; Weißenbach ca. 2,8/10 km; Kasern ca. 7/10 km klassisch und skating gespurt",
-      "updated": "12.12.2026, 10:49 Uhr",
-      "updatedDisplay": "12.12.2026, 10:49 Uhr",
-      "updatedCompact": "12.12., 10:49",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
-      "freshnessClass": "freshness-current",
+      "status": "Teilweise geöffnet",
+      "details": "Rundloipe Rein in Taufers ca. 7/16 km präpariert; Weißenbach ca. 2,8/10 km; Sonnenloipe Kasern ca. 7/10 km gespurt; Mühlwald-Lappach ohne aktuellen Status",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Ahrntal",
       "sourceUrl": "https://www.ahrntal.com/de/urlaub/winterurlaub-im-ahrntal/langlaufen.html",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-14T13:12:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
     },
     {
       "id": "ridnauntal",
@@ -961,8 +963,8 @@
       "sourceName": "Livigno",
       "sourceUrl": "https://www.livigno.eu/sci-fondo",
       "webcamUrl": "",
-      "checkedAt": "2026-12-13T17:23:01+01:00",
-      "checkedAtDisplay": "Geprüft: 13.12.2026, 17:23 Uhr"
+      "checkedAt": "2026-12-14T13:12:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
     },
     {
       "id": "santa-caterina-valfurva",
@@ -1175,8 +1177,8 @@
       "sourceName": "Loipenbericht Seefeld",
       "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-13T17:10:48+01:00",
-      "checkedAtDisplay": "Geprüft: 13.12.2026, 17:10 Uhr"
+      "checkedAt": "2026-12-14T13:12:09Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
     },
     {
       "id": "schwedentritt-einsiedeln",
