@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "14.12.2026, 19:07 Uhr",
-  "changesSummary": "Schweiz: zehn weitere Gebiete geprüft; sieben teilweise/geöffnet, zwei geschlossen, ein Gebiet ohne Saison-Update.",
+  "lastUpdated": "14.12.2026, 19:21 Uhr",
+  "changesSummary": "Österreich und Italien: sieben Live-Statusdaten aktualisiert; drei Gebiete bleiben ohne belastbare Saisonmeldung.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -330,14 +330,14 @@
     },
     {
       "id": "niederthai",
+      "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 16,
-      "availability": "partial",
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Biathlonloipe Umhausen–Niederthai, 1,05 km, als geöffnet ausgewiesen; für die übrigen Loipen kein aktueller lokaler Status verifiziert",
+      "details": "Ötztal-Liveübersicht für Umhausen–Niederthai: 6,6 von 14,3 km geöffnet. Einzelne Streckenstatuswerte und ein Berichtszeitpunkt werden in der Zusammenfassung nicht angezeigt.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -347,8 +347,8 @@
       "sourceName": "Ötztal",
       "sourceUrl": "https://www.oetztal.com/de/live-infos/loipenstatus",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T13:12:09Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-14T18:14:53Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 19:14 Uhr"
     },
     {
       "id": "galtuer-paznaun",
@@ -534,11 +534,11 @@
       "displayOrder": 25,
       "ampel": "green",
       "sourceTier": 1,
-      "status": "Geöffnet",
-      "details": "Beschneite Höhenloipe Lignitz: 7/7 km klassisch und skating geöffnet.",
+      "status": "Gespurt / offen",
+      "details": "Bericht 14.12.2026, 13:57 Uhr: Höhenloipe Lignitz sehr gut; 7/7 km klassisch und Skating gespurt. Naturschneeloipe bis ins hintere Lignitztal in Betrieb.",
       "updated": "14.12.2026, 13:57 Uhr",
       "updatedDisplay": "14.12.2026, 13:57 Uhr",
-      "updatedCompact": "14.12, 13:57",
+      "updatedCompact": "14.12., 13:57",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
@@ -848,14 +848,14 @@
     },
     {
       "id": "biathlonzentrum-martelltal",
-      "availability": "partial",
+      "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 40,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Biathlonrunde 2 km und 3 km geöffnet; Runde 4 km geschlossen",
+      "status": "Gespurt / offen",
+      "details": "Offizieller nordic³-Bericht ohne sichtbaren Zeitstempel: Biathlonzentrum-Runden 2 km, 3 km und 4 km geöffnet; die Loipen eignen sich für klassisch und Skating.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -865,8 +865,8 @@
       "sourceName": "nordic³ Loipenbericht",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-13T16:58:36+01:00",
-      "checkedAtDisplay": "Geprüft: 13.12.2026, 16:58 Uhr"
+      "checkedAt": "2026-12-14T18:19:05Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 19:19 Uhr"
     },
     {
       "id": "schlinig",
@@ -876,8 +876,8 @@
       "displayOrder": 41,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Offen",
-      "details": "Monterodes 1,1 km geöffnet; Nordic Center 22 km; Alm-, Rasass-, Sesvenna- und Fölla-Loipen offen",
+      "status": "Gespurt / offen",
+      "details": "Offizieller nordic³-Bericht ohne sichtbaren Zeitstempel: Monterodes, Fölla, Almloipe, Sesvenna, Rasass und Nordisches Skizentrum Schlinig geöffnet; die Einzelmeldungen führen präparierte Spuren auf.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -887,8 +887,8 @@
       "sourceName": "nordic³ Loipenbericht",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-13T16:58:36+01:00",
-      "checkedAtDisplay": "Geprüft: 13.12.2026, 16:58 Uhr"
+      "checkedAt": "2026-12-14T18:19:05Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 19:19 Uhr"
     },
     {
       "id": "langtaufers",
@@ -898,8 +898,8 @@
       "displayOrder": 42,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Offen",
-      "details": "Ski Track La Venosta 7,5 km geöffnet; Ski Trail Karlin 4,5 km; Höhenloipe 9,8 km und Weisskugel 5 km geöffnet",
+      "status": "Gespurt / offen",
+      "details": "Offizieller nordic³-Bericht ohne sichtbaren Zeitstempel: Höhenloipe (9,847 km), La Venosta (7,5 km), Karlin (4,5 km) und Weisskugel (5 km) geöffnet und präpariert.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -909,8 +909,8 @@
       "sourceName": "nordic³ Loipenbericht",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-13T16:58:36+01:00",
-      "checkedAtDisplay": "Geprüft: 13.12.2026, 16:58 Uhr"
+      "checkedAt": "2026-12-14T18:19:05Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 19:19 Uhr"
     },
     {
       "id": "tauferer-ahrntal",
@@ -934,14 +934,14 @@
     },
     {
       "id": "ridnauntal",
-      "availability": "open",
+      "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 44,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Offen",
-      "details": "Rundloipe Ridnauntal 6,0 km geöffnet",
+      "status": "Teilweise geöffnet",
+      "details": "Offizielle Übersicht ohne sichtbaren Zeitstempel: Rundloipe Ridnauntal (6 km) geöffnet. Für weitere Runden des Biathlonzentrums zeigt die Seite keine einzelnen Statuswerte.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -951,8 +951,8 @@
       "sourceName": "Ratschings",
       "sourceUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-13T16:38:00Z",
-      "checkedAtDisplay": "Geprüft: 13.12.2026, 17:38 Uhr"
+      "checkedAt": "2026-12-14T18:19:05Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 19:19 Uhr"
     },
     {
       "id": "passo-rolle-san-martino",
@@ -1193,7 +1193,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle 10 Loipen der Gruppe Mösern–Buchen–Scharnitz–Reith explizit geschlossen; Statusübersicht zeigt 0 von 10 Anlagen geöffnet",
+      "details": "Offizieller Gebietsbericht ohne Statuszeitstempel: Alle 10 Loipen im Abschnitt Mösern–Buchen–Scharnitz–Reith geschlossen; 0 von 10 Anlagen geöffnet und alle mit 0 m gespurt.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1203,8 +1203,8 @@
       "sourceName": "Loipenbericht Seefeld",
       "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T13:12:09Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-14T18:14:53Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 19:14 Uhr"
     },
     {
       "id": "biathlon-arena-lenzerheide",
