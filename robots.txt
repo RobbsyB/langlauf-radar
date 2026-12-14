@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://langlauf-radar.de/sitemap.xml
