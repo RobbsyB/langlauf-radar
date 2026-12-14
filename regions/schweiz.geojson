@@ -108,6 +108,7 @@
             "lat": 46.500597,
             "lng": 8.301919,
             "pageUrl": "https://obergoms.roundshot.com/ulrichen/#/",
+            "imageUrl": "https://backend.roundshot.com/cams/e47b5429f4b8742131d06242b30856a5/half",
             "altitudeM": 1340
           }
         ]
@@ -148,6 +149,7 @@
             "lat": 46.692836,
             "lng": 9.556124,
             "pageUrl": "https://biathlonarena.roundshot.com/#/",
+            "imageUrl": "https://backend.roundshot.com/cams/181/quarter",
             "altitudeM": 1398
           }
         ]
@@ -246,6 +248,7 @@
             "lat": 46.491163,
             "lng": 7.672965,
             "pageUrl": "https://kandersteg.roundshot.com/#/",
+            "imageUrl": "https://backend.roundshot.com/cams/160828218da03a318a260ed103f3508e/centerprev",
             "altitudeM": 1170
           }
         ]
