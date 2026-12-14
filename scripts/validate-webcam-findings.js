@@ -122,7 +122,18 @@ function main() {
         if (item.accessMode === 'none') fail(id + ': found/none decision requires browser access');
         if (item.decision === 'none' && (!Array.isArray(item.inspectedUrls) || item.inspectedUrls.length === 0)) fail(id + ': none decision needs at least one inspected URL');
       }
-      if (item.decision === 'found' && resort.properties.webcams?.length) fail(id + ': resort already has webcams; default importer must not overwrite existing data');
+      const existingWebcams = resort.properties.webcams || [];
+      if (item.decision === 'found' && existingWebcams.length) {
+        if (item.updateExisting !== true) fail(id + ': resort already has webcams; updateExisting must be explicitly true to enrich them');
+        else {
+          for (const webcam of item.webcams) {
+            if (!existingWebcams.some(existing => existing.id === webcam.id)) fail(id + '/' + webcam.id + ': updateExisting may only target an existing webcam ID');
+            if (!webcam.imageUrl) fail(id + '/' + webcam.id + ': updateExisting requires a verified imageUrl');
+          }
+        }
+      } else if (item.updateExisting === true) {
+        fail(id + ': updateExisting requires an existing webcam record');
+      }
       const webcamIds = new Set();
       for (const webcam of item.webcams) {
         if (!webcam || typeof webcam !== 'object') { fail(id + ': webcam entry must be an object'); continue; }
@@ -141,6 +152,10 @@ function main() {
         httpUrl(webcam.coordinateSourceUrl, id + '/' + webcam.id + '.coordinateSourceUrl', { page: true });
         if (typeof webcam.evidenceQuote !== 'string' || webcam.evidenceQuote.trim().length < 8) fail(id + '/' + webcam.id + ': evidenceQuote must identify the camera/resort');
         if (typeof webcam.coordinateEvidenceQuote !== 'string' || webcam.coordinateEvidenceQuote.trim().length < 8) fail(id + '/' + webcam.id + ': coordinateEvidenceQuote must explain how camera coordinates were confirmed');
+        if (webcam.imageClickThroughUrl !== undefined) {
+          httpUrl(webcam.imageClickThroughUrl, id + '/' + webcam.id + '.imageClickThroughUrl', { page: true });
+          if (!webcam.imageUrl) fail(id + '/' + webcam.id + ': imageClickThroughUrl requires imageUrl');
+        }
         if (webcam.altitudeM !== undefined && (!Number.isFinite(webcam.altitudeM) || webcam.altitudeM < -500 || webcam.altitudeM > 9000)) fail(id + '/' + webcam.id + ': altitudeM is invalid');
         if (webcam.imageUrl !== undefined) {
           imageUrl = httpUrl(webcam.imageUrl, id + '/' + webcam.id + '.imageUrl');
