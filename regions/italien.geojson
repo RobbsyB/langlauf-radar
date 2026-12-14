@@ -111,6 +111,12 @@
         "defaultUrl": "https://www.seiseralm.it/de/aktiv/winter/langlaufen/langlaufloipen.html",
         "sources": [
           {
+            "url": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
+            "tier": 1,
+            "label": "Val Gardena",
+            "requiresBrowser": true
+          },
+          {
             "url": "https://www.seiseralm.it/de/aktiv/winter/langlaufen/langlaufloipen.html",
             "tier": 1,
             "label": "Seiser Alm Loipen"
@@ -404,7 +410,8 @@
           {
             "url": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
             "tier": 1,
-            "label": "Val Gardena"
+            "label": "Val Gardena",
+            "requiresBrowser": true
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.5491143&mlon=11.7136712#map=16/46.5491143/11.7136712",
