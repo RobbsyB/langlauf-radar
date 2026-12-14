@@ -347,9 +347,10 @@
       .mobile-info-name { font-size: 0.92rem; }
       .mobile-info-status { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: 2px; font-size: 0.78rem; }
       .mobile-info-status .badge { padding: 2px 6px; font-size: 0.7rem; }
-      .mobile-info-details { flex: 0 0 auto; margin: 2px 0; font-size: 0.68rem; line-height: 1.08; }
-      .mobile-info-details .details-list { margin-top: 2px; padding-left: 16px; line-height: 1.15; }
-      .mobile-info-details .details-list li { margin-bottom: 1px; }
+      .mobile-info-details { flex: 0 0 auto; margin: 2px 0; font-size: 0.68rem; line-height: 1.1; }
+      .mobile-info-detail-content { max-height: 3.3em; overflow: hidden; line-height: 1.1; }
+      .mobile-info-details .details-list { margin: 0; padding-left: 16px; line-height: inherit; }
+      .mobile-info-details .details-list li { margin: 0; }
       .mobile-info-weather { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; margin-top: 2px; }
       .mobile-info-forecast { flex: 1 1 auto; min-width: 0; }
       .mobile-info-weather .weather-days { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
@@ -2021,7 +2022,7 @@
   function buildMobileInfoPanel(item, favoriteToggle) {
     const areaTitle = `<strong class="mobile-info-name">${escapeHtml(item.name)}</strong>`;
     const weather = item.liveWeatherHtml || 'Live-Wetter wird geladen …';
-    return `<div class="mobile-info-header"><div class="mobile-info-title">${areaTitle}<div class="mobile-info-status"><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(item.freshnessLabel)}</span><strong>${escapeHtml(item.status)}</strong></div></div>${favoriteToggle}</div><div class="mobile-info-details"><strong>Schnee:</strong> ${formatDetails(item.details)}</div><div class="mobile-info-weather"><div class="mobile-info-forecast">${weather}</div><button class="mobile-info-all-details" type="button" data-show-details>Alle Details</button></div>`;
+    return `<div class="mobile-info-header"><div class="mobile-info-title">${areaTitle}<div class="mobile-info-status"><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(item.freshnessLabel)}</span><strong>${escapeHtml(item.status)}</strong></div></div>${favoriteToggle}</div><div class="mobile-info-details"><strong>Schnee:</strong> <div class="mobile-info-detail-content">${formatDetails(item.details)}</div></div><div class="mobile-info-weather"><div class="mobile-info-forecast">${weather}</div><button class="mobile-info-all-details" type="button" data-show-details>Alle Details</button></div>`;
   }
 
   function escapeHtml(value) {
