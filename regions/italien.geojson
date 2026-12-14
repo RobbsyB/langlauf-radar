@@ -451,7 +451,8 @@
             "name": "Plätzwiese – Prato Piazza",
             "lat": 46.64957603895655,
             "lng": 12.185707698423858,
-            "pageUrl": "https://www.gasthof-huber.it/de/webcams/1-plaetzwiese.html"
+            "pageUrl": "https://www.gasthof-huber.it/de/webcams/1-plaetzwiese.html",
+            "imageUrl": "https://altapusteria.it-wms.com/huge_current23.jpg"
           }
         ]
       }
