@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "14.12.2026, 20:04 Uhr",
-  "changesSummary": "Zehn Gebiete geprüft: ein Gebiet teilweise geöffnet und eines geschlossen; acht ohne belastbares Saison-Update.",
+  "lastUpdated": "14.12.2026, 20:10 Uhr",
+  "changesSummary": "Saalfelden-Leogang teilweise geöffnet: 9,5 km gespurt; Ritzensee Runde vollständig geöffnet.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -447,18 +447,18 @@
       "ampel": "orange",
       "sourceTier": 2,
       "status": "Teilweise geöffnet",
-      "details": "9,5 km klassisch und skating gespurt; Ritzensee Runde 1,4/1,4 km je Stil geöffnet, Grießen 7,6/7,6 km je Stil geöffnet, Nachtloipe 0,5/1,7 km je Stil gespurt; übrige Loipen ohne Statusmeldung",
+      "details": "Bergfex-Bericht heute 10:44 Uhr: 9,5 km klassisch und skating gespurt. L1 Nachtloipe: 0,5/1,7 km gut; L4 Grießen Loipe: 7,6/7,6 km gut; S1 Ritzensee Runde: 1,4/1,4 km gut. Die übrigen gelisteten Loipen haben keinen Zustandseintrag.",
       "updated": "14.12.2026, 10:44 Uhr",
       "updatedDisplay": "14.12.2026, 10:44 Uhr",
       "updatedCompact": "14.12., 10:44",
-      "freshnessLabel": "Tier 2 · älter / Aggregator",
+      "freshnessLabel": "Tier 2 · aktueller Ersatzbericht",
       "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "Bergfex",
       "sourceUrl": "https://www.bergfex.at/salzburg/langlaufen/saalfelden/loipen/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T13:12:09Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-14T19:09:00Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 20:09 Uhr"
     },
     {
       "id": "sportgastein",
