@@ -228,7 +228,8 @@
             "name": "Schlinig / Slingia Cam 01",
             "lat": 46.706,
             "lng": 10.473,
-            "pageUrl": "https://www.ras.bz.it/de/webcams/schlinig/"
+            "pageUrl": "https://www.ras.bz.it/de/webcams/schlinig/",
+            "imageUrl": "https://www.ras.bz.it/fileadmin/Webcams/sorted/sli/cam1/latest.webp"
           }
         ]
       }
