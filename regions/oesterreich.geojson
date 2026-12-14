@@ -704,7 +704,21 @@
               "hoehenloipe-schoenfeld",
               "prebersee-hohenloipe",
               "hoehenloipe-lignitz",
-              "murtalloipe-zederhaus"
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
             ]
           },
           {
@@ -740,7 +754,21 @@
               "hoehenloipe-schoenfeld",
               "prebersee-hohenloipe",
               "hoehenloipe-lignitz",
-              "murtalloipe-zederhaus"
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
             ]
           },
           {
@@ -776,7 +804,21 @@
               "hoehenloipe-schoenfeld",
               "prebersee-hohenloipe",
               "hoehenloipe-lignitz",
-              "murtalloipe-zederhaus"
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
             ]
           },
           {
@@ -825,7 +867,21 @@
               "hoehenloipe-schoenfeld",
               "prebersee-hohenloipe",
               "hoehenloipe-lignitz",
-              "murtalloipe-zederhaus"
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
             ]
           },
           {
@@ -845,6 +901,636 @@
             "url": "https://www.loipenberichte.de/salzburg/berichte/murtalloipe-richtung-zederhaus",
             "tier": 2,
             "label": "Loipenberichte"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8078214,
+          47.1890667
+        ]
+      },
+      "properties": {
+        "id": "lessach",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Lessach",
+        "sortOrder": 27,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7930773,
+          47.1491046
+        ]
+      },
+      "properties": {
+        "id": "sankt-andrae-im-lungau",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Sankt Andrä im Lungau",
+        "sortOrder": 28,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7456747,
+          47.1513091
+        ]
+      },
+      "properties": {
+        "id": "mariapfarr",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Mariapfarr",
+        "sortOrder": 29,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7063433,
+          47.1772527
+        ]
+      },
+      "properties": {
+        "id": "weisspriach",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Weißpriach",
+        "sortOrder": 30,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8103817,
+          47.1261065
+        ]
+      },
+      "properties": {
+        "id": "tamsweg",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Tamsweg",
+        "sortOrder": 31,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7531258,
+          47.219061
+        ]
+      },
+      "properties": {
+        "id": "goeriach",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Göriach",
+        "sortOrder": 32,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.6797275,
+          47.1338713
+        ]
+      },
+      "properties": {
+        "id": "mauterndorf",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Mauterndorf",
+        "sortOrder": 33,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.6388174,
+          47.0987931
+        ]
+      },
+      "properties": {
+        "id": "sankt-michael-im-lungau",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Sankt Michael im Lungau",
+        "sortOrder": 34,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7489653,
+          47.0710961
+        ]
+      },
+      "properties": {
+        "id": "thomatal",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Thomatal",
+        "sortOrder": 35,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.6947849,
+          47.0806102
+        ]
+      },
+      "properties": {
+        "id": "sankt-margarethen-im-lungau",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Sankt Margarethen im Lungau",
+        "sortOrder": 36,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7412804,
+          47.1124378
+        ]
+      },
+      "properties": {
+        "id": "unternberg",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Unternberg",
+        "sortOrder": 37,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5569603,
+          47.2494362
+        ]
+      },
+      "properties": {
+        "id": "obertauern",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Obertauern",
+        "sortOrder": 38,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5105971,
+          47.2872488
+        ]
+      },
+      "properties": {
+        "id": "untertauern",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Untertauern",
+        "sortOrder": 39,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.6013558,
+          47.1899261
+        ]
+      },
+      "properties": {
+        "id": "tweng",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Tweng",
+        "sortOrder": 40,
+        "defaultUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+        "sources": [
+          {
+            "url": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Lungau Loipen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hoehenloipe-schoenfeld",
+              "prebersee-hohenloipe",
+              "hoehenloipe-lignitz",
+              "murtalloipe-zederhaus",
+              "lessach",
+              "sankt-andrae-im-lungau",
+              "mariapfarr",
+              "weisspriach",
+              "tamsweg",
+              "goeriach",
+              "mauterndorf",
+              "sankt-michael-im-lungau",
+              "thomatal",
+              "sankt-margarethen-im-lungau",
+              "unternberg",
+              "obertauern",
+              "untertauern",
+              "tweng"
+            ]
           }
         ]
       }
