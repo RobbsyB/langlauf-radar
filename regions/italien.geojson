@@ -221,6 +221,15 @@
             "tier": 2,
             "label": "OpenStreetMap"
           }
+        ],
+        "webcams": [
+          {
+            "id": "schlinig-ras-cam-01",
+            "name": "Schlinig / Slingia Cam 01",
+            "lat": 46.706,
+            "lng": 10.473,
+            "pageUrl": "https://www.ras.bz.it/de/webcams/schlinig/"
+          }
         ]
       }
     },
@@ -434,6 +443,15 @@
             "url": "https://www.openstreetmap.org/?mlat=46.6775360&mlon=12.1494203#map=16/46.6775360/12.1494203",
             "tier": 2,
             "label": "OpenStreetMap"
+          }
+        ],
+        "webcams": [
+          {
+            "id": "plaetzwiese-prato-piazza",
+            "name": "Plätzwiese – Prato Piazza",
+            "lat": 46.64957603895655,
+            "lng": 12.185707698423858,
+            "pageUrl": "https://www.gasthof-huber.it/de/webcams/1-plaetzwiese.html"
           }
         ]
       }
