@@ -69,6 +69,7 @@
             "lat": 46.79868,
             "lng": 9.83424,
             "pageUrl": "https://www.outdooractive.com/en/webcam/davos-langlaufzentrum-davos/809750372/",
+            "imageUrl": "https://images.bergfex.at/webcams/?id=20865&2",
             "altitudeM": 1540
           }
         ]
@@ -474,6 +475,7 @@
             "lat": 46.622848,
             "lng": 6.251923,
             "pageUrl": "https://valleedejoux.roundshot.com/lacdejoux/#/",
+            "imageUrl": "https://backend.roundshot.com/cams/2103/quarter",
             "altitudeM": 1007
           }
         ]
@@ -513,6 +515,7 @@
             "lat": 46.39848,
             "lng": 7.10282,
             "pageUrl": "https://coldesmosses.roundshot.com/#/",
+            "imageUrl": "https://backend.roundshot.com/cams/1511/quarter",
             "altitudeM": 1460
           }
         ]
@@ -611,6 +614,7 @@
             "lat": 46.779999,
             "lng": 9.678056,
             "pageUrl": "https://www.bergfex.ch/graubuenden/langlaufen/arosa/webcams/c18270/",
+            "imageUrl": "https://images.bergfex.at/webcams/?id=18270&2",
             "altitudeM": 1830
           }
         ]
