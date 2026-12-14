@@ -2555,7 +2555,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "suedtirol-arena-antholzertal",
+      "id": "loipe-gadmen",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2575,7 +2575,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "seiser-alm",
+      "id": "suedtirol-arena-antholzertal",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2595,7 +2595,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "val-di-fiemme-lago-di-tesero",
+      "id": "seiser-alm",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2615,7 +2615,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "alta-badia-armentarola",
+      "id": "val-di-fiemme-lago-di-tesero",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2635,11 +2635,31 @@
       "webcamUrl": ""
     },
     {
-      "id": "sappada",
+      "id": "alta-badia-armentarola",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
       "displayOrder": 128,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "sappada",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 129,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",

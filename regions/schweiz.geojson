@@ -687,6 +687,45 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.3533553,
+          46.7377081
+        ]
+      },
+      "properties": {
+        "id": "loipe-gadmen",
+        "featureType": "resort",
+        "name": "Loipe Gadmen",
+        "sortOrder": 21,
+        "defaultUrl": "https://loipe-gadmen.ch/aktueller-loipenbericht/",
+        "sources": [
+          {
+            "url": "https://loipe-gadmen.ch/aktueller-loipenbericht/",
+            "tier": 1,
+            "label": "Loipe Gadmen"
+          },
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/BernRegion/Gadmen-275",
+            "tier": 1,
+            "label": "Schweiz Tourismus"
+          },
+          {
+            "url": "https://www.bergfex.ch/berneroberland/langlaufen/haslital-gadmen/",
+            "tier": 2,
+            "label": "Bergfex"
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.7377081&mlon=8.3533553#map=16/46.7377081/8.3533553",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
     }
   ]
 }
