@@ -18,3 +18,12 @@ Loipenverläufe können um Streckenlänge, Nachtloipen und Präparierungsinforma
 
 ### 5. Übersicht zur Datenqualität
 Eine interne Übersicht macht fehlende Quellen, lange zurückliegende Prüfungen und fehlerhafte Datensätze sichtbar. Sie unterstützt die Pflege der Daten, ohne im Frontend selbst einen Loipenstatus abzuleiten.
+
+### 6. Spendenbutton
+Ein Spendenbutton gibt Besucherinnen und Besuchern die Möglichkeit, den Betrieb und die Weiterentwicklung von Langlauf-Radar freiwillig zu unterstützen.
+
+### 7. Seitenaufrufe zählen
+Ein Dienst wie [GoatCounter](https://www.goatcounter.com/) erfasst Seitenaufrufe und zeigt, wie häufig Langlauf-Radar genutzt wird.
+
+### 8. Loipen nach Präparierungsstand einfärben
+Die Karte zeigt anhand der gemeldeten Präparierungsdaten, welche Loipen frisch präpariert wurden oder für welche keine Angaben vorliegen. Eine Legende erklärt die Farben.
