@@ -394,6 +394,16 @@
             "tier": 2,
             "label": "OpenStreetMap"
           }
+        ],
+        "webcams": [
+          {
+            "id": "studen-sz-multipixx",
+            "name": "Kamera Studen SZ",
+            "lat": 47.0736,
+            "lng": 8.8355,
+            "pageUrl": "https://studen-sz.multipixx.net/cam/43/2026/12/14/16/0",
+            "altitudeM": 900
+          }
         ]
       }
     },
@@ -628,6 +638,15 @@
             "tier": 2,
             "label": "OpenStreetMap"
           }
+        ],
+        "webcams": [
+          {
+            "id": "sedrun-west-tgom-badus",
+            "name": "Sedrun Richtung Westen: Tgom, Badus, Dieni, Milez",
+            "lat": 46.63768711425452,
+            "lng": 8.593087679761084,
+            "pageUrl": "https://www.sedruncam.ch/"
+          }
         ]
       }
     },
@@ -656,6 +675,15 @@
             "url": "https://www.openstreetmap.org/?mlat=47.3625034&mlon=9.4542517#map=16/47.3625034/9.4542517",
             "tier": 2,
             "label": "OpenStreetMap"
+          }
+        ],
+        "webcams": [
+          {
+            "id": "gais-blick-richtung-rietli",
+            "name": "Blick Richtung Rietli",
+            "lat": 47.3604234,
+            "lng": 9.4870977,
+            "pageUrl": "https://langlauf-gais.ch/webcam"
           }
         ]
       }
