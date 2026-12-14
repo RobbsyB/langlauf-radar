@@ -84,7 +84,8 @@
           {
             "url": "https://www.antholzertal.com/en/sports-activities/cross-country-skiing/cross-country-trails",
             "tier": 1,
-            "label": "Antholzertal"
+            "label": "Antholzertal",
+            "requiresBrowser": true
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.8850829&mlon=12.1535357#map=16/46.8850829/12.1535357",
