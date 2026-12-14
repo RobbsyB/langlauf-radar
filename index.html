@@ -129,6 +129,7 @@
     .webcam-carousel-previous { left: 5px; }
     .webcam-carousel-next { right: 5px; }
     .webcam-preview { position: relative; display: block; flex: 1 1 auto; width: 100%; min-height: 0; overflow: hidden; padding: 0; border: 0; background: #fff; cursor: zoom-in; }
+    .webcam-preview.webcam-preview-link { cursor: pointer; }
     .webcam-preview-placeholder { background: #e2e8f0; cursor: default; }
     .webcam-preview-placeholder .webcam-image-caption { background: transparent; color: #334155; }
     .webcam-preview-placeholder .webcam-image-caption strong { text-shadow: none; }
@@ -150,6 +151,7 @@
     .webcam-popup span { margin-top: 2px; color: #64748b; font-size: 0.7rem; }
     .webcam-popup button { margin-top: 6px; padding: 0; border: 0; background: transparent; color: #1d4ed8; font: inherit; font-size: 0.7rem; cursor: pointer; }
     .webcam-popup-preview { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+    .webcam-popup-preview-link { cursor: pointer; }
     .webcam-popup a { display: inline-block; margin-top: 6px; font-size: 0.7rem; }
     .webcam-lightbox[hidden] { display: none !important; }
     .webcam-lightbox { position: fixed; inset: 0; z-index: 2500; display: grid; place-items: center; padding: 20px; background: rgba(15,23,42,0.78); }
@@ -823,11 +825,14 @@
         const key = webcamKey(item, webcam, index);
         const imageUrl = webcamImageUrl(webcam);
         const pageUrl = webcamPageUrl(webcam);
+        const imageClickThroughUrl = safeHttpUrl(webcam.imageClickThroughUrl || '');
         webcamLookup.set(key, { item, webcam });
         const elevation = Number.isFinite(Number(webcam.altitudeM)) ? `${Math.round(Number(webcam.altitudeM))} m` : '';
         const caption = `<span class="webcam-image-caption"><strong>${escapeHtml(webcam.name || item.name)}</strong>${elevation ? `<small>${escapeHtml(elevation)}</small>` : ''}</span>`;
         const preview = imageUrl
-          ? `<button class="webcam-preview" type="button" data-webcam-preview="${escapeHtml(key)}" aria-label="Webcam-Bild vergrößern: ${escapeHtml(webcam.name || item.name)}"><img src="${escapeHtml(imageUrl)}" alt="${escapeHtml(webcam.name || item.name)}" loading="lazy">${caption}</button>`
+          ? (imageClickThroughUrl
+            ? `<a class="webcam-preview webcam-preview-link" href="${escapeHtml(imageClickThroughUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Webcam-Seite öffnen: ${escapeHtml(webcam.name || item.name)}"><img src="${escapeHtml(imageUrl)}" alt="${escapeHtml(webcam.name || item.name)}" loading="lazy">${caption}</a>`
+            : `<button class="webcam-preview" type="button" data-webcam-preview="${escapeHtml(key)}" aria-label="Webcam-Bild vergrößern: ${escapeHtml(webcam.name || item.name)}"><img src="${escapeHtml(imageUrl)}" alt="${escapeHtml(webcam.name || item.name)}" loading="lazy">${caption}</button>`)
           : `<div class="webcam-preview webcam-preview-placeholder" role="img" aria-label="${escapeHtml(webcam.name || item.name)}">${caption}</div>`;
         const pageLink = pageUrl
           ? `<a class="webcam-page-link" href="${escapeHtml(pageUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Webcam-Seite öffnen: ${escapeHtml(webcam.name || item.name)}" title="Webcam-Seite öffnen">Zur Webcam ↗</a>`
@@ -867,10 +872,13 @@
     function renderWebcamPopup(item, webcam, key) {
       const imageUrl = webcamImageUrl(webcam);
       const elevation = Number.isFinite(Number(webcam.altitudeM)) ? ` · ${Math.round(Number(webcam.altitudeM))} m` : '';
-      const preview = imageUrl
-        ? `<button class="webcam-popup-preview" type="button" data-webcam-preview="${escapeHtml(key)}" aria-label="Webcam-Bild vergrößern"><img src="${escapeHtml(imageUrl)}" alt="${escapeHtml(webcam.name || 'Webcam')}" loading="lazy"></button>`
-        : '';
       const pageUrl = webcamPageUrl(webcam);
+      const imageClickThroughUrl = safeHttpUrl(webcam.imageClickThroughUrl || '');
+      const preview = imageUrl
+        ? (imageClickThroughUrl
+          ? `<a class="webcam-popup-preview webcam-popup-preview-link" href="${escapeHtml(imageClickThroughUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Webcam-Seite öffnen"><img src="${escapeHtml(imageUrl)}" alt="${escapeHtml(webcam.name || 'Webcam')}" loading="lazy"></a>`
+          : `<button class="webcam-popup-preview" type="button" data-webcam-preview="${escapeHtml(key)}" aria-label="Webcam-Bild vergrößern"><img src="${escapeHtml(imageUrl)}" alt="${escapeHtml(webcam.name || 'Webcam')}" loading="lazy"></button>`)
+        : '';
       const link = pageUrl
         ? `<a href="${escapeHtml(pageUrl)}" target="_blank" rel="noopener noreferrer">Webcam-Seite ↗</a>`
         : '';

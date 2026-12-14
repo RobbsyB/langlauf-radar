@@ -139,10 +139,12 @@
             "name": "Balderschwang - Schwabenhof - Riedbergerhorn",
             "lat": 47.4586111,
             "lng": 10.1447222,
-            "pageUrl": "https://de.worldcam.eu/webcams/europe/germany/21702-balderschwang-schwabenhof-riedbergerhorn",
+            "pageUrl": "https://www.foto-webcam.eu/webcam/balderschwang-kreuzle/",
             "coordinateSourceUrl": "https://de.worldcam.eu/webcams/europe/germany/21702-balderschwang-schwabenhof-riedbergerhorn",
-            "cameraEvidence": "Kamera installiert an der Bergstation der Riedbergerhornbahn am Hang des Riedbergerhorns. Blick nach Westen.",
-            "coordinateEvidence": "Koordinaten 47°27'31\" N 10°8'41\" E"
+            "cameraEvidence": "Die Kamera befindet sich am sogenannten Kreuzle an der Bergstation der Riedbergerhornbahn bei Balderschwang im Oberallgäu. Der Blick zeigt nach Westen.",
+            "coordinateEvidence": "Koordinaten 47°27'31\" N 10°8'41\" E",
+            "imageUrl": "https://www.foto-webcam.eu/webcam/balderschwang-kreuzle/current/400.jpg",
+            "imageClickThroughUrl": "https://www.foto-webcam.eu/webcam/balderschwang-kreuzle/"
           }
         ],
         "sources": [

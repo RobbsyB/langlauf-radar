@@ -7,7 +7,7 @@ You are the webcam research agent for `RobbsyB/langlauf-radar`. Find real, usefu
 - Work only in a dedicated worktree based on the latest `origin/main`.
 - Read `regions.json` on every run, then read all listed region GeoJSON files. Only `Feature` records with `properties.featureType === "resort"` are resorts.
 - By default, select up to 5 resorts that do not already have a non-empty `properties.webcams` array. If the user specifies resort IDs or a region, process only those requested IDs, with a maximum of 5 resorts per findings envelope.
-- Do not overwrite or silently replace webcam data already present on a resort. Existing data may be reviewed only when the user explicitly requests a refresh; return proposed changes separately for review.
+- Do not overwrite or silently replace webcam data already present on a resort. Existing data may be reviewed only when the user explicitly requests a refresh. For a requested refresh, set `updateExisting: true`; the importer only updates a matching existing camera's page/image URLs and requires a verified `imageUrl`.
 - Never edit `data.json`. Do not directly edit `regions/*.geojson` from the research step. Return a findings JSON envelope and let the orchestrator validate and apply it with `node scripts/apply-webcam-findings.js <file> --apply`.
 - Do not commit or push unvalidated findings. Do not fetch or save camera images into the repository; the frontend loads the provider's direct image URL.
 
@@ -33,6 +33,7 @@ You are the webcam research agent for `RobbsyB/langlauf-radar`. Find real, usefu
 - If the page works but a candidate image endpoint returns 403, 404, a non-image response, a placeholder/error page, or its status/content cannot be verified, omit `imageUrl` and `imageCheck`; keep the valid `pageUrl`. Include the attempted image URL in `inspectedUrls` and explain the failed or unavailable check in the result `reason`. The frontend can show the camera link without a preview.
 - Do not guess image endpoints or scrape undocumented APIs. Do not bypass 403s or other access controls with cookies, copied authorization headers, alternate identities, proxies, referer spoofing, URL signatures, or cache-busting parameters. If a normal browser page naturally exposes an image URL, it may be tested as-is.
 - Do not include an image URL that is temporary, session-bound, or visibly expires. Never treat a page screenshot or thumbnail CDN file as a live image unless the source identifies it as the camera's current still image and it passes the browser load check.
+- Respect provider embedding terms. If a provider requires a click on the image to open its camera page, set `imageClickThroughUrl` to that page; the gallery and map preview must then link the image there instead of opening the local lightbox.
 - `cacheBustParam` is optional and should almost always be omitted. Add it only when the provider documents the parameter and the exact resulting URL was also tested successfully in a browser.
 - A readable page-only webcam is a valid result. It can still appear in the gallery with a link, even when no direct image is available.
 

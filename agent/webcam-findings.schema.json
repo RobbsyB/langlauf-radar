@@ -40,6 +40,7 @@
         "properties": {
           "id": { "type": "string", "minLength": 1 },
           "decision": { "enum": ["found", "none", "blocked"] },
+          "updateExisting": { "type": "boolean" },
           "checkedAt": { "type": "string", "format": "date-time" },
           "accessMode": { "enum": ["headless-js", "visual-browser", "none"] },
           "reason": { "type": "string", "minLength": 1 },
@@ -59,6 +60,7 @@
                 "altitudeM": { "type": "number", "minimum": -500, "maximum": 9000 },
                 "pageUrl": { "type": "string", "format": "uri" },
                 "imageUrl": { "type": "string", "format": "uri" },
+                "imageClickThroughUrl": { "type": "string", "format": "uri" },
                 "evidenceQuote": { "type": "string", "minLength": 8 },
                 "coordinateEvidenceQuote": { "type": "string", "minLength": 8 },
                 "coordinateSourceUrl": { "type": "string", "format": "uri" },
