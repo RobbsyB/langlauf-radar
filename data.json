@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "14.12.2026, 19:21 Uhr",
-  "changesSummary": "Österreich und Italien: sieben Live-Statusdaten aktualisiert; drei Gebiete bleiben ohne belastbare Saisonmeldung.",
+  "lastUpdated": "14.12.2026, 19:36 Uhr",
+  "changesSummary": "Zehn Gebiete geprüft: eine Loipe offen, ein Gebiet teilweise geöffnet und eines geschlossen; sieben ohne belastbares Saison-Update.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -12,17 +12,17 @@
       "sourceTier": 1,
       "status": "Gespurt / offen",
       "details": "30 cm Schnee; 1-km-Runde klassisch und skating gespurt; öffentliche Nachtloipe Montag und Donnerstag bis 20 Uhr",
-      "updated": "14.12.2026, 09:59 Uhr",
-      "updatedDisplay": "14.12.2026, 09:59 Uhr",
-      "updatedCompact": "14.12., 09:59",
+      "updated": "14.12.2026, 19:14 Uhr",
+      "updatedDisplay": "14.12.2026, 19:14 Uhr",
+      "updatedCompact": "14.12., 19:14",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "SC Monte Kaolino",
       "sourceUrl": "https://sc-montekaolino.com/loipeninformation/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T09:35:00Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 10:35 Uhr"
+      "checkedAt": "2026-12-14T18:36:00Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 19:36 Uhr"
     },
     {
       "id": "silberhuette",
@@ -43,8 +43,8 @@
       "sourceName": "SLZ Silberhütte",
       "sourceUrl": "https://www.slz-silberhuette.org/de/loipenstatus/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T09:37:00Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 10:37 Uhr"
+      "checkedAt": "2026-12-14T18:36:00Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 19:36 Uhr"
     },
     {
       "id": "bretterschachten",
@@ -1315,7 +1315,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle 2 lokalen Loipen geschlossen: Höhenloipe Platschjoch 14,9 km; Talloipe Ratschingstal 8,0 km",
+      "details": "Offizieller Bericht ohne Zeitstempel: Alle 2 lokalen Loipen des Gebiets – Höhenloipe Platschjoch und Talloipe Ratschingstal – als gesperrt/geschlossen gemeldet; keine geöffnete lokale Strecke. Die Rundloipe Ridnauntal wird separat erfasst.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1325,8 +1325,8 @@
       "sourceName": "Ratschings",
       "sourceUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-13T16:38:00Z",
-      "checkedAtDisplay": "Geprüft: 13.12.2026, 17:38 Uhr"
+      "checkedAt": "2026-12-14T18:19:05Z",
+      "checkedAtDisplay": "Geprüft: 14.12.2026, 19:19 Uhr"
     },
     {
       "id": "plaetzwiese-prags",
