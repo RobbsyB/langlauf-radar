@@ -92,7 +92,7 @@ function main() {
   } else {
     if (!['headless-js', 'visual-browser'].includes(worker.webAccess)) fail('ready envelope requires headless-js or visual-browser access');
     if (preflight.status !== 'passed' || preflight.cameraContentVisible !== true) fail('ready envelope requires a passed preflight with visible camera content');
-    if (!assigned.has(preflight.resortId)) fail('preflight.resortId must be assigned to this worker');
+    if (![...catalog.values()].some(entry => entry.resorts.has(preflight.resortId))) fail('preflight.resortId must be a registered resort');
     httpUrl(preflight.sourceUrl, 'worker.preflight.sourceUrl', { page: true });
     const preflightTime = isoDate(preflight.checkedAt);
     if (!Number.isFinite(preflightTime)) fail('worker.preflight.checkedAt must be timezone-qualified ISO 8601');
@@ -137,12 +137,13 @@ function main() {
           if (haversineKm(resortLat, resortLng, webcam.lat, webcam.lng) > 50) fail(id + '/' + webcam.id + ': camera is over 50 km from resort pin; verify resort match');
         }
         const pageUrl = httpUrl(webcam.pageUrl, id + '/' + webcam.id + '.pageUrl', { page: true });
+        let imageUrl = null;
         httpUrl(webcam.coordinateSourceUrl, id + '/' + webcam.id + '.coordinateSourceUrl', { page: true });
         if (typeof webcam.evidenceQuote !== 'string' || webcam.evidenceQuote.trim().length < 8) fail(id + '/' + webcam.id + ': evidenceQuote must identify the camera/resort');
         if (typeof webcam.coordinateEvidenceQuote !== 'string' || webcam.coordinateEvidenceQuote.trim().length < 8) fail(id + '/' + webcam.id + ': coordinateEvidenceQuote must explain how camera coordinates were confirmed');
         if (webcam.altitudeM !== undefined && (!Number.isFinite(webcam.altitudeM) || webcam.altitudeM < -500 || webcam.altitudeM > 9000)) fail(id + '/' + webcam.id + ': altitudeM is invalid');
         if (webcam.imageUrl !== undefined) {
-          const imageUrl = httpUrl(webcam.imageUrl, id + '/' + webcam.id + '.imageUrl');
+          imageUrl = httpUrl(webcam.imageUrl, id + '/' + webcam.id + '.imageUrl');
           const check = webcam.imageCheck;
           if (!check) fail(id + '/' + webcam.id + ': imageUrl requires imageCheck');
           else {

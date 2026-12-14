@@ -131,6 +131,15 @@
             "tier": 1,
             "label": "Wintersportzentrum Thüringen"
           }
+        ],
+        "webcams": [
+          {
+            "id": "rennsteig-loipe-am-stein-16",
+            "name": "Webcam Oberhof - Rennsteig - Loipe am Stein 16 (Sport Luck)",
+            "lat": 50.7007807,
+            "lng": 10.70683,
+            "pageUrl": "https://globetv.app/webcams/webcam-oberhof-rennsteig-loipe-am-stein-16-sport-luck-martinroda-opencctv"
+          }
         ]
       }
     },

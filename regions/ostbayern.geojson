@@ -307,6 +307,15 @@
             "tier": 2,
             "label": "TourInfra"
           }
+        ],
+        "webcams": [
+          {
+            "id": "ski-eck-arrach",
+            "name": "Webcam Ski Eck - Arrach",
+            "lat": 49.163073259326055,
+            "lng": 12.986698150634766,
+            "pageUrl": "https://pages.et4.de/de/arberregion/streaming/detail/POI/p_100004750/webcam-ski-eck-arrach"
+          }
         ]
       }
     },

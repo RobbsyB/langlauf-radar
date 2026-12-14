@@ -574,6 +574,16 @@
             "tier": 2,
             "label": "OpenStreetMap"
           }
+        ],
+        "webcams": [
+          {
+            "id": "nordic-sport-park-sulzberg",
+            "name": "Nordic Sport Park Sulzberg",
+            "lat": 47.520679,
+            "lng": 9.913445,
+            "pageUrl": "https://www.bergfex.com/vorarlberg/langlaufen/sulzberg/webcams/c8603/",
+            "altitudeM": 960
+          }
         ]
       }
     },
