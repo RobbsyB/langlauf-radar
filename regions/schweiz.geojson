@@ -683,7 +683,8 @@
             "name": "Blick Richtung Rietli",
             "lat": 47.3604234,
             "lng": 9.4870977,
-            "pageUrl": "https://langlauf-gais.ch/webcam"
+            "pageUrl": "https://langlauf-gais.ch/webcam",
+            "imageUrl": "https://langlauf-gais.ch/files/webcam/cam2/cam2actual-2.jpg"
           }
         ]
       }
