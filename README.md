@@ -24,3 +24,14 @@ Ein Spendenbutton gibt Besucherinnen und Besuchern die Möglichkeit, den Betrieb
 
 ### 7. Loipen nach Präparierungsstand einfärben
 Die Karte zeigt anhand der gemeldeten Präparierungsdaten, welche Loipen frisch präpariert wurden oder für welche keine Angaben vorliegen. Eine Legende erklärt die Farben.
+
+### 8. Mehrsprachige Oberfläche
+Die Oberfläche soll neben Deutsch auch auf Englisch, Italienisch und Französisch verfügbar sein. Die gewünschte Sprache lässt sich auf der Website auswählen.
+
+### 9. Veranstaltungskalender für die nächsten vier Wochen
+Eine laufend aktualisierte Übersicht zeigt die anstehenden Termine im Langlauf und verwandten Wintersportarten für die nächsten vier Wochen. Geplant sind folgende Wettbewerbe:
+
+- **Langlauf:** Langlauf-Weltcup, Ski Classics und Tour de Ski
+- **Nordische Kombination und Biathlon:** Weltcup der Nordischen Kombination, Biathlon-Weltcup und IBU Cup
+- **Regionale Langlaufserien:** FESA Cup (Alpen Cup in Mitteleuropa), Scandinavian Cup, US SuperTour und Eastern European Cup
+- **Großereignisse:** Nordische Ski-WM (FIS Nordic World Ski Championships) und Olympische Winterspiele mit den Terminen der relevanten Disziplinen
