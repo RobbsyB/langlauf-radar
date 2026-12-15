@@ -31,7 +31,7 @@ Die Karte zeigt anhand der gemeldeten Präparierungsdaten, welche Loipen frisch 
 ### 9. Logo und Favicon (umgesetzt)
 Das Website-Logo erscheint im Header, und ein rundes Favicon zeigt das Motiv im Browser-Tab. Das Farbtheme greift das Dunkelblau und Türkis des Logos auf.
 
-## Bekannte Bugs
+## Umgesetzte Korrekturen
 
 ### Favoritensterne in der mobilen Liste ausrichten
-In der mobilen Liste sind die Favoritensterne von Eintrag zu Eintrag horizontal versetzt. Wahrscheinlich beanspruchen die Wetterinfos je nach Inhalt unterschiedlich viel Platz. Die Sterne sollen auch bei unterschiedlich breiten oder fehlenden Wetterinfos in einer festen Spalte senkrecht untereinander stehen.
+Die Sterne stehen in einer festen Spalte, unabhängig von Breite oder Verfügbarkeit der Wetterinfos. Ihre Position bleibt auch bei aufgeklappten Einträgen gleich.
