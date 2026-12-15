@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "15.12.2026, 12:34 Uhr",
-  "changesSummary": "Ostbayern: Rotbühl offen, Silberhütte teilweise, Englmar geschlossen; Mittelgebirge: Klingenthal und Hinterzarten geschlossen, weitere drei Gebiete ohne eindeutige aktuelle Meldung; Region Seefeld: Seefeld und Leutasch teilweise offen, Mösern–Buchen–Scharnitz–Reith geschlossen; Ruhpolding ohne ausreichenden Statusbeleg.",
+  "lastUpdated": "15.12.2026, 12:41 Uhr",
+  "changesSummary": "Italien: Toblach teilweise geöffnet; Gsiesertal, Ridnauntal und Santa Caterina offen; Ahrntal, Gröden, Seiser Alm und Passo Rolle teilweise; Ratschings geschlossen; Alta Badia ohne aktuelle Statusmeldung.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -987,7 +987,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "11 B Val Fonda Runde 2,1 km geöffnet; Toblacher Stadionrunde 1,4 km geschlossen",
+      "details": "11 B Val Fonda Runde 2,1/2,1 km geöffnet; Toblacher Stadionrunde 1,4 km momentan geschlossen",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -997,8 +997,8 @@
       "sourceName": "Dolomiti NordicSki",
       "sourceUrl": "https://www.dolomitinordicski.com/de/loipen?region=6",
       "webcamUrl": "",
-      "checkedAt": "2026-12-12T11:15:00+01:00",
-      "checkedAtDisplay": "12.12.2026, 11:15 Uhr"
+      "checkedAt": "2026-12-15T11:37:44Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:37 Uhr"
     },
     {
       "id": "gsiesertal",
@@ -1008,19 +1008,19 @@
       "displayOrder": 47,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Offen",
-      "details": "Brückenwirt–St. Magdalena Talschluss (Sonnenseite) geöffnet; Rundkurs St. Magdalena und Hotel Tyrol–Skilift Pichl im Abschnitt „Aktuell geöffnet“",
+      "status": "Gespurt / offen",
+      "details": "Fünf Loipen aktuell geöffnet, darunter Rundkurs St. Magdalena, Hotel Tyrol–Skilift Pichl und Brückenwirt–St. Magdalena Talschluss",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "Gsieser Tal",
+      "sourceName": "Gsiesertal Loipen",
       "sourceUrl": "https://www.gsieser-tal.com/de/aktiv-erleben/langlaufen/loipen.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T17:03:27Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 18:03 Uhr"
+      "checkedAt": "2026-12-15T11:37:44Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:37 Uhr"
     },
     {
       "id": "suedtirol-arena-antholzertal",
@@ -1053,7 +1053,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Val Gardena-Zustandsbericht, Abschnitt Seiser Alm: geöffnet sind Compatsch–Ritsch–Compatsch (5,4 km), Möser (5,5 km), Panorama (11,3 km), Ritsch (1,4 km), Verbindungsloipe Sonne (2,4 km) und Übungsloipe Ritsch (2,106 km), zusammen rund 28,1 km. Als geschlossen gelistet sind Hartl, Kastelruth, Saltria, Wolfsbühl und die Verbindungen Ritsch–Saltria sowie Saltria–Monte Pana. Die Joch-Zeile mit Zeitraum 22.12.2025–07.04.2026 wurde als Vorjahreszeitraum nicht gewertet. Kein separater Berichtszeitpunkt angezeigt.",
+      "details": "Compatsch–Ritsch–Compatsch (5,4 km), Möser (5,5 km), Panorama (11,3 km), Ritsch (1,4 km), Verbindungsloipe Sonne (2,4 km) und Übungsloipe Ritsch (2,106 km) geöffnet; Saltria, Wolfsbühl und Verbindungen Ritsch–Saltria sowie Saltria–Monte Pana geschlossen",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1063,8 +1063,8 @@
       "sourceName": "Val Gardena",
       "sourceUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T19:41:47Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 20:41 Uhr"
+      "checkedAt": "2026-12-15T11:37:44Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:37 Uhr"
     },
     {
       "id": "biathlonzentrum-martelltal",
@@ -1138,30 +1138,32 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 53,
-      "ampel": "green",
+      "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise gespurt / offen",
+      "status": "Teilweise geöffnet",
       "details": "Rein ca. 7/16 km präpariert; Weißenbach ca. 2,8/10 km; Kasern ca. 9/10 km klassisch und skating gespurt",
-      "updated": "14.12.2026, 16:57 Uhr",
-      "updatedDisplay": "14.12.2026, 16:57 Uhr",
-      "updatedCompact": "14.12., 16:57",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
-      "freshnessClass": "freshness-current",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Ahrntal",
       "sourceUrl": "https://www.ahrntal.com/de/urlaub/winterurlaub-im-ahrntal/langlaufen.html",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-15T11:37:44Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:37 Uhr"
     },
     {
       "id": "ridnauntal",
-      "availability": "partial",
+      "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 54,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Offizielle Übersicht ohne sichtbaren Zeitstempel: Rundloipe Ridnauntal (6 km) geöffnet. Für weitere Runden des Biathlonzentrums zeigt die Seite keine einzelnen Statuswerte.",
+      "status": "Gespurt / offen",
+      "details": "Rundloipe Ridnauntal (6 km) geöffnet",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1171,8 +1173,8 @@
       "sourceName": "Ratschings",
       "sourceUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T18:19:05Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 19:19 Uhr"
+      "checkedAt": "2026-12-15T11:37:44Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:37 Uhr"
     },
     {
       "id": "groeden-wolkenstein",
@@ -1183,7 +1185,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Val Gardena-Zustandsbericht: Im Abschnitt Wolkenstein ist die Übungsloipe grün (1 km) geöffnet. Rundloipe blau (3 km), Rundloipe grün (1 km), Rundloipe Pra da Rì schwarz (10 km) und Rundloipe rot (5 km) sind geschlossen; ihre Betriebszeiträume beginnen am 20.12.2026. Kein separater Berichtszeitpunkt angezeigt.",
+      "details": "Übungsloipe grün (1 km) geöffnet; Rundloipe blau (3 km), Rundloipe grün (1 km), Pra da Rì schwarz (10 km) und Rundloipe rot (5 km) geschlossen",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1193,8 +1195,8 @@
       "sourceName": "Val Gardena",
       "sourceUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T19:41:47Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 20:41 Uhr"
+      "checkedAt": "2026-12-15T11:37:44Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:37 Uhr"
     },
     {
       "id": "passo-rolle-san-martino",
@@ -1215,8 +1217,8 @@
       "sourceName": "San Martino",
       "sourceUrl": "https://www.sanmartino.com/it/cosa-fare/skiarea/sci-nordico",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T17:03:27Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 18:03 Uhr"
+      "checkedAt": "2026-12-15T11:37:44Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:37 Uhr"
     },
     {
       "id": "livigno",
@@ -1248,8 +1250,8 @@
       "displayOrder": 58,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Offen",
-      "details": "6 km touristische Loipe geöffnet; 4 km Wettkampfstrecke geöffnet",
+      "status": "Gespurt / offen",
+      "details": "Seite meldet „Aperto“; 6 km touristische Loipe und 4 km Wettkampfstrecke ausgewiesen",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1259,8 +1261,8 @@
       "sourceName": "Bormio",
       "sourceUrl": "https://www.bormio.eu/it/cosa-fare/ski/sci-fondo",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T17:03:27Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 18:03 Uhr"
+      "checkedAt": "2026-12-15T11:37:44Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:37 Uhr"
     },
     {
       "id": "cogne",
@@ -1587,7 +1589,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Offizieller Bericht ohne Zeitstempel: Alle 2 lokalen Loipen des Gebiets – Höhenloipe Platschjoch und Talloipe Ratschingstal – als gesperrt/geschlossen gemeldet; keine geöffnete lokale Strecke. Die Rundloipe Ridnauntal wird separat erfasst.",
+      "details": "Alle 2 lokalen Loipen in Ratschings, Talloipe Ratschingstal und Höhenloipe Platschjoch, geschlossen; keine geöffnete Strecke in Ratschings",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1597,8 +1599,8 @@
       "sourceName": "Ratschings",
       "sourceUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T18:19:05Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 19:19 Uhr"
+      "checkedAt": "2026-12-15T11:37:44Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:37 Uhr"
     },
     {
       "id": "plaetzwiese-prags",
