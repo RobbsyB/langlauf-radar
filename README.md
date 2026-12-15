@@ -22,8 +22,8 @@ Eine interne Übersicht macht fehlende Quellen, lange zurückliegende Prüfungen
 ### 6. Spendenbutton
 Ein Spendenbutton gibt Besucherinnen und Besuchern die Möglichkeit, den Betrieb und die Weiterentwicklung von Langlauf-Radar freiwillig zu unterstützen.
 
-### 7. Seitenaufrufe zählen
-Ein Dienst wie [GoatCounter](https://www.goatcounter.com/) erfasst Seitenaufrufe und zeigt, wie häufig Langlauf-Radar genutzt wird.
+### 7. Seitenaufrufe zählen (umgesetzt)
+[GoatCounter](https://www.goatcounter.com/) zählt die Aufrufe der Startseite. Ein Testaufruf wurde im GoatCounter-Dashboard bestätigt.
 
 ### 8. Loipen nach Präparierungsstand einfärben
 Die Karte zeigt anhand der gemeldeten Präparierungsdaten, welche Loipen frisch präpariert wurden oder für welche keine Angaben vorliegen. Eine Legende erklärt die Farben.
