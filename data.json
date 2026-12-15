@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "15.12.2026, 12:47 Uhr",
-  "changesSummary": "Schweiz: Engadin, Davos-Klosters und Goms teilweise geöffnet. Bayerische Alpen: Bayrischzell, Oberammergau-Unterammergau und Saulgrub-Bad Kohlgrub geschlossen; Oberstdorf, Isny und Graswangtal teilweise geöffnet. Martelltal geöffnet.",
+  "lastUpdated": "15.12.2026, 12:50 Uhr",
+  "changesSummary": "Italien: Schlinig, Langtaufers und Cogne teilweise geöffnet; Plätzwiese und Tarvisio teilweise geöffnet; Val di Fiemme und Sappada ohne aktuelle Statusmeldung. Bayerische Alpen: Balderschwang, Kaltenbrunn und Alpenwelt Karwendel geschlossen.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -1103,7 +1103,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Gespurt / offen",
-      "details": "Offizieller nordic³-Bericht ohne sichtbaren Zeitstempel: Monterodes, Fölla, Almloipe, Sesvenna, Rasass und Nordisches Skizentrum Schlinig geöffnet; die Einzelmeldungen führen präparierte Spuren auf.",
+      "details": "Sechs lokale Loipen geöffnet und präpariert, darunter Monterodes, Fölla, Rasass, Almloipe und Sesvenna",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1113,8 +1113,8 @@
       "sourceName": "nordic³ Loipenbericht",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T18:19:05Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 19:19 Uhr"
+      "checkedAt": "2026-12-15T11:43:42Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:43 Uhr"
     },
     {
       "id": "langtaufers",
@@ -1125,7 +1125,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Gespurt / offen",
-      "details": "Offizieller nordic³-Bericht ohne sichtbaren Zeitstempel: Höhenloipe (9,847 km), La Venosta (7,5 km), Karlin (4,5 km) und Weisskugel (5 km) geöffnet und präpariert.",
+      "details": "Alle vier gelisteten Loipen geöffnet und präpariert: Karlin 4,5 km; La Venosta 7,5 km; Höhenloipe 9,847 km; Weisskugel 5 km",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1135,8 +1135,8 @@
       "sourceName": "nordic³ Loipenbericht",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T18:19:05Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 19:19 Uhr"
+      "checkedAt": "2026-12-15T11:43:42Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:43 Uhr"
     },
     {
       "id": "tauferer-ahrntal",
@@ -1279,7 +1279,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Cogne-Anello 1,5 km geöffnet; weitere sechs Cogne-Anelli geschlossen",
+      "details": "Cogne-Anello 1,5 km und Lillaz-Anello 1,5 km geöffnet; die übrigen 12 Tabellenrouten geschlossen",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1289,8 +1289,8 @@
       "sourceName": "Cogne",
       "sourceUrl": "https://www.visitcogne.it/outdoor/sci-nordico-nella-valle-di-cogne/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T17:03:27Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 18:03 Uhr"
+      "checkedAt": "2026-12-15T11:43:21Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:43 Uhr"
     },
     {
       "id": "arena-paruzzi-tarvisio",
@@ -1301,16 +1301,18 @@
       "ampel": "orange",
       "sourceTier": 1,
       "status": "Teilweise gespurt",
-      "details": "3,5 von 10 km präpariert",
+      "details": "Arena Paruzzi: 3,5 von 10 km präpariert",
       "updated": "10.12.2026",
       "updatedDisplay": "10.12.2026",
       "updatedCompact": "10.12.",
-      "freshnessLabel": "Tier 1 · älter als 48 h",
+      "freshnessLabel": "Älter",
       "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "Turismo FVG Infoneve",
       "sourceUrl": "https://www.turismofvg.it/montagna/infoneve?hub=tarvisio&day=today&type=2",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-15T11:43:58Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:43 Uhr"
     },
     {
       "id": "englmar",
@@ -1423,7 +1425,7 @@
       "checkedAtDisplay": "Geprüft 15.12.2026, 12:37 Uhr"
     },
     {
-      "id": "kaltenbrunn",
+      "id": "balderschwang",
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
@@ -1431,19 +1433,21 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Loipenbericht 14.12.2026; Rundkurs Kaltenbrunn (7,9 km) und Anschluss Klais/Kaltenbrunn–Gerold (5,4 km) geschlossen",
-      "updated": "14.12.2026",
-      "updatedDisplay": "14.12.2026",
-      "updatedCompact": "14.12.",
+      "details": "Bericht vom 15.12.2026, 12:31 Uhr: Balderschwang meldet 0 von 7 offenen Loipen; die lokale Langlaufgruppe ist getrennt von Riedbergerhorn-Balderschwang ausgewiesen",
+      "updated": "15.12.2026, 12:31 Uhr",
+      "updatedDisplay": "15.12.2026, 12:31 Uhr",
+      "updatedCompact": "15.12., 12:31",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
-      "sourceName": "Alpenwelt",
-      "sourceUrl": "https://www.alpenwelt-karwendel.de/loipen-pistenbericht-bayern",
-      "webcamUrl": ""
+      "sourceName": "Balderschwang",
+      "sourceUrl": "https://www.balderschwang.de/langlauf",
+      "webcamUrl": "",
+      "checkedAt": "2026-12-15T11:47:36Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:47 Uhr"
     },
     {
-      "id": "alpenwelt_karwendel",
+      "id": "kaltenbrunn",
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
@@ -1451,7 +1455,7 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Loipenbericht 14.12.2026; die gelisteten Loipen in Mittenwald, Krün und Wallgau sind geschlossen",
+      "details": "Loipenbericht vom 14.12.2026; Rundkurs Kaltenbrunn (7,9 km) und Anschluss Klais/Kaltenbrunn–Gerold (5,4 km) geschlossen",
       "updated": "14.12.2026",
       "updatedDisplay": "14.12.2026",
       "updatedCompact": "14.12.",
@@ -1460,14 +1464,38 @@
       "lastSnowfall": "",
       "sourceName": "Alpenwelt",
       "sourceUrl": "https://www.alpenwelt-karwendel.de/loipen-pistenbericht-bayern",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-15T11:47:36Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:47 Uhr"
+    },
+    {
+      "id": "alpenwelt_karwendel",
+      "availability": "closed",
+      "markerColor": "#dc2626",
+      "markerRadius": 6,
+      "displayOrder": 68,
+      "ampel": "red",
+      "sourceTier": 1,
+      "status": "Geschlossen",
+      "details": "Loipenbericht 14.12.2026; alle gelisteten Loipen in Mittenwald, Krün und Wallgau geschlossen, darunter lokale Routen in Wallgau, Krün, Kaltenbrunn und Mittenwald",
+      "updated": "14.12.2026",
+      "updatedDisplay": "14.12.2026",
+      "updatedCompact": "14.12.",
+      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "freshnessClass": "freshness-current",
+      "lastSnowfall": "",
+      "sourceName": "Alpenwelt",
+      "sourceUrl": "https://www.alpenwelt-karwendel.de/loipen-pistenbericht-bayern",
+      "webcamUrl": "",
+      "checkedAt": "2026-12-15T11:47:36Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:47 Uhr"
     },
     {
       "id": "saulgrub-bad-kohlgrub-bad-bayersoien",
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 68,
+      "displayOrder": 69,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -1489,7 +1517,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 69,
+      "displayOrder": 70,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -1511,7 +1539,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 70,
+      "displayOrder": 71,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -1533,7 +1561,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 71,
+      "displayOrder": 72,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -1555,7 +1583,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 72,
+      "displayOrder": 73,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -1575,7 +1603,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 73,
+      "displayOrder": 74,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -1595,7 +1623,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 74,
+      "displayOrder": 75,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -1615,7 +1643,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 75,
+      "displayOrder": 76,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -1637,11 +1665,11 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 76,
+      "displayOrder": 77,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle 2 zugeordneten Loipen geschlossen: Höhenloipe Plätzwiese 5,7 km; Skiwanderweg Schluderbach–Plätzwiese 7 km, keine Spuren",
+      "details": "Momentan geschlossen: Höhenloipe Plätzwiese 5,7 km und Skiwanderweg Schluderbach–Plätzwiese 7 km; beide zugeordneten Routen geschlossen, keine Spuren.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1651,31 +1679,11 @@
       "sourceName": "Dolomiti NordicSki",
       "sourceUrl": "https://www.dolomitinordicski.com/de/loipen?region=6",
       "webcamUrl": "",
-      "checkedAt": "2026-12-12T10:20:04Z",
-      "checkedAtDisplay": "Geprüft: 12.12.2026, 11:20 Uhr"
+      "checkedAt": "2026-12-15T11:45:53Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:45 Uhr"
     },
     {
       "id": "lappersdorf",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 77,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Ohne Datenstand",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
-      "webcamUrl": ""
-    },
-    {
-      "id": "hemau",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1695,7 +1703,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "parsberg",
+      "id": "hemau",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1715,7 +1723,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "riedenburg",
+      "id": "parsberg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1735,7 +1743,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "neumarkt",
+      "id": "riedenburg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1755,7 +1763,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "fahrenberg",
+      "id": "neumarkt",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1775,7 +1783,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "schoensee",
+      "id": "fahrenberg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1795,7 +1803,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "rusel",
+      "id": "schoensee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1815,7 +1823,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "arrach",
+      "id": "rusel",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1835,7 +1843,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "hohenzollern",
+      "id": "arrach",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1855,7 +1863,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "haidmuehle",
+      "id": "hohenzollern",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1875,7 +1883,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "steinwald",
+      "id": "haidmuehle",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1895,7 +1903,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "ochsenkopf",
+      "id": "steinwald",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1915,7 +1923,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "bozidar",
+      "id": "ochsenkopf",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1935,7 +1943,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "oberhof",
+      "id": "bozidar",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1955,7 +1963,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "notschrei",
+      "id": "oberhof",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1975,7 +1983,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "schonach_schoenwald",
+      "id": "notschrei",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -1995,7 +2003,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "bernau_schwarzwald",
+      "id": "schonach_schoenwald",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2015,7 +2023,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "lenzkirch_schluchsee",
+      "id": "bernau_schwarzwald",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2035,7 +2043,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "torfhaus_oderbrueck",
+      "id": "lenzkirch_schluchsee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2055,7 +2063,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "altenau_dammhaus",
+      "id": "torfhaus_oderbrueck",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2075,7 +2083,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "westfeld",
+      "id": "altenau_dammhaus",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2095,7 +2103,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "willingen",
+      "id": "westfeld",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2115,7 +2123,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "rotes_moor",
+      "id": "willingen",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2135,7 +2143,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "doebraberg",
+      "id": "rotes_moor",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2155,7 +2163,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "goesmes-walberngruen",
+      "id": "doebraberg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2175,7 +2183,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "sonnenberg-harz",
+      "id": "goesmes-walberngruen",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2195,7 +2203,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "neuhaus-ahle-hochsolling",
+      "id": "sonnenberg-harz",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2215,7 +2223,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "reisenbach",
+      "id": "neuhaus-ahle-hochsolling",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2235,7 +2243,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "hoher-meissner",
+      "id": "reisenbach",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2255,7 +2263,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "heubergloipen",
+      "id": "hoher-meissner",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2275,7 +2283,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "golfplatz-loipe-sonnenbuehl",
+      "id": "heubergloipen",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2295,7 +2303,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "taufstein-loipen",
+      "id": "golfplatz-loipe-sonnenbuehl",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2315,7 +2323,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "aulemer-kreuz-loipe",
+      "id": "taufstein-loipen",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2335,7 +2343,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "stuebenwasenspur",
+      "id": "aulemer-kreuz-loipe",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2355,7 +2363,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "albrechtsplatz",
+      "id": "stuebenwasenspur",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2375,7 +2383,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "hesseberg-loipe",
+      "id": "albrechtsplatz",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2395,7 +2403,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "hohe-poehn-usseln",
+      "id": "hesseberg-loipe",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2415,7 +2423,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "ruhpolding",
+      "id": "hohe-poehn-usseln",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2435,7 +2443,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "balderschwang",
+      "id": "ruhpolding",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
