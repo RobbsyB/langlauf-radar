@@ -305,11 +305,11 @@
       thead { display: none; }
       .filter-empty-state { display: block; margin: 0 0 8px; }
       .filter-empty-state td { display: block; width: 100%; }
-      tr.loipe-row { display: grid; grid-template-columns: minmax(0,1fr) auto auto; grid-template-areas: "area favorite weather"; align-items: center; gap: 8px; margin: 0 0 6px; padding: 8px; border: 1px solid #e2e8f0; border-radius: 9px; background: #fff; box-shadow: 0 1px 4px rgba(15,23,42,0.06); }
+      tr.loipe-row { display: grid; grid-template-columns: minmax(0,1fr) 40px 72px; grid-template-areas: "area favorite weather"; align-items: center; gap: 8px; margin: 0 0 6px; padding: 8px; border: 1px solid #e2e8f0; border-radius: 9px; background: #fff; box-shadow: 0 1px 4px rgba(15,23,42,0.06); }
       .loipe-row .area-cell { grid-area: area; }
       .loipe-row .favorite-cell { display: flex; grid-area: favorite; align-items: center; justify-content: center; padding: 0 !important; }
       .loipe-row .weather-cell { grid-area: weather; }
-      tr.loipe-row[aria-expanded="true"] { grid-template-columns: minmax(0,1fr) auto; grid-template-areas: "area favorite"; }
+      tr.loipe-row[aria-expanded="true"] { grid-template-columns: minmax(0,1fr) 40px 72px; }
       tr.loipe-row:hover { background: #fff !important; }
       tr.loipe-row.active-highlight { background: #fef08a !important; border-color: #eab308; }
       tr.loipe-row td { display: block; width: auto; min-width: 0; padding: 0; border: 0; }
