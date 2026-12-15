@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "15.12.2026, 12:14 Uhr",
-  "changesSummary": "Lungau: Sankt Andrä teilweise, Mariapfarr und Göriach offen; Arosa teilweise mit 9/35 km; Lenzerheide teilweise mit 33/57 km klassisch und 42/57 km Skating. Weitere Ortsabschnitte ohne explizite Meldung bleiben unbekannt.",
+  "lastUpdated": "15.12.2026, 12:23 Uhr",
+  "changesSummary": "Lungau: Obertauern 4/6 km teilweise, Untertauern 20/20 km offen; Livigno 11/32 km teilweise mit offenen und geschlossenen Zonen; Rotbühl offen, Silberhütte teilweise. Weitere geprüfte Lungau-Orte ohne Meldung bleiben unbekannt.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -11,18 +11,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Gespurt / offen",
-      "details": "30 cm Schnee; 1-km-Runde klassisch und skating gespurt; öffentliche Nachtloipe Montag und Donnerstag bis 20 Uhr",
-      "updated": "14.12.2026, 19:14 Uhr",
-      "updatedDisplay": "14.12.2026, 19:14 Uhr",
-      "updatedCompact": "14.12., 19:14",
+      "details": "30 cm Schnee; 1-km-Runde klassisch und skating gespurt; öffentliche Nachtloipe Montag und Donnerstag bis 20 Uhr.",
+      "updated": "15.12.2026, 11:59 Uhr",
+      "updatedDisplay": "15.12.2026, 11:59 Uhr",
+      "updatedCompact": "15.12., 11:59",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "SC Monte Kaolino",
       "sourceUrl": "https://sc-montekaolino.com/loipeninformation/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T18:36:00Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 19:36 Uhr"
+      "checkedAt": "2026-12-15T11:20:14Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:20 Uhr"
     },
     {
       "id": "silberhuette",
@@ -33,7 +33,7 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise gespurt / offen",
-      "details": "2-km-Loipe klassisch geöffnet; 2-km-Skatingrunde mit 1.000 m befahrbar; 6-km-Loipe eingeschränkt, übrige aufgeführte Strecken geschlossen",
+      "details": "2-km-Klassik geöffnet; 6-km-Klassik eingeschränkt, Gasleitungstrasse für Klassik präpariert; 2-km-Skating geöffnet, weitere Strecken geschlossen.",
       "updated": "14.12.2026, 08:15 Uhr",
       "updatedDisplay": "14.12.2026, 08:15 Uhr",
       "updatedCompact": "14.12., 08:15",
@@ -43,8 +43,8 @@
       "sourceName": "SLZ Silberhütte",
       "sourceUrl": "https://www.slz-silberhuette.org/de/loipenstatus/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T18:36:00Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 19:36 Uhr"
+      "checkedAt": "2026-12-15T11:20:14Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:20 Uhr"
     },
     {
       "id": "bretterschachten",
@@ -643,18 +643,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Loipenbericht 14.12.2026, 08:30 Uhr: Weltcuploipe, jeweils 4 von 6 km klassisch und Skating gespurt; Zustand „sehr gut“. Für die Hundsfeldloipe (6 km) wird keine Meldung angezeigt.",
-      "updated": "14.12.2026, 08:30 Uhr",
-      "updatedDisplay": "14.12.2026, 08:30 Uhr",
-      "updatedCompact": "14.12., 08:30",
+      "details": "Bericht 15.12.2026, 08:30 Uhr: Weltcuploipe 4 von 6 km klassisch und skating geöffnet.",
+      "updated": "15.12.2026, 08:30 Uhr",
+      "updatedDisplay": "15.12.2026, 08:30 Uhr",
+      "updatedCompact": "15.12., 08:30",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T20:12:00Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 21:12 Uhr"
+      "checkedAt": "2026-12-15T11:11:20Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:11 Uhr"
     },
     {
       "id": "untertauern",
@@ -664,19 +664,19 @@
       "displayOrder": 31,
       "ampel": "green",
       "sourceTier": 1,
-      "status": "Gespurt / offen",
-      "details": "Loipenbericht 14.12.2026, 08:30 Uhr: Gnadenalmloipe, jeweils 20 von 20 km klassisch und Skating gespurt; Zustand „sehr gut“. Wetterbedingte Beeinträchtigungen der Spurqualität möglich. Für die Taurachloipe (12 km) wird keine Meldung angezeigt.",
-      "updated": "14.12.2026, 08:30 Uhr",
-      "updatedDisplay": "14.12.2026, 08:30 Uhr",
-      "updatedCompact": "14.12., 08:30",
+      "status": "Geöffnet",
+      "details": "Bericht 15.12.2026, 08:30 Uhr: Gnadenalmloipe 20 von 20 km klassisch und skating geöffnet.",
+      "updated": "15.12.2026, 08:30 Uhr",
+      "updatedDisplay": "15.12.2026, 08:30 Uhr",
+      "updatedCompact": "15.12., 08:30",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T20:12:00Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 21:12 Uhr"
+      "checkedAt": "2026-12-15T11:11:20Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:11 Uhr"
     },
     {
       "id": "engadin-st-moritz",
@@ -1227,7 +1227,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "18 von 32 km verfügbar; Zonen 1–3 und zwei technische Ringe geöffnet; Zone 4 Hotel Forcola–Alpe Vago und Kirchenbereich Pemont geschlossen",
+      "details": "Livebericht: 11 von 32 km verfügbar; Zone 1, Zone 3 und beide technischen Ringe offen; Zonen 2 und 4 sowie Kirche Pemont geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1237,8 +1237,8 @@
       "sourceName": "Livigno",
       "sourceUrl": "https://www.livigno.eu/sci-fondo",
       "webcamUrl": "",
-      "checkedAt": "2026-12-14T16:59:26Z",
-      "checkedAtDisplay": "Geprüft: 14.12.2026, 17:59 Uhr"
+      "checkedAt": "2026-12-15T11:21:33Z",
+      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:21 Uhr"
     },
     {
       "id": "santa-caterina-valfurva",
