@@ -509,7 +509,9 @@
           {
             "url": "https://www.altenmarkt-zauchensee.at/de/aktivitaeten/langlaufloipen.html",
             "tier": 1,
-            "label": "Altenmarkt-Zauchensee"
+            "label": "Altenmarkt-Zauchensee",
+            "requiresBrowser": true,
+            "allowsUndatedClosure": true
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=47.2937052&mlon=13.456578#map=16/47.2937052/13.456578",
