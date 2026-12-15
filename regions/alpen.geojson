@@ -411,6 +411,120 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.0021802938,
+          47.6938859413
+        ]
+      },
+      "properties": {
+        "id": "saulgrub-bad-kohlgrub-bad-bayersoien",
+        "featureType": "resort",
+        "name": "Loipengebiet Saulgrub / Bad Kohlgrub / Bad Bayersoien",
+        "sortOrder": 35,
+        "defaultUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
+        "sources": [
+          {
+            "url": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
+            "tier": 1,
+            "label": "TourInfra Ammergau",
+            "requiresBrowser": true,
+            "allowsUndatedClosure": true,
+            "resortIds": [
+              "saulgrub-bad-kohlgrub-bad-bayersoien"
+            ]
+          },
+          {
+            "url": "https://www.ammergauer-alpen.de/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Ammergauer Alpen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "saulgrub-bad-kohlgrub-bad-bayersoien"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.020792,
+          47.665825
+        ]
+      },
+      "properties": {
+        "id": "oberammergau-unterammergau-saulgrub",
+        "featureType": "resort",
+        "name": "Loipengebiet Oberammergau / Unterammergau / Saulgrub",
+        "sortOrder": 36,
+        "defaultUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
+        "sources": [
+          {
+            "url": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
+            "tier": 1,
+            "label": "TourInfra Ammergau",
+            "requiresBrowser": true,
+            "allowsUndatedClosure": true,
+            "resortIds": [
+              "oberammergau-unterammergau-saulgrub"
+            ]
+          },
+          {
+            "url": "https://www.ammergauer-alpen.de/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Ammergauer Alpen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "oberammergau-unterammergau-saulgrub"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.075034,
+          47.570192
+        ]
+      },
+      "properties": {
+        "id": "graswangtal-ettal-oberammergau",
+        "featureType": "resort",
+        "name": "Loipengebiet Graswangtal/Ettal/Oberammergau",
+        "sortOrder": 37,
+        "defaultUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
+        "sources": [
+          {
+            "url": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
+            "tier": 1,
+            "label": "TourInfra Ammergau",
+            "requiresBrowser": true,
+            "allowsUndatedClosure": true,
+            "resortIds": [
+              "graswangtal-ettal-oberammergau"
+            ]
+          },
+          {
+            "url": "https://www.ammergauer-alpen.de/langlaufen/loipenbericht",
+            "tier": 1,
+            "label": "Ammergauer Alpen",
+            "requiresBrowser": true,
+            "resortIds": [
+              "graswangtal-ettal-oberammergau"
+            ]
+          }
+        ]
+      }
     }
   ]
 }

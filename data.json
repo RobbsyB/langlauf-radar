@@ -2497,7 +2497,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "koasalauf-st-johann-tirol",
+      "id": "saulgrub-bad-kohlgrub-bad-bayersoien",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2517,7 +2517,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "pinzga-loipe-zell-am-see-kaprun",
+      "id": "oberammergau-unterammergau-saulgrub",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2537,7 +2537,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "altenmarkt-zauchensee",
+      "id": "graswangtal-ettal-oberammergau",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2557,7 +2557,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "faistenau",
+      "id": "koasalauf-st-johann-tirol",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2577,7 +2577,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "joglland-st-jakob-im-walde",
+      "id": "pinzga-loipe-zell-am-see-kaprun",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2597,7 +2597,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "hoehenloipe-schoenfeld",
+      "id": "altenmarkt-zauchensee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2617,7 +2617,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "prebersee-hohenloipe",
+      "id": "faistenau",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2637,7 +2637,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "murtalloipe-zederhaus",
+      "id": "joglland-st-jakob-im-walde",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2657,7 +2657,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "lessach",
+      "id": "hoehenloipe-schoenfeld",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2677,7 +2677,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "weisspriach",
+      "id": "prebersee-hohenloipe",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2697,7 +2697,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "tamsweg",
+      "id": "murtalloipe-zederhaus",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2717,7 +2717,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "mauterndorf",
+      "id": "lessach",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2737,7 +2737,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "sankt-michael-im-lungau",
+      "id": "weisspriach",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2757,7 +2757,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "thomatal",
+      "id": "tamsweg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2777,7 +2777,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "sankt-margarethen-im-lungau",
+      "id": "mauterndorf",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2797,7 +2797,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "unternberg",
+      "id": "sankt-michael-im-lungau",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2817,7 +2817,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "tweng",
+      "id": "thomatal",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2837,7 +2837,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "engstligenalp",
+      "id": "sankt-margarethen-im-lungau",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2857,7 +2857,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "lenk-im-simmental",
+      "id": "unternberg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -2877,11 +2877,71 @@
       "webcamUrl": ""
     },
     {
-      "id": "crans-montana",
+      "id": "tweng",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
       "displayOrder": 139,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "engstligenalp",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 140,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "lenk-im-simmental",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 141,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "crans-montana",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 142,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",
@@ -2903,7 +2963,7 @@
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
-      "displayOrder": 140,
+      "displayOrder": 143,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",
@@ -2923,7 +2983,7 @@
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
-      "displayOrder": 141,
+      "displayOrder": 144,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",
@@ -2943,7 +3003,7 @@
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
-      "displayOrder": 142,
+      "displayOrder": 145,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",
@@ -2963,7 +3023,7 @@
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
-      "displayOrder": 143,
+      "displayOrder": 146,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",
