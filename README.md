@@ -28,5 +28,10 @@ Ein Spendenbutton gibt Besucherinnen und Besuchern die Möglichkeit, den Betrieb
 ### 8. Loipen nach Präparierungsstand einfärben
 Die Karte zeigt anhand der gemeldeten Präparierungsdaten, welche Loipen frisch präpariert wurden oder für welche keine Angaben vorliegen. Eine Legende erklärt die Farben.
 
-### 9. Logo und Favicon
-Ein eigenes Logo macht Langlauf-Radar auf der Website wiedererkennbar. Eine vereinfachte Version des Logos dient als Favicon im Browser-Tab.
+### 9. Logo und Favicon (umgesetzt)
+Das Website-Logo erscheint im Header, und ein rundes Favicon zeigt das Motiv im Browser-Tab. Das Farbtheme greift das Dunkelblau und Türkis des Logos auf.
+
+## Bekannte Bugs
+
+### Favoritensterne in der mobilen Liste ausrichten
+In der mobilen Liste sind die Favoritensterne von Eintrag zu Eintrag horizontal versetzt. Wahrscheinlich beanspruchen die Wetterinfos je nach Inhalt unterschiedlich viel Platz. Die Sterne sollen auch bei unterschiedlich breiten oder fehlenden Wetterinfos in einer festen Spalte senkrecht untereinander stehen.
