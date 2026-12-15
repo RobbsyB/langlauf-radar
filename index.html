@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="theme-color" content="#0f172a">
+  <meta name="theme-color" content="#10233b">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/branding/favicon.png">
   <title>Langlauf-Radar</title>
   <script>
     const proto = "https://";
@@ -18,19 +19,21 @@
     document.head.appendChild(cssLink);
   </script>
   <style>
+    :root { --brand-navy: #10233b; --brand-action: #067268; --brand-tint: #e9f7f4; }
     * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
     body { margin: 0; padding: 0; background: #f4f6f9; color: #1e293b; display: flex; flex-direction: column; height: 100vh; }
-    header { background: #0f172a; color: #fff; padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    header h1 { margin: 0; font-size: 1.15rem; }
+    header { background: var(--brand-navy); color: #fff; padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    header h1 { display: flex; align-items: center; gap: 9px; margin: 0; font-size: 1.15rem; }
+    .site-logo { display: block; flex: none; width: 40px; height: 40px; border-radius: 50%; }
     .site-footer { display: flex; flex: 0 0 auto; flex-wrap: wrap; align-items: center; justify-content: center; gap: 5px 14px; padding: 6px 10px; border-top: 1px solid #cbd5e1; background: #fff; color: #475569; font-size: 0.72rem; line-height: 1.35; text-align: center; }
-    .site-footer a { color: #1d4ed8; }
+    .site-footer a { color: var(--brand-action); }
     .header-actions { display: flex; align-items: center; gap: 12px; margin-left: auto; }
     #last-run { font-size: 0.85rem; opacity: 0.85; }
     .changes-button { border: 1px solid #475569; border-radius: 999px; padding: 6px 12px; background: #1e293b; color: #f8fafc; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
     .changes-button:hover, .changes-button[aria-expanded="true"] { background: #334155; }
     .about-button { display: inline-flex; align-items: center; justify-content: center; border: 1px solid #475569; border-radius: 999px; padding: 6px 12px; background: #1e293b; color: #f8fafc; font-family: inherit; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
     .about-button:hover { background: #334155; }
-    .about-panel { flex: 0 0 auto; padding: 10px 20px; border-bottom: 1px solid #cbd5e1; background: #eff6ff; color: #1e3a5f; font-size: 0.88rem; line-height: 1.4; }
+    .about-panel { flex: 0 0 auto; padding: 10px 20px; border-bottom: 1px solid #cbd5e1; background: var(--brand-tint); color: #1e3a5f; font-size: 0.88rem; line-height: 1.4; }
     .about-panel p { margin: 0; }
     .about-panel[hidden] { display: none; }
     #changes-panel { padding: 10px 20px; background: #f8fafc; border-bottom: 1px solid #cbd5e1; color: #334155; font-size: 0.9rem; }
@@ -43,7 +46,7 @@
     .map-control-icon { display: block; width: 20px; height: 20px; flex: 0 0 auto; }
     #locate-btn:hover { background: #f8fafc; }
     #locate-btn:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
-    #locate-btn[aria-pressed="true"] { border-color: #2563eb; background: #dbeafe; color: #1d4ed8; }
+    #locate-btn[aria-pressed="true"] { border-color: #2563eb; background: #dbeafe; color: var(--brand-action); }
     #webcam-toggle { position: absolute; top: 58px; right: 10px; z-index: 1000; display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; color: #1e293b; box-shadow: 0 2px 8px rgba(15,23,42,0.2); cursor: pointer; touch-action: manipulation; }
     .webcam-camera-icon { display: block; width: 20px; height: 20px; flex: 0 0 auto; }
     #webcam-toggle:hover { background: #f8fafc; }
@@ -138,7 +141,7 @@
     .webcam-image-caption strong { display: block; max-width: 100%; overflow: hidden; font-size: 0.62rem; font-weight: 700; line-height: 1.15; text-overflow: ellipsis; text-shadow: 0 1px 2px #0008; white-space: nowrap; }
     .webcam-image-caption small { display: block; color: #e2e8f0; font-size: 0.54rem; line-height: 1.1; }
     .webcam-card-footer { display: flex; min-height: 18px; align-items: center; padding: 0 5px 3px; }
-    .webcam-page-link { display: inline-flex; align-items: center; min-height: 15px; padding: 1px 0; color: #1d4ed8; font-size: 0.58rem; font-weight: 700; line-height: 1; text-decoration: none; white-space: nowrap; }
+    .webcam-page-link { display: inline-flex; align-items: center; min-height: 15px; padding: 1px 0; color: var(--brand-action); font-size: 0.58rem; font-weight: 700; line-height: 1; text-decoration: none; white-space: nowrap; }
     .webcam-page-link:hover { color: #1e3a8a; text-decoration: underline; }
     .webcam-page-link:focus-visible { border-radius: 3px; outline: 2px solid #60a5fa; outline-offset: 2px; }
     .webcam-marker-icon { display: grid; place-items: center; width: 31px; height: 31px; border: 2px solid #fff; border-radius: 50%; background: #1e3a5f; box-shadow: 0 2px 7px #0f172a66; color: #fff; line-height: 1; }
@@ -149,7 +152,7 @@
     .webcam-popup strong, .webcam-popup span { display: block; }
     .webcam-popup strong { font-size: 0.8rem; }
     .webcam-popup span { margin-top: 2px; color: #64748b; font-size: 0.7rem; }
-    .webcam-popup button { margin-top: 6px; padding: 0; border: 0; background: transparent; color: #1d4ed8; font: inherit; font-size: 0.7rem; cursor: pointer; }
+    .webcam-popup button { margin-top: 6px; padding: 0; border: 0; background: transparent; color: var(--brand-action); font: inherit; font-size: 0.7rem; cursor: pointer; }
     .webcam-popup-preview { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
     .webcam-popup-preview-link { cursor: pointer; }
     .webcam-popup a { display: inline-block; margin-top: 6px; font-size: 0.7rem; }
@@ -160,7 +163,7 @@
     .webcam-lightbox-caption { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 14px; color: #334155; font-size: 0.85rem; }
     .webcam-lightbox-meta { min-width: 0; }
     .webcam-lightbox-caption small { display: block; margin-top: 3px; color: #64748b; }
-    .webcam-lightbox-link { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; min-height: 36px; padding: 6px 10px; border-radius: 8px; background: #eff6ff; color: #1d4ed8; font-size: 0.75rem; font-weight: 700; line-height: 1.2; text-decoration: none; white-space: nowrap; }
+    .webcam-lightbox-link { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; min-height: 36px; padding: 6px 10px; border-radius: 8px; background: var(--brand-tint); color: var(--brand-action); font-size: 0.75rem; font-weight: 700; line-height: 1.2; text-decoration: none; white-space: nowrap; }
     .webcam-lightbox-link:hover { background: #dbeafe; text-decoration: none; }
     .webcam-lightbox-link:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
     .webcam-lightbox-link[hidden] { display: none !important; }
@@ -168,7 +171,7 @@
     .webcam-lightbox-close svg { display: block; width: 18px; height: 18px; }
     .webcam-lightbox-close:hover { background: #222; }
     .webcam-lightbox-close:focus-visible { outline: 3px solid #60a5fa; outline-offset: 3px; }
-    .show-on-map-mobile { display: none; align-items: center; justify-content: center; width: fit-content; min-height: 36px; margin: 12px auto 0; padding: 7px 11px; border: 0; border-radius: 8px; background: #0f172a; color: #fff; font-size: 0.8rem; font-weight: 700; cursor: pointer; }
+    .show-on-map-mobile { display: none; align-items: center; justify-content: center; width: fit-content; min-height: 36px; margin: 12px auto 0; padding: 7px 11px; border: 0; border-radius: 8px; background: var(--brand-navy); color: #fff; font-size: 0.8rem; font-weight: 700; cursor: pointer; }
     .details-list { margin: 0; padding-left: 17px; line-height: 1.35; }
     .details-list li { margin: 0 0 3px; }
     .details-list li:last-child { margin-bottom: 0; }
@@ -184,7 +187,7 @@
     .popup-details { margin: 3px 0; font-size: 0.9em; }
     a { color: #0284c7; text-decoration: none; font-weight: 500; }
     a:hover { text-decoration: underline; }
-    .nav-link { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; margin-top: 6px; border: none; border-radius: 6px; background: #eff6ff; color: #1d4ed8; font-size: 12px; font-weight: 600; text-decoration: none; transition: background-color 0.15s ease; }
+    .nav-link { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; margin-top: 6px; border: none; border-radius: 6px; background: var(--brand-tint); color: var(--brand-action); font-size: 12px; font-weight: 600; text-decoration: none; transition: background-color 0.15s ease; }
     .nav-link:hover { background: #dbeafe; text-decoration: none; }
     .legend { position: absolute; bottom: 20px; left: 10px; background: #fff; padding: 12px 14px; border-radius: 10px; box-shadow: 0 4px 14px rgba(15,23,42,0.16); z-index: 1000; font-size: 0.82rem; }
     .legend-title { margin: 0 0 8px; font-size: 0.88rem; font-weight: 700; }
@@ -213,11 +216,11 @@
     .filter-empty-state-content { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 8px; padding: 12px 8px; color: #64748b; text-align: center; }
     .filter-empty-state-content strong { color: #334155; font-size: 0.82rem; }
     .filter-empty-state-content span { font-size: 0.76rem; }
-    .filter-empty-state-content button { min-height: 30px; padding: 5px 9px; border: 0; border-radius: 8px; background: #eff6ff; color: #1d4ed8; font-size: 0.76rem; font-weight: 700; cursor: pointer; }
+    .filter-empty-state-content button { min-height: 30px; padding: 5px 9px; border: 0; border-radius: 8px; background: var(--brand-tint); color: var(--brand-action); font-size: 0.76rem; font-weight: 700; cursor: pointer; }
     .filter-trigger { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 38px; padding: 7px 12px; border: 1px solid #cbd5e1; border-radius: 9px; background: #fff; color: #0f172a; font-size: 0.84rem; font-weight: 700; cursor: pointer; }
     .filter-trigger:hover, .filter-trigger[aria-expanded="true"] { border-color: #94a3b8; background: #f8fafc; }
     .filter-trigger:focus-visible, .filter-panel button:focus-visible, .filter-panel select:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
-    .filter-count { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 999px; background: #dbeafe; color: #1d4ed8; font-size: 0.72rem; }
+    .filter-count { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 999px; background: #dbeafe; color: var(--brand-action); font-size: 0.72rem; }
     .filter-count[hidden] { display: none; }
     .mobile-filter-toolbar, .active-filter-chips { display: none; }
     .filter-backdrop { display: none; position: fixed; z-index: 2100; inset: 0; background: rgba(15,23,42,0.42); }
@@ -237,7 +240,7 @@
     .filter-choice-group { display: flex; flex-wrap: wrap; gap: 7px; }
     .filter-choice { min-height: 34px; padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 999px; background: #fff; color: #334155; font: inherit; font-size: 0.78rem; font-weight: 600; cursor: pointer; }
     .filter-choice:hover { border-color: #94a3b8; background: #f8fafc; }
-    .filter-choice[aria-pressed="true"] { border-color: #93c5fd; background: #eff6ff; color: #1d4ed8; }
+    .filter-choice[aria-pressed="true"] { border-color: #93c5fd; background: var(--brand-tint); color: var(--brand-action); }
     .filter-switch { display: flex; align-items: center; gap: 9px; padding: 10px 11px; border: 1px solid #e2e8f0; border-radius: 10px; background: #f8fafc; font-size: 0.82rem; }
     .filter-switch input { width: 18px; height: 18px; accent-color: #0284c7; }
     .filter-panel-body fieldset.filter-feature-group { min-width: 0; margin: 0; padding: 7px 8px 8px; border: 1px solid #cbd5e1; border-radius: 10px; }
@@ -248,9 +251,9 @@
     .filter-panel-footer { display: flex; flex: 0 0 auto; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 14px; border-top: 1px solid #e2e8f0; background: #fff; }
     .filter-reset { min-height: 40px; padding: 8px 10px; border: 0; border-radius: 8px; background: transparent; color: #475569; font-size: 0.82rem; font-weight: 700; cursor: pointer; }
     .filter-reset:hover { background: #f1f5f9; }
-    .filter-apply { min-height: 42px; padding: 9px 14px; border: 0; border-radius: 9px; background: #0f172a; color: #fff; font-size: 0.82rem; font-weight: 700; cursor: pointer; }
+    .filter-apply { min-height: 42px; padding: 9px 14px; border: 0; border-radius: 9px; background: var(--brand-navy); color: #fff; font-size: 0.82rem; font-weight: 700; cursor: pointer; }
     .filter-apply:hover { background: #1e293b; }
-    .active-filter-chip { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 6px; min-height: 32px; padding: 5px 9px; border: 1px solid #bfdbfe; border-radius: 999px; background: #eff6ff; color: #1e40af; font-size: 0.72rem; font-weight: 600; white-space: nowrap; cursor: pointer; }
+    .active-filter-chip { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 6px; min-height: 32px; padding: 5px 9px; border: 1px solid #bfdbfe; border-radius: 999px; background: var(--brand-tint); color: #1e40af; font-size: 0.72rem; font-weight: 600; white-space: nowrap; cursor: pointer; }
     .active-filter-chip:hover { background: #dbeafe; }
     .card-footer { display: block; }
     .card-footer .snowfall-note { display: block; margin-top: 3px; }
@@ -259,6 +262,7 @@
       body { height: 100vh; height: 100dvh; min-height: 0; overflow: hidden; }
       header { display: grid; flex: 0 0 auto; grid-template-columns: minmax(0, 1fr); grid-template-areas: "title" "actions"; align-items: start; row-gap: 5px; padding: 7px 12px 8px; }
       header h1 { grid-area: title; min-width: 0; font-size: 0.92rem; line-height: 1.2; }
+      .site-logo { width: 28px; height: 28px; }
       .header-actions { display: flex; grid-area: actions; width: 100%; min-width: 0; align-items: center; gap: 6px; margin-left: 0; }
       #last-run { flex: 1 1 auto; min-width: 0; overflow: hidden; font-size: 0.72rem; line-height: 1.15; text-overflow: ellipsis; white-space: nowrap; }
       .changes-button, .about-button { flex: 0 0 auto; min-height: 36px; padding: 6px 9px; font-size: 0.78rem; }
@@ -375,7 +379,7 @@
       .mobile-info-weather .weather-temp, .mobile-info-weather .weather-precip { font-size: 0.64rem; }
       .mobile-info-weather .mobile-day-label { display: none; }
       .mobile-info-weather .panel-day-label { display: inline; }
-      .mobile-info-all-details { flex: 0 0 auto; align-self: center; min-height: 30px; padding: 5px 8px; border: 0; border-radius: 8px; background: #0f172a; color: #fff; font-size: 0.72rem; font-weight: 700; white-space: nowrap; cursor: pointer; }
+      .mobile-info-all-details { flex: 0 0 auto; align-self: center; min-height: 30px; padding: 5px 8px; border: 0; border-radius: 8px; background: var(--brand-navy); color: #fff; font-size: 0.72rem; font-weight: 700; white-space: nowrap; cursor: pointer; }
     }
     @media (min-width: 769px) {
       .table-pane { flex: 0 0 var(--desktop-table-width, 50%); width: var(--desktop-table-width, 50%); min-width: 320px; padding-top: 0; border-right: 0; }
@@ -396,7 +400,7 @@
 <body>
 
 <header>
-  <h1>❄️ Langlauf-Radar</h1>
+  <h1><img class="site-logo" src="assets/branding/logo_rounded.jpg" width="40" height="40" alt=""> Langlauf-Radar</h1>
   <div class="header-actions">
     <span id="last-run">Lade Daten...</span>
     <button id="changes-toggle" class="changes-button" type="button" aria-expanded="false" aria-controls="changes-panel">Änderungen</button>
