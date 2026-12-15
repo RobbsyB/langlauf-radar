@@ -22,16 +22,5 @@ Eine interne Übersicht macht fehlende Quellen, lange zurückliegende Prüfungen
 ### 6. Spendenbutton
 Ein Spendenbutton gibt Besucherinnen und Besuchern die Möglichkeit, den Betrieb und die Weiterentwicklung von Langlauf-Radar freiwillig zu unterstützen.
 
-### 7. Seitenaufrufe zählen (umgesetzt)
-[GoatCounter](https://www.goatcounter.com/) zählt die Aufrufe der Startseite. Ein Testaufruf wurde im GoatCounter-Dashboard bestätigt.
-
-### 8. Loipen nach Präparierungsstand einfärben
+### 7. Loipen nach Präparierungsstand einfärben
 Die Karte zeigt anhand der gemeldeten Präparierungsdaten, welche Loipen frisch präpariert wurden oder für welche keine Angaben vorliegen. Eine Legende erklärt die Farben.
-
-### 9. Logo und Favicon (umgesetzt)
-Das Website-Logo erscheint im Header, und ein rundes Favicon zeigt das Motiv im Browser-Tab. Das Farbtheme greift das Dunkelblau und Türkis des Logos auf.
-
-## Umgesetzte Korrekturen
-
-### Favoritensterne in der mobilen Liste ausrichten
-Die Sterne stehen in einer festen Spalte, unabhängig von Breite oder Verfügbarkeit der Wetterinfos. Ihre Position bleibt auch bei aufgeklappten Einträgen gleich.
