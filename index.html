@@ -6,7 +6,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="theme-color" content="#10233b">
-  <link rel="icon" type="image/png" sizes="64x64" href="assets/branding/favicon.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/branding/favicon.png?v=2">
   <title>Langlauf-Radar</title>
   <script>
     const proto = "https://";
@@ -24,7 +24,7 @@
     body { margin: 0; padding: 0; background: #f4f6f9; color: #1e293b; display: flex; flex-direction: column; height: 100vh; }
     header { background: var(--brand-navy); color: #fff; padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
     header h1 { display: flex; align-items: center; gap: 9px; margin: 0; font-size: 1.15rem; }
-    .site-logo { display: block; flex: none; width: 40px; height: 40px; border-radius: 50%; }
+    .site-logo { display: block; flex: none; width: 48px; height: 48px; }
     .site-footer { display: flex; flex: 0 0 auto; flex-wrap: wrap; align-items: center; justify-content: center; gap: 5px 14px; padding: 6px 10px; border-top: 1px solid #cbd5e1; background: #fff; color: #475569; font-size: 0.72rem; line-height: 1.35; text-align: center; }
     .site-footer a { color: var(--brand-action); }
     .header-actions { display: flex; align-items: center; gap: 12px; margin-left: auto; }
@@ -262,7 +262,7 @@
       body { height: 100vh; height: 100dvh; min-height: 0; overflow: hidden; }
       header { display: grid; flex: 0 0 auto; grid-template-columns: minmax(0, 1fr); grid-template-areas: "title" "actions"; align-items: start; row-gap: 5px; padding: 7px 12px 8px; }
       header h1 { grid-area: title; min-width: 0; font-size: 0.92rem; line-height: 1.2; }
-      .site-logo { width: 28px; height: 28px; }
+      .site-logo { width: 36px; height: 36px; }
       .header-actions { display: flex; grid-area: actions; width: 100%; min-width: 0; align-items: center; gap: 6px; margin-left: 0; }
       #last-run { flex: 1 1 auto; min-width: 0; overflow: hidden; font-size: 0.72rem; line-height: 1.15; text-overflow: ellipsis; white-space: nowrap; }
       .changes-button, .about-button { flex: 0 0 auto; min-height: 36px; padding: 6px 9px; font-size: 0.78rem; }
@@ -400,7 +400,7 @@
 <body>
 
 <header>
-  <h1><img class="site-logo" src="assets/branding/logo_rounded.jpg" width="40" height="40" alt=""> Langlauf-Radar</h1>
+  <h1><img class="site-logo" src="assets/branding/logo-header.png" width="48" height="48" alt=""> Langlauf-Radar</h1>
   <div class="header-actions">
     <span id="last-run">Lade Daten...</span>
     <button id="changes-toggle" class="changes-button" type="button" aria-expanded="false" aria-controls="changes-panel">Änderungen</button>
