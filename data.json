@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "16.12.2026, 11:54 Uhr",
-  "changesSummary": "Kurzdatumsformat für Arosa und Lenzerheide korrigiert.",
+  "lastUpdated": "16.12.2026, 12:05 Uhr",
+  "changesSummary": "Statuslauf: 10 Schweizer Resorts geprüft (8 mit Bericht, 2 ohne bestätigtes Saison-Update).",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -737,7 +737,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Davos 56,6/56,6 km Skating und 79,4/79,4 km klassisch; Klosters 23,6/28,5 km in beiden Techniken gespurt.",
+      "details": "Davos: Skating 56,6/56,6 km und klassisch 79,4/79,4 km; Klosters: 23,6/28,5 km für beide Techniken offen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -747,8 +747,8 @@
       "sourceName": "Davos Livebericht",
       "sourceUrl": "https://www.davos.ch/entdecken/berge-in-davos-klosters/wintersportbericht/anlagen-und-pistenbericht?tab=crossCountry",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T11:43:11Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:43 Uhr"
+      "checkedAt": "2026-12-16T10:55:48Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 11:55 Uhr"
     },
     {
       "id": "nordisches-zentrum-goms",
@@ -759,18 +759,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "28 von 37 Loipen in Betrieb; Rottenloipe Oberwald–Niederwald 24,3/26 km geöffnet; mehrere weitere Abschnitte ausdrücklich geschlossen.",
-      "updated": "15.12.2026, 08:00 Uhr",
-      "updatedDisplay": "15.12.2026, 08:00 Uhr",
-      "updatedCompact": "15.12. 08:00",
-      "freshnessLabel": "Aktuell",
+      "details": "Loipenbericht 16.12.2026, 08:00 Uhr: Loipe Goms in Betrieb, 34/37 km präpariert; unter anderem H01–H11 und R01–R11 geöffnet; FIS/Race, Training trail Grafschaft und Trainingsloipe Obergoms geschlossen.",
+      "updated": "16.12.2026, 08:00 Uhr",
+      "updatedDisplay": "16.12.2026, 08:00 Uhr",
+      "updatedCompact": "16.12., 08:00",
+      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Goms",
       "sourceUrl": "https://www.goms.ch/wintersportbericht",
-      "webcamUrl": "https://obergoms.roundshot.com/ulrichen/#/",
-      "checkedAt": "2026-12-15T12:40:00Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 13:40 Uhr"
+      "webcamUrl": "",
+      "checkedAt": "2026-12-16T10:56:00Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 11:56 Uhr"
     },
     {
       "id": "biathlon-arena-lenzerheide",
@@ -803,7 +803,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Buffalora geöffnet; Start der übrigen Langlaufsaison verzögert.",
+      "details": "Aktueller Hinweis: Die Loipe Buffalora ist bereits geöffnet; der Saisonstart weiterer Loipen im Val Müstair verzögert sich.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -813,8 +813,8 @@
       "sourceName": "Val Müstair",
       "sourceUrl": "https://www.val-muestair.ch/de/erleben/wintersport/langlaufen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T12:37:02Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 13:37 Uhr"
+      "checkedAt": "2026-12-16T10:56:00Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 11:56 Uhr"
     },
     {
       "id": "kandersteg",
@@ -825,18 +825,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "4/20 Loipen offen; klassisch 2/10 und Skating 2/10 offen; mehrere weitere lokale Routen geschlossen.",
-      "updated": "15.12.2026, 07:49 Uhr",
-      "updatedDisplay": "15.12.2026, 07:49 Uhr",
-      "updatedCompact": "15.12., 07:49",
+      "details": "Bericht 16.12.2026, 07:39 Uhr: 2 von 10 Loipen je Technik offen; Lötschbergloipe (ca. 1,5/1,8 km) und Nachtloipe Lötschberg geöffnet, übrige lokale Routen geschlossen.",
+      "updated": "16.12.2026, 07:39 Uhr",
+      "updatedDisplay": "16.12.2026, 07:39 Uhr",
+      "updatedCompact": "16.12., 07:39",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
-      "lastSnowfall": "",
+      "lastSnowfall": "11.12.2026",
       "sourceName": "Kandersteg",
       "sourceUrl": "https://www.infosnow.ch/~apgmontagne/?id=394&tab=web-wi&cat=1",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T12:37:02Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 13:37 Uhr"
+      "checkedAt": "2026-12-16T10:56:00Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 11:56 Uhr"
     },
     {
       "id": "gstaad-saanenland",
@@ -847,7 +847,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Einzelne Loipen geöffnet: Turbach Mittel 3,5/3,5 km; Reusch 1,2/3,1 km sowie mehrere Sparenmoosrouten offen; Zweisimmen–St. Stephan–Lenk und weitere Teilrouten geschlossen.",
+      "details": "Sparenmoos: 3 km Loipe, Stockbrunnen 10 km und Schiltenegg 16 km geöffnet; Site Alp Loipe 6,5 km und Fuchswald Cross geschlossen, Fuchsland 1 km offen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -857,8 +857,8 @@
       "sourceName": "Gstaad",
       "sourceUrl": "https://www.gstaad.ch/winter/erleben-geniessen/langlauf/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T12:02:31Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 13:02 Uhr"
+      "checkedAt": "2026-12-16T10:58:00Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 11:58 Uhr"
     },
     {
       "id": "realp-andermatt",
@@ -869,7 +869,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Alle gelisteten klassischen und Skating-Routen der Statuskarte sind offen; darunter Andermatt, Hospental–Zumdorf und Realp.",
+      "details": "Livebericht: Andermatt Runden 1–4, Hospental–Zumdorf, Zumdorf–Realp, Realp Runde 7 sowie Nachtloipen für klassisch und skating als offen markiert.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -879,8 +879,8 @@
       "sourceName": "Andermatt-Urserntal",
       "sourceUrl": "https://www.andermatt-sedrun-disentis.ch/de/pages/langlaufen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T12:37:02Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 13:37 Uhr"
+      "checkedAt": "2026-12-16T10:58:00Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 11:58 Uhr"
     },
     {
       "id": "centro-nordico-campra",
@@ -1793,18 +1793,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle Loipen geschlossen; 3, 12, 15, 21.1 und 5 km klassisch und Skating geschlossen.",
-      "updated": "15.12.2026",
-      "updatedDisplay": "15.12.2026",
-      "updatedCompact": "15.12.",
+      "details": "Bericht vom 16.12.2026: Alle Loipen geschlossen; 3, 12, 15, 21,1 km und Gross 5 km klassisch und skating geschlossen.",
+      "updated": "16.12.2026",
+      "updatedDisplay": "16.12.2026",
+      "updatedCompact": "16.12.",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schwedentritt",
       "sourceUrl": "https://www.schwedentritt.ch",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T12:37:02Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 13:37 Uhr"
+      "checkedAt": "2026-12-16T10:58:00Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 11:58 Uhr"
     },
     {
       "id": "studen-ybrig",
@@ -1815,18 +1815,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Wegen Schneemangels geschlossen; 0/24 km Skating und 0/24 km klassisch; alle fünf gelisteten Abschnitte geschlossen.",
-      "updated": "15.12.2026, 06:46 Uhr",
-      "updatedDisplay": "15.12.2026, 06:46 Uhr",
-      "updatedCompact": "15.12., 06:46",
+      "details": "Bericht 16.12.2026, 06:15 Uhr: 0/24 km skating und klassisch offen; alle fünf Streckenabschnitte einschließlich Golf-Runde geschlossen.",
+      "updated": "16.12.2026, 06:15 Uhr",
+      "updatedDisplay": "16.12.2026, 06:15 Uhr",
+      "updatedCompact": "16.12., 06:15",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Ybrig",
       "sourceUrl": "https://www.studen-sz.ch/#entdecken",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T12:37:02Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 13:37 Uhr"
+      "checkedAt": "2026-12-16T10:58:00Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 11:58 Uhr"
     },
     {
       "id": "espace-nordique-vallee-de-joux",
