@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "16.12.2026, 20:37 Uhr",
-  "changesSummary": "Live-Check Lungau: Sankt Michael, Sankt Margarethen, Unternberg, Tweng und Preber geschlossen; Lignitz offen; Obertauern und Untertauern teilweise; Mauterndorf und Thomatal ohne aktuelle Statusmeldung.",
+  "lastUpdated": "16.12.2026, 20:42 Uhr",
+  "changesSummary": "Live-Check: Martelltal, Schlinig, Langtaufers und Ridnauntal offen; Ahrntal, Ratschings und Livigno teilweise; Zederhaus geschlossen; Val di Fiemme und Schönfeld ohne aktuelle Meldung.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -1064,19 +1064,19 @@
       "displayOrder": 49,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Gespurt / offen",
-      "details": "Alle fünf gelisteten Loipen geöffnet: St. Maria 2 und 3 km; Biathlonzentrum 2, 3 und 4 km",
+      "status": "Geöffnet",
+      "details": "Die gelisteten Loipen an St. Maria in der Schmelz und im Biathlonzentrum sind geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "nordic³ Loipenbericht",
+      "sourceName": "nordic³",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T10:57:22Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:57 Uhr"
+      "checkedAt": "2026-12-16T19:40:20Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 20:40 Uhr"
     },
     {
       "id": "schlinig",
@@ -1086,19 +1086,19 @@
       "displayOrder": 50,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Gespurt / offen",
-      "details": "Sechs lokale Loipen geöffnet und präpariert, darunter Monterodes, Fölla, Rasass, Almloipe und Sesvenna",
+      "status": "Geöffnet",
+      "details": "Alle sechs gelisteten Schliniger Loipen und das Nordische Skizentrum sind geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "nordic³ Loipenbericht",
+      "sourceName": "nordic³",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T10:57:22Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:57 Uhr"
+      "checkedAt": "2026-12-16T19:40:20Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 20:40 Uhr"
     },
     {
       "id": "langtaufers",
@@ -1108,19 +1108,19 @@
       "displayOrder": 51,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Gespurt / offen",
-      "details": "Alle vier gelisteten Loipen geöffnet und präpariert: Karlin 4,5 km; La Venosta 7,5 km; Höhenloipe 9,847 km; Weisskugel 5 km",
+      "status": "Geöffnet",
+      "details": "Weisskugel-, Höhen-, La-Venosta- und Karlin-Loipe geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "nordic³ Loipenbericht",
+      "sourceName": "nordic³",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T10:57:22Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:57 Uhr"
+      "checkedAt": "2026-12-16T19:40:20Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 20:40 Uhr"
     },
     {
       "id": "tauferer-ahrntal",
@@ -1131,7 +1131,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Drei lokale Loipen im Statusbericht geöffnet; Mühlwald-Lappach geschlossen",
+      "details": "Rundloipe Rein in Taufers, Weißenbach und Sonnenloipe Kasern geöffnet; Loipe Mühlwald–Lappach geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1141,8 +1141,8 @@
       "sourceName": "Ahrntal",
       "sourceUrl": "https://www.ahrntal.com/de/urlaub/winterurlaub-im-ahrntal/langlaufen.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T10:57:22Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:57 Uhr"
+      "checkedAt": "2026-12-16T19:40:20Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 20:40 Uhr"
     },
     {
       "id": "ridnauntal",
@@ -1152,8 +1152,8 @@
       "displayOrder": 53,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Gespurt / offen",
-      "details": "Rundloipe Ridnauntal (6 km) geöffnet",
+      "status": "Geöffnet",
+      "details": "Rundloipe Ridnauntal (6,0 km) geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1163,8 +1163,8 @@
       "sourceName": "Ratschings",
       "sourceUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T10:57:22Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:57 Uhr"
+      "checkedAt": "2026-12-16T19:40:20Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 20:40 Uhr"
     },
     {
       "id": "ratschings-jaufental",
@@ -1175,7 +1175,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Höhenloipe Platschjoch (14,9 km) geöffnet; Talloipe Ratschingstal (8 km) gesperrt. Die Rundloipe Ridnauntal ist separat geführt und hier nicht eingerechnet.",
+      "details": "Höhenloipe Platschjoch (14,9 km) geöffnet; Talloipe Ratschingstal (8 km) geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1185,8 +1185,8 @@
       "sourceName": "Ratschings",
       "sourceUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T11:41:15.944Z",
-      "checkedAtDisplay": "Geprüft 16.12.2026, 12:41 Uhr"
+      "checkedAt": "2026-12-16T19:40:20Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 20:40 Uhr"
     },
     {
       "id": "groeden-wolkenstein",
@@ -1241,7 +1241,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Livebericht: 11 von 32 km verfügbar; Zone 1, Zone 3 und beide technischen Ringe offen; Zonen 2 und 4 sowie Kirche Pemont geschlossen.",
+      "details": "11 von 32 km verfügbar; Zone 1, beide technischen Herbstringe und Zone 3 geöffnet; Zone 2, Zone 4 und Church Pemont geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1251,8 +1251,8 @@
       "sourceName": "Livigno",
       "sourceUrl": "https://www.livigno.eu/sci-fondo",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T10:50:45Z",
-      "checkedAtDisplay": "Geprüft 16.12.2026, 11:50 Uhr"
+      "checkedAt": "2026-12-16T19:40:20Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 20:40 Uhr"
     },
     {
       "id": "santa-caterina-valfurva",
@@ -1655,18 +1655,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Bericht 16.12.2026, 09:10 Uhr: Loipe Zederhaus (Naturparkgemeinde), 8 km, geschlossen.",
+      "details": "Loipe Zederhaus (8 km) geschlossen.",
       "updated": "16.12.2026, 09:10 Uhr",
       "updatedDisplay": "16.12.2026, 09:10 Uhr",
       "updatedCompact": "16.12., 09:10",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
-      "sourceName": "Lungau Loipen",
+      "sourceName": "Lungau Loipenbericht",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T09:40:39Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 10:40 Uhr"
+      "checkedAt": "2026-12-16T19:23:53Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 20:23 Uhr"
     },
     {
       "id": "lessach",
