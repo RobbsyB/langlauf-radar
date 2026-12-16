@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "16.12.2026, 12:05 Uhr",
-  "changesSummary": "Statuslauf: 10 Schweizer Resorts geprüft (8 mit Bericht, 2 ohne bestätigtes Saison-Update).",
+  "lastUpdated": "16.12.2026, 12:12 Uhr",
+  "changesSummary": "Statuslauf: 10 Resorts aus Österreich, Ostbayern und Südtirol aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -30,43 +30,43 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 2,
-      "ampel": "green",
+      "ampel": "orange",
       "sourceTier": 1,
-      "status": "Teilweise gespurt / offen",
-      "details": "2-km-Klassik geöffnet; 6-km-Klassik eingeschränkt, Gasleitungstrasse für Klassik präpariert; 2-km-Skating geöffnet, weitere Strecken geschlossen.",
+      "status": "Teilweise geöffnet / gespurt",
+      "details": "Klassik: 2 km geöffnet und gut, 6 km eingeschränkt; Skating: 2 km geöffnet, 6 km eingeschränkt; weitere lokale Strecken ausdrücklich geschlossen.",
       "updated": "14.12.2026, 08:15 Uhr",
       "updatedDisplay": "14.12.2026, 08:15 Uhr",
       "updatedCompact": "14.12., 08:15",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
-      "freshnessClass": "freshness-current",
+      "freshnessLabel": "Tier 1 · älter als 48 h",
+      "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "SLZ Silberhütte",
       "sourceUrl": "https://www.slz-silberhuette.org/de/loipenstatus/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T11:20:14Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:20 Uhr"
+      "checkedAt": "2026-12-16T10:57:05.479Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 11:57 Uhr"
     },
     {
       "id": "bretterschachten",
-      "availability": "partial",
+      "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 3,
-      "ampel": "green",
+      "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "16 von 18 Loipen offen. Der Livebericht zeigt überwiegend 50 cm, bei zuletzt aktualisierten Strecken 35–50 cm; Einzelstrecken zuletzt am 15.12.2026 zwischen 09:17 und 13:00 aktualisiert.",
-      "updated": "15.12.2026, 13:00 Uhr",
-      "updatedDisplay": "15.12.2026, 13:00 Uhr",
-      "updatedCompact": "15.12., 13:00",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
-      "freshnessClass": "freshness-current",
+      "status": "Gespurt",
+      "details": "Offizieller Schneebericht bestätigt: Die Loipen am Langlaufzentrum Bretterschachten sind gespurt.",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Bodenmais",
       "sourceUrl": "https://www.bodenmais.de/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T13:18:11Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 14:18 Uhr"
+      "checkedAt": "2026-12-16T11:02:52.277Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 12:02 Uhr"
     },
     {
       "id": "zeleznaruda",
@@ -120,19 +120,19 @@
       "displayOrder": 6,
       "ampel": "green",
       "sourceTier": 1,
-      "status": "Gespurt / offen",
-      "details": "4 von 4 Loipen offen. Der Bericht listet die Rundkurse blau (6,9 km), gelb (2,5 km) und grün (5,1 km) sowie den 4,4-km-Abschnitt Scheiben–Brennes; ein Streckenhinweis nennt nur Skating.",
-      "updated": "15.12.2026, 10:22 Uhr",
-      "updatedDisplay": "15.12.2026, 10:22 Uhr",
-      "updatedCompact": "15.12., 10:22",
+      "status": "Geöffnet",
+      "details": "Alle vier lokalen Loipen geöffnet; Rundkurse blau (6,9 km), gelb (2,5 km) und grün (5,1 km) sowie Bayerwaldloipe Scheiben–Brennes (4,4 km); zwei Strecken sind nur für Skating präpariert.",
+      "updated": "16.12.2026, 08:21 Uhr",
+      "updatedDisplay": "16.12.2026, 08:21 Uhr",
+      "updatedCompact": "16.12., 08:21",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Bayerischer Wald",
       "sourceUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T13:18:11Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 14:18 Uhr"
+      "checkedAt": "2026-12-16T10:57:05.479Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 11:57 Uhr"
     },
     {
       "id": "oberstdorf_nordic_zentrum",
@@ -517,18 +517,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Aktualisiert 15.12.2026, 12:21 Uhr: In Faistenau sind die angezeigten Loipen bei 0 km; in Hintersee sind ca. 8 km für Klassik und Skating gespurt. Teilgebiete separat gewertet.",
-      "updated": "15.12.2026, 12:21 Uhr",
-      "updatedDisplay": "15.12.2026, 12:21 Uhr",
-      "updatedCompact": "15.12.,12:21",
+      "details": "Hintersee vollständig gespurt: 20/20 km verfügbar (gelb = keine idealen Bedingungen); Faistenau: Kugelberg-/Nachtloipe 0/5 km, Maschinenschnee-/Übungsloipe 0/2 km und Dorf-Loipe 0/5 km geschlossen; Tiefbrunnau-Loipe 0/20 km geschlossen, laut Bericht derzeit keine Präparierung wegen technischer Störung am Loipengerät.",
+      "updated": "16.12.2026, 08:18 Uhr",
+      "updatedDisplay": "16.12.2026, 08:18 Uhr",
+      "updatedCompact": "16.12., 08:18",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
-      "sourceName": "Faistenau Schneebericht",
+      "sourceName": "Faistenau",
       "sourceUrl": "https://www.langlaufdorf.at/news.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T12:59:15Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 13:59 Uhr"
+      "checkedAt": "2026-12-16T10:58:11Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:58 Uhr"
     },
     {
       "id": "bregenzerwald",
@@ -1077,8 +1077,8 @@
       "sourceName": "nordic³ Loipenbericht",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T11:43:42Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:43 Uhr"
+      "checkedAt": "2026-12-16T10:57:22Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:57 Uhr"
     },
     {
       "id": "schlinig",
@@ -1099,8 +1099,8 @@
       "sourceName": "nordic³ Loipenbericht",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T11:43:42Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:43 Uhr"
+      "checkedAt": "2026-12-16T10:57:22Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:57 Uhr"
     },
     {
       "id": "langtaufers",
@@ -1121,8 +1121,8 @@
       "sourceName": "nordic³ Loipenbericht",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T11:43:42Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:43 Uhr"
+      "checkedAt": "2026-12-16T10:57:22Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:57 Uhr"
     },
     {
       "id": "tauferer-ahrntal",
@@ -1133,7 +1133,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Rein ca. 7/16 km präpariert; Weißenbach ca. 2,8/10 km; Kasern ca. 9/10 km klassisch und skating gespurt",
+      "details": "Drei lokale Loipen im Statusbericht geöffnet; Mühlwald-Lappach geschlossen",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1143,8 +1143,8 @@
       "sourceName": "Ahrntal",
       "sourceUrl": "https://www.ahrntal.com/de/urlaub/winterurlaub-im-ahrntal/langlaufen.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T11:37:44Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:37 Uhr"
+      "checkedAt": "2026-12-16T10:57:22Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:57 Uhr"
     },
     {
       "id": "ridnauntal",
@@ -1165,8 +1165,8 @@
       "sourceName": "Ratschings",
       "sourceUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T11:37:44Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:37 Uhr"
+      "checkedAt": "2026-12-16T10:57:22Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:57 Uhr"
     },
     {
       "id": "groeden-wolkenstein",
@@ -1353,7 +1353,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle 13 Loipen sind im dynamischen offiziellen Bericht als geschlossen markiert (für diese Gruppe wird kein Zeitstempel angezeigt).",
+      "details": "Alle 13 Loipen geschlossen; darunter Rundkurs Nationalparkloipe Guglöd und Rundkurs Filzwald; die Statusgruppe zeigt keine geöffnete Loipe.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1363,8 +1363,8 @@
       "sourceName": "Bayerischer Wald",
       "sourceUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T13:18:11Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 14:18 Uhr"
+      "checkedAt": "2026-12-16T10:57:05.479Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 11:57 Uhr"
     },
     {
       "id": "klingenthal",
