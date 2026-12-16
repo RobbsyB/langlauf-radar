@@ -33,6 +33,10 @@
     .changes-button:hover, .changes-button[aria-expanded="true"] { background: #334155; }
     .about-button { display: inline-flex; align-items: center; justify-content: center; border: 1px solid #475569; border-radius: 999px; padding: 6px 12px; background: #1e293b; color: #f8fafc; font-family: inherit; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
     .about-button:hover { background: #334155; }
+    .support-button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 6px 12px; border: 1px solid #475569; border-radius: 999px; background: #1e293b; color: #f8fafc; font-family: inherit; font-size: 0.82rem; font-weight: 600; white-space: nowrap; text-decoration: none; }
+    .support-button:hover { background: #334155; }
+    .support-heart { display: block; width: 15px; height: 15px; flex: 0 0 15px; color: #2dd4bf; }
+    .support-button:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
     .about-panel { flex: 0 0 auto; padding: 10px 20px; border-bottom: 1px solid #cbd5e1; background: var(--brand-tint); color: #1e3a5f; font-size: 0.88rem; line-height: 1.4; }
     .about-panel p { margin: 0; }
     .about-panel[hidden] { display: none; }
@@ -260,9 +264,11 @@
     .source-links { display: inline; }
     @media (max-width: 768px) {
       body { height: 100vh; height: 100dvh; min-height: 0; overflow: hidden; }
-      header { display: grid; flex: 0 0 auto; grid-template-columns: minmax(0, 1fr); grid-template-areas: "title" "actions"; align-items: start; row-gap: 5px; padding: 7px 12px 8px; }
+      header { display: grid; flex: 0 0 auto; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "title support" "actions actions"; align-items: start; column-gap: 8px; row-gap: 5px; padding: 7px 12px 8px; }
       header h1 { grid-area: title; min-width: 0; font-size: 0.92rem; line-height: 1.2; }
       .site-logo { width: 36px; height: 36px; }
+      .support-button { grid-area: support; align-self: center; min-height: 36px; padding: 6px 9px; font-size: 0.78rem; }
+      .support-heart { width: 14px; height: 14px; flex-basis: 14px; }
       .header-actions { display: flex; grid-area: actions; width: 100%; min-width: 0; align-items: center; gap: 6px; margin-left: 0; }
       #last-run { flex: 1 1 auto; min-width: 0; overflow: hidden; font-size: 0.72rem; line-height: 1.15; text-overflow: ellipsis; white-space: nowrap; }
       .changes-button, .about-button { flex: 0 0 auto; min-height: 36px; padding: 6px 9px; font-size: 0.78rem; }
@@ -406,6 +412,7 @@
     <button id="changes-toggle" class="changes-button" type="button" aria-expanded="false" aria-controls="changes-panel">Änderungen</button>
     <button id="about-toggle" class="about-button" type="button" aria-expanded="false" aria-controls="about-panel">About</button>
   </div>
+  <a class="support-button" href="https://ko-fi.com/langlauf_radar" target="_blank" rel="noopener noreferrer" aria-label="Langlauf-Radar auf Ko-fi unterstützen (öffnet in neuem Tab)"><svg class="support-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z" fill="currentColor"/></svg>Unterstützen</a>
 </header>
 
 <section id="about-panel" class="about-panel" aria-label="Über das Langlauf-Radar" hidden>
