@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "16.12.2026, 11:52 Uhr",
-  "changesSummary": "Statuslauf: 8 weitere Resorts geprüft (7 mit Bericht, 1 ohne bestätigtes Saison-Update).",
+  "lastUpdated": "16.12.2026, 11:54 Uhr",
+  "changesSummary": "Kurzdatumsformat für Arosa und Lenzerheide korrigiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -784,7 +784,7 @@
       "details": "Klassisch: 10 lokale Routen offen, darunter Mittelberg-Capfeders-Mittelberg, Valbella-Parpan und Roland Arena; 5 geschlossen. Skating: 11 offen, darunter Valbella-Parpan und Rennloipe La Pala; 4 geschlossen.",
       "updated": "16.12.2026, 11:26 Uhr",
       "updatedDisplay": "16.12.2026, 11:26 Uhr",
-      "updatedCompact": "16.12,  11:2",
+      "updatedCompact": "16.12., 11:26",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
@@ -938,7 +938,7 @@
       "details": "6 Loipen klassisch und skating geöffnet: Übungsgelände Maran, Isel-Loipe leicht/schwer, Trainingsloipe Maran, Nachtloipe Maran und Herzloipe Isel; 4 geschlossen: Panoramaloipe Ochsenalp, Obere/Untere Sonnenloipe uf Prätsch und Prätschalploipe.",
       "updated": "16.12.2026, 11:20 Uhr",
       "updatedDisplay": "16.12.2026, 11:20 Uhr",
-      "updatedCompact": "16.12,  11:2",
+      "updatedCompact": "16.12., 11:20",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
