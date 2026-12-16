@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "16.12.2026, 11:50 Uhr",
-  "changesSummary": "Statuslauf: 10 Alpen-Resorts geprüft (5 aktuelle Berichte, 5 ohne belastbares Saison-Update).",
+  "lastUpdated": "16.12.2026, 11:52 Uhr",
+  "changesSummary": "Statuslauf: 8 weitere Resorts geprüft (7 mit Bericht, 1 ohne bestätigtes Saison-Update).",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -781,18 +781,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Bericht 15.12.2026, 12:00 Uhr: 33 von 57 km klassisch und 42 von 57 km Skating geöffnet.",
-      "updated": "15.12.2026, 12:00 Uhr",
-      "updatedDisplay": "15.12.2026, 12:00 Uhr",
-      "updatedCompact": "15.12., 12:00",
+      "details": "Klassisch: 10 lokale Routen offen, darunter Mittelberg-Capfeders-Mittelberg, Valbella-Parpan und Roland Arena; 5 geschlossen. Skating: 11 offen, darunter Valbella-Parpan und Rennloipe La Pala; 4 geschlossen.",
+      "updated": "16.12.2026, 11:26 Uhr",
+      "updatedDisplay": "16.12.2026, 11:26 Uhr",
+      "updatedCompact": "16.12,  11:2",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Lenzerheide",
-      "sourceUrl": "https://arosalenzerheide.swiss/de/Lenzerheide/Winter/Langlaufen/Langlaufkarte",
+      "sourceUrl": "https://arosalenzerheide.swiss/de/Lenzerheide/Winter/Langlaufen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T11:09:23Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:09 Uhr"
+      "checkedAt": "2026-12-16T10:33:05Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:33 Uhr"
     },
     {
       "id": "val-muestair",
@@ -935,18 +935,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Bericht 15.12.2026, 11:45 Uhr: 9 von 35 km klassisch und 9 von 35 km Skating geöffnet.",
-      "updated": "15.12.2026, 11:45 Uhr",
-      "updatedDisplay": "15.12.2026, 11:45 Uhr",
-      "updatedCompact": "15.12., 11:45",
+      "details": "6 Loipen klassisch und skating geöffnet: Übungsgelände Maran, Isel-Loipe leicht/schwer, Trainingsloipe Maran, Nachtloipe Maran und Herzloipe Isel; 4 geschlossen: Panoramaloipe Ochsenalp, Obere/Untere Sonnenloipe uf Prätsch und Prätschalploipe.",
+      "updated": "16.12.2026, 11:20 Uhr",
+      "updatedDisplay": "16.12.2026, 11:20 Uhr",
+      "updatedCompact": "16.12,  11:2",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Arosa",
       "sourceUrl": "https://arosalenzerheide.swiss/de/Arosa/Winter/Langlaufen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T10:55:29Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 11:55 Uhr"
+      "checkedAt": "2026-12-16T10:33:05Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:33 Uhr"
     },
     {
       "id": "nordic-surselva-sedrun",
@@ -979,7 +979,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "11 B Val Fonda Runde 2,1/2,1 km geöffnet; Toblacher Stadionrunde 1,4 km momentan geschlossen",
+      "details": "Nordic Arena Fisloipe – Nathalie (5,2 km) geöffnet; Toblacher Stadionrunde (1,4 km) momentan geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -989,8 +989,8 @@
       "sourceName": "Dolomiti NordicSki",
       "sourceUrl": "https://www.dolomitinordicski.com/de/loipen?region=6",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T11:37:44Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:37 Uhr"
+      "checkedAt": "2026-12-16T10:35:33Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:35 Uhr"
     },
     {
       "id": "gsiesertal",
@@ -1000,8 +1000,8 @@
       "displayOrder": 46,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Gespurt / offen",
-      "details": "Fünf Loipen aktuell geöffnet, darunter Rundkurs St. Magdalena, Hotel Tyrol–Skilift Pichl und Brückenwirt–St. Magdalena Talschluss",
+      "status": "Geöffnet",
+      "details": "Fünf Loipen aktuell geöffnet, darunter Rundkurs St. Magdalena, Hotel Tyrol–Skilift Pichl und Brückenwirt–St. Magdalena Talschluss.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1011,8 +1011,8 @@
       "sourceName": "Gsiesertal Loipen",
       "sourceUrl": "https://www.gsieser-tal.com/de/aktiv-erleben/langlaufen/loipen.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T11:37:44Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:37 Uhr"
+      "checkedAt": "2026-12-16T10:35:33Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:35 Uhr"
     },
     {
       "id": "suedtirol-arena-antholzertal",
@@ -1045,7 +1045,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Compatsch–Ritsch–Compatsch (5,4 km), Möser (5,5 km), Panorama (11,3 km), Ritsch (1,4 km), Verbindungsloipe Sonne (2,4 km) und Übungsloipe Ritsch (2,106 km) geöffnet; Saltria, Wolfsbühl und Verbindungen Ritsch–Saltria sowie Saltria–Monte Pana geschlossen",
+      "details": "Seiser Alm: Ritsch, Übungsloipe Ritsch, Sonne, Compatsch–Ritsch–Compatsch, Möser und Panorama geöffnet; Kastelruth, Saltria–Monte Pana, Ritsch–Saltria, Saltria und Wolfsbühl geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1055,8 +1055,8 @@
       "sourceName": "Val Gardena",
       "sourceUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T11:37:44Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:37 Uhr"
+      "checkedAt": "2026-12-16T10:35:33Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:35 Uhr"
     },
     {
       "id": "biathlonzentrum-martelltal",
@@ -1177,7 +1177,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Übungsloipe grün (1 km) geöffnet; Rundloipe blau (3 km), Rundloipe grün (1 km), Pra da Rì schwarz (10 km) und Rundloipe rot (5 km) geschlossen",
+      "details": "Übungsloipe grün (1 km) geöffnet; Rundloipe blau (3 km), Rundloipe grün (1 km), Pra da Rì schwarz (10 km) und Rundloipe rot (5 km) geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1187,8 +1187,8 @@
       "sourceName": "Val Gardena",
       "sourceUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T11:37:44Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:37 Uhr"
+      "checkedAt": "2026-12-16T10:35:33Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:35 Uhr"
     },
     {
       "id": "passo-rolle-san-martino",
@@ -1231,8 +1231,8 @@
       "sourceName": "Livigno",
       "sourceUrl": "https://www.livigno.eu/sci-fondo",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T11:21:33Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:21 Uhr"
+      "checkedAt": "2026-12-16T10:50:45Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 11:50 Uhr"
     },
     {
       "id": "santa-caterina-valfurva",
