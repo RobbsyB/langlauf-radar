@@ -1,0 +1,26 @@
+# Veranstaltungskalender 2026/27: Quellen und Abdeckung
+
+Recherche-Stichtag: 16. Dezember 2026. Die Karte enthält die Saisontermine in `../events.json`, sortiert nach lokalem Veranstaltungsdatum. Die Monatsauswahl deckt Juli 2026 bis April 2027 ab. Schon vergangene Saisontermine bleiben enthalten, damit die Datei die ganze Saison abbildet.
+
+## Offizielle Kalender
+
+| Serie | Quelle | Abdeckung und Hinweise |
+| --- | --- | --- |
+| Langlauf-Weltcup, Tour de Ski und Weltcup Nordische Kombination | [FIS Kalender](https://www.fis-ski.com/DB/cross-country/calendar-results.html?eventselection=&place=&sectorcode=CC&seasoncode=2027&categorycode=WC&disciplinecode=&gendercode=&racedate=&racecodex=&seasonmonth=X-2027&saveselection=-1&seasonselection=); [NK Kalender](https://www.fis-ski.com/DB/nordic-combined/calendar-results.html?seasoncode=2027) | Saisonkalender 2026/27, Veranstaltungsorte und Zeiträume. Tour-de-Ski-Orte sind als Tour-de-Ski-Einträge dargestellt und nicht nochmals als separate Weltcup-Marker angelegt. Wo Tagesprogramme in der FIS-Quelle noch fehlten, sind die einzelnen Renntage ohne erfundene Disziplinen hinterlegt. FIS-Termine können geändert werden. Nutzungsrechte der FIS-Daten für eine automatisierte Weiterverwendung sind vor Live-Betrieb zu klären. |
+| Ski Classics | [Events](https://skiclassics.com/events/) | Offizielle Pro-Tour- und Challenger-Übersicht für die Saison; die Liste umfasst auch die schon vergangenen Sommer- und Herbstveranstaltungen. Mehrere Rennen am selben Ort/Tag können in einer Kartenveranstaltung zusammengefasst sein. Nutzungsbedingungen und Abrufstabilität sind zu klären. |
+| Biathlon-Weltcup und Biathlon IBU Cup | [IBU Kalender](https://www.biathlonworld.com/calendar) | Saison 2026/27 mit getrennten Wettkampfleveln. Wo der offizielle Kalender Einzeldisziplinen und lokale Startzeiten lieferte, sind sie in `raceDays` erfasst. Der IBU-Kalender wird dynamisch befüllt; für laufenden Datenabruf wären API-Zugang, erlaubte Nutzung und Änderungen am Datenformat zu prüfen. |
+| FESA Alpen Cup | [FESA Events](https://www.fesa.ski/en/events) | Verfügbare Langlauf-, Biathlon- und Nordische-Kombination-Termine im mitteleuropäischen Cup. Nicht alle Disziplin-Tagesprogramme waren zum Stichtag veröffentlicht. Die FESA-Terminübersicht ist nach Saison und Disziplin zu kontrollieren; Wiederverwendung automatisierter Datenbedingungen prüfen. |
+| Scandinavian Cup | [FIS Langlaufkalender](https://www.fis-ski.com/DB/cross-country/calendar-results.html?seasoncode=2027) | Die drei geplanten Stationen sind enthalten. Tagesprogramme und Klassifikationen können später ergänzt werden. |
+| Norges Cup | [Norges Skiforbund: Langrenn](https://www.skiforbundet.no/langrenn/) | Enthält die in den recherchierten Verbandsankündigungen verifizierten Rennen, unter anderem Lygna und zusammengefasste Termine mit anderen Serien. Der Verbandskalender ist dynamisch; weitere lokale Cup-Termine müssen vor Veröffentlichung saisonweise gegengeprüft werden. |
+| Worldloppet | [Ski-Marathon-Kalender](https://worldloppet.com/ski-marathon-calendar/) | Saisonkalender mit internationalen Volksläufen. Veranstaltungen, die zugleich Ski-Classics- oder andere Serienrennen sind, teilen sich einen Kartenmarker und erhalten mehrere Serien-IDs. |
+| Euroloppet | [Rennkalender](https://www.euroloppet.com/en/races/euroloppet-racing-calendar/) | Kalenderoberfläche ist JavaScript-basiert. Zum Stichtag ließ sich nicht zuverlässig eine vollständige strukturierte Terminliste aus der öffentlichen Seite abrufen; in der Datendatei stehen nur einzeln bestätigte Überschneidungen wie Bessans. Die Euroloppet-Abdeckung ist daher unvollständig und muss ergänzt werden. |
+| Masters World Cups | [World Masters Cross-Country Skiing](https://world-masters-xc-skiing.com/) | Tromsø, 26. Februar bis 4. März 2027, aus der offiziellen Veranstaltungsankündigung. Tagesprogramm bei Bedarf nach Veröffentlichung ergänzen. |
+| Nordische Ski-WM | [Falun 2027](https://falun2027.com/) | Falun, 24. Februar bis 7. März 2027. Die Veranstaltung erscheint als ein Marker für den WM-Zeitraum. Einzelne Disziplintermine können später ergänzt werden. |
+| Olympische Winterspiele | — | 2026/27 findet keine Ausgabe der Winterspiele statt; daher gibt es in dieser Saison keinen Terminmarker. |
+
+## Datenstand und offene Punkte
+
+- Die Daten sind manuell zusammengestellt, nicht automatisch mit den Verbänden synchronisiert. Die Datei enthält ein redaktionelles Abbild der veröffentlichten Saisonkalender, keine verbindliche Echtzeitquelle.
+- Bei nicht veröffentlichten Tagesprogrammen zeigt das Popup den bekannten Veranstaltungszeitraum; Disziplinen und Startzeiten bleiben leer. Zeiten werden nur eingetragen, wenn sie in einer offiziellen Quelle für den Termin angegeben sind.
+- Vor einer Veröffentlichung sollten Terminverschiebungen und Absagen mit den Veranstaltern abgeglichen, Einträge der noch unvollständigen Euroloppet-Liste ergänzt und die Bedingungen für automatisierte Nutzung jeder Quelle geklärt werden.
+- Saisonübergreifende Volksläufe, lokale Norges-Cup-Termine und kurzfristige Ersatzorte können nach dem Recherche-Stichtag hinzugekommen sein. Monatliche Aktualisierung und ein Änderungsprotokoll sind deshalb sinnvoll.

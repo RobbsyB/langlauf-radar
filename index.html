@@ -57,8 +57,55 @@
     #webcam-toggle:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
     #webcam-toggle[aria-pressed="true"] { border-color: #1e3a5f; background: #1e3a5f; color: #fff; }
     #webcam-toggle[hidden] { display: none; }
-    .locate-status { position: absolute; top: 58px; right: 10px; z-index: 1000; max-width: min(260px, calc(100% - 20px)); padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; color: #334155; box-shadow: 0 2px 8px rgba(15,23,42,0.16); font-size: 0.78rem; }
-    body.has-webcam-layer .locate-status { top: 104px; }
+    #events-toggle { position: absolute; top: 106px; right: 10px; z-index: 1000; display: grid; width: 40px; height: 40px; place-items: center; padding: 0; border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; color: #1e293b; box-shadow: 0 2px 8px rgba(15,23,42,0.2); cursor: pointer; touch-action: manipulation; }
+    #events-toggle:hover { background: #f8fafc; }
+    #events-toggle:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
+    #events-toggle[aria-pressed="true"] { border-color: #1e3a5f; background: #1e3a5f; color: #fff; }
+    #events-toggle:disabled { cursor: default; opacity: 0.55; }
+    .event-control-icon { display: block; width: 20px; height: 20px; flex: 0 0 auto; }
+    .map-legend-shell { display: contents; }
+    .event-legend { position: absolute; right: 10px; bottom: 20px; z-index: 1000; display: none; max-width: min(240px, calc(100% - 20px)); padding: 10px 12px; border: 1px solid #e2e8f0; border-radius: 10px; background: rgba(255,255,255,0.96); box-shadow: 0 4px 14px rgba(15,23,42,0.16); font-size: 0.82rem; }
+    .event-legend { max-height: 48vh; overflow-y: auto; overscroll-behavior: contain; }
+    .event-legend.is-visible { display: block; }
+    .event-legend-title { margin: 0 0 8px; color: #1e293b; font-size: 0.88rem; font-weight: 700; }
+    .event-month-control { display: flex; align-items: center; justify-content: flex-start; gap: 7px; margin: 8px 0 0; padding-top: 8px; border-top: 1px solid #e2e8f0; }
+    .event-month-mobile-label { display: none; }
+    .event-month-stepper { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 4px; }
+    .event-month-stepper button { display: grid; width: 30px; height: 30px; place-items: center; padding: 0; border: 1px solid #cbd5e1; border-radius: 7px; background: #fff; color: #1e293b; cursor: pointer; }
+    .event-month-stepper button:disabled { opacity: 0.4; cursor: default; }
+    .event-month-stepper button:focus-visible { outline: 3px solid #93c5fd; outline-offset: 1px; }
+    .event-month-stepper svg { display: block; width: 16px; height: 16px; }
+    .event-month-label { display: grid; min-width: 86px; min-height: 30px; place-items: center; padding: 3px 6px; border: 1px solid #cbd5e1; border-radius: 7px; background: #fff; color: #1e293b; font-size: 0.75rem; font-weight: 600; white-space: nowrap; }
+    .event-legend-list { display: block; }
+    .event-legend-item { display: flex; align-items: center; gap: 5px; margin: 5px 0; color: #1e293b; font-size: inherit; font-weight: 600; white-space: nowrap; }
+    .events-empty-state { margin: 5px 0 0; color: #475569; font-size: inherit; }
+    .event-series-mark { display: inline-grid; width: 18px; height: 18px; flex: 0 0 18px; place-items: center; overflow: hidden; border-radius: 50%; background: #fff; color: #1e3a5f; font-size: 0.48rem; font-weight: 850; line-height: 1; }
+    .event-series-mark img { display: block; width: 100%; height: 100%; border-radius: inherit; object-fit: contain; }
+    .event-series-fallback { display: inline-grid; width: 100%; height: 100%; place-items: center; border-radius: inherit; background: inherit; color: #fff; }
+    .event-legend-code { display: inline-grid; width: 18px; height: 18px; flex: 0 0 18px; place-items: center; overflow: hidden; border-radius: 50%; }
+    .event-marker-wrap { border: 0; background: transparent; }
+    .event-marker-badge { position: relative; display: grid; width: 38px; height: 38px; place-items: center; overflow: hidden; border: 3px solid #fff; border-radius: 50%; background: #fff; color: #fff; box-shadow: 0 2px 8px rgba(15,23,42,0.42); font-size: 0.65rem; font-weight: 850; letter-spacing: -0.02em; text-shadow: 0 1px 2px rgba(0,0,0,0.3); transition: transform 120ms ease, box-shadow 120ms ease; }
+    .event-marker-badge .event-series-mark { width: 100%; height: 100%; flex-basis: 100%; background: #fff; }
+    .event-marker-series-count { position: absolute; right: -1px; bottom: -1px; display: grid; min-width: 14px; height: 14px; place-items: center; padding: 0 2px; border: 1px solid #fff; border-radius: 999px; background: #1e293b; color: #fff; font-size: 0.55rem; line-height: 1; text-shadow: none; }
+    .event-marker-wrap:hover .event-marker-badge, .event-marker-wrap:focus-visible .event-marker-badge { transform: scale(1.13); box-shadow: 0 3px 10px rgba(15,23,42,0.5); }
+    .event-popup { min-width: 190px; max-width: 270px; max-height: min(48vh, 360px); overflow-y: auto; color: #1e293b; overscroll-behavior: contain; }
+    .event-popup-series { display: inline-flex; align-items: center; gap: 5px; margin: 0; padding: 2px 6px; border-radius: 999px; background: #f1f5f9; color: #334155; font-size: 0.68rem; font-weight: 700; }
+    .event-popup-series-list { display: flex; flex-wrap: wrap; gap: 3px; margin-bottom: 2px; }
+    .event-popup-series-list .event-popup-series { margin-bottom: 0; }
+    .event-popup-title { display: block; margin: 0 0 2px; font-size: 0.92rem; line-height: 1.15; }
+    .event-popup-meta { display: block; margin: 0; padding: 0; color: #475569; font-size: 0.74rem; line-height: 1.15; }
+    .event-popup-meta + .event-popup-meta { margin-top: 2px; }
+    .event-popup-days { margin-top: 3px; padding-top: 3px; border-top: 1px solid #e2e8f0; }
+    .event-popup-days-title { display: block; margin-bottom: 1px; color: #334155; font-size: 0.72rem; font-weight: 750; }
+    .event-popup-day-list { display: grid; gap: 3px; margin: 0; padding: 0; list-style: none; }
+    .event-popup-day { padding-left: 8px; border-left: 2px solid #cbd5e1; }
+    .event-popup-day-date { display: block; margin-bottom: 2px; color: #334155; font-size: 0.73rem; font-weight: 700; }
+    .event-popup-race-list { display: grid; gap: 2px; margin: 0; padding: 0; list-style: none; }
+    .event-popup-race { color: #475569; font-size: 0.72rem; line-height: 1.35; }
+    .event-popup-race-time { color: #1e293b; font-variant-numeric: tabular-nums; font-weight: 700; }
+    .event-popup-status { display: inline-block; margin-top: 5px; padding: 3px 7px; border-radius: 999px; background: #ecfdf5; color: #166534; font-size: 0.68rem; font-weight: 700; }
+    .event-popup-source { display: inline-block; margin-top: 8px; color: #1d4ed8; font-size: 0.76rem; font-weight: 700; }
+    .locate-status { position: absolute; top: 58px; left: 10px; right: auto; z-index: 1000; max-width: min(260px, calc(100% - 20px)); padding: 7px 10px; border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; color: #334155; box-shadow: 0 2px 8px rgba(15,23,42,0.16); font-size: 0.78rem; }
     .locate-status[hidden] { display: none; }
     table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 0.85rem; }
     th { background: #f1f5f9; position: sticky; top: 0; text-align: left; padding: 10px 8px; border-bottom: 2px solid #cbd5e1; z-index: 10; }
@@ -196,6 +243,7 @@
     .legend { position: absolute; bottom: 20px; left: 10px; background: #fff; padding: 12px 14px; border-radius: 10px; box-shadow: 0 4px 14px rgba(15,23,42,0.16); z-index: 1000; font-size: 0.82rem; }
     .legend-title { margin: 0 0 8px; font-size: 0.88rem; font-weight: 700; }
     .legend-item { display: flex; align-items: center; gap: 5px; margin: 5px 0; white-space: nowrap; }
+    .legend-item strong { font-weight: 600; }
     .dot { height: 16px; width: 16px; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 0 1px #cbd5e1; display: inline-block; margin-right: 0; }
     .loipe-row[hidden] { display: none !important; }
     .floodlit-trail { filter: drop-shadow(0 0 4px #fde047); }
@@ -358,13 +406,29 @@
       .card-footer .snowfall-note { display: inline; margin-top: 0; }
       .card-footer-break { display: none; }
       .card-footer .source-link { max-width: 150px; }
-      .legend { bottom: 10px; left: 8px; padding: 7px 9px; font-size: 0.68rem; }
-      .legend-title { margin-bottom: 4px; font-size: 0.74rem; }
-      .legend-item { gap: 3px; margin: 3px 0; }
-      .legend .dot { width: 16px; height: 16px; margin-right: 0; }
-      .map-pane.mobile-info-open .legend { bottom: 186px; }
+      .map-legend-shell { position: absolute; z-index: 1001; bottom: 28px; left: 8px; display: block; width: fit-content; max-width: min(290px, calc(100% - 16px)); max-height: min(40vh, 320px); overflow-y: auto; overscroll-behavior: contain; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 12px; background: rgba(255,255,255,0.98); box-shadow: 0 4px 14px rgba(15,23,42,0.22); }
+      .map-pane.mobile-info-open .map-legend-shell { bottom: 186px; max-height: min(34vh, 280px); }
+      .map-pane.mobile-event-info-open .map-legend-shell { bottom: var(--mobile-event-panel-offset, 126px); max-height: min(40vh, 320px); }
+      .map-legend-shell .legend, .map-legend-shell .event-legend { position: static; display: block; width: auto; max-width: none; max-height: none; overflow: visible; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; font-size: 0.82rem; }
+      .map-legend-shell .legend { margin: 0; }
+      .map-legend-shell .legend-title, .map-legend-shell .event-legend-title { margin: 0 0 6px; font-size: 0.86rem; }
+      .map-legend-shell .legend-item { gap: 7px; margin: 4px 0; }
+      .map-legend-shell .legend .dot { width: 17px; height: 17px; margin-right: 0; }
+      .map-legend-shell .event-legend { margin: 0 0 8px; padding: 0 0 8px; border-top: 0; border-bottom: 1px solid #e2e8f0; }
+      .map-legend-shell .event-legend:not(.is-visible) { display: none; }
+      .map-legend-shell .event-month-control { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 4px; margin: 8px 0 0; padding-top: 0; border-top: 0; font-size: 0.78rem; white-space: nowrap; }
+      .map-legend-shell .event-month-mobile-label { display: block; margin: 0; color: #1e293b; font-size: 0.86rem; font-weight: 700; line-height: 1.2; }
+      .map-legend-shell .event-legend-title, .map-legend-shell .event-legend-list, .map-legend-shell .events-empty-state { display: none; }
+      .map-legend-shell .event-legend-item { min-width: 0; gap: 6px; margin: 2px 0; font-size: 0.76rem; white-space: normal; }
+      .map-legend-shell .events-empty-state { margin-top: 4px; font-size: 0.76rem; }
+      .map-legend-shell .event-series-mark { width: 18px; height: 18px; flex-basis: 18px; }
+      .event-marker-badge { width: 36px; height: 36px; font-size: 0.61rem; }
+      .event-popup { min-width: 175px; }
+      .event-popup-days { display: none; }
       .mobile-info-panel { position: absolute; z-index: 1100; right: 0; bottom: 0; left: 0; display: none; height: 176px; overflow: hidden; padding: 6px 10px; background: #fff; box-shadow: 0 -2px 10px rgba(0,0,0,0.15); }
       .mobile-info-panel.is-open { display: flex; flex-direction: column; }
+      .mobile-info-panel.is-event { height: auto; max-height: min(42vh, 300px); overflow-y: auto; padding: 10px 12px; }
+      .mobile-info-panel.is-event .event-popup { width: 100%; min-width: 0; max-width: none; max-height: none; overflow: visible; }
       .leaflet-popup { display: none !important; }
       .mobile-info-header { display: flex; flex: 0 0 auto; align-items: flex-start; justify-content: space-between; gap: 8px; }
       .mobile-info-title { flex: 1 1 auto; min-width: 0; }
@@ -537,13 +601,29 @@
     <div id="map"></div>
     <button id="locate-btn" type="button" aria-label="Live-Standort aktivieren" aria-pressed="false" title="Live-Standort aktivieren"><svg class="map-control-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="2.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22"/></svg></button>
     <button id="webcam-toggle" type="button" aria-label="Webcam-Kartenlayer ausschalten" aria-pressed="true" title="Webcams ein- oder ausblenden" hidden><svg class="webcam-camera-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 7.5h3l1.6-2h5.8l1.6 2h3a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1h-14a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/><circle cx="12" cy="12.5" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+    <button id="events-toggle" type="button" aria-label="Rennveranstaltungen ausblenden" aria-pressed="true" title="Rennveranstaltungen ein- oder ausblenden"><svg class="event-control-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"/><path d="M6 5h12v8H6z"/><path d="M6 5h4v4H6zM14 9h4v4h-4z" fill="currentColor" stroke="none"/></svg></button>
     <div id="locate-status" class="locate-status" role="status" aria-live="polite" hidden></div>
     <section id="mobile-info-panel" class="mobile-info-panel" aria-live="polite" aria-label="Loipen-Details"></section>
-    <div class="legend">
-      <p class="legend-title">Datenstatus</p>
-      <div class="legend-item"><span class="dot" style="background:#16a34a;"></span><strong>Langlaufbetrieb möglich</strong></div>
-      <div class="legend-item"><span class="dot" style="background:#dc2626;"></span><strong>Geschlossen</strong></div>
-      <div class="legend-item"><span class="dot" style="background:#94a3b8;"></span><strong>Kein Saison-Update</strong></div>
+    <div id="map-legend-shell" class="map-legend-shell">
+      <aside id="events-legend" class="event-legend" aria-label="Rennserien im Kartenlayer" aria-live="polite">
+        <p class="event-legend-title">Rennserien</p>
+        <div id="events-legend-list" class="event-legend-list"></div>
+        <p id="events-empty-state" class="events-empty-state" hidden>Keine Rennen in diesem Monat.</p>
+        <div class="event-month-control">
+          <span class="event-month-mobile-label">Skirennen in</span>
+          <div class="event-month-stepper" role="group" aria-label="Veranstaltungsmonat auswählen">
+            <button id="event-month-previous" type="button" aria-label="Vorheriger Monat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+            <span id="event-month-label" class="event-month-label" aria-live="polite"></span>
+            <button id="event-month-next" type="button" aria-label="Nächster Monat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+          </div>
+        </div>
+      </aside>
+      <div class="legend">
+        <p class="legend-title">Datenstatus</p>
+        <div class="legend-item"><span class="dot" style="background:#16a34a;"></span><strong>Langlaufbetrieb möglich</strong></div>
+        <div class="legend-item"><span class="dot" style="background:#dc2626;"></span><strong>Geschlossen</strong></div>
+        <div class="legend-item"><span class="dot" style="background:#94a3b8;"></span><strong>Kein Saison-Update</strong></div>
+      </div>
     </div>
   </div>
 </div>
@@ -606,13 +686,15 @@
     let regions;
     let liveData;
     let groomerData;
+    let eventsData;
     let availableTrails;
     let regionCollections;
     try {
-      [regions, liveData, groomerData] = await Promise.all([
+      [regions, liveData, groomerData, eventsData] = await Promise.all([
         fetchJson('regions.json'),
         fetchJson('data.json'),
-        fetchOptionalJson('groomers.json')
+        fetchOptionalJson('groomers.json'),
+        fetchOptionalJson('events.json')
       ]);
       const trailIndex = await fetchOptionalJson('trails/trails-index.json');
       availableTrails = Array.isArray(trailIndex?.availableTrails)
@@ -1061,10 +1143,9 @@
     function clearMapSelection() {
       if (window.innerWidth <= 768) {
         const previousItem = mobileInfo.selectedItem;
-        if (!previousItem) return;
-        mobileInfo.selectedItem = null;
+        if (!previousItem && !mobileInfo.selectedEvent) return;
         mobileInfo.hide();
-        if (expandedRowId === previousItem.id) closeAccordion(previousItem.id);
+        if (previousItem && expandedRowId === previousItem.id) closeAccordion(previousItem.id);
         return;
       }
       if (!selectedAreaId) return;
@@ -1080,6 +1161,8 @@
     map.getPane('greenMarkersPane').style.zIndex = '650';
     map.createPane('webcamMarkersPane');
     map.getPane('webcamMarkersPane').style.zIndex = '655';
+    map.createPane('eventMarkersPane');
+    map.getPane('eventMarkersPane').style.zIndex = '658';
     map.getPane('tooltipPane').style.zIndex = '660';
     let savedCenter = map.getCenter();
     let savedZoom = map.getZoom();
@@ -1087,8 +1170,13 @@
     const mobileInfoPanel = document.getElementById('mobile-info-panel');
     const mobileInfo = {
       selectedItem: null,
+      selectedEvent: null,
       show(item) {
         this.selectedItem = item;
+        this.selectedEvent = null;
+        mobileInfoPanel.classList.remove('is-event');
+        mapPane.classList.remove('mobile-event-info-open');
+        mapPane.style.removeProperty('--mobile-event-panel-offset');
         mobileInfoPanel.innerHTML = buildMobileInfoPanel(item, favoriteToggleMarkup(item, 'mobile-info-favorite'));
         mobileInfoPanel.classList.add('is-open');
         mapPane.classList.add('mobile-info-open');
@@ -1098,6 +1186,24 @@
         });
         const detailsButton = mobileInfoPanel.querySelector('[data-show-details]');
         if (detailsButton) detailsButton.addEventListener('click', () => setMobileView('list'));
+      },
+      showEvent(event, series) {
+        const previousItem = this.selectedItem;
+        if (previousItem && expandedRowId === previousItem.id) {
+          rows[previousItem.id]?.setAttribute('aria-expanded', 'false');
+          if (detailRows[previousItem.id]) detailRows[previousItem.id].hidden = true;
+          expandedRowId = null;
+        }
+        if (previousItem) rows[previousItem.id]?.classList.remove('selected-row');
+        this.selectedItem = null;
+        this.selectedEvent = event;
+        clearSelectedArea();
+        mobileInfoPanel.innerHTML = eventPopupMarkup(event, series);
+        mobileInfoPanel.classList.add('is-event', 'is-open');
+        mapPane.classList.add('mobile-info-open');
+        mapPane.classList.add('mobile-event-info-open');
+        bindEventSeriesLogoFallback(mobileInfoPanel);
+        requestAnimationFrame(positionLegendAboveEventPanel);
       },
       refresh(item) {
         if (this.selectedItem === item) this.show(item);
@@ -1112,10 +1218,21 @@
         });
       },
       hide() {
+        this.selectedItem = null;
+        this.selectedEvent = null;
+        mobileInfoPanel.classList.remove('is-event');
         mobileInfoPanel.classList.remove('is-open');
         mapPane.classList.remove('mobile-info-open');
+        mapPane.classList.remove('mobile-event-info-open');
+        mapPane.style.removeProperty('--mobile-event-panel-offset');
       }
     };
+    function positionLegendAboveEventPanel() {
+      if (!mapPane.classList.contains('mobile-event-info-open')) return;
+      const panelHeight = mobileInfoPanel.getBoundingClientRect().height;
+      mapPane.style.setProperty('--mobile-event-panel-offset', `${Math.ceil(panelHeight + 10)}px`);
+    }
+    window.addEventListener('resize', positionLegendAboveEventPanel);
     function setMobileView(view, options = {}) {
       container.dataset.mobileView = view;
       mobileTabs.forEach(tab => tab.setAttribute('aria-pressed', String(tab.dataset.mobileView === view)));
@@ -1175,6 +1292,258 @@
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>'
     }).addTo(map);
+
+    const eventToggleButton = document.getElementById('events-toggle');
+    const eventsLegend = document.getElementById('events-legend');
+    const eventMonthPrevious = document.getElementById('event-month-previous');
+    const eventMonthNext = document.getElementById('event-month-next');
+    const eventMonthLabel = document.getElementById('event-month-label');
+    const eventMonthOptions = [];
+    let selectedEventMonthKey = '';
+    const eventsLegendList = document.getElementById('events-legend-list');
+    const eventsEmptyState = document.getElementById('events-empty-state');
+    const eventLayerGroup = L.layerGroup();
+    const eventRecords = Array.isArray(eventsData?.events) ? eventsData.events : [];
+    let upcomingEvents = [];
+    const eventSeries = {
+      xc: { label: 'Langlauf-Weltcup', code: 'XC', color: '#2563eb', logo: 'assets/events/fis-xc-world-cup.png' },
+      tour: { label: 'Tour de Ski', code: 'TD', color: '#2563eb', logo: 'assets/events/fis-xc-world-cup.png' },
+      classics: { label: 'Ski Classics', code: 'SC', color: '#069fce', logo: 'assets/events/ski-classics.png' },
+      nordic: { label: 'Nordische Kombination', code: 'NK', color: '#0f766e', logo: 'assets/events/nordic-combined-world-cup.png' },
+      biathlon: { label: 'Biathlon-Weltcup', code: 'BI', glyph: '◎', color: '#be123c', logo: 'assets/events/biathlon-world-cup.png' },
+      ibu: { label: 'Biathlon IBU Cup', code: 'IBU', glyph: 'IBU', color: '#db2777', logo: 'assets/events/biathlon-ibu-cup.png' },
+      fesa: { label: 'FESA Alpen Cup', code: 'FE', glyph: '❄', color: '#475569', logo: 'assets/events/fesa-alpen-cup.png' },
+      scandinavian: { label: 'Scandinavian Cup', code: 'SCN', color: '#0891b2', logo: 'assets/events/scandinavian-cup.png' },
+      worlds: { label: 'Nordische Ski-WM', code: 'WM', color: '#b45309', logo: 'assets/events/falun-2027-nordic-world-ski-championships.png' },
+      norges: { label: 'Norges Cup', code: 'NC', color: '#2563eb', logo: 'assets/events/norges-cup.png' },
+      worldloppet: { label: 'Worldloppet', code: 'WL', color: '#dc2626', logo: 'assets/events/worldloppet.png' },
+      euroloppet: { label: 'Euroloppet', code: 'EL', color: '#06b6d4', logo: 'assets/events/euroloppet.png' },
+      masters: { label: 'Masters World Cups', code: 'MWC', color: '#1d4ed8', logo: 'assets/events/masters-world-cups.png' },
+      olympics: { label: 'Olympische Winterspiele', code: 'OW', glyph: '✦', color: '#334155' }
+    };
+    function berlinDateKey(value) {
+      const parts = new Intl.DateTimeFormat('en-CA', {
+        timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit', day: '2-digit'
+      }).formatToParts(new Date(value));
+      const fields = Object.fromEntries(parts.map(part => [part.type, part.value]));
+      return `${fields.year}-${fields.month}-${fields.day}`;
+    }
+    function eventDateKey(event, endpoint) {
+      const field = endpoint === 'endDate' ? 'endDate' : 'startDate';
+      const fallback = endpoint === 'endDate' ? (event.endsAt || event.startsAt) : event.startsAt;
+      const value = event[field] || fallback || '';
+      const key = String(value).slice(0, 10);
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(key)) return '';
+      const parsed = new Date(`${key}T00:00:00Z`);
+      return Number.isNaN(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== key ? '' : key;
+    }
+    function eventDayLabel(dateKey, options = {}) {
+      const date = new Date(`${dateKey}T12:00:00Z`);
+      return new Intl.DateTimeFormat('de-DE', {
+        weekday: options.weekday === false ? undefined : 'short',
+        day: 'numeric', month: 'short', year: options.year ? 'numeric' : undefined,
+        timeZone: 'UTC'
+      }).format(date);
+    }
+    function eventTimeZoneLabel(event, dateKey) {
+      if (!event.timeZone || !dateKey) return '';
+      try {
+        const parts = new Intl.DateTimeFormat('de-DE', {
+          timeZone: event.timeZone, timeZoneName: 'short'
+        }).formatToParts(new Date(`${dateKey}T12:00:00Z`));
+        return parts.find(part => part.type === 'timeZoneName')?.value || '';
+      } catch (_) {
+        return '';
+      }
+    }
+    function populateEventMonthOptions() {
+      const startKey = eventDateKey({ startDate: eventsData?.seasonStartDate }, 'startDate') || eventRecords.map(event => eventDateKey(event, 'startDate')).filter(Boolean).sort()[0];
+      const endKey = eventDateKey({ startDate: eventsData?.seasonEndDate }, 'startDate') || eventRecords.map(event => eventDateKey(event, 'endDate')).filter(Boolean).sort().at(-1);
+      if (!startKey || !endKey || endKey < startKey) return;
+      const [startYear, startMonth] = startKey.split('-').map(Number);
+      const [endYear, endMonth] = endKey.split('-').map(Number);
+      const monthCursor = new Date(Date.UTC(startYear, startMonth - 1, 1));
+      const monthEnd = new Date(Date.UTC(endYear, endMonth - 1, 1));
+      const currentMonth = berlinDateKey(new Date()).slice(0, 7);
+      const monthLabelStyle = window.matchMedia('(max-width: 768px)').matches ? 'short' : 'long';
+      eventMonthOptions.length = 0;
+      while (monthCursor <= monthEnd) {
+        const key = monthCursor.toISOString().slice(0, 7);
+        const label = new Intl.DateTimeFormat('de-DE', { month: monthLabelStyle, year: 'numeric', timeZone: 'UTC' }).format(monthCursor);
+        eventMonthOptions.push({ key, label });
+        monthCursor.setUTCMonth(monthCursor.getUTCMonth() + 1);
+      }
+      selectedEventMonthKey = eventMonthOptions.some(option => option.key === currentMonth) ? currentMonth : eventMonthOptions[0].key;
+      updateEventMonthControl();
+    }
+    function updateEventMonthControl() {
+      const selectedIndex = eventMonthOptions.findIndex(option => option.key === selectedEventMonthKey);
+      eventMonthLabel.textContent = eventMonthOptions[selectedIndex]?.label || '';
+      eventMonthPrevious.disabled = selectedIndex <= 0;
+      eventMonthNext.disabled = selectedIndex < 0 || selectedIndex >= eventMonthOptions.length - 1;
+    }
+    function selectedEventMonthRange() {
+      const [year, month] = (selectedEventMonthKey || berlinDateKey(new Date()).slice(0, 7)).split('-').map(Number);
+      const monthStart = `${year}-${String(month).padStart(2, '0')}-01`;
+      const nextMonth = new Date(Date.UTC(year, month, 1));
+      return { monthStart, monthEnd: nextMonth.toISOString().slice(0, 10) };
+    }
+    function stepEventMonth(amount) {
+      const selectedIndex = eventMonthOptions.findIndex(option => option.key === selectedEventMonthKey);
+      const nextOption = eventMonthOptions[selectedIndex + amount];
+      if (!nextOption) return;
+      selectedEventMonthKey = nextOption.key;
+      updateEventMonthControl();
+      renderEventLayer(false);
+      if (mobileInfo.selectedEvent && !upcomingEvents.some(event => event.id === mobileInfo.selectedEvent.id)) mobileInfo.hide();
+    }
+    function findEventsForSelectedMonth() {
+      const { monthStart, monthEnd } = selectedEventMonthRange();
+      return eventRecords.filter(event => {
+        const startDate = eventDateKey(event, 'startDate');
+        const endDate = eventDateKey(event, 'endDate') || startDate;
+        if (!startDate || !endDate || endDate < startDate || !Number.isFinite(Number(event.lat)) || !Number.isFinite(Number(event.lng))) return false;
+        if (Number(event.lat) < -90 || Number(event.lat) > 90 || Number(event.lng) < -180 || Number(event.lng) > 180) return false;
+        return endDate >= monthStart && startDate < monthEnd;
+      });
+    }
+    function eventDateLabel(event) {
+      const startDate = eventDateKey(event, 'startDate');
+      const endDate = eventDateKey(event, 'endDate') || startDate;
+      if (!startDate) return '';
+      if (endDate === startDate) return eventDayLabel(startDate, { year: true });
+      return `${eventDayLabel(startDate)} – ${eventDayLabel(endDate, { year: true })}`;
+    }
+    function eventSeriesMark(series, sizeClass = '') {
+      const imageUrl = series.logo ? safeHttpUrl(new URL(series.logo, window.location.href).href) : '';
+      const fallback = `<span class="event-series-fallback"${imageUrl ? ' hidden' : ''}>${escapeHtml(series.glyph || series.code)}</span>`;
+      const image = imageUrl ? `<img data-series-logo src="${escapeHtml(imageUrl)}" alt="">` : '';
+      return `<span class="event-series-mark ${sizeClass}" style="background:${imageUrl ? '#fff' : series.color}">${image}${fallback}</span>`;
+    }
+    function eventSeriesIds(event) {
+      const ids = Array.isArray(event.seriesIds) ? event.seriesIds : [event.seriesId || 'other'];
+      return [...new Set(ids.filter(id => typeof id === 'string' && id))];
+    }
+    function bindEventSeriesLogoFallback(container) {
+      container?.querySelectorAll('[data-series-logo]').forEach(image => {
+        image.addEventListener('error', () => {
+          image.hidden = true;
+          if (image.nextElementSibling) image.nextElementSibling.hidden = false;
+        }, { once: true });
+      });
+    }
+    function eventPopupMarkup(event, series) {
+      const sourceUrl = safeHttpUrl(event.sourceUrl || '');
+      const source = sourceUrl
+        ? `<a class="event-popup-source" href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer">Offizielle Veranstaltungsseite ↗</a>`
+        : '';
+      const days = Array.isArray(event.raceDays) ? event.raceDays.filter(day => /^\d{4}-\d{2}-\d{2}$/.test(day.date || '')).slice().sort((a, b) => a.date.localeCompare(b.date)) : [];
+      const seriesBadges = eventSeriesIds(event).map(seriesId => {
+        const eventSeriesItem = eventSeries[seriesId] || series || { label: 'Wettkampf', code: 'EV', color: '#475569' };
+        return `<span class="event-popup-series">${eventSeriesMark(eventSeriesItem)}${escapeHtml(eventSeriesItem.label)}</span>`;
+      }).join('');
+      const timeZone = eventTimeZoneLabel(event, days.find(day => day.races?.some(race => race.time))?.date || days[0]?.date);
+      const dayRows = days.map(day => {
+        const races = Array.isArray(day.races) ? day.races : [];
+        const raceRows = races.length
+          ? `<ul class="event-popup-race-list">${races.map(race => {
+              const raceSourceUrl = safeHttpUrl(race.sourceUrl || '');
+              const raceName = escapeHtml(race.name || race.title || 'Wettkampf');
+              const raceNameMarkup = raceSourceUrl
+                ? `<a href="${escapeHtml(raceSourceUrl)}" target="_blank" rel="noopener noreferrer">${raceName}</a>`
+                : raceName;
+              return `<li class="event-popup-race">${race.time ? `<span class="event-popup-race-time">${escapeHtml(race.time)} Uhr · </span>` : ''}${raceNameMarkup}${race.details ? ` · ${escapeHtml(race.details)}` : ''}</li>`;
+            }).join('')}</ul>`
+          : '<ul class="event-popup-race-list"><li class="event-popup-race">Tagesprogramm noch nicht veröffentlicht</li></ul>';
+        return `<li class="event-popup-day"><strong class="event-popup-day-date">${escapeHtml(eventDayLabel(day.date))}</strong>${raceRows}</li>`;
+      }).join('');
+      const raceDays = `<section class="event-popup-days"><strong class="event-popup-days-title">Renntage${timeZone ? ` · Ortszeit ${escapeHtml(timeZone)}` : ''}</strong>${dayRows ? `<ol class="event-popup-day-list">${dayRows}</ol>` : `<div class="event-popup-meta">${escapeHtml(eventDateLabel(event))} · Tagesprogramm noch nicht veröffentlicht</div>`}</section>`;
+      return `<article class="event-popup"><div class="event-popup-series-list">${seriesBadges}</div><strong class="event-popup-title">${escapeHtml(event.title || 'Langlauf-Veranstaltung')}</strong><div class="event-popup-meta">${escapeHtml(eventDateLabel(event))}</div><div class="event-popup-meta">${escapeHtml(event.venue || '')}</div>${raceDays}${event.status ? `<span class="event-popup-status">${escapeHtml(event.status)}</span>` : ''}${source}</article>`;
+    }
+    function renderEventLayer(fitMapToEvents = false) {
+      upcomingEvents = findEventsForSelectedMonth();
+      eventLayerGroup.clearLayers();
+      const seriesSeen = new Set();
+      const bounds = [];
+      upcomingEvents.forEach(event => {
+        const seriesIds = eventSeriesIds(event);
+        const seriesId = seriesIds[0] || 'other';
+        const series = eventSeries[seriesId] || { label: event.series || 'Wettkampf', code: 'EV', color: '#475569' };
+        seriesIds.forEach(id => seriesSeen.add(id));
+        const latLng = [Number(event.lat), Number(event.lng)];
+        bounds.push(latLng);
+        const icon = L.divIcon({
+          className: 'event-marker-wrap',
+          html: `<span class="event-marker-badge">${eventSeriesMark(series)}${seriesIds.length > 1 ? `<span class="event-marker-series-count">${seriesIds.length}</span>` : ''}</span>`,
+          iconSize: [38, 38],
+          iconAnchor: [19, 19]
+        });
+        const marker = L.marker(latLng, {
+          pane: 'eventMarkersPane',
+          icon,
+          title: event.title || series.label,
+          alt: `${series.label}: ${event.title || 'Veranstaltung'}`,
+          keyboard: true,
+          riseOnHover: true
+        });
+        marker.bindTooltip(escapeHtml(event.title || series.label), {
+          direction: 'top', offset: [0, -17], opacity: 0.96, className: 'event-marker-tooltip'
+        });
+        marker.bindPopup(eventPopupMarkup(event, series), { maxWidth: 280, minWidth: 205, closeButton: true, className: 'event-map-popup' });
+        marker.on('popupopen', popupEvent => {
+          bindEventSeriesLogoFallback(popupEvent.popup.getElement());
+        });
+        marker.on('click', () => {
+          if (window.innerWidth <= 768) {
+            map.closePopup();
+            mobileInfo.showEvent(event, series);
+          }
+        });
+        marker.on('add', () => bindEventSeriesLogoFallback(marker.getElement()));
+        eventLayerGroup.addLayer(marker);
+      });
+      eventsLegendList.innerHTML = [...seriesSeen].map(seriesId => {
+        const series = eventSeries[seriesId] || { label: 'Wettkampf', code: 'EV', color: '#475569' };
+        return `<span class="event-legend-item">${eventSeriesMark(series)}${escapeHtml(series.label)}</span>`;
+      }).join('');
+      bindEventSeriesLogoFallback(eventsLegendList);
+      eventsEmptyState.hidden = upcomingEvents.length > 0;
+      const layerIsVisible = eventToggleButton.getAttribute('aria-pressed') === 'true';
+      eventsLegend.classList.toggle('is-visible', layerIsVisible);
+      eventToggleButton.disabled = eventRecords.length === 0;
+      if (layerIsVisible) {
+        eventLayerGroup.addTo(map);
+        eventToggleButton.disabled = false;
+      } else {
+        map.removeLayer(eventLayerGroup);
+      }
+      const selectedMonthLabel = eventMonthOptions.find(option => option.key === selectedEventMonthKey)?.label || 'Monat';
+      eventToggleButton.title = `${upcomingEvents.length} Rennen im ${selectedMonthLabel} ein- oder ausblenden`;
+      eventToggleButton.setAttribute('aria-label', layerIsVisible ? 'Rennveranstaltungen ausblenden' : 'Rennveranstaltungen einblenden');
+      if (fitMapToEvents && bounds.length > 1) map.fitBounds(bounds, { padding: [48, 48], maxZoom: 5 });
+      else if (fitMapToEvents && bounds.length === 1) map.setView(bounds[0], 7);
+    }
+    populateEventMonthOptions();
+    renderEventLayer(false);
+    eventMonthPrevious.addEventListener('click', () => stepEventMonth(-1));
+    eventMonthNext.addEventListener('click', () => stepEventMonth(1));
+    eventToggleButton.addEventListener('click', () => {
+      const isVisible = eventToggleButton.getAttribute('aria-pressed') === 'true';
+      if (isVisible) {
+        map.removeLayer(eventLayerGroup);
+        eventsLegend.classList.remove('is-visible');
+        if (mobileInfo.selectedEvent) mobileInfo.hide();
+        eventToggleButton.setAttribute('aria-pressed', 'false');
+        eventToggleButton.setAttribute('aria-label', 'Rennveranstaltungen einblenden');
+        eventToggleButton.title = 'Rennveranstaltungen einblenden';
+      } else {
+        eventLayerGroup.addTo(map);
+        eventsLegend.classList.add('is-visible');
+        eventToggleButton.setAttribute('aria-pressed', 'true');
+        eventToggleButton.setAttribute('aria-label', 'Rennveranstaltungen ausblenden');
+        eventToggleButton.title = 'Rennveranstaltungen ausblenden';
+      }
+    });
 
     const locateButton = document.getElementById('locate-btn');
     const locateStatus = document.getElementById('locate-status');
