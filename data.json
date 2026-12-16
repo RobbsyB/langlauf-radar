@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "16.12.2026, 12:13 Uhr",
-  "changesSummary": "Statuslauf: 10 Resorts in Italien und der Schweiz geprüft (6 mit Bericht, 4 ohne bestätigtes Saison-Update).",
+  "lastUpdated": "16.12.2026, 12:25 Uhr",
+  "changesSummary": "Statuslauf: 10 Resorts aus Österreich, Ostbayern und der Schweiz geprüft (5 mit Bericht, 5 ohne aktuellen Datenstand).",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -8,21 +8,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 1,
-      "ampel": "green",
+      "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Gespurt / offen",
-      "details": "30 cm Schnee; 1-km-Runde klassisch und skating gespurt; öffentliche Nachtloipe Montag und Donnerstag bis 20 Uhr.",
-      "updated": "15.12.2026, 11:59 Uhr",
-      "updatedDisplay": "15.12.2026, 11:59 Uhr",
-      "updatedCompact": "15.12., 11:59",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
-      "freshnessClass": "freshness-current",
+      "status": "Geöffnet / gespurt",
+      "details": "1.000-m-Runde klassisch und skating gespurt; 30 cm gemessene Schneehöhe.",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "SC Monte Kaolino",
       "sourceUrl": "https://sc-montekaolino.com/loipeninformation/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T11:20:14Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:20 Uhr"
+      "checkedAt": "2026-12-16T11:18:31Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 12:18 Uhr"
     },
     {
       "id": "silberhuette",
@@ -495,7 +495,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Aktueller Gastein-Bericht: Nassfelder Runde 6,2 km, Schareckrunde 1,7 km und Bernhard-Gruber-Olympialoipe 2,2 km geöffnet; lokaler Übungsbereich (0,2 km) und Golfloipe (1,0 km) geschlossen. Kein Berichtszeitpunkt angezeigt.",
+      "details": "Nassfelder Runde (6,2 km), Schareckrunde (1,7 km) und Bernhard-Gruber-Olympialoipe (2,2 km) geöffnet; lokaler Langlauf-Übungsbereich (0,2 km) geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -505,8 +505,8 @@
       "sourceName": "Gastein",
       "sourceUrl": "https://www.gastein.com/ski-berge/langlaufen/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T13:18:11Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 14:18 Uhr"
+      "checkedAt": "2026-12-16T11:22:54.024Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 12:22 Uhr"
     },
     {
       "id": "faistenau",
@@ -923,8 +923,8 @@
       "sourceName": "Flumserberg",
       "sourceUrl": "https://www.flumserberg.ch/en/Experience-winter/Flumserberg-ski-resort/Cross-country-skiing",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T12:37:02Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 13:37 Uhr"
+      "checkedAt": "2026-12-16T11:08:17Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 12:08 Uhr"
     },
     {
       "id": "arosa",
@@ -1287,18 +1287,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Bericht 15.12.2026, 12:06 Uhr: Alle Loipen im Gebiet Sankt Englmar wetterbedingt geschlossen; 0 km klassisch und skating gespurt.",
-      "updated": "15.12.2026, 12:06 Uhr",
-      "updatedDisplay": "15.12.2026, 12:06 Uhr",
-      "updatedCompact": "15.12., 12:06",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "details": "Der Loipenbericht meldet Betrieb geschlossen; alle Loipen in St. Englmar sind aufgrund der Wetterlage geschlossen.",
+      "updated": "16.12.2026, 12:02 Uhr",
+      "updatedDisplay": "16.12.2026, 12:02 Uhr",
+      "updatedCompact": "16.12., 12:02",
+      "freshnessLabel": "Tier 1 · < 48 h",
       "freshnessClass": "freshness-current",
-      "lastSnowfall": "12.12.2026",
+      "lastSnowfall": "",
       "sourceName": "Urlaubsregion Englmar",
       "sourceUrl": "https://www.urlaubsregion-sankt-englmar.de/informieren/ferienplanung/schnee-und-loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T11:20:14Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 12:20 Uhr"
+      "checkedAt": "2026-12-16T11:18:31Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 12:18 Uhr"
     },
     {
       "id": "rusel",
@@ -1309,7 +1309,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "0 von 11 Loipen bzw. 0,0 von 57,7 km offen, klassisch und skating; der aktuelle Bericht weist alle 11 Loipen als geschlossen aus. Kein Berichtzeitpunkt angezeigt.",
+      "details": "Alle 11 Loipen im DSV nordic aktiv Zentrum Rusel-Oberbreitenau geschlossen; darunter Rusel Loipe, Schellenberg Loipe, Geißkopf Loipe und Dattinger Berg kurz/lang; jede der 11 lokalen Routen zeigt 0 gespurte km klassisch und skating.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1317,10 +1317,10 @@
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Ski & Bike",
-      "sourceUrl": "https://skiundbike.de/loipenbericht-webcam",
+      "sourceUrl": "https://skiundbike.de",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T13:18:11Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 14:18 Uhr"
+      "checkedAt": "2026-12-16T11:15:07Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 12:15 Uhr"
     },
     {
       "id": "st-oswald-riedlhuette",
