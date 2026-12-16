@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "16.12.2026, 20:42 Uhr",
-  "changesSummary": "Live-Check: Martelltal, Schlinig, Langtaufers und Ridnauntal offen; Ahrntal, Ratschings und Livigno teilweise; Zederhaus geschlossen; Val di Fiemme und Schönfeld ohne aktuelle Meldung.",
+  "lastUpdated": "16.12.2026, 21:00 Uhr",
+  "changesSummary": "Live-Check: Faistenau-Hintersee teilweise offen, Sportgastein und Saalfelden-Leogang teilweise gespurt; Altenmarkt-Zauchensee und Plätzwiese geschlossen; Pinzga und Alta Badia ohne aktuellen Status.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -514,19 +514,19 @@
       "displayOrder": 24,
       "ampel": "orange",
       "sourceTier": 2,
-      "status": "Teilweise geöffnet",
-      "details": "Nachtloipe 0,5/1,7 km; Grießen 7,6/7,6 km und Ritzensee Runde 1,4/1,4 km (klassisch und skating).",
+      "status": "Teilweise gespurt",
+      "details": "9,5 km klassisch und skating gespurt; Ritzensee Runde vollständig offen, weitere Loipen ohne Meldung.",
       "updated": "16.12.2026, 08:05 Uhr",
       "updatedDisplay": "16.12.2026, 08:05 Uhr",
-      "updatedCompact": "16.12., 08:05",
+      "updatedCompact": "16.12, 2026, 08:05",
       "freshnessLabel": "Tier 2 · älter",
       "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "Bergfex",
       "sourceUrl": "https://www.bergfex.at/salzburg/langlaufen/saalfelden/loipen/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T10:13:35Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:13 Uhr"
+      "checkedAt": "2026-12-16T19:53:41Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 20:53 Uhr"
     },
     {
       "id": "sportgastein",
@@ -536,8 +536,8 @@
       "displayOrder": 25,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Nassfelder Runde (6,2 km), Schareckrunde (1,7 km) und Bernhard-Gruber-Olympialoipe (2,2 km) geöffnet; lokaler Langlauf-Übungsbereich (0,2 km) geschlossen.",
+      "status": "Teilweise geöffnet / gespurt",
+      "details": "Nassfelder Runde, Schareckrunde und Bernhard-Gruber-Olympialoipe geöffnet; Übungsbereich geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -547,8 +547,8 @@
       "sourceName": "Gastein",
       "sourceUrl": "https://www.gastein.com/ski-berge/langlaufen/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T11:22:54.024Z",
-      "checkedAtDisplay": "Geprüft 16.12.2026, 12:22 Uhr"
+      "checkedAt": "2026-12-16T19:53:41Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 20:53 Uhr"
     },
     {
       "id": "faistenau",
@@ -558,19 +558,19 @@
       "displayOrder": 26,
       "ampel": "green",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Hintersee vollständig gespurt: 20/20 km verfügbar (gelb = keine idealen Bedingungen); Faistenau: Kugelberg-/Nachtloipe 0/5 km, Maschinenschnee-/Übungsloipe 0/2 km und Dorf-Loipe 0/5 km geschlossen; Tiefbrunnau-Loipe 0/20 km geschlossen, laut Bericht derzeit keine Präparierung wegen technischer Störung am Loipengerät.",
+      "status": "Teilweise geöffnet / gespurt",
+      "details": "Hintersee vollständig mit 20/20 km in Betrieb; Faistenau und Tiefbrunnau mit 0 km geschlossen.",
       "updated": "16.12.2026, 08:18 Uhr",
       "updatedDisplay": "16.12.2026, 08:18 Uhr",
-      "updatedCompact": "16.12., 08:18",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "updatedCompact": "16.12, 2026, 08:18",
+      "freshnessLabel": "Tier 1 · heute 08:18 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Faistenau",
       "sourceUrl": "https://www.langlaufdorf.at/news.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T10:58:11Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:58 Uhr"
+      "checkedAt": "2026-12-16T19:53:41Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 20:53 Uhr"
     },
     {
       "id": "bregenzerwald",
@@ -580,19 +580,19 @@
       "displayOrder": 27,
       "ampel": "green",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Warth-Schröcken 5,8 km klassisch/10,6 km skating; Au-Schoppernau 0/1,4 km und Damüls 0/3 km; Mellau 1,4/1 km. Teilgebiete haben eigene Updatezeiten.",
-      "updated": "16.12.2026, 10:51 Uhr",
-      "updatedDisplay": "16.12.2026, 10:51 Uhr",
-      "updatedCompact": "16.12., 10:51",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "status": "Teilweise geöffnet / gespurt",
+      "details": "Warth-Schröcken 5,8 km klassisch und 10,6 km skating sehr gut; Mellau 1,4 km klassisch und 1 km skating gut.",
+      "updated": "16.12.2026, 08:27 Uhr",
+      "updatedDisplay": "16.12.2026, 08:27 Uhr",
+      "updatedCompact": "16.12, 2026, 08:27",
+      "freshnessLabel": "Tier 1 · heute 08:27 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Bregenzerwald Loipen",
       "sourceUrl": "https://www.bregenzerwald.at/berichte/loipenbericht/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T10:13:35Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:13 Uhr"
+      "checkedAt": "2026-12-16T19:53:41Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 20:53 Uhr"
     },
     {
       "id": "bad-mitterndorf-tauplitzalm",
@@ -602,19 +602,19 @@
       "displayOrder": 28,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Geöffnet: Kunstschneeloipe M4 0,5 km, Lärchwald 6 km, Freiberg 6,2 km, Sturzhahn 5 km, Obersdorf M5 7,3 km und Thermenloipe M6 6,1 km; Knoppenmoos, Pichlmoos und Ödensee teilweise geöffnet.",
+      "status": "Teilweise geöffnet / gespurt",
+      "details": "Bad Mitterndorf und Tauplitzalm Routen überwiegend geöffnet; Knoppenmoos-Loipe teilweise geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "Ausseerland",
+      "sourceName": "Ausseerland Bericht",
       "sourceUrl": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Region/Winterfrische/Langlaufen/Loipenbericht-Ausseerland",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T10:13:35Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:13 Uhr"
+      "checkedAt": "2026-12-16T19:53:41Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 20:53 Uhr"
     },
     {
       "id": "joglland-st-jakob-im-walde",
@@ -1196,8 +1196,8 @@
       "displayOrder": 55,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Übungsloipe grün (1 km) geöffnet; Rundloipe blau (3 km), Rundloipe grün (1 km), Pra da Rì schwarz (10 km) und Rundloipe rot (5 km) geschlossen.",
+      "status": "Teilweise geöffnet / gespurt",
+      "details": "Übungsloipe grün mit 1 km geöffnet; vier weitere Wolkensteiner Runden geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1207,8 +1207,8 @@
       "sourceName": "Val Gardena",
       "sourceUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T10:35:33Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:35 Uhr"
+      "checkedAt": "2026-12-16T19:53:41Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 20:53 Uhr"
     },
     {
       "id": "passo-rolle-san-martino",
@@ -1589,7 +1589,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle 5 Loipen sind geschlossen: Thermenloipe, Zauchenseeloipe, Ortsloipe, Übungsloipe und Tauernloipe.",
+      "details": "Alle vier lokalen Loipen in Altenmarkt-Zauchensee geschlossen; keine geöffnete lokale Loipe.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1599,8 +1599,8 @@
       "sourceName": "Altenmarkt-Zauchensee",
       "sourceUrl": "https://www.altenmarkt-zauchensee.at/de/aktivitaeten/langlaufloipen.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T10:13:35Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:13 Uhr"
+      "checkedAt": "2026-12-16T19:53:41Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 20:53 Uhr"
     },
     {
       "id": "moesern-buchen-scharnitz-reith",
@@ -1875,7 +1875,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Momentan geschlossen: Höhenloipe Plätzwiese 5,7 km und Skiwanderweg Schluderbach–Plätzwiese 7 km; beide zugeordneten Routen geschlossen, keine Spuren.",
+      "details": "Höhenloipe Plätzwiese (5,7 km) momentan geschlossen; Skiwanderweg Schluderbach–Plätzwiese (7 km) momentan geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1885,8 +1885,8 @@
       "sourceName": "Dolomiti NordicSki",
       "sourceUrl": "https://www.dolomitinordicski.com/de/loipen?region=6",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T11:02:56Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 12:02 Uhr"
+      "checkedAt": "2026-12-16T19:53:41Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 20:53 Uhr"
     },
     {
       "id": "lappersdorf",
