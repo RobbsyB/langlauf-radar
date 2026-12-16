@@ -1,0 +1,3057 @@
+{
+  "demo": false,
+  "events": [
+    {
+      "seriesId": "classics",
+      "lng": 28.25,
+      "endDate": "2026-07-05",
+      "venue": "Taivalkoski, Finnland",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2026-07-05"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Helsinki",
+      "startDate": "2026-07-05",
+      "lat": 65.575,
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Tiera Taivalkoski–Syöte",
+      "id": "tc-taivalkoski"
+    },
+    {
+      "seriesId": "classics",
+      "lng": 6.2,
+      "endDate": "2026-07-26",
+      "venue": "Mouthe, Frankreich",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2026-07-26"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Paris",
+      "startDate": "2026-07-26",
+      "lat": 46.71,
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Haut-Doubs Loppet",
+      "id": "hautedoubs"
+    },
+    {
+      "seriesId": "classics",
+      "lng": 12.85,
+      "endDate": "2026-08-08",
+      "venue": "Vålådalen, Schweden",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2026-08-08"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Stockholm",
+      "startDate": "2026-08-08",
+      "lat": 63.15,
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Vaajmarathon",
+      "id": "vaajmarathon"
+    },
+    {
+      "seriesId": "classics",
+      "lng": 147.27,
+      "endDate": "2026-08-15",
+      "venue": "Falls Creek, Australien",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2026-08-15"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Australia/Melbourne",
+      "startDate": "2026-08-15",
+      "lat": -36.87,
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Kangaroo Hoppet",
+      "id": "kangaroo-hoppet"
+    },
+    {
+      "seriesId": "classics",
+      "lng": 11.33,
+      "endDate": "2026-08-15",
+      "venue": "Tanumshede, Schweden",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2026-08-15"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Stockholm",
+      "startDate": "2026-08-15",
+      "lat": 58.72,
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Tanumsloppet",
+      "id": "tanumsloppet"
+    },
+    {
+      "seriesId": "classics",
+      "lng": 169.13,
+      "endDate": "2026-08-21",
+      "venue": "Wanaka, Neuseeland",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2026-08-21"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Pacific/Auckland",
+      "startDate": "2026-08-21",
+      "lat": -44.7,
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Merino Muster",
+      "id": "merino-muster"
+    },
+    {
+      "seriesId": "classics",
+      "lng": 12.29,
+      "endDate": "2026-08-29",
+      "venue": "Trollhättan, Schweden",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2026-08-29"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Stockholm",
+      "startDate": "2026-08-29",
+      "lat": 58.28,
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Alliansloppet",
+      "id": "alliansloppet"
+    },
+    {
+      "seriesId": "classics",
+      "lng": 6.72,
+      "endDate": "2026-08-30",
+      "venue": "Zweeloo, Niederlande",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2026-08-30"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Amsterdam",
+      "startDate": "2026-08-30",
+      "lat": 52.79,
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Ring Frei",
+      "id": "ring-frei"
+    },
+    {
+      "seriesId": "classics",
+      "lng": 14.04,
+      "endDate": "2026-09-05",
+      "venue": "Värnamo, Schweden",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2026-09-05"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Stockholm",
+      "startDate": "2026-09-05",
+      "lat": 57.19,
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Värnamorullen",
+      "id": "varnamorullen"
+    },
+    {
+      "seriesId": "classics",
+      "lng": 13.5,
+      "endDate": "2026-09-20",
+      "venue": "Karlstad, Schweden",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2026-09-20"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Stockholm",
+      "startDate": "2026-09-20",
+      "lat": 59.38,
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Klarälvsloppet",
+      "id": "klaralvsloppet"
+    },
+    {
+      "seriesId": "classics",
+      "lng": 14.23,
+      "endDate": "2026-10-03",
+      "venue": "Lipno nad Vltavou, Tschechien",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2026-10-03"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Prague",
+      "startDate": "2026-10-03",
+      "lat": 48.64,
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Energamo Lipnolopet",
+      "id": "energamo-lipnolopet"
+    },
+    {
+      "seriesId": "ibu",
+      "lng": 12.3,
+      "endDate": "2026-11-26",
+      "venue": "Idre Fjäll, Schweden",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2026-11-26"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Stockholm",
+      "startDate": "2026-11-26",
+      "lat": 62.12,
+      "sourceUrl": "https://www.biathlonworld.com/calendar",
+      "title": "Biathlon IBU Cup · Idre Fjäll",
+      "id": "ibu-idre"
+    },
+    {
+      "seriesId": "biathlon",
+      "lng": 29.85,
+      "endDate": "2026-11-26",
+      "venue": "Kontiolahti, Finnland",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2026-11-26"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Helsinki",
+      "startDate": "2026-11-26",
+      "lat": 62.76,
+      "sourceUrl": "https://www.biathlonworld.com/calendar",
+      "title": "Biathlon-Weltcup · Kontiolahti",
+      "id": "ibu-kontiolahti"
+    },
+    {
+      "seriesId": "nordic",
+      "lng": 29.16,
+      "endDate": "2026-11-29",
+      "venue": "Ruka, Kuusamo, Finnland",
+      "raceDays": [
+        {
+          "date": "2026-11-26",
+          "races": []
+        },
+        {
+          "date": "2026-11-27",
+          "races": []
+        },
+        {
+          "date": "2026-11-28",
+          "races": []
+        },
+        {
+          "date": "2026-11-29",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Helsinki",
+      "startDate": "2026-11-26",
+      "lat": 66.17,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63013&seasoncode=2027",
+      "title": "Weltcup Nordische Kombination · Ruka",
+      "id": "nc-ruka"
+    },
+    {
+      "seriesId": "xc",
+      "lng": 29.16,
+      "endDate": "2026-11-29",
+      "venue": "Ruka, Kuusamo, Finnland",
+      "raceDays": [
+        {
+          "date": "2026-11-27",
+          "races": []
+        },
+        {
+          "date": "2026-11-28",
+          "races": []
+        },
+        {
+          "date": "2026-11-29",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Helsinki",
+      "startDate": "2026-11-27",
+      "lat": 66.17,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63002&seasoncode=2027",
+      "title": "Langlauf-Weltcup · Ruka",
+      "id": "wc-ruka"
+    },
+    {
+      "seriesId": "nordic",
+      "lng": 10.4,
+      "endDate": "2026-12-06",
+      "venue": "Trondheim, Norwegen",
+      "raceDays": [
+        {
+          "date": "2026-12-03",
+          "races": []
+        },
+        {
+          "date": "2026-12-04",
+          "races": []
+        },
+        {
+          "date": "2026-12-05",
+          "races": []
+        },
+        {
+          "date": "2026-12-06",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Oslo",
+      "startDate": "2026-12-03",
+      "lat": 63.43,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63014&seasoncode=2027",
+      "title": "Weltcup Nordische Kombination · Trondheim",
+      "id": "nc-trondheim"
+    },
+    {
+      "seriesId": "ibu",
+      "lng": 10.7,
+      "endDate": "2026-12-04",
+      "venue": "Sjusjøen, Norwegen",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2026-12-04"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Oslo",
+      "startDate": "2026-12-04",
+      "lat": 61.15,
+      "sourceUrl": "https://www.biathlonworld.com/calendar",
+      "title": "Biathlon IBU Cup · Sjusjøen",
+      "id": "ibu-sjusjoen"
+    },
+    {
+      "seriesId": "biathlon",
+      "lng": 12.62,
+      "endDate": "2026-12-04",
+      "venue": "Hochfilzen, Österreich",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2026-12-04"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Vienna",
+      "startDate": "2026-12-04",
+      "lat": 47.47,
+      "sourceUrl": "https://www.biathlonworld.com/calendar",
+      "title": "Biathlon-Weltcup · Hochfilzen",
+      "id": "ibu-hochfilzen"
+    },
+    {
+      "seriesId": "fesa",
+      "lng": 8.24,
+      "endDate": "2026-12-04",
+      "venue": "Goms, Schweiz",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2026-12-04"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Zurich",
+      "startDate": "2026-12-04",
+      "lat": 46.46,
+      "sourceUrl": "https://www.fesa.ski/en/events",
+      "title": "FESA Alpen Cup Langlauf · Goms",
+      "id": "fesa-goms"
+    },
+    {
+      "seriesId": "xc",
+      "lng": 10.4,
+      "endDate": "2026-12-06",
+      "venue": "Trondheim, Norwegen",
+      "raceDays": [
+        {
+          "date": "2026-12-04",
+          "races": []
+        },
+        {
+          "date": "2026-12-05",
+          "races": []
+        },
+        {
+          "date": "2026-12-06",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Oslo",
+      "startDate": "2026-12-04",
+      "lat": 63.43,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63003&seasoncode=2027",
+      "title": "Langlauf-Weltcup · Trondheim",
+      "id": "wc-trondheim"
+    },
+    {
+      "seriesId": "biathlon",
+      "lng": 6.43,
+      "endDate": "2026-12-10",
+      "venue": "Le Grand-Bornand, Frankreich",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2026-12-10"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Paris",
+      "startDate": "2026-12-10",
+      "lat": 45.94,
+      "sourceUrl": "https://www.biathlonworld.com/calendar",
+      "title": "Biathlon-Weltcup · Le Grand-Bornand",
+      "id": "ibu-le-grand-bornand"
+    },
+    {
+      "seriesId": "nordic",
+      "lng": 11.6,
+      "endDate": "2026-12-13",
+      "venue": "Predazzo, Italien",
+      "raceDays": [
+        {
+          "date": "2026-12-10",
+          "races": []
+        },
+        {
+          "date": "2026-12-11",
+          "races": []
+        },
+        {
+          "date": "2026-12-12",
+          "races": []
+        },
+        {
+          "date": "2026-12-13",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Rome",
+      "startDate": "2026-12-10",
+      "lat": 46.31,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63015&seasoncode=2027",
+      "title": "Weltcup Nordische Kombination · Val di Fiemme",
+      "id": "nc-val-di-fiemme"
+    },
+    {
+      "seriesId": "xc",
+      "lng": 9.84,
+      "endDate": "2026-12-13",
+      "venue": "Davos, Schweiz",
+      "raceDays": [
+        {
+          "date": "2026-12-11",
+          "races": []
+        },
+        {
+          "date": "2026-12-12",
+          "races": []
+        },
+        {
+          "date": "2026-12-13",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Zurich",
+      "startDate": "2026-12-11",
+      "lat": 46.8,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63004&seasoncode=2027",
+      "title": "Langlauf-Weltcup · Davos",
+      "id": "wc-davos"
+    },
+    {
+      "id": "ibu-cup-obertilliach-2026",
+      "title": "Biathlon IBU Cup · Obertilliach",
+      "seriesId": "ibu",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-20",
+      "timeZone": "Europe/Vienna",
+      "venue": "Biathlonzentrum Obertilliach, Österreich",
+      "lat": 46.7100276,
+      "lng": 12.6147258,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.biathlonworld.com/calendar?CupLevel=2&SeasonId=2627&EventId=BT2627SIBUCP03",
+      "raceDays": [
+        {
+          "date": "2026-12-17",
+          "races": [
+            {
+              "time": "10:30",
+              "name": "Männer · 10 km Sprint"
+            },
+            {
+              "time": "14:30",
+              "name": "Frauen · 7,5 km Sprint"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "races": [
+            {
+              "time": "10:45",
+              "name": "Männer · 15 km Massenstart 60"
+            },
+            {
+              "time": "13:45",
+              "name": "Frauen · 12 km Massenstart 60"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "races": [
+            {
+              "time": "10:45",
+              "name": "Mixed-Staffel · 4 × 6 km"
+            },
+            {
+              "time": "14:00",
+              "name": "Single-Mixed-Staffel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fis-nordic-combined-ramsau-2026",
+      "title": "Weltcup Nordische Kombination · Ramsau",
+      "seriesId": "nordic",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-20",
+      "timeZone": "Europe/Vienna",
+      "venue": "Ramsau am Dachstein, Österreich",
+      "lat": 47.4217532,
+      "lng": 13.6531171,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63016&seasoncode=2027",
+      "raceDays": [
+        {
+          "date": "2026-12-17",
+          "races": []
+        },
+        {
+          "date": "2026-12-18",
+          "races": []
+        },
+        {
+          "date": "2026-12-19",
+          "races": []
+        },
+        {
+          "date": "2026-12-20",
+          "races": []
+        }
+      ]
+    },
+    {
+      "id": "scandinavian-cup-trondheim-2026",
+      "title": "Trondheim · Scandinavian Cup Junior / SPAR NC",
+      "seriesIds": [
+        "scandinavian",
+        "norges"
+      ],
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-20",
+      "timeZone": "Europe/Oslo",
+      "venue": "Trondheim, Norwegen",
+      "lat": 63.4304475,
+      "lng": 10.3952118,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63295&seasoncode=2027",
+      "raceDays": [
+        {
+          "date": "2026-12-18",
+          "races": []
+        },
+        {
+          "date": "2026-12-19",
+          "races": []
+        },
+        {
+          "date": "2026-12-20",
+          "races": []
+        }
+      ]
+    },
+    {
+      "id": "fesa-nordic-combined-seefeld-2026",
+      "title": "Alpen Cup · Seefeld",
+      "seriesId": "fesa",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "timeZone": "Europe/Vienna",
+      "venue": "Seefeld in Tirol, Österreich",
+      "lat": 47.3213131,
+      "lng": 11.1774836,
+      "locationPrecision": "venue",
+      "sourceUrl": "https://www.fesa.ski/en/events/nordic-combined-alpen-cup-2027-64093",
+      "raceDays": [
+        {
+          "date": "2026-12-19",
+          "races": [
+            {
+              "name": "Individual Gundersen · Normalschanze",
+              "details": "Frauen 2,5 km · Männer 5 km"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "races": [
+            {
+              "name": "Individual Gundersen · Normalschanze",
+              "details": "Frauen 5 km · Männer 10 km"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ski-classics-bad-gastein-2026",
+      "title": "Bad Gastein · Pro Tour Wochenende",
+      "seriesIds": [
+        "classics",
+        "worldloppet"
+      ],
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "timeZone": "Europe/Vienna",
+      "venue": "Sportgastein, Bad Gastein, Österreich",
+      "lat": 47.0871124,
+      "lng": 13.160853,
+      "locationPrecision": "town",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "raceDays": [
+        {
+          "date": "2026-12-19",
+          "races": [
+            {
+              "name": "Worldloppet · Bad Gastein Classics",
+              "details": "Details im offiziellen Kalender",
+              "sourceUrl": "https://www.worldloppet.com/"
+            },
+            {
+              "time": "10:00",
+              "name": "Frauen · Bad Gastein ITT",
+              "details": "7 km, klassisch",
+              "sourceUrl": "https://skiclassics.com/events/world-championship/bad-gastein-itt-2/"
+            },
+            {
+              "time": "11:00",
+              "name": "Männer · Bad Gastein ITT",
+              "details": "7 km, klassisch",
+              "sourceUrl": "https://skiclassics.com/events/world-championship/bad-gastein-itt-2/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "races": [
+            {
+              "time": "10:10",
+              "name": "Frauen · Bad Gastein Criterium",
+              "details": "28 km, klassisch",
+              "sourceUrl": "https://skiclassics.com/events/world-championship/sportgastein-criterium/"
+            },
+            {
+              "time": "11:45",
+              "name": "Männer · Bad Gastein Criterium",
+              "details": "28 km, klassisch",
+              "sourceUrl": "https://skiclassics.com/events/world-championship/sportgastein-criterium/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fesa-cross-country-pillersee-2026",
+      "title": "FESA Cup · St. Ulrich am Pillersee",
+      "seriesId": "fesa",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "timeZone": "Europe/Vienna",
+      "venue": "St. Ulrich am Pillersee, Österreich",
+      "lat": 47.5283873,
+      "lng": 12.5745465,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.fesa.ski/en/events/cross-country-fesa-cup-2027-64522",
+      "raceDays": [
+        {
+          "date": "2026-12-19",
+          "races": [
+            {
+              "name": "Sprint · klassisch",
+              "details": "Qualifikation und Finale · Frauen und Männer"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "races": [
+            {
+              "name": "10 km Intervallstart · freie Technik",
+              "details": "Frauen und Männer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tour-de-ski-les-rousses-2027",
+      "title": "Tour de Ski · Les Rousses",
+      "seriesId": "tour",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-03",
+      "timeZone": "Europe/Paris",
+      "venue": "Les Rousses, Frankreich",
+      "lat": 46.4855507,
+      "lng": 6.0603498,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63001&seasoncode=2027",
+      "raceDays": [
+        {
+          "date": "2027-01-01",
+          "races": [
+            {
+              "name": "Sprint · klassisch",
+              "details": "Qualifikation und Finale"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "races": [
+            {
+              "name": "20 km Massenstart · klassisch"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-03",
+          "races": [
+            {
+              "name": "15 km Verfolgung · freie Technik"
+            }
+          ]
+        }
+      ],
+      "seriesIds": [
+        "tour",
+        "xc"
+      ]
+    },
+    {
+      "id": "ibu-world-cup-pokljuka-2027",
+      "title": "Biathlon-Weltcup · Pokljuka",
+      "seriesId": "biathlon",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "timeZone": "Europe/Ljubljana",
+      "venue": "Rudno Polje · Pokljuka, Slowenien",
+      "lat": 46.345692,
+      "lng": 13.9236768,
+      "locationPrecision": "venue",
+      "sourceUrl": "https://www.biathlonworld.com/calendar",
+      "raceDays": [
+        {
+          "date": "2027-01-02",
+          "races": [
+            {
+              "time": "10:25",
+              "name": "Männer · 10 km Sprint"
+            },
+            {
+              "time": "13:10",
+              "name": "Frauen · 7,5 km Sprint"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-03",
+          "races": [
+            {
+              "time": "10:35",
+              "name": "Männer · 4 × 7,5 km Staffel"
+            },
+            {
+              "time": "13:15",
+              "name": "Frauen · 4 × 6 km Staffel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worldloppet-vasaloppet-china-2027",
+      "title": "Vasaloppet China",
+      "seriesIds": [
+        "worldloppet",
+        "classics"
+      ],
+      "startDate": "2027-01-04",
+      "endDate": "2027-01-04",
+      "timeZone": "Asia/Shanghai",
+      "venue": "Changchun, China",
+      "lat": 43.8844844,
+      "lng": 125.3181675,
+      "locationPrecision": "city",
+      "sourceUrl": "https://worldloppet.com/ski-marathon-calendar/",
+      "raceDays": [
+        {
+          "date": "2027-01-04",
+          "races": [
+            {
+              "name": "50 km · klassisch",
+              "details": "Worldloppet Gold · Ski Classics Challenger"
+            },
+            {
+              "name": "25 km · klassisch",
+              "details": "Worldloppet Silver"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tour-de-ski-oberstdorf-2027",
+      "title": "Tour de Ski · Oberstdorf",
+      "seriesId": "tour",
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-06",
+      "timeZone": "Europe/Berlin",
+      "venue": "Oberstdorf, Deutschland",
+      "lat": 47.3708539,
+      "lng": 10.3119292,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63005&seasoncode=2027",
+      "raceDays": [
+        {
+          "date": "2027-01-05",
+          "races": [
+            {
+              "name": "15 km Massenstart · klassisch",
+              "details": "Frauen und Männer"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-06",
+          "races": [
+            {
+              "name": "5 km Heat Massenstart · freie Technik",
+              "details": "Frauen und Männer"
+            }
+          ]
+        }
+      ],
+      "seriesIds": [
+        "tour",
+        "xc"
+      ]
+    },
+    {
+      "id": "ibu-world-cup-ruhpolding-2027",
+      "title": "Biathlon-Weltcup · Ruhpolding",
+      "seriesId": "biathlon",
+      "startDate": "2027-01-06",
+      "endDate": "2027-01-10",
+      "timeZone": "Europe/Berlin",
+      "venue": "Chiemgau Arena, Ruhpolding, Deutschland",
+      "lat": 47.7150044,
+      "lng": 12.6478618,
+      "locationPrecision": "venue",
+      "sourceUrl": "https://www.biathlonworld.com/calendar?CupLevel=1&SeasonId=2627&EventId=BT2627SWRLCP05",
+      "raceDays": [
+        {
+          "date": "2027-01-06",
+          "races": [
+            {
+              "time": "14:15",
+              "name": "Frauen · 4 × 6 km Staffel"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-07",
+          "races": [
+            {
+              "time": "14:15",
+              "name": "Männer · 4 × 7,5 km Staffel"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-08",
+          "races": [
+            {
+              "time": "14:15",
+              "name": "Frauen · 7,5 km Sprint"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-09",
+          "races": [
+            {
+              "time": "14:30",
+              "name": "Männer · 10 km Sprint"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-10",
+          "races": [
+            {
+              "time": "12:00",
+              "name": "Frauen · 10 km Verfolgung"
+            },
+            {
+              "time": "14:45",
+              "name": "Männer · 12,5 km Verfolgung"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ibu-cup-arber-2027",
+      "title": "Biathlon IBU Cup · Arber",
+      "seriesId": "ibu",
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-10",
+      "timeZone": "Europe/Berlin",
+      "venue": "Hohenzollern Skistadion, Bayerisch Eisenstein, Deutschland",
+      "lat": 49.1222843,
+      "lng": 13.2031944,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.biathlonworld.com/calendar?CupLevel=2&SeasonId=2627&EventId=BT2627SIBUCP04",
+      "raceDays": [
+        {
+          "date": "2027-01-07",
+          "races": [
+            {
+              "time": "10:30",
+              "name": "Frauen · 12,5 km Short Individual"
+            },
+            {
+              "time": "14:30",
+              "name": "Männer · 15 km Short Individual"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-09",
+          "races": [
+            {
+              "time": "10:40",
+              "name": "Frauen · 7,5 km Sprint"
+            },
+            {
+              "time": "14:30",
+              "name": "Männer · 10 km Sprint"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-10",
+          "races": [
+            {
+              "time": "10:45",
+              "name": "Frauen · 10 km Verfolgung"
+            },
+            {
+              "time": "13:45",
+              "name": "Männer · 12,5 km Verfolgung"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fesa-nordic-combined-chaux-neuve-2027",
+      "title": "FESA Alpen Cup Nordische Kombination · Chaux-Neuve",
+      "seriesId": "fesa",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-10",
+      "timeZone": "Europe/Paris",
+      "venue": "Chaux-Neuve, Frankreich",
+      "lat": 46.6805176,
+      "lng": 6.1329566,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.fesa.ski/en/events/nordic-combined-alpen-cup-2027-64449",
+      "raceDays": [
+        {
+          "date": "2027-01-08",
+          "races": [
+            {
+              "name": "Großschanze · Männer"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-09",
+          "races": [
+            {
+              "name": "Individual Gundersen · Großschanze",
+              "details": "10 km · Männer"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-10",
+          "races": [
+            {
+              "name": "Individual Gundersen · Großschanze",
+              "details": "10 km · Männer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "norges-cup-junior-lygna-2027",
+      "title": "Norges Cup Junior · Lygna",
+      "seriesId": "norges",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-10",
+      "timeZone": "Europe/Oslo",
+      "venue": "Lygna Skisenter, Norwegen",
+      "lat": 60.4593205,
+      "lng": 10.632791,
+      "locationPrecision": "venue",
+      "sourceUrl": "https://www.skiforbundet.no/langrenn/kalenderlangrenn/spar-nc-junior-pa-lygna/",
+      "raceDays": [
+        {
+          "date": "2027-01-08",
+          "races": []
+        },
+        {
+          "date": "2027-01-09",
+          "races": []
+        },
+        {
+          "date": "2027-01-10",
+          "races": []
+        }
+      ]
+    },
+    {
+      "id": "scandinavian-cup-falun-2027",
+      "title": "Scandinavian Cup Junior · Falun",
+      "seriesId": "scandinavian",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-10",
+      "timeZone": "Europe/Stockholm",
+      "venue": "Falun, Schweden",
+      "lat": 60.6070068,
+      "lng": 15.6323059,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63149&seasoncode=2027",
+      "raceDays": [
+        {
+          "date": "2027-01-08",
+          "races": []
+        },
+        {
+          "date": "2027-01-09",
+          "races": []
+        },
+        {
+          "date": "2027-01-10",
+          "races": []
+        }
+      ]
+    },
+    {
+      "id": "tour-de-ski-val-di-fiemme-2027",
+      "title": "Tour de Ski · Val di Fiemme",
+      "seriesId": "tour",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-10",
+      "timeZone": "Europe/Rome",
+      "venue": "Lago di Tesero · Val di Fiemme, Italien",
+      "lat": 46.2825472,
+      "lng": 11.5211823,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63006&seasoncode=2027",
+      "raceDays": [
+        {
+          "date": "2027-01-08",
+          "races": [
+            {
+              "name": "15 km Skiathlon · klassisch/frei",
+              "details": "Frauen und Männer"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-09",
+          "races": [
+            {
+              "name": "Sprint · freie Technik",
+              "details": "Qualifikation und Finale · Frauen und Männer"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-10",
+          "races": [
+            {
+              "name": "10 km Massenstart · freie Technik",
+              "details": "Frauen und Männer"
+            }
+          ]
+        }
+      ],
+      "seriesIds": [
+        "tour",
+        "xc"
+      ]
+    },
+    {
+      "id": "fis-nordic-combined-klingenthal-2027",
+      "title": "Weltcup Nordische Kombination · Klingenthal",
+      "seriesId": "nordic",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-10",
+      "timeZone": "Europe/Berlin",
+      "venue": "Vogtland Arena, Klingenthal, Deutschland",
+      "lat": 50.3854826,
+      "lng": 12.4503449,
+      "locationPrecision": "venue",
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63017&seasoncode=2027",
+      "raceDays": [
+        {
+          "date": "2027-01-08",
+          "races": []
+        },
+        {
+          "date": "2027-01-09",
+          "races": []
+        },
+        {
+          "date": "2027-01-10",
+          "races": []
+        }
+      ]
+    },
+    {
+      "id": "worldloppet-3-zinnen-2027",
+      "title": "3 Zinnen Ski-Marathon",
+      "seriesId": "worldloppet",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "timeZone": "Europe/Rome",
+      "venue": "Dobbiaco / Toblach, Italien",
+      "lat": 46.6933579,
+      "lng": 12.2267814,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.worldloppet.com/",
+      "raceDays": [
+        {
+          "date": "2027-01-09",
+          "races": []
+        }
+      ]
+    },
+    {
+      "id": "fesa-biathlon-alpencup-isolaccia-2027",
+      "title": "FESA Alpen Cup Biathlon · Isolaccia",
+      "seriesId": "fesa",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-10",
+      "timeZone": "Europe/Rome",
+      "venue": "Isolaccia, Italien",
+      "lat": 46.4891065,
+      "lng": 10.2951485,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.fesa.ski/en/events/biathlon-fesa-alpencup-isolaccia-2027",
+      "raceDays": [
+        {
+          "date": "2027-01-09",
+          "races": []
+        },
+        {
+          "date": "2027-01-10",
+          "races": []
+        }
+      ]
+    },
+    {
+      "id": "fesa-cross-country-stade-des-tuffes-2027",
+      "title": "FESA Alpen Cup Langlauf · Stade des Tuffes",
+      "seriesId": "fesa",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-10",
+      "timeZone": "Europe/Paris",
+      "venue": "Stade nordique des Tuffes, Frankreich",
+      "lat": 46.450047,
+      "lng": 6.070188,
+      "locationPrecision": "venue",
+      "sourceUrl": "https://www.fesa.ski/en/events/cross-country-fesa-cup-2027-64403",
+      "raceDays": [
+        {
+          "date": "2027-01-09",
+          "races": [
+            {
+              "name": "1,2 km Sprint · klassisch",
+              "details": "Qualifikation und Finale · Frauen und Männer"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-10",
+          "races": [
+            {
+              "name": "Massenstart · klassisch",
+              "details": "Männer 15/20 km · Frauen 15/20 km"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worldloppet-marathon-bessans-2027",
+      "title": "Marathon International de Bessans",
+      "seriesIds": [
+        "classics",
+        "worldloppet",
+        "euroloppet"
+      ],
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "timeZone": "Europe/Paris",
+      "venue": "Bessans, Frankreich",
+      "lat": 45.3205925,
+      "lng": 6.9940386,
+      "locationPrecision": "town",
+      "sourceUrl": "https://skiclassics.com/events/challengers/marathon-international-de-bessans/",
+      "raceDays": [
+        {
+          "date": "2027-01-09",
+          "races": [
+            {
+              "name": "30 km · klassisch",
+              "details": "Ski Classics Challenger · Worldloppet · Euroloppet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "worldloppet-seeley-hills-classic-2027",
+      "title": "Seeley Hills Classic",
+      "seriesId": "worldloppet",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "timeZone": "America/Chicago",
+      "venue": "Seeley, Wisconsin, USA",
+      "lat": 46.1210631,
+      "lng": -91.361292,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.worldloppet.com/",
+      "raceDays": [
+        {
+          "date": "2027-01-09",
+          "races": []
+        }
+      ]
+    },
+    {
+      "endDate": "2027-01-10",
+      "startDate": "2027-01-10",
+      "lng": 14.62,
+      "raceDays": [
+        {
+          "date": "2027-01-10",
+          "races": []
+        }
+      ],
+      "lat": 61.12,
+      "seriesId": "classics",
+      "venue": "Orsa, Schweden",
+      "timeZone": "Europe/Stockholm",
+      "locationPrecision": "town",
+      "id": "craft-ski-marathon",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Craft Ski Marathon"
+    },
+    {
+      "seriesId": "ibu",
+      "lng": 8.24,
+      "endDate": "2027-01-14",
+      "venue": "Goms, Schweiz",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2027-01-14"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Zurich",
+      "startDate": "2027-01-14",
+      "lat": 46.46,
+      "sourceUrl": "https://www.biathlonworld.com/calendar",
+      "title": "Biathlon IBU Cup · Goms",
+      "id": "ibu-goms"
+    },
+    {
+      "seriesId": "biathlon",
+      "lng": 12.16,
+      "endDate": "2027-01-17",
+      "venue": "Antholz, Italien",
+      "raceDays": [
+        {
+          "date": "2027-01-14",
+          "races": []
+        },
+        {
+          "date": "2027-01-15",
+          "races": []
+        },
+        {
+          "date": "2027-01-16",
+          "races": []
+        },
+        {
+          "date": "2027-01-17",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Rome",
+      "startDate": "2027-01-14",
+      "lat": 46.88,
+      "sourceUrl": "https://www.biathlonworld.com/calendar",
+      "title": "Biathlon-Weltcup · Antholz-Anterselva",
+      "id": "wc-antholz"
+    },
+    {
+      "lat": 46.49,
+      "endDate": "2027-01-14",
+      "seriesId": "classics",
+      "title": "La Saireda Roseg",
+      "raceDays": [
+        {
+          "date": "2027-01-14",
+          "races": []
+        }
+      ],
+      "timeZone": "Europe/Zurich",
+      "venue": "Engadin, Schweiz",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "locationPrecision": "town",
+      "lng": 9.9,
+      "startDate": "2027-01-14",
+      "id": "la-saireda"
+    },
+    {
+      "seriesId": "nordic",
+      "lng": 26.5,
+      "endDate": "2027-01-17",
+      "venue": "Otepää, Estland",
+      "raceDays": [
+        {
+          "date": "2027-01-14",
+          "races": []
+        },
+        {
+          "date": "2027-01-15",
+          "races": []
+        },
+        {
+          "date": "2027-01-16",
+          "races": []
+        },
+        {
+          "date": "2027-01-17",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Tallinn",
+      "startDate": "2027-01-14",
+      "lat": 58.06,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63018&seasoncode=2027",
+      "title": "Weltcup Nordische Kombination · Otepää",
+      "id": "nc-otepaa"
+    },
+    {
+      "seriesId": "classics",
+      "lng": 9.9,
+      "endDate": "2027-01-16",
+      "venue": "Engadin, Schweiz",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2027-01-16"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Zurich",
+      "startDate": "2027-01-16",
+      "lat": 46.49,
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Engadin La Diagonela · Zuoz–St. Moritz Sprint · La Saireda Roseg",
+      "id": "skiclassics-engadin"
+    },
+    {
+      "endDate": "2027-01-16",
+      "startDate": "2027-01-16",
+      "lng": 14.54,
+      "raceDays": [
+        {
+          "date": "2027-01-16",
+          "races": []
+        }
+      ],
+      "lat": 61.0,
+      "seriesId": "classics",
+      "venue": "Mora, Schweden",
+      "timeZone": "Europe/Stockholm",
+      "locationPrecision": "town",
+      "id": "moraloppet",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Moraloppet"
+    },
+    {
+      "lat": 46.49,
+      "endDate": "2027-01-17",
+      "seriesId": "classics",
+      "title": "La Sfida",
+      "raceDays": [
+        {
+          "date": "2027-01-17",
+          "races": []
+        }
+      ],
+      "timeZone": "Europe/Zurich",
+      "venue": "Engadin, Schweiz",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "locationPrecision": "town",
+      "lng": 9.9,
+      "startDate": "2027-01-17",
+      "id": "la-sfida"
+    },
+    {
+      "lat": 46.6,
+      "endDate": "2027-01-17",
+      "seriesId": "classics",
+      "title": "Zuoz–St. Moritz Sprint",
+      "raceDays": [
+        {
+          "date": "2027-01-17",
+          "races": []
+        }
+      ],
+      "timeZone": "Europe/Zurich",
+      "venue": "Zuoz, Schweiz",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "locationPrecision": "town",
+      "lng": 9.96,
+      "startDate": "2027-01-17",
+      "id": "zuoz-st-moritz-sprint"
+    },
+    {
+      "seriesId": "biathlon",
+      "lng": 16.07,
+      "endDate": "2027-01-24",
+      "venue": "Nové Město na Moravě, Tschechien",
+      "raceDays": [
+        {
+          "date": "2027-01-21",
+          "races": []
+        },
+        {
+          "date": "2027-01-22",
+          "races": []
+        },
+        {
+          "date": "2027-01-23",
+          "races": []
+        },
+        {
+          "date": "2027-01-24",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Prague",
+      "startDate": "2027-01-21",
+      "lat": 49.57,
+      "sourceUrl": "https://www.biathlonworld.com/calendar",
+      "title": "Biathlon-Weltcup · Nové Město na Moravě",
+      "id": "wc-nove-mesto"
+    },
+    {
+      "seriesId": "xc",
+      "lng": 9.9,
+      "endDate": "2027-01-24",
+      "venue": "Engadin, Schweiz",
+      "raceDays": [
+        {
+          "date": "2027-01-22",
+          "races": []
+        },
+        {
+          "date": "2027-01-23",
+          "races": []
+        },
+        {
+          "date": "2027-01-24",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Zurich",
+      "startDate": "2027-01-22",
+      "lat": 46.49,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63007&seasoncode=2027",
+      "title": "Langlauf-Weltcup · Engadin",
+      "id": "wc-engadin"
+    },
+    {
+      "endDate": "2027-01-22",
+      "startDate": "2027-01-22",
+      "lng": 11.72,
+      "raceDays": [
+        {
+          "date": "2027-01-22",
+          "races": []
+        }
+      ],
+      "lat": 46.54,
+      "seriesId": "classics",
+      "venue": "Seiser Alm, Italien",
+      "timeZone": "Europe/Rome",
+      "locationPrecision": "town",
+      "id": "moonlight-classic",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Südtirol Moonlight Classic Seiser Alm"
+    },
+    {
+      "seriesId": "nordic",
+      "lng": 8.2,
+      "endDate": "2027-01-24",
+      "venue": "Schonach, Deutschland",
+      "raceDays": [
+        {
+          "date": "2027-01-22",
+          "races": []
+        },
+        {
+          "date": "2027-01-23",
+          "races": []
+        },
+        {
+          "date": "2027-01-24",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Berlin",
+      "startDate": "2027-01-22",
+      "lat": 48.14,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63019&seasoncode=2027",
+      "title": "Weltcup Nordische Kombination · Schonach",
+      "id": "nc-schonach"
+    },
+    {
+      "endDate": "2027-01-23",
+      "startDate": "2027-01-23",
+      "lng": 26.72,
+      "raceDays": [
+        {
+          "date": "2027-01-23",
+          "races": []
+        }
+      ],
+      "lat": 58.38,
+      "seriesId": "classics",
+      "venue": "Tartu, Estland",
+      "timeZone": "Europe/Tallinn",
+      "locationPrecision": "town",
+      "id": "ranka-ski-marathon",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Ranka Kartonfabric Ski Marathon"
+    },
+    {
+      "lat": 58.38,
+      "endDate": "2027-01-23",
+      "seriesId": "classics",
+      "title": "Ranka Kartonfabric Ski Marathon",
+      "raceDays": [
+        {
+          "date": "2027-01-23",
+          "races": []
+        }
+      ],
+      "timeZone": "Europe/Tallinn",
+      "venue": "Tartu, Estland",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "locationPrecision": "town",
+      "lng": 26.72,
+      "startDate": "2027-01-23",
+      "id": "ranka-kartonfabric"
+    },
+    {
+      "endDate": "2027-01-24",
+      "startDate": "2027-01-24",
+      "lng": 13.1,
+      "raceDays": [
+        {
+          "date": "2027-01-24",
+          "races": []
+        }
+      ],
+      "lat": 49.07,
+      "seriesId": "classics",
+      "venue": "Bodenmais, Deutschland",
+      "timeZone": "Europe/Berlin",
+      "locationPrecision": "town",
+      "id": "subaru-skadi-loppet",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Subaru Skadi Loppet"
+    },
+    {
+      "seriesId": "nordic",
+      "lng": 11.19,
+      "endDate": "2027-01-31",
+      "venue": "Seefeld, Österreich",
+      "raceDays": [
+        {
+          "date": "2027-01-28",
+          "races": []
+        },
+        {
+          "date": "2027-01-29",
+          "races": []
+        },
+        {
+          "date": "2027-01-30",
+          "races": []
+        },
+        {
+          "date": "2027-01-31",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Vienna",
+      "startDate": "2027-01-28",
+      "lat": 47.33,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63020&seasoncode=2027",
+      "title": "Weltcup Nordische Kombination · Seefeld",
+      "id": "nc-seefeld"
+    },
+    {
+      "seriesId": "xc",
+      "lng": 12.22,
+      "endDate": "2027-01-31",
+      "venue": "Toblach, Italien",
+      "raceDays": [
+        {
+          "date": "2027-01-29",
+          "races": []
+        },
+        {
+          "date": "2027-01-30",
+          "races": []
+        },
+        {
+          "date": "2027-01-31",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Rome",
+      "startDate": "2027-01-29",
+      "lat": 46.73,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63008&seasoncode=2027",
+      "title": "Langlauf-Weltcup · Toblach",
+      "id": "wc-toblach"
+    },
+    {
+      "endDate": "2027-01-30",
+      "startDate": "2027-01-30",
+      "lng": 13.85,
+      "raceDays": [
+        {
+          "date": "2027-01-30",
+          "races": []
+        }
+      ],
+      "lat": 58.39,
+      "seriesId": "classics",
+      "venue": "Skövde, Schweden",
+      "timeZone": "Europe/Stockholm",
+      "locationPrecision": "town",
+      "id": "billingens-langlopp",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Billingens Långlopp"
+    },
+    {
+      "endDate": "2027-01-31",
+      "startDate": "2027-01-31",
+      "lng": 11.46,
+      "raceDays": [
+        {
+          "date": "2027-01-31",
+          "races": []
+        }
+      ],
+      "lat": 46.29,
+      "seriesId": "classics",
+      "venue": "Cavalese, Italien",
+      "timeZone": "Europe/Rome",
+      "locationPrecision": "town",
+      "id": "marcialonga",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Marcialonga"
+    },
+    {
+      "seriesId": "ibu",
+      "lng": 13.92,
+      "endDate": "2027-02-03",
+      "venue": "Pokljuka, Slowenien",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2027-02-03"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Ljubljana",
+      "startDate": "2027-02-03",
+      "lat": 46.35,
+      "sourceUrl": "https://www.biathlonworld.com/calendar",
+      "title": "Biathlon IBU Cup · Pokljuka",
+      "id": "ibu-pokljuka"
+    },
+    {
+      "seriesId": "nordic",
+      "lng": -73.98,
+      "endDate": "2027-02-06",
+      "venue": "Lake Placid, USA",
+      "raceDays": [
+        {
+          "date": "2027-02-04",
+          "races": []
+        },
+        {
+          "date": "2027-02-05",
+          "races": []
+        },
+        {
+          "date": "2027-02-06",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "America/New_York",
+      "startDate": "2027-02-04",
+      "lat": 44.28,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63021&seasoncode=2027",
+      "title": "Weltcup Nordische Kombination · Lake Placid",
+      "id": "nc-lake-placid"
+    },
+    {
+      "seriesId": "fesa",
+      "lng": 16.07,
+      "endDate": "2027-02-06",
+      "venue": "Nové Město na Moravě, Tschechien",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2027-02-06"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Prague",
+      "startDate": "2027-02-06",
+      "lat": 49.57,
+      "sourceUrl": "https://www.fesa.ski/en/events",
+      "title": "FESA Alpen Cup Langlauf · Nové Město na Moravě",
+      "id": "fesa-nove-mesto"
+    },
+    {
+      "seriesId": "fesa",
+      "lng": 12.97,
+      "endDate": "2027-02-06",
+      "venue": "Oberwiesenthal, Deutschland",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2027-02-06"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Berlin",
+      "startDate": "2027-02-06",
+      "lat": 50.42,
+      "sourceUrl": "https://www.fesa.ski/en/events",
+      "title": "FESA Alpen Cup Langlauf · Oberwiesenthal",
+      "id": "fesa-oberwiesenthal"
+    },
+    {
+      "endDate": "2027-02-06",
+      "startDate": "2027-02-06",
+      "lng": 12.22,
+      "raceDays": [
+        {
+          "date": "2027-02-06",
+          "races": []
+        }
+      ],
+      "lat": 46.73,
+      "seriesId": "classics",
+      "venue": "Toblach, Italien",
+      "timeZone": "Europe/Rome",
+      "locationPrecision": "town",
+      "id": "dobbiaco-cortina",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Granfondo Dobbiaco–Cortina"
+    },
+    {
+      "endDate": "2027-02-06",
+      "startDate": "2027-02-06",
+      "lng": 10.2,
+      "raceDays": [
+        {
+          "date": "2027-02-06",
+          "races": []
+        }
+      ],
+      "lat": 59.74,
+      "seriesId": "classics",
+      "venue": "Drammen, Norwegen",
+      "timeZone": "Europe/Oslo",
+      "locationPrecision": "town",
+      "id": "thorleif-haugs-minnelop",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Thorleif Haugs Minneløp"
+    },
+    {
+      "lat": 57.79,
+      "endDate": "2027-02-06",
+      "seriesId": "classics",
+      "title": "Västgötaloppet Skate",
+      "raceDays": [
+        {
+          "date": "2027-02-06",
+          "races": []
+        }
+      ],
+      "timeZone": "Europe/Stockholm",
+      "venue": "Ulricehamn, Schweden",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "locationPrecision": "town",
+      "lng": 13.41,
+      "startDate": "2027-02-06",
+      "id": "vastgotaloppet-skate"
+    },
+    {
+      "endDate": "2027-02-07",
+      "startDate": "2027-02-07",
+      "lng": 27.18,
+      "raceDays": [
+        {
+          "date": "2027-02-07",
+          "races": []
+        }
+      ],
+      "lat": 59.18,
+      "seriesId": "classics",
+      "venue": "Alutaguse, Estland",
+      "timeZone": "Europe/Tallinn",
+      "locationPrecision": "town",
+      "id": "alutaguse-marathon",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Alutaguse Marathon"
+    },
+    {
+      "lat": 46.73,
+      "endDate": "2027-02-07",
+      "seriesId": "classics",
+      "title": "Granfondo Dobbiaco–Cortina Skating",
+      "raceDays": [
+        {
+          "date": "2027-02-07",
+          "races": []
+        }
+      ],
+      "timeZone": "Europe/Rome",
+      "venue": "Toblach, Italien",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "locationPrecision": "town",
+      "lng": 12.22,
+      "startDate": "2027-02-07",
+      "id": "dobbiaco-cortina-skate"
+    },
+    {
+      "endDate": "2027-02-07",
+      "startDate": "2027-02-07",
+      "lng": 11.07,
+      "raceDays": [
+        {
+          "date": "2027-02-07",
+          "races": []
+        }
+      ],
+      "lat": 47.6,
+      "seriesId": "classics",
+      "venue": "Oberammergau, Deutschland",
+      "timeZone": "Europe/Berlin",
+      "locationPrecision": "town",
+      "id": "konig-ludwig-lauf",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "König Ludwig Lauf"
+    },
+    {
+      "endDate": "2027-02-07",
+      "startDate": "2027-02-07",
+      "lng": 5.98,
+      "raceDays": [
+        {
+          "date": "2027-02-07",
+          "races": []
+        }
+      ],
+      "lat": 45.65,
+      "seriesId": "classics",
+      "venue": "La Féclaz, Frankreich",
+      "timeZone": "Europe/Paris",
+      "locationPrecision": "town",
+      "id": "la-savoyarde",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "La Savoyarde Marathon"
+    },
+    {
+      "endDate": "2027-02-07",
+      "startDate": "2027-02-07",
+      "lng": 7.36,
+      "raceDays": [
+        {
+          "date": "2027-02-07",
+          "races": []
+        }
+      ],
+      "lat": 45.61,
+      "seriesId": "classics",
+      "venue": "Cogne, Italien",
+      "timeZone": "Europe/Rome",
+      "locationPrecision": "town",
+      "id": "marcia-gran-paradiso",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Marcia Gran Paradiso"
+    },
+    {
+      "endDate": "2027-02-07",
+      "startDate": "2027-02-07",
+      "lng": 0.8,
+      "raceDays": [
+        {
+          "date": "2027-02-07",
+          "races": []
+        }
+      ],
+      "lat": 42.7,
+      "seriesId": "classics",
+      "venue": "Vielha, Spanien",
+      "timeZone": "Europe/Madrid",
+      "locationPrecision": "town",
+      "id": "marxa-beret",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Marxa Beret"
+    },
+    {
+      "lat": 57.79,
+      "endDate": "2027-02-07",
+      "seriesId": "classics",
+      "title": "Västgötaloppet Classic",
+      "raceDays": [
+        {
+          "date": "2027-02-07",
+          "races": []
+        }
+      ],
+      "timeZone": "Europe/Stockholm",
+      "venue": "Ulricehamn, Schweden",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "locationPrecision": "town",
+      "lng": 13.41,
+      "startDate": "2027-02-07",
+      "id": "vastgotaloppet-classic"
+    },
+    {
+      "seriesId": "biathlon",
+      "lng": 26.5,
+      "endDate": "2027-02-21",
+      "venue": "Otepää, Estland",
+      "raceDays": [
+        {
+          "date": "2027-02-10",
+          "races": []
+        },
+        {
+          "date": "2027-02-11",
+          "races": []
+        },
+        {
+          "date": "2027-02-12",
+          "races": []
+        },
+        {
+          "date": "2027-02-13",
+          "races": []
+        },
+        {
+          "date": "2027-02-14",
+          "races": []
+        },
+        {
+          "date": "2027-02-15",
+          "races": []
+        },
+        {
+          "date": "2027-02-16",
+          "races": []
+        },
+        {
+          "date": "2027-02-17",
+          "races": []
+        },
+        {
+          "date": "2027-02-18",
+          "races": []
+        },
+        {
+          "date": "2027-02-19",
+          "races": []
+        },
+        {
+          "date": "2027-02-20",
+          "races": []
+        },
+        {
+          "date": "2027-02-21",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Tallinn",
+      "startDate": "2027-02-10",
+      "lat": 58.06,
+      "sourceUrl": "https://www.biathlonworld.com/calendar",
+      "title": "Biathlon-Weltmeisterschaften · Otepää",
+      "id": "biathlon-wch-otepaa"
+    },
+    {
+      "seriesId": "nordic",
+      "lng": 25.66,
+      "endDate": "2027-02-13",
+      "venue": "Lahti, Finnland",
+      "raceDays": [
+        {
+          "date": "2027-02-11",
+          "races": []
+        },
+        {
+          "date": "2027-02-12",
+          "races": []
+        },
+        {
+          "date": "2027-02-13",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Helsinki",
+      "startDate": "2027-02-11",
+      "lat": 60.98,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63022&seasoncode=2027",
+      "title": "Weltcup Nordische Kombination · Lahti",
+      "id": "nc-lahti"
+    },
+    {
+      "endDate": "2027-02-12",
+      "startDate": "2027-02-12",
+      "lng": 15.14,
+      "raceDays": [
+        {
+          "date": "2027-02-12",
+          "races": []
+        }
+      ],
+      "lat": 50.79,
+      "seriesId": "classics",
+      "venue": "Bedřichov, Tschechien",
+      "timeZone": "Europe/Prague",
+      "locationPrecision": "town",
+      "id": "bedrichov-sprint",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Bedřichov Heat Sprint"
+    },
+    {
+      "seriesId": "xc",
+      "lng": 25.66,
+      "endDate": "2027-02-14",
+      "venue": "Lahti, Finnland",
+      "raceDays": [
+        {
+          "date": "2027-02-12",
+          "races": []
+        },
+        {
+          "date": "2027-02-13",
+          "races": []
+        },
+        {
+          "date": "2027-02-14",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Helsinki",
+      "startDate": "2027-02-12",
+      "lat": 60.98,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63009&seasoncode=2027",
+      "title": "Langlauf-Weltcup · Lahti",
+      "id": "wc-lahti"
+    },
+    {
+      "endDate": "2027-02-13",
+      "startDate": "2027-02-13",
+      "lng": 6.03,
+      "raceDays": [
+        {
+          "date": "2027-02-13",
+          "races": []
+        }
+      ],
+      "lat": 46.46,
+      "seriesId": "classics",
+      "venue": "Prémanon, Frankreich",
+      "timeZone": "Europe/Paris",
+      "locationPrecision": "town",
+      "id": "transjurassienne",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "La Transjurassienne"
+    },
+    {
+      "endDate": "2027-02-14",
+      "startDate": "2027-02-14",
+      "lng": 15.14,
+      "raceDays": [
+        {
+          "date": "2027-02-14",
+          "races": []
+        }
+      ],
+      "lat": 50.79,
+      "seriesId": "classics",
+      "venue": "Bedřichov, Tschechien",
+      "timeZone": "Europe/Prague",
+      "locationPrecision": "town",
+      "id": "jizerska-50",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Jizerská 50"
+    },
+    {
+      "lat": 46.46,
+      "endDate": "2027-02-14",
+      "seriesId": "classics",
+      "title": "La Transjurassienne Skating",
+      "raceDays": [
+        {
+          "date": "2027-02-14",
+          "races": []
+        }
+      ],
+      "timeZone": "Europe/Paris",
+      "venue": "Prémanon, Frankreich",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "locationPrecision": "town",
+      "lng": 6.03,
+      "startDate": "2027-02-14",
+      "id": "transjurassienne-skating"
+    },
+    {
+      "endDate": "2027-02-14",
+      "startDate": "2027-02-14",
+      "lng": 26.22,
+      "raceDays": [
+        {
+          "date": "2027-02-14",
+          "races": []
+        }
+      ],
+      "lat": 56.85,
+      "seriesId": "classics",
+      "venue": "Madona, Lettland",
+      "timeZone": "Europe/Riga",
+      "locationPrecision": "town",
+      "id": "latloppet",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Latloppet Smeceres sils"
+    },
+    {
+      "endDate": "2027-02-20",
+      "startDate": "2027-02-20",
+      "lng": 25.66,
+      "raceDays": [
+        {
+          "date": "2027-02-20",
+          "races": []
+        }
+      ],
+      "lat": 60.98,
+      "seriesId": "classics",
+      "venue": "Lahti, Finnland",
+      "timeZone": "Europe/Helsinki",
+      "locationPrecision": "town",
+      "id": "finlandia-ski-marathon",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Finlandia Ski Marathon"
+    },
+    {
+      "endDate": "2027-02-20",
+      "startDate": "2027-02-20",
+      "lng": 9.7,
+      "raceDays": [
+        {
+          "date": "2027-02-20",
+          "races": []
+        }
+      ],
+      "lat": 61.65,
+      "seriesId": "classics",
+      "venue": "Kvam, Norwegen",
+      "timeZone": "Europe/Oslo",
+      "locationPrecision": "town",
+      "id": "furusjoen-rundt",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Furusjøen Rundt-rennet"
+    },
+    {
+      "endDate": "2027-02-20",
+      "startDate": "2027-02-20",
+      "lng": 12.22,
+      "raceDays": [
+        {
+          "date": "2027-02-20",
+          "races": []
+        }
+      ],
+      "lat": 46.84,
+      "seriesId": "classics",
+      "venue": "Santa Maddalena, Italien",
+      "timeZone": "Europe/Rome",
+      "locationPrecision": "town",
+      "id": "gsiesertal-lauf",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Gsiesertal Lauf"
+    },
+    {
+      "endDate": "2027-02-20",
+      "startDate": "2027-02-20",
+      "lng": 10.67,
+      "raceDays": [
+        {
+          "date": "2027-02-20",
+          "races": []
+        }
+      ],
+      "lat": 59.96,
+      "seriesId": "classics",
+      "venue": "Oslo, Norwegen",
+      "timeZone": "Europe/Oslo",
+      "locationPrecision": "town",
+      "id": "holmenkollmarsjen",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Holmenkollmarsjen"
+    },
+    {
+      "endDate": "2027-02-21",
+      "startDate": "2027-02-21",
+      "lng": 16.78,
+      "raceDays": [
+        {
+          "date": "2027-02-21",
+          "races": []
+        }
+      ],
+      "lat": 60.65,
+      "seriesId": "classics",
+      "venue": "Högbo, Schweden",
+      "timeZone": "Europe/Stockholm",
+      "locationPrecision": "town",
+      "id": "bessemerloppet",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Bessemerloppet"
+    },
+    {
+      "lat": 60.98,
+      "endDate": "2027-02-21",
+      "seriesId": "classics",
+      "title": "Finlandia Ski Marathon Freestyle",
+      "raceDays": [
+        {
+          "date": "2027-02-21",
+          "races": []
+        }
+      ],
+      "timeZone": "Europe/Helsinki",
+      "venue": "Lahti, Finnland",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "locationPrecision": "town",
+      "lng": 25.66,
+      "startDate": "2027-02-21",
+      "id": "finlandia-freestyle"
+    },
+    {
+      "lat": 46.84,
+      "endDate": "2027-02-21",
+      "seriesId": "classics",
+      "title": "Gsiesertal Lauf Skating",
+      "raceDays": [
+        {
+          "date": "2027-02-21",
+          "races": []
+        }
+      ],
+      "timeZone": "Europe/Rome",
+      "venue": "Santa Maddalena, Italien",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "locationPrecision": "town",
+      "lng": 12.22,
+      "startDate": "2027-02-21",
+      "id": "gsiesertal-skating"
+    },
+    {
+      "lat": 60.9,
+      "endDate": "2027-02-21",
+      "seriesId": "classics",
+      "title": "Oxberg–Mora Sprint Men",
+      "raceDays": [
+        {
+          "date": "2027-02-21",
+          "races": []
+        }
+      ],
+      "timeZone": "Europe/Stockholm",
+      "venue": "Oxberg, Schweden",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "locationPrecision": "town",
+      "lng": 14.3,
+      "startDate": "2027-02-21",
+      "id": "oxberg-mora-sprint-men"
+    },
+    {
+      "endDate": "2027-02-21",
+      "startDate": "2027-02-21",
+      "lng": 13.72,
+      "raceDays": [
+        {
+          "date": "2027-02-21",
+          "races": []
+        }
+      ],
+      "lat": 60.68,
+      "seriesId": "classics",
+      "venue": "Malung, Schweden",
+      "timeZone": "Europe/Stockholm",
+      "locationPrecision": "town",
+      "id": "skinnarloppet",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Skinnarloppet"
+    },
+    {
+      "seriesId": "worlds",
+      "lng": 15.63,
+      "endDate": "2027-03-07",
+      "venue": "Falun, Schweden",
+      "raceDays": [
+        {
+          "date": "2027-02-24",
+          "races": []
+        },
+        {
+          "date": "2027-02-25",
+          "races": []
+        },
+        {
+          "date": "2027-02-26",
+          "races": []
+        },
+        {
+          "date": "2027-02-27",
+          "races": []
+        },
+        {
+          "date": "2027-02-28",
+          "races": []
+        },
+        {
+          "date": "2027-03-01",
+          "races": []
+        },
+        {
+          "date": "2027-03-02",
+          "races": []
+        },
+        {
+          "date": "2027-03-03",
+          "races": []
+        },
+        {
+          "date": "2027-03-04",
+          "races": []
+        },
+        {
+          "date": "2027-03-05",
+          "races": []
+        },
+        {
+          "date": "2027-03-06",
+          "races": []
+        },
+        {
+          "date": "2027-03-07",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Stockholm",
+      "startDate": "2027-02-24",
+      "lat": 60.61,
+      "sourceUrl": "https://falun2027.com/",
+      "title": "Nordische Ski-WM · Falun",
+      "id": "nordic-world-championships"
+    },
+    {
+      "seriesId": "masters",
+      "lng": 18.96,
+      "endDate": "2027-03-04",
+      "venue": "Tromsø, Norwegen",
+      "raceDays": [
+        {
+          "date": "2027-02-26",
+          "races": []
+        },
+        {
+          "date": "2027-02-27",
+          "races": []
+        },
+        {
+          "date": "2027-02-28",
+          "races": []
+        },
+        {
+          "date": "2027-03-01",
+          "races": []
+        },
+        {
+          "date": "2027-03-02",
+          "races": []
+        },
+        {
+          "date": "2027-03-03",
+          "races": []
+        },
+        {
+          "date": "2027-03-04",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Oslo",
+      "startDate": "2027-02-26",
+      "lat": 69.65,
+      "sourceUrl": "https://world-masters-xc-skiing.com/",
+      "title": "Masters World Cups · Tromsø",
+      "id": "masters-world-cup-tromso"
+    },
+    {
+      "endDate": "2027-02-27",
+      "startDate": "2027-02-27",
+      "lng": -91.29,
+      "raceDays": [
+        {
+          "date": "2027-02-27",
+          "races": []
+        }
+      ],
+      "lat": 46.21,
+      "seriesId": "classics",
+      "venue": "Cable, Wisconsin, USA",
+      "timeZone": "America/Chicago",
+      "locationPrecision": "town",
+      "id": "american-birkebeiner",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "American Birkebeiner"
+    },
+    {
+      "endDate": "2027-02-27",
+      "startDate": "2027-02-27",
+      "lng": 14.4,
+      "raceDays": [
+        {
+          "date": "2027-02-27",
+          "races": []
+        }
+      ],
+      "lat": 67.28,
+      "seriesId": "classics",
+      "venue": "Bodø, Norwegen",
+      "timeZone": "Europe/Oslo",
+      "locationPrecision": "town",
+      "id": "marcialonga-bodo",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Marcialonga Bodø"
+    },
+    {
+      "lat": 60.9,
+      "endDate": "2027-02-27",
+      "seriesId": "classics",
+      "title": "Oxberg–Mora Sprint Women",
+      "raceDays": [
+        {
+          "date": "2027-02-27",
+          "races": []
+        }
+      ],
+      "timeZone": "Europe/Stockholm",
+      "venue": "Oxberg, Schweden",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "locationPrecision": "town",
+      "lng": 14.3,
+      "startDate": "2027-02-27",
+      "id": "oxberg-mora-sprint-women"
+    },
+    {
+      "seriesId": "ibu",
+      "lng": 10.7,
+      "endDate": "2027-03-04",
+      "venue": "Martell, Italien",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2027-03-04"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Rome",
+      "startDate": "2027-03-04",
+      "lat": 46.57,
+      "sourceUrl": "https://www.biathlonworld.com/calendar",
+      "title": "Biathlon IBU Cup · Martell-Val Martello",
+      "id": "ibu-martell"
+    },
+    {
+      "venue": "Ridnaun-Val Ridanna, Italien",
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.biathlonworld.com/calendar",
+      "raceDays": [
+        {
+          "date": "2027-03-04",
+          "races": []
+        },
+        {
+          "date": "2027-03-05",
+          "races": []
+        },
+        {
+          "date": "2027-03-06",
+          "races": []
+        },
+        {
+          "date": "2027-03-07",
+          "races": []
+        }
+      ],
+      "title": "Biathlon IBU Cup · Ridnaun-Val Ridanna",
+      "lat": 46.91,
+      "seriesId": "ibu",
+      "endDate": "2027-03-07",
+      "id": "ibu-ridnaun-2027",
+      "startDate": "2027-03-04",
+      "timeZone": "Europe/Rome",
+      "lng": 11.3
+    },
+    {
+      "seriesId": "biathlon",
+      "lng": 10.73,
+      "endDate": "2027-03-07",
+      "venue": "Oberhof, Deutschland",
+      "raceDays": [
+        {
+          "date": "2027-03-04",
+          "races": []
+        },
+        {
+          "date": "2027-03-05",
+          "races": []
+        },
+        {
+          "date": "2027-03-06",
+          "races": []
+        },
+        {
+          "date": "2027-03-07",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Berlin",
+      "startDate": "2027-03-04",
+      "lat": 50.71,
+      "sourceUrl": "https://www.biathlonworld.com/calendar",
+      "title": "Biathlon-Weltcup · Oberhof",
+      "id": "ibu-oberhof"
+    },
+    {
+      "seriesId": "scandinavian",
+      "lng": 28.77,
+      "endDate": "2027-03-05",
+      "venue": "Imatra, Finnland",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2027-03-05"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Helsinki",
+      "startDate": "2027-03-05",
+      "lat": 61.19,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63473&seasoncode=2027",
+      "title": "Scandinavian Cup · Imatra",
+      "id": "scandinavian-imatra"
+    },
+    {
+      "endDate": "2027-03-07",
+      "startDate": "2027-03-07",
+      "lng": 13.27,
+      "raceDays": [
+        {
+          "date": "2027-03-07",
+          "races": []
+        }
+      ],
+      "lat": 61.16,
+      "seriesId": "classics",
+      "venue": "Sälen–Mora, Schweden",
+      "timeZone": "Europe/Stockholm",
+      "locationPrecision": "town",
+      "id": "vasaloppet",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Vasaloppet"
+    },
+    {
+      "seriesId": "biathlon",
+      "lng": 14.64,
+      "endDate": "2027-03-14",
+      "venue": "Östersund, Schweden",
+      "raceDays": [
+        {
+          "date": "2027-03-11",
+          "races": []
+        },
+        {
+          "date": "2027-03-12",
+          "races": []
+        },
+        {
+          "date": "2027-03-13",
+          "races": []
+        },
+        {
+          "date": "2027-03-14",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Stockholm",
+      "startDate": "2027-03-11",
+      "lat": 63.18,
+      "sourceUrl": "https://www.biathlonworld.com/calendar",
+      "title": "Biathlon-Weltcup · Östersund",
+      "id": "ibu-ostersund"
+    },
+    {
+      "seriesId": "nordic",
+      "lng": 10.75,
+      "endDate": "2027-03-11",
+      "venue": "Oslo, Norwegen",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2027-03-11"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Oslo",
+      "startDate": "2027-03-11",
+      "lat": 59.91,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63023&seasoncode=2027",
+      "title": "Weltcup Nordische Kombination · Oslo",
+      "id": "nc-oslo"
+    },
+    {
+      "seriesId": "fesa",
+      "lng": 12.22,
+      "endDate": "2027-03-12",
+      "venue": "Dobbiaco, Italien",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2027-03-12"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Rome",
+      "startDate": "2027-03-12",
+      "lat": 46.73,
+      "sourceUrl": "https://www.fesa.ski/en/events",
+      "title": "FESA Alpen Cup Langlauf · Dobbiaco",
+      "id": "fesa-dobbiaco"
+    },
+    {
+      "seriesId": "xc",
+      "lng": 10.67,
+      "endDate": "2027-03-14",
+      "venue": "Oslo, Norwegen",
+      "raceDays": [
+        {
+          "date": "2027-03-12",
+          "races": []
+        },
+        {
+          "date": "2027-03-13",
+          "races": []
+        },
+        {
+          "date": "2027-03-14",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Oslo",
+      "startDate": "2027-03-12",
+      "lat": 59.96,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63010&seasoncode=2027",
+      "title": "Langlauf-Weltcup · Oslo",
+      "id": "wc-oslo"
+    },
+    {
+      "seriesId": "xc",
+      "lng": 10.2,
+      "endDate": "2027-03-16",
+      "venue": "Drammen, Norwegen",
+      "raceDays": [
+        {
+          "date": "2027-03-16",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Oslo",
+      "startDate": "2027-03-16",
+      "lat": 59.74,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63011&seasoncode=2027",
+      "title": "Langlauf-Weltcup · Drammen",
+      "id": "wc-drammen"
+    },
+    {
+      "seriesId": "biathlon",
+      "lng": 10.67,
+      "endDate": "2027-03-21",
+      "venue": "Oslo, Norwegen",
+      "raceDays": [
+        {
+          "date": "2027-03-18",
+          "races": []
+        },
+        {
+          "date": "2027-03-19",
+          "races": []
+        },
+        {
+          "date": "2027-03-20",
+          "races": []
+        },
+        {
+          "date": "2027-03-21",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Oslo",
+      "startDate": "2027-03-18",
+      "lat": 59.96,
+      "sourceUrl": "https://www.biathlonworld.com/calendar",
+      "title": "Biathlon-Weltcup · Oslo Holmenkollen",
+      "id": "ibu-oslo"
+    },
+    {
+      "seriesId": "xc",
+      "lng": 13.41,
+      "endDate": "2027-03-21",
+      "venue": "Ulricehamn, Schweden",
+      "raceDays": [
+        {
+          "date": "2027-03-19",
+          "races": []
+        },
+        {
+          "date": "2027-03-20",
+          "races": []
+        },
+        {
+          "date": "2027-03-21",
+          "races": []
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Stockholm",
+      "startDate": "2027-03-19",
+      "lat": 57.79,
+      "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63012&seasoncode=2027",
+      "title": "Langlauf-Weltcup · Ulricehamn",
+      "id": "wc-ulricehamn"
+    },
+    {
+      "endDate": "2027-03-20",
+      "startDate": "2027-03-20",
+      "lng": 11.37,
+      "raceDays": [
+        {
+          "date": "2027-03-20",
+          "races": []
+        }
+      ],
+      "lat": 61.13,
+      "seriesId": "classics",
+      "venue": "Rena, Norwegen",
+      "timeZone": "Europe/Oslo",
+      "locationPrecision": "town",
+      "id": "birkebeinerrennet",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Birkebeinerrennet"
+    },
+    {
+      "endDate": "2027-03-20",
+      "startDate": "2027-03-20",
+      "lng": 13.27,
+      "raceDays": [
+        {
+          "date": "2027-03-20",
+          "races": []
+        }
+      ],
+      "lat": 62.11,
+      "seriesId": "classics",
+      "venue": "Lofsdalen, Schweden",
+      "timeZone": "Europe/Stockholm",
+      "locationPrecision": "town",
+      "id": "lof sdalen-epic",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Lofsdalen Epic"
+    },
+    {
+      "endDate": "2027-03-20",
+      "startDate": "2027-03-20",
+      "lng": 19.83,
+      "raceDays": [
+        {
+          "date": "2027-03-20",
+          "races": []
+        }
+      ],
+      "lat": 66.61,
+      "seriesId": "classics",
+      "venue": "Jokkmokk, Schweden",
+      "timeZone": "Europe/Stockholm",
+      "locationPrecision": "town",
+      "id": "nordenskioldsloppet",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Nordenskiöldsloppet"
+    },
+    {
+      "endDate": "2027-04-03",
+      "startDate": "2027-04-03",
+      "lng": 18.52,
+      "raceDays": [
+        {
+          "date": "2027-04-03",
+          "races": []
+        }
+      ],
+      "lat": 69.06,
+      "seriesId": "classics",
+      "venue": "Bardufoss, Norwegen",
+      "timeZone": "Europe/Oslo",
+      "locationPrecision": "town",
+      "id": "reistadlopet",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Reistadløpet"
+    },
+    {
+      "endDate": "2027-04-03",
+      "startDate": "2027-04-03",
+      "lng": 21.48,
+      "raceDays": [
+        {
+          "date": "2027-04-03",
+          "races": []
+        }
+      ],
+      "lat": 65.32,
+      "seriesId": "classics",
+      "venue": "Piteå, Schweden",
+      "timeZone": "Europe/Stockholm",
+      "locationPrecision": "town",
+      "id": "sparbanken-nord-classic",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Sparbanken Nord Classic"
+    },
+    {
+      "endDate": "2027-04-04",
+      "startDate": "2027-04-04",
+      "lng": 17.98,
+      "raceDays": [
+        {
+          "date": "2027-04-04",
+          "races": []
+        }
+      ],
+      "lat": 69.24,
+      "seriesId": "classics",
+      "venue": "Senja, Norwegen",
+      "timeZone": "Europe/Oslo",
+      "locationPrecision": "town",
+      "id": "grand-finale-senja",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Grand Finale Summit 2 Senja"
+    },
+    {
+      "endDate": "2027-04-10",
+      "startDate": "2027-04-10",
+      "lng": 12.1,
+      "raceDays": [
+        {
+          "date": "2027-04-10",
+          "races": []
+        }
+      ],
+      "lat": 63.31,
+      "seriesId": "classics",
+      "venue": "Storlien, Schweden",
+      "timeZone": "Europe/Stockholm",
+      "locationPrecision": "town",
+      "id": "storlirennet",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Storlirennet"
+    },
+    {
+      "endDate": "2027-04-10",
+      "startDate": "2027-04-10",
+      "lng": 28.19,
+      "raceDays": [
+        {
+          "date": "2027-04-10",
+          "races": []
+        }
+      ],
+      "lat": 70.2,
+      "seriesId": "classics",
+      "venue": "Tana, Norwegen",
+      "timeZone": "Europe/Oslo",
+      "locationPrecision": "town",
+      "id": "tana-varangerrennet",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Tana-Varangerrennet"
+    },
+    {
+      "endDate": "2027-04-17",
+      "startDate": "2027-04-17",
+      "lng": -23.12,
+      "raceDays": [
+        {
+          "date": "2027-04-17",
+          "races": []
+        }
+      ],
+      "lat": 66.07,
+      "seriesId": "classics",
+      "venue": "Ísafjörður, Island",
+      "timeZone": "Atlantic/Reykjavik",
+      "locationPrecision": "town",
+      "id": "fossavatnsgangan",
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Fossavatnsgangan"
+    },
+    {
+      "seriesId": "classics",
+      "lng": 16.1,
+      "endDate": "2027-04-17",
+      "venue": "Sulitjelma / Ísafjörður",
+      "raceDays": [
+        {
+          "races": [],
+          "date": "2027-04-17"
+        }
+      ],
+      "locationPrecision": "town",
+      "timeZone": "Europe/Oslo",
+      "startDate": "2027-04-17",
+      "lat": 67.12,
+      "sourceUrl": "https://skiclassics.com/events/",
+      "title": "Kobberløpet · Fossavatnsgangan",
+      "id": "ski-classics-grand-finale"
+    }
+  ],
+  "seasonStartDate": "2026-07-01",
+  "seasonEndDate": "2027-04-30"
+}
