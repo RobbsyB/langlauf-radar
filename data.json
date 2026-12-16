@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "16.12.2026, 11:28 Uhr",
-  "changesSummary": "1 Statusmeldung aktualisiert; 9 Gebiete ohne bestätigten Saisonbericht als unbekannt geführt.",
+  "lastUpdated": "16.12.2026, 11:46 Uhr",
+  "changesSummary": "Statuslauf: 10 Mittelgebirge-Resorts geprüft (1 Bericht, 9 ohne belastbares Saison-Update).",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -1407,8 +1407,8 @@
       "sourceName": "Loipenverein FDS",
       "sourceUrl": "https://www.freudenstadt-loipen.de/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T13:18:11Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 14:18 Uhr"
+      "checkedAt": "2026-12-16T10:39:54.071Z",
+      "checkedAtDisplay": "Geprüft: 16.12.2026, 11:39 Uhr"
     },
     {
       "id": "bayrischzell",
