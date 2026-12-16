@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "16.12.2026, 12:25 Uhr",
-  "changesSummary": "Statuslauf: 10 Resorts aus Österreich, Ostbayern und der Schweiz geprüft (5 mit Bericht, 5 ohne aktuellen Datenstand).",
+  "lastUpdated": "16.12.2026, 12:33 Uhr",
+  "changesSummary": "Statuslauf: 10 Resorts aus Mittelgebirge und der Schweiz geprüft (1 mit Bericht, 9 ohne bestätigtes Saison-Update).",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -957,18 +957,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Trun–Surrein 4 km, Plaun Surrein 3,5 km und Fontanivas 1 km offen; weitere lokale Strecken geschlossen.",
-      "updated": "15.12.2026",
-      "updatedDisplay": "15.12.2026",
-      "updatedCompact": "15.12.",
+      "details": "Stand 16.12.2026: Trun–Surrein 4 km, Plaun Surrein 3,5 km und Fontanivas 1 km offen; Trun-Nachtloipe, Cumpadials–Disentis/Raveras und Nordic Segnas geschlossen.",
+      "updated": "16.12.2026",
+      "updatedDisplay": "16.12.2026",
+      "updatedCompact": "16.12.",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Nordic Surselva",
       "sourceUrl": "https://www.nordic-surselva.ch",
       "webcamUrl": "",
-      "checkedAt": "2026-12-15T12:37:02Z",
-      "checkedAtDisplay": "Geprüft: 15.12.2026, 13:37 Uhr"
+      "checkedAt": "2026-12-16T11:08:17Z",
+      "checkedAtDisplay": "Geprüft 16.12.2026, 12:08 Uhr"
     },
     {
       "id": "nordic-arena-toblach",
