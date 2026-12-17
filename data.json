@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "17.12.2026, 20:19 Uhr",
-  "changesSummary": "Live-Status aktualisiert: Ramsau, Faistenau, Bregenzerwald und Flumserberg; mehrere weitere Gebiete ohne aktuellen Bericht.",
+  "lastUpdated": "17.12.2026, 20:22 Uhr",
+  "changesSummary": "Korrektur Statuszuordnung: Faistenau und Bregenzerwald geöffnet; die Berichte zeigen offene Loipen, aber keine ausdrücklichen Schließungen.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -620,13 +620,13 @@
     },
     {
       "id": "faistenau",
-      "availability": "partial",
+      "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 29,
       "ampel": "green",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet / gespurt",
+      "status": "Geöffnet / gespurt",
       "details": "Tiefbrunnau: Die Maschinenschneeloipe ist präpariert; ca. 4,5 km stehen zur Verfügung. Für Hintersee wurde das Loipennetz am 16.12. als gespurt gemeldet.",
       "updated": "17.12.2026",
       "updatedDisplay": "17.12.2026",
@@ -642,14 +642,14 @@
     },
     {
       "id": "bregenzerwald",
-      "availability": "partial",
+      "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 30,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet / gespurt",
-      "details": "Warth-Schröcken: 5,8 km klassisch und 11,5 km Skating gespurt, Zustand sehr gut. Mellau: 1,4 km klassisch und 1 km Skating gespurt, Zustand gut. Weitere Teilgebiete haben keine Meldung oder 0 km.",
+      "status": "Geöffnet / gespurt",
+      "details": "Warth-Schröcken: 5,8 km klassisch und 11,5 km Skating gespurt, Zustand sehr gut. Mellau: 1,4 km klassisch und 1 km Skating gespurt, Zustand gut. Für weitere Teilgebiete liegt hier keine Statusmeldung vor.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
