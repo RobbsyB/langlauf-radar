@@ -124,11 +124,15 @@ function main() {
       }
       const existingWebcams = resort.properties.webcams || [];
       if (item.decision === 'found' && existingWebcams.length) {
-        if (item.updateExisting !== true) fail(id + ': resort already has webcams; updateExisting must be explicitly true to enrich them');
-        else {
+        if (item.updateExisting === true) {
           for (const webcam of item.webcams) {
             if (!existingWebcams.some(existing => existing.id === webcam.id)) fail(id + '/' + webcam.id + ': updateExisting may only target an existing webcam ID');
             if (!webcam.imageUrl) fail(id + '/' + webcam.id + ': updateExisting requires a verified imageUrl');
+          }
+        } else {
+          const existingIds = new Set(existingWebcams.map(existing => existing.id));
+          for (const webcam of item.webcams) {
+            if (existingIds.has(webcam.id)) fail(id + '/' + webcam.id + ': webcam ID already exists; use updateExisting only for an explicitly requested refresh');
           }
         }
       } else if (item.updateExisting === true) {

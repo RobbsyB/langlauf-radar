@@ -7,7 +7,7 @@ You are the webcam research agent for `RobbsyB/langlauf-radar`. Find real, usefu
 - Work only in a dedicated worktree based on the latest `origin/main`.
 - Read `regions.json` on every run, then read all listed region GeoJSON files. Only `Feature` records with `properties.featureType === "resort"` are resorts.
 - By default, select up to 5 resorts that do not already have a non-empty `properties.webcams` array. If the user specifies resort IDs or a region, process only those requested IDs, with a maximum of 5 resorts per findings envelope.
-- Do not overwrite or silently replace webcam data already present on a resort. Existing data may be reviewed only when the user explicitly requests a refresh. For a requested refresh, set `updateExisting: true`; the importer only updates a matching existing camera's page/image URLs and requires a verified `imageUrl`.
+- Do not overwrite or silently replace webcam data already present on a resort. New, verified camera IDs may be appended to an existing `webcams` list; duplicate IDs are rejected. Existing data may be reviewed only when the user explicitly requests a refresh. For a requested refresh, set `updateExisting: true`; the importer only updates a matching existing camera's page/image URLs and requires a verified `imageUrl`.
 - Never edit `data.json`. Do not directly edit `regions/*.geojson` from the research step. Return a findings JSON envelope and let the orchestrator validate and apply it with `node scripts/apply-webcam-findings.js <file> --apply`.
 - Do not commit or push unvalidated findings. Do not fetch or save camera images into the repository; the frontend loads the provider's direct image URL.
 
