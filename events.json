@@ -307,6 +307,51 @@
       "id": "wc-ruka"
     },
     {
+      "id": "norges-cup-gala-2026",
+      "title": "Norgescup · Gålåsprinten",
+      "seriesId": "norges",
+      "startDate": "2026-11-27",
+      "endDate": "2026-11-29",
+      "timeZone": "Europe/Oslo",
+      "venue": "Gålå, Norwegen",
+      "lat": 61.5058146,
+      "lng": 9.7847118,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/gala26/",
+      "raceDays": [
+        {
+          "date": "2026-11-27",
+          "races": [
+            {
+              "name": "10 km · klassisch · Intervallstart",
+              "details": "Seniorinnen und Senioren",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/gala26/program/"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-28",
+          "races": [
+            {
+              "name": "Sprint · freie Technik",
+              "details": "Seniorinnen und Senioren",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/gala26/program/"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-29",
+          "races": [
+            {
+              "name": "20 km · freie Technik · Intervallstart",
+              "details": "Seniorinnen und Senioren",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/gala26/program/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "seriesId": "nordic",
       "lng": 10.4,
       "endDate": "2026-12-06",
@@ -601,15 +646,45 @@
       "raceDays": [
         {
           "date": "2026-12-18",
-          "races": []
+          "races": [
+            {
+              "name": "10 km · freie Technik · Intervallstart",
+              "details": "Frauen und Männer",
+              "seriesIds": [
+                "scandinavian",
+                "norges"
+              ],
+              "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63295&seasoncode=2027"
+            }
+          ]
         },
         {
           "date": "2026-12-19",
-          "races": []
+          "races": [
+            {
+              "name": "Sprint · klassisch",
+              "details": "Frauen und Männer",
+              "seriesIds": [
+                "scandinavian",
+                "norges"
+              ],
+              "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63295&seasoncode=2027"
+            }
+          ]
         },
         {
           "date": "2026-12-20",
-          "races": []
+          "races": [
+            {
+              "name": "20 km · klassisch · Massenstart",
+              "details": "Frauen und Männer",
+              "seriesIds": [
+                "scandinavian",
+                "norges"
+              ],
+              "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63295&seasoncode=2027"
+            }
+          ]
         }
       ]
     },
@@ -1601,6 +1676,61 @@
       "id": "wc-nove-mesto"
     },
     {
+      "id": "norges-cup-konnerud-2027",
+      "title": "NM Langlauf · Konnerud",
+      "seriesId": "norges",
+      "startDate": "2027-01-21",
+      "endDate": "2027-01-24",
+      "timeZone": "Europe/Oslo",
+      "venue": "Konnerud, Norwegen",
+      "lat": 59.717884,
+      "lng": 10.1489244,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.skiforbundet.no/langrenn/kalenderlangrenn/nm-langrenn-senior---konnerud/",
+      "raceDays": [
+        {
+          "date": "2027-01-21",
+          "races": [
+            {
+              "name": "Sprint · freie Technik",
+              "details": "Frauen und Männer",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/nmkonnerud2027/program/"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-22",
+          "races": [
+            {
+              "name": "10 km · klassisch · Intervallstart",
+              "details": "Frauen und Männer",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/nmkonnerud2027/program/"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-23",
+          "races": [
+            {
+              "name": "20 km · Skiathlon",
+              "details": "Frauen und Männer",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/nmkonnerud2027/program/"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-24",
+          "races": [
+            {
+              "name": "Staffel · 3 × 5 km Frauen / 3 × 10 km Männer",
+              "details": "klassische und freie Technik",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/nmkonnerud2027/program/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "seriesId": "xc",
       "lng": 9.9,
       "endDate": "2027-01-24",
@@ -1915,6 +2045,51 @@
       "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=NK&eventid=63021&seasoncode=2027",
       "title": "Weltcup Nordische Kombination · Lake Placid",
       "id": "nc-lake-placid"
+    },
+    {
+      "id": "norges-cup-holmenkollen-2027",
+      "title": "Norgescup · Holmenkollen",
+      "seriesId": "norges",
+      "startDate": "2027-02-05",
+      "endDate": "2027-02-07",
+      "timeZone": "Europe/Oslo",
+      "venue": "Holmenkollen, Oslo, Norwegen",
+      "lat": 59.9603535,
+      "lng": 10.6649715,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/Holmenkollen27/",
+      "raceDays": [
+        {
+          "date": "2027-02-05",
+          "races": [
+            {
+              "name": "Sprint · freie Technik",
+              "details": "Seniorinnen und Senioren; Qualifikation und Finals",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/Holmenkollen27/program/"
+            }
+          ]
+        },
+        {
+          "date": "2027-02-06",
+          "races": [
+            {
+              "name": "5 km · freie Technik · Puljestart",
+              "details": "Frauen und Männer, Seniorinnen und Senioren",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/Holmenkollen27/program/"
+            }
+          ]
+        },
+        {
+          "date": "2027-02-07",
+          "races": [
+            {
+              "name": "20 km · klassisch",
+              "details": "Frauen und Männer, Seniorinnen und Senioren",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/Holmenkollen27/program/"
+            }
+          ]
+        }
+      ]
     },
     {
       "seriesId": "fesa",
@@ -2378,6 +2553,51 @@
       "id": "latloppet",
       "sourceUrl": "https://skiclassics.com/events/",
       "title": "Latloppet Smeceres sils"
+    },
+    {
+      "id": "norges-cup-voss-2027",
+      "title": "SPAR Norgescup / U23-NM · Voss",
+      "seriesId": "norges",
+      "startDate": "2027-02-19",
+      "endDate": "2027-02-21",
+      "timeZone": "Europe/Oslo",
+      "venue": "Voss, Norwegen",
+      "lat": 60.6837067,
+      "lng": 6.4079051,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.skiforbundet.no/langrenn/kalenderlangrenn/spar-nc-sen-og-u23-nm-pa-voss/",
+      "raceDays": [
+        {
+          "date": "2027-02-19",
+          "races": [
+            {
+              "name": "7,5 km · freie Technik",
+              "details": "Frauen und Männer, Seniorinnen und U23",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/voss27/program/"
+            }
+          ]
+        },
+        {
+          "date": "2027-02-20",
+          "races": [
+            {
+              "name": "Sprint · klassisch",
+              "details": "Frauen und Männer, Seniorinnen und U23",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/voss27/program/"
+            }
+          ]
+        },
+        {
+          "date": "2027-02-21",
+          "races": [
+            {
+              "name": "30 km · klassisch",
+              "details": "Frauen und Männer, Seniorinnen und U23",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/voss27/program/"
+            }
+          ]
+        }
+      ]
     },
     {
       "endDate": "2027-02-20",
@@ -3171,6 +3391,66 @@
       "id": "nordenskioldsloppet",
       "sourceUrl": "https://skiclassics.com/events/",
       "title": "Nordenskiöldsloppet"
+    },
+    {
+      "id": "norges-cup-hovden-2027",
+      "title": "NM del 2 · Hovden (SPAR Norgescup Junior)",
+      "seriesId": "norges",
+      "startDate": "2027-04-01",
+      "endDate": "2027-04-04",
+      "timeZone": "Europe/Oslo",
+      "venue": "Hovden, Norwegen",
+      "lat": 59.5628098,
+      "lng": 7.3557791,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/hovden2027/",
+      "raceDays": [
+        {
+          "date": "2027-04-01",
+          "races": [
+            {
+              "name": "Sprint · klassisch",
+              "details": "Norgescup Junior, Frauen und Männer",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/hovden2027/program/"
+            }
+          ]
+        },
+        {
+          "date": "2027-04-02",
+          "races": [
+            {
+              "name": "5 km Frauen / 10 km Männer · freie Technik",
+              "details": "NM Senior; offen auch für Junioren",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/hovden2027/program/"
+            }
+          ]
+        },
+        {
+          "date": "2027-04-03",
+          "races": [
+            {
+              "name": "30 km Frauen / 50 km Männer · klassisch",
+              "details": "NM Senior",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/hovden2027/program/"
+            },
+            {
+              "name": "Juniorrennen · klassisch · Massenstart",
+              "details": "7,5–15 km je Altersklasse",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/hovden2027/program/"
+            }
+          ]
+        },
+        {
+          "date": "2027-04-04",
+          "races": [
+            {
+              "name": "Sprintstaffel · freie Technik",
+              "details": "NM Senior; offen auch für Junioren",
+              "sourceUrl": "https://www.skiforbundet.no/arrangement/2026-2027/hovden2027/program/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "euroloppet-yllas-levi-hiihto-2027",
