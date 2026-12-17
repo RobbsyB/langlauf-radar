@@ -865,6 +865,30 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.5024496,
+          49.424971
+        ]
+      },
+      "properties": {
+        "id": "langlaufgebiet-waller",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Waller",
+        "sortOrder": 59,
+        "defaultUrl": "https://www.braunerhirsch.com/langlauf",
+        "sources": [
+          {
+            "url": "https://www.braunerhirsch.com/langlauf",
+            "tier": 1,
+            "label": "Langlaufen Waller"
+          }
+        ]
+      }
     }
   ]
 }

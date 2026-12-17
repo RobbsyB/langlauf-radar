@@ -1546,6 +1546,99 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.44814935173332,
+          47.10434473059122
+        ]
+      },
+      "properties": {
+        "id": "wipptal",
+        "featureType": "resort",
+        "name": "Langlaufregion Wipptal",
+        "sortOrder": 41,
+        "defaultUrl": "https://www.wipptal.at/langlaufen",
+        "sources": [
+          {
+            "url": "https://www.wipptal.at/langlaufen",
+            "tier": 1,
+            "label": "Langlaufen im Wipptal"
+          },
+          {
+            "url": "https://maps.wipptal.at/v2/de/gdi_winter/2d/-1/category/10/47.10434473059122/11.44814935173332/18367/-1/",
+            "tier": 1,
+            "label": "Wipptal Loipenkarte",
+            "requiresBrowser": true,
+            "resortIds": [
+              "wipptal"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.3443973,
+          48.1726722
+        ]
+      },
+      "properties": {
+        "id": "mettmach",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Mettmach",
+        "sortOrder": 42,
+        "defaultUrl": "https://www.bergfex.at/oberoesterreich/langlaufen/mettmach/",
+        "sources": [
+          {
+            "url": "https://www.bergfex.at/oberoesterreich/langlaufen/mettmach/",
+            "tier": 2,
+            "label": "Bergfex Mettmach",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.facebook.com/profile.php?id=100063233620505",
+            "tier": 2,
+            "label": "Mettmach Facebook",
+            "requiresBrowser": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9084872,
+          47.5746261
+        ]
+      },
+      "properties": {
+        "id": "wechsel-panoramaloipe",
+        "featureType": "resort",
+        "name": "Wechsel Panoramaloipe",
+        "sortOrder": 43,
+        "defaultUrl": "https://www.loipeninfo.at/",
+        "sources": [
+          {
+            "url": "https://www.loipeninfo.at/",
+            "tier": 2,
+            "label": "Wechsel Panoramaloipe"
+          },
+          {
+            "url": "https://www.loipeninfo.at/loipen/",
+            "tier": 2,
+            "label": "Loipen am Wechsel"
+          }
+        ]
+      }
     }
   ]
 }
