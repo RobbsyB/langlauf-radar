@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "17.12.2026, 10:46 Uhr",
-  "changesSummary": "17.12.2026: 7 aktuelle Loipenberichte übernommen; 3 Gebiete ohne verifizierten Saisonstatus.",
+  "lastUpdated": "17.12.2026, 10:56 Uhr",
+  "changesSummary": "Statusprüfung für 8 italienische Gebiete aktualisiert; bei 2 Gebieten kein verlässliches Saison-Update.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -1309,7 +1309,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Höhenloipe Platschjoch (14,9 km) geöffnet; Talloipe Ratschingstal (8 km) geschlossen.",
+      "details": "Höhenloipe Platschjoch (14,9 km) geöffnet; Talloipe Ratschingstal (8 km) gesperrt.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1319,8 +1319,8 @@
       "sourceName": "Ratschings",
       "sourceUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T19:40:20Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 20:40 Uhr"
+      "checkedAt": "2026-12-17T09:41:30Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:41 Uhr"
     },
     {
       "id": "groeden-wolkenstein",
@@ -1330,8 +1330,8 @@
       "displayOrder": 61,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet / gespurt",
-      "details": "Übungsloipe grün mit 1 km geöffnet; vier weitere Wolkensteiner Runden geschlossen.",
+      "status": "Teilweise geöffnet",
+      "details": "Übungsloipe grün (1 km) geöffnet; Rundloipe grün (1 km), Rundloipe blau (3 km), Rundloipe rot (5 km) und Pra da Rì (10 km) geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1341,8 +1341,8 @@
       "sourceName": "Val Gardena",
       "sourceUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T19:53:41Z",
-      "checkedAtDisplay": "Geprüft 16.12.2026, 20:53 Uhr"
+      "checkedAt": "2026-12-17T09:38:10Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:38 Uhr"
     },
     {
       "id": "passo-rolle-san-martino",
@@ -1352,7 +1352,7 @@
       "displayOrder": 62,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet / gespurt",
+      "status": "Teilweise geöffnet",
       "details": "Passo Rolle: 1,5 von 2 km geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
@@ -1363,8 +1363,8 @@
       "sourceName": "San Martino",
       "sourceUrl": "https://www.sanmartino.com/it/cosa-fare/skiarea/sci-nordico",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T19:53:41Z",
-      "checkedAtDisplay": "Geprüft 16.12.2026, 20:53 Uhr"
+      "checkedAt": "2026-12-17T09:42:00Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:42 Uhr"
     },
     {
       "id": "livigno",
@@ -1375,7 +1375,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "11 von 32 km verfügbar; Zone 1, beide technischen Herbstringe und Zone 3 geöffnet; Zone 2, Zone 4 und Church Pemont geschlossen.",
+      "details": "11 von 32 km verfügbar; Zone 1 Centro/Teola/San Rocco, Anello tecnico autunnale (beide Ringe) und Zone 3 Li Mina/Hotel Forcola geöffnet; Zone 2 Florin/Palipert/Li Mina, Zone 4 Hotel Forcola/Alpe Vago und Zona Chiesa Pemont geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1385,8 +1385,8 @@
       "sourceName": "Livigno",
       "sourceUrl": "https://www.livigno.eu/sci-fondo",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T19:40:20Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 20:40 Uhr"
+      "checkedAt": "2026-12-17T09:38:10Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:38 Uhr"
     },
     {
       "id": "santa-caterina-valfurva",
@@ -1396,8 +1396,8 @@
       "displayOrder": 64,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Geöffnet / gespurt",
-      "details": "6 km touristische Loipe geöffnet; 4 km Wettkampfloipe geöffnet.",
+      "status": "Geöffnet",
+      "details": "S. Caterina Valfurva: touristischer Rundkurs (6 km) und Rennstrecke (4 km) geöffnet; aktuelle Saisonmeldung nennt zusätzlich einen 1,8-km-Ring.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1407,8 +1407,8 @@
       "sourceName": "Bormio",
       "sourceUrl": "https://www.bormio.eu/it/cosa-fare/ski/sci-fondo",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T19:53:41Z",
-      "checkedAtDisplay": "Geprüft 16.12.2026, 20:53 Uhr"
+      "checkedAt": "2026-12-17T09:38:10Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:38 Uhr"
     },
     {
       "id": "cogne",
@@ -1418,8 +1418,8 @@
       "displayOrder": 65,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet / gespurt",
-      "details": "Cogne Anello 1,5 km geöffnet; Lillaz Anello 1,5 km geöffnet.",
+      "status": "Teilweise geöffnet",
+      "details": "Cogne (1,5 km) und Lillaz (1,5 km) geöffnet; weitere aufgeführte Runden in Cogne, Lillaz, Epinel und Valnontey geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1429,8 +1429,8 @@
       "sourceName": "Cogne",
       "sourceUrl": "https://www.visitcogne.it/outdoor/sci-nordico-nella-valle-di-cogne/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T19:53:41Z",
-      "checkedAtDisplay": "Geprüft 16.12.2026, 20:53 Uhr"
+      "checkedAt": "2026-12-17T09:38:10Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:38 Uhr"
     },
     {
       "id": "arena-paruzzi-tarvisio",
@@ -1438,21 +1438,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 66,
-      "ampel": "orange",
+      "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise gespurt",
       "details": "Arena Paruzzi: 3,5 von 10 km präpariert.",
-      "updated": "10.12.2026",
-      "updatedDisplay": "10.12.2026",
-      "updatedCompact": "10.12, 2026",
-      "freshnessLabel": "Tier 1 · älter (≥ 48 h)",
-      "freshnessClass": "freshness-older",
+      "updated": "17.12.2026",
+      "updatedDisplay": "17.12.2026",
+      "updatedCompact": "17.12.",
+      "freshnessLabel": "Tier 1 · heute",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Turismo FVG Infoneve",
       "sourceUrl": "https://www.turismofvg.it/montagna/infoneve?hub=tarvisio&day=today&type=2",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T19:53:41Z",
-      "checkedAtDisplay": "Geprüft 16.12.2026, 20:53 Uhr"
+      "checkedAt": "2026-12-17T09:42:00Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:42 Uhr"
     },
     {
       "id": "englmar",
@@ -1989,7 +1989,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Höhenloipe Plätzwiese (5,7 km) momentan geschlossen; Skiwanderweg Schluderbach–Plätzwiese (7 km) momentan geschlossen.",
+      "details": "Höhenloipe Plätzwiese (5,7 km) und Skiwanderweg Schluderbach–Plätzwiese (7 km) momentan geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1999,8 +1999,8 @@
       "sourceName": "Dolomiti NordicSki",
       "sourceUrl": "https://www.dolomitinordicski.com/de/loipen?region=6",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T19:53:41Z",
-      "checkedAtDisplay": "Geprüft 16.12.2026, 20:53 Uhr"
+      "checkedAt": "2026-12-17T09:39:00Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:39 Uhr"
     },
     {
       "id": "lappersdorf",
