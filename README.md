@@ -1,6 +1,6 @@
 # Langlauf-Radar
 
-Das Langlauf-Radar bündelt Informationen zu Langlaufgebieten in einer interaktiven Karte und Liste. Diese Roadmap sammelt mögliche nächste Ausbauschritte.
+Das Langlauf-Radar bündelt Informationen zu Langlaufgebieten in einer interaktiven Karte und Liste. Diese Roadmap sammelt geplante und umgesetzte Ausbauschritte.
 
 ## Geplante Features
 
@@ -28,7 +28,9 @@ Die Karte zeigt anhand der gemeldeten Präparierungsdaten, welche Loipen frisch 
 ### 8. Mehrsprachige Oberfläche
 Die Oberfläche soll neben Deutsch auch auf Englisch, Italienisch und Französisch verfügbar sein. Die gewünschte Sprache lässt sich auf der Website auswählen.
 
-### 9. Veranstaltungskalender mit Monatsauswahl
+## Umgesetzte Features
+
+### Veranstaltungskalender mit Monatsauswahl (umgesetzt)
 Eine laufend aktualisierte Übersicht zeigt die Termine des ausgewählten Saisonmonats im Langlauf und verwandten Wintersportarten. Die Karte springt beim Monatswechsel nicht auf einen anderen Ausschnitt. Auf dem Handy bleiben Popups kompakt; die ausführliche Liste der Renntage wird dort ausgeblendet.
 
 - **Langlauf:** Langlauf-Weltcup, Ski Classics und Tour de Ski
