@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "17.12.2026, 20:33 Uhr",
-  "changesSummary": "Lungau-Status aktualisiert: sieben Orte mit gemeldeter Öffnung/Schließung, drei ohne lokale Angabe.",
+  "lastUpdated": "17.12.2026, 20:34 Uhr",
+  "changesSummary": "Lungau-Ortsstatus getrennt aktualisiert; Vallée de Joux geschlossen, Gadmen teilweise geöffnet.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -714,8 +714,8 @@
       "displayOrder": 33,
       "ampel": "green",
       "sourceTier": 1,
-      "status": "Geöffnet",
-      "details": "Höhenloipe Preber: 10 km klassisch und 5 km skating gespurt.",
+      "status": "Geöffnet / gespurt",
+      "details": "01 – Höhenloipe Preber (Tamsweg): 10 von 10 km klassisch und 5 von 5 km skating gespurt.",
       "updated": "17.12.2026, 08:11 Uhr",
       "updatedDisplay": "17.12.2026, 08:11 Uhr",
       "updatedCompact": "17.12., 08:11",
@@ -725,8 +725,8 @@
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T10:44:15+01:00",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 10:44 Uhr"
+      "checkedAt": "2026-12-17T19:30:39Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 20:30 Uhr"
     },
     {
       "id": "hoehenloipe-lignitz",
@@ -736,8 +736,8 @@
       "displayOrder": 34,
       "ampel": "green",
       "sourceTier": 1,
-      "status": "Geöffnet",
-      "details": "Beschneite Höhenloipe Lignitz: 7 von 7 km gespurt.",
+      "status": "Geöffnet / gespurt",
+      "details": "02 – Beschneite Höhenloipe Lignitz in Mariapfarr: 7 von 7 km geöffnet/gespurt.",
       "updated": "17.12.2026, 08:11 Uhr",
       "updatedDisplay": "17.12.2026, 08:11 Uhr",
       "updatedCompact": "17.12., 08:11",
@@ -747,8 +747,8 @@
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T10:44:15+01:00",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 10:44 Uhr"
+      "checkedAt": "2026-12-17T19:30:39Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 20:30 Uhr"
     },
     {
       "id": "sankt-andrae-im-lungau",
@@ -847,7 +847,7 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet / gespurt",
-      "details": "Hundsfeldloipe und Weltcuploipe jeweils 6/6 km geöffnet.",
+      "details": "14 – Hundsfeldloipe und 15 – Weltcuploipe: jeweils 6 von 6 km klassisch und skating geöffnet/gespurt.",
       "updated": "17.12.2026, 08:30 Uhr",
       "updatedDisplay": "17.12.2026, 08:30 Uhr",
       "updatedCompact": "17.12., 08:30",
@@ -857,8 +857,8 @@
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:26:00Z",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 10:26 Uhr"
+      "checkedAt": "2026-12-17T19:30:39Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 20:30 Uhr"
     },
     {
       "id": "untertauern",
@@ -868,8 +868,8 @@
       "displayOrder": 40,
       "ampel": "green",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet / gespurt",
-      "details": "Gnadenalmloipe 20/20 km geöffnet; Taurachloipe (12 km) geschlossen.",
+      "status": "Teilweise geöffnet",
+      "details": "16 – Gnadenalmloipe: 20 von 20 km geöffnet; 17 – Taurachloipe: geschlossen, 12 km.",
       "updated": "17.12.2026, 08:30 Uhr",
       "updatedDisplay": "17.12.2026, 08:30 Uhr",
       "updatedCompact": "17.12., 08:30",
@@ -879,8 +879,8 @@
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:26:00Z",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 10:26 Uhr"
+      "checkedAt": "2026-12-17T19:30:39Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 20:30 Uhr"
     },
     {
       "id": "engadin-st-moritz",
@@ -1221,7 +1221,7 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Klassik 10/16 km und Skating 15/20 km offen (Zustand gut); Nachtloipe 7/7 km offen.",
+      "details": "Update 17.12.2026, 07:56 Uhr: 15 von 20 km Skating und 10 von 16 km klassisch geöffnet; Nachtloipe 7 von 7 km geöffnet.",
       "updated": "17.12.2026, 07:56 Uhr",
       "updatedDisplay": "17.12.2026, 07:56 Uhr",
       "updatedCompact": "17.12., 07:56",
@@ -1231,8 +1231,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/BernRegion/Gadmen-275",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:31:24Z",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 10:31 Uhr"
+      "checkedAt": "2026-12-17T19:12:21Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 20:12 Uhr"
     },
     {
       "id": "nordic-arena-toblach",
@@ -1815,7 +1815,7 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "13 – Loipe Zederhaus geschlossen; 8 km.",
+      "details": "13 – Loipe Zederhaus (Naturparkgemeinde), 8 km: geschlossen.",
       "updated": "17.12.2026, 08:11 Uhr",
       "updatedDisplay": "17.12.2026, 08:11 Uhr",
       "updatedCompact": "17.12., 08:11",
@@ -1825,8 +1825,8 @@
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:26:00Z",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 10:26 Uhr"
+      "checkedAt": "2026-12-17T19:30:39Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 20:30 Uhr"
     },
     {
       "id": "lessach",
@@ -1903,7 +1903,7 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "10-8 – Murtalloipe (Unternberg) geschlossen; 2 km.",
+      "details": "10-8 – Murtalloipe (Unternberg), 2 km: geschlossen.",
       "updated": "17.12.2026, 08:11 Uhr",
       "updatedDisplay": "17.12.2026, 08:11 Uhr",
       "updatedCompact": "17.12., 08:11",
@@ -1913,8 +1913,8 @@
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:26:00Z",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 10:26 Uhr"
+      "checkedAt": "2026-12-17T19:30:39Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 20:30 Uhr"
     },
     {
       "id": "tweng",
@@ -1925,7 +1925,7 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "12 – Twenger Au & Lantschfeld Loipe geschlossen; 23 km.",
+      "details": "12 – Twenger Au & Lantschfeld Loipe, 23 km: geschlossen.",
       "updated": "17.12.2026, 08:30 Uhr",
       "updatedDisplay": "17.12.2026, 08:30 Uhr",
       "updatedCompact": "17.12., 08:30",
@@ -1935,8 +1935,8 @@
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:26:00Z",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 10:26 Uhr"
+      "checkedAt": "2026-12-17T19:30:39Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 20:30 Uhr"
     },
     {
       "id": "schwedentritt-einsiedeln",
@@ -1991,18 +1991,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Loipenbericht 14.12.2026: Klassik und Skating geschlossen; Combe des Amburnex–Le Marchairuz 0/69 km offen.",
-      "updated": "14.12.2026, 07:38 Uhr",
-      "updatedDisplay": "14.12.2026, 07:38 Uhr",
-      "updatedCompact": "14.12., 07:38",
-      "freshnessLabel": "Tier 1 · älter als 48 h",
-      "freshnessClass": "freshness-older",
-      "lastSnowfall": "11.12.2026",
+      "details": "Update 17.12.2026, 17:31 Uhr: klassisch und skating geschlossen. Alle gelisteten Loipen in den fünf Teilgebieten sind geschlossen (je Gruppe 0 km offen).",
+      "updated": "17.12.2026, 17:31 Uhr",
+      "updatedDisplay": "17.12.2026, 17:31 Uhr",
+      "updatedCompact": "17.12., 17:31",
+      "freshnessLabel": "Tier 1 · heute 17:31 Uhr",
+      "freshnessClass": "freshness-current",
+      "lastSnowfall": "",
       "sourceName": "Vallée de Joux",
       "sourceUrl": "https://www.myvalleedejoux.ch/info-neige-et-etat-des-pistes/#Bloc-ski-de-fond",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:24:21Z",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 10:24 Uhr"
+      "checkedAt": "2026-12-17T19:12:21Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 20:12 Uhr"
     },
     {
       "id": "plaetzwiese-prags",
