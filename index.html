@@ -839,7 +839,9 @@
     webcamToggleButton.setAttribute('aria-pressed', String(webcamsEnabled));
     function safeHttpUrl(value) {
       try {
-        const url = new URL(String(value || ''), window.location.href);
+        const candidate = String(value ?? '').trim();
+        if (!candidate) return '';
+        const url = new URL(candidate, window.location.href);
         return ['http:', 'https:'].includes(url.protocol) ? url.href : '';
       } catch {
         return '';
