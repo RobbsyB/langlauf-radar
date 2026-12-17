@@ -1452,7 +1452,10 @@
               const raceNameMarkup = raceSourceUrl
                 ? `<a href="${escapeHtml(raceSourceUrl)}" target="_blank" rel="noopener noreferrer">${raceName}</a>`
                 : raceName;
-              return `<li class="event-popup-race">${race.time ? `<span class="event-popup-race-time">${escapeHtml(race.time)} Uhr · </span>` : ''}${raceNameMarkup}${race.details ? ` · ${escapeHtml(race.details)}` : ''}</li>`;
+              const raceSeries = Array.isArray(race.seriesIds)
+                ? [...new Set(race.seriesIds)].map(id => eventSeries[id]?.label).filter(Boolean).join(' · ')
+                : '';
+              return `<li class="event-popup-race">${race.time ? `<span class="event-popup-race-time">${escapeHtml(race.time)} Uhr · </span>` : ''}${raceNameMarkup}${race.details ? ` · ${escapeHtml(race.details)}` : ''}${raceSeries ? ` · ${escapeHtml(raceSeries)}` : ''}</li>`;
             }).join('')}</ul>`
           : '<ul class="event-popup-race-list"><li class="event-popup-race">Tagesprogramm noch nicht veröffentlicht</li></ul>';
         return `<li class="event-popup-day"><strong class="event-popup-day-date">${escapeHtml(eventDayLabel(day.date))}</strong>${raceRows}</li>`;

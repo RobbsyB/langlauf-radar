@@ -1259,20 +1259,47 @@
         "euroloppet"
       ],
       "startDate": "2027-01-09",
-      "endDate": "2027-01-09",
+      "endDate": "2027-01-10",
       "timeZone": "Europe/Paris",
       "venue": "Bessans, Frankreich",
       "lat": 45.3205925,
       "lng": 6.9940386,
       "locationPrecision": "town",
-      "sourceUrl": "https://skiclassics.com/events/challengers/marathon-international-de-bessans/",
+      "sourceUrl": "https://www.euroloppet.com/en/event/marathon-de-bessans-1/",
       "raceDays": [
         {
           "date": "2027-01-09",
           "races": [
             {
-              "name": "30 km · klassisch",
-              "details": "Ski Classics Challenger · Worldloppet · Euroloppet"
+              "name": "15 km klassisch",
+              "details": "Saturday Classic Day",
+              "seriesIds": [
+                "worldloppet",
+                "euroloppet"
+              ]
+            },
+            {
+              "name": "30 km klassisch",
+              "details": "Saturday Classic Day · Ski Classics Challenger",
+              "seriesIds": [
+                "worldloppet",
+                "euroloppet",
+                "classics"
+              ],
+              "sourceUrl": "https://skiclassics.com/events/challengers/marathon-international-de-bessans/"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-10",
+          "races": [
+            {
+              "name": "Sunday Freestyle Day",
+              "details": "23 km / 42 km Freistil · Just for Fun",
+              "seriesIds": [
+                "worldloppet",
+                "euroloppet"
+              ]
             }
           ]
         }
@@ -1417,6 +1444,33 @@
       "id": "nc-otepaa"
     },
     {
+      "id": "euroloppet-dachsteinlauf-2027",
+      "title": "Dachsteinlauf",
+      "seriesId": "euroloppet",
+      "startDate": "2027-01-15",
+      "endDate": "2027-01-17",
+      "timeZone": "Europe/Vienna",
+      "venue": "Ramsau am Dachstein, Österreich",
+      "lat": 47.4217532,
+      "lng": 13.6531171,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.euroloppet.com/en/event/dachsteinlauf-2026-en/",
+      "raceDays": [
+        {
+          "date": "2027-01-15",
+          "races": []
+        },
+        {
+          "date": "2027-01-16",
+          "races": []
+        },
+        {
+          "date": "2027-01-17",
+          "races": []
+        }
+      ]
+    },
+    {
       "seriesId": "classics",
       "lng": 9.9,
       "endDate": "2027-01-16",
@@ -1445,7 +1499,7 @@
           "races": []
         }
       ],
-      "lat": 61.0,
+      "lat": 61,
       "seriesId": "classics",
       "venue": "Mora, Schweden",
       "timeZone": "Europe/Stockholm",
@@ -1453,6 +1507,29 @@
       "id": "moraloppet",
       "sourceUrl": "https://skiclassics.com/events/",
       "title": "Moraloppet"
+    },
+    {
+      "id": "euroloppet-sumavsky-skimaraton-2027",
+      "title": "Šumavský skimaraton",
+      "seriesId": "euroloppet",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-17",
+      "timeZone": "Europe/Prague",
+      "venue": "Kvilda, Tschechien",
+      "lat": 49.0192277,
+      "lng": 13.5792699,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.euroloppet.com/en/event/sumavsky-skimarathon-1/",
+      "raceDays": [
+        {
+          "date": "2027-01-16",
+          "races": []
+        },
+        {
+          "date": "2027-01-17",
+          "races": []
+        }
+      ]
     },
     {
       "lat": 46.49,
@@ -1636,22 +1713,47 @@
     },
     {
       "endDate": "2027-01-24",
-      "startDate": "2027-01-24",
+      "startDate": "2027-01-23",
       "lng": 13.1,
       "raceDays": [
         {
+          "date": "2027-01-23",
+          "races": [
+            {
+              "name": "Sparkassen Jet · Skating",
+              "details": "22 km / 42 km Freistil",
+              "seriesIds": [
+                "euroloppet"
+              ],
+              "sourceUrl": "https://www.skadi-loppet.de/de/Programm"
+            }
+          ]
+        },
+        {
           "date": "2027-01-24",
-          "races": []
+          "races": [
+            {
+              "name": "SUBARU Skadi Loppet · Classic",
+              "details": "22 km / 42 km klassisch",
+              "seriesIds": [
+                "euroloppet",
+                "classics"
+              ],
+              "sourceUrl": "https://www.skadi-loppet.de/de/Programm"
+            }
+          ]
         }
       ],
       "lat": 49.07,
-      "seriesId": "classics",
       "venue": "Bodenmais, Deutschland",
       "timeZone": "Europe/Berlin",
       "locationPrecision": "town",
       "id": "subaru-skadi-loppet",
-      "sourceUrl": "https://skiclassics.com/events/",
-      "title": "Subaru Skadi Loppet"
+      "sourceUrl": "https://www.euroloppet.com/en/event/skadi-loppet-1-2/",
+      "title": "Subaru Skadi Loppet",
+      "seriesIds": [
+        "euroloppet"
+      ]
     },
     {
       "seriesId": "nordic",
@@ -1748,6 +1850,25 @@
       "id": "marcialonga",
       "sourceUrl": "https://skiclassics.com/events/",
       "title": "Marcialonga"
+    },
+    {
+      "id": "euroloppet-planica-ski-marathon-2027",
+      "title": "Planica Ski Marathon",
+      "seriesId": "euroloppet",
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "timeZone": "Europe/Ljubljana",
+      "venue": "Nordic Centre Planica, Slowenien",
+      "lat": 46.4770755,
+      "lng": 13.7249258,
+      "locationPrecision": "venue",
+      "sourceUrl": "https://www.euroloppet.com/en/event/planicaskimarathon_en/",
+      "raceDays": [
+        {
+          "date": "2027-01-31",
+          "races": []
+        }
+      ]
     },
     {
       "seriesId": "ibu",
@@ -1889,6 +2010,29 @@
       "lng": 13.41,
       "startDate": "2027-02-06",
       "id": "vastgotaloppet-skate"
+    },
+    {
+      "id": "euroloppet-biela-stopa-2027",
+      "title": "Biela Stopa",
+      "seriesId": "euroloppet",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-07",
+      "timeZone": "Europe/Bratislava",
+      "venue": "Kremnica, Slowakei",
+      "lat": 48.7042133,
+      "lng": 18.9174851,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.euroloppet.com/en/event/biela-stopa-1/",
+      "raceDays": [
+        {
+          "date": "2027-02-06",
+          "races": []
+        },
+        {
+          "date": "2027-02-07",
+          "races": []
+        }
+      ]
     },
     {
       "endDate": "2027-02-07",
@@ -2280,17 +2424,30 @@
       "raceDays": [
         {
           "date": "2027-02-20",
-          "races": []
+          "races": [
+            {
+              "name": "Gsieser Tal Lauf",
+              "details": "30 km / 42 km klassisch",
+              "seriesIds": [
+                "euroloppet",
+                "classics"
+              ],
+              "sourceUrl": "https://www.skiclassics.com/events/"
+            }
+          ]
         }
       ],
       "lat": 46.84,
-      "seriesId": "classics",
       "venue": "Santa Maddalena, Italien",
       "timeZone": "Europe/Rome",
       "locationPrecision": "town",
       "id": "gsiesertal-lauf",
-      "sourceUrl": "https://skiclassics.com/events/",
-      "title": "Gsiesertal Lauf"
+      "sourceUrl": "https://www.euroloppet.com/en/event/gsieser-tal-lauf-1/",
+      "title": "Gsiesertal Lauf",
+      "seriesIds": [
+        "euroloppet",
+        "classics"
+      ]
     },
     {
       "endDate": "2027-02-20",
@@ -2352,21 +2509,34 @@
     {
       "lat": 46.84,
       "endDate": "2027-02-21",
-      "seriesId": "classics",
       "title": "Gsiesertal Lauf Skating",
       "raceDays": [
         {
           "date": "2027-02-21",
-          "races": []
+          "races": [
+            {
+              "name": "Gsieser Tal Lauf",
+              "details": "30 km / 42 km freie Technik",
+              "seriesIds": [
+                "euroloppet",
+                "classics"
+              ],
+              "sourceUrl": "https://www.skiclassics.com/events/"
+            }
+          ]
         }
       ],
       "timeZone": "Europe/Rome",
       "venue": "Santa Maddalena, Italien",
-      "sourceUrl": "https://skiclassics.com/events/",
+      "sourceUrl": "https://www.euroloppet.com/en/event/gsieser-tal-lauf-1/",
       "locationPrecision": "town",
       "lng": 12.22,
       "startDate": "2027-02-21",
-      "id": "gsiesertal-skating"
+      "id": "gsiesertal-skating",
+      "seriesIds": [
+        "euroloppet",
+        "classics"
+      ]
     },
     {
       "lat": 60.9,
@@ -2570,6 +2740,29 @@
       "id": "oxberg-mora-sprint-women"
     },
     {
+      "id": "euroloppet-gommerlauf-2027",
+      "title": "Int. Gommerlauf",
+      "seriesId": "euroloppet",
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-28",
+      "timeZone": "Europe/Zurich",
+      "venue": "Nordic Center Goms, Schweiz",
+      "lat": 46.5065607,
+      "lng": 8.3049713,
+      "locationPrecision": "venue",
+      "sourceUrl": "https://www.euroloppet.com/en/event/int-gommerlauf-1/",
+      "raceDays": [
+        {
+          "date": "2027-02-27",
+          "races": []
+        },
+        {
+          "date": "2027-02-28",
+          "races": []
+        }
+      ]
+    },
+    {
       "seriesId": "ibu",
       "lng": 10.7,
       "endDate": "2027-03-04",
@@ -2668,6 +2861,48 @@
       "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63473&seasoncode=2027",
       "title": "Scandinavian Cup · Imatra",
       "id": "scandinavian-imatra"
+    },
+    {
+      "id": "euroloppet-vuokatti-hiihto-2027",
+      "title": "Vuokatti Hiihto",
+      "seriesId": "euroloppet",
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-06",
+      "timeZone": "Europe/Helsinki",
+      "venue": "Vuokatti, Finnland",
+      "lat": 64.1474856,
+      "lng": 28.2739163,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.euroloppet.com/en/event/vuokatti-hiihto-1/",
+      "raceDays": [
+        {
+          "date": "2027-03-06",
+          "races": []
+        }
+      ]
+    },
+    {
+      "id": "euroloppet-ganghoferlauf-2027",
+      "title": "Int. Ganghoferlauf Leutasch",
+      "seriesId": "euroloppet",
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-07",
+      "timeZone": "Europe/Vienna",
+      "venue": "Leutasch-Weidach, Österreich",
+      "lat": 47.3762339,
+      "lng": 11.1702494,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.euroloppet.com/en/event/int-ganghoferlauf-1/",
+      "raceDays": [
+        {
+          "date": "2027-03-06",
+          "races": []
+        },
+        {
+          "date": "2027-03-07",
+          "races": []
+        }
+      ]
     },
     {
       "endDate": "2027-03-07",
@@ -2783,6 +3018,25 @@
       "sourceUrl": "https://www.fis-ski.com/DB/general/event-details.html?sectorcode=CC&eventid=63010&seasoncode=2027",
       "title": "Langlauf-Weltcup · Oslo",
       "id": "wc-oslo"
+    },
+    {
+      "id": "euroloppet-jyvaskyla-ski-marathon-2027",
+      "title": "Jyväskylä Ski Marathon",
+      "seriesId": "euroloppet",
+      "startDate": "2027-03-13",
+      "endDate": "2027-03-13",
+      "timeZone": "Europe/Helsinki",
+      "venue": "Jyväskylä, Finnland",
+      "lat": 62.241672,
+      "lng": 25.7495806,
+      "locationPrecision": "city",
+      "sourceUrl": "https://www.euroloppet.com/en/event/jyvaeskylae-ski-marathon-1/",
+      "raceDays": [
+        {
+          "date": "2027-03-13",
+          "races": []
+        }
+      ]
     },
     {
       "seriesId": "xc",
@@ -2917,6 +3171,29 @@
       "id": "nordenskioldsloppet",
       "sourceUrl": "https://skiclassics.com/events/",
       "title": "Nordenskiöldsloppet"
+    },
+    {
+      "id": "euroloppet-yllas-levi-hiihto-2027",
+      "title": "Ylläs-Levi Hiihto",
+      "seriesId": "euroloppet",
+      "startDate": "2027-04-02",
+      "endDate": "2027-04-03",
+      "timeZone": "Europe/Helsinki",
+      "venue": "Ylläs–Levi, Finnland",
+      "lat": 67.7502205,
+      "lng": 24.59293,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.euroloppet.com/en/event/yllaes-levi-hiihto-fin/",
+      "raceDays": [
+        {
+          "date": "2027-04-02",
+          "races": []
+        },
+        {
+          "date": "2027-04-03",
+          "races": []
+        }
+      ]
     },
     {
       "endDate": "2027-04-03",
