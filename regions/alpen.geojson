@@ -108,8 +108,14 @@
         "featureType": "resort",
         "name": "Nordic Zentrum Oberstdorf",
         "sortOrder": 24,
-        "defaultUrl": "https://www.nordic-zentrum-oberstdorf.de/nordic-active/loipen/",
+        "defaultUrl": "https://www.oberstdorf.de/karte/?d=303",
         "sources": [
+          {
+            "url": "https://www.oberstdorf.de/karte/?d=303",
+            "tier": 1,
+            "label": "Oberstdorf Karte",
+            "requiresBrowser": true
+          },
           {
             "url": "https://www.nordic-zentrum-oberstdorf.de/nordic-active/loipen/",
             "tier": 1,

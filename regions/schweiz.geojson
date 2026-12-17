@@ -208,6 +208,12 @@
             "requiresBrowser": true
           },
           {
+            "url": "https://www.bergfex.ch/berneroberland/langlaufen/engstligenalp/loipen/",
+            "tier": 2,
+            "label": "Bergfex",
+            "requiresBrowser": true
+          },
+          {
             "url": "https://www.openstreetmap.org/?mlat=46.4494571&mlon=7.5651476#map=16/46.4494571/7.5651476",
             "tier": 2,
             "label": "OpenStreetMap"
@@ -304,6 +310,12 @@
             "url": "https://www.lenk-simmental.ch/loipenwelt",
             "tier": 1,
             "label": "Lenk-Simmental"
+          },
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/lenk-im-simmental-94/#langlauf",
+            "tier": 2,
+            "label": "MySwitzerland",
+            "requiresBrowser": true
           },
           {
             "url": "https://www.openstreetmap.org/?mlat=46.4268133&mlon=7.4761954#map=16/46.4268133/7.4761954",
