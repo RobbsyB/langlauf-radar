@@ -225,7 +225,13 @@ for (let index = 0; index < data.loipen.length; index += 1) {
 
   const evidenceText = `${item.status} ${item.details}`.toLocaleLowerCase('de-DE');
   if (item.availability === 'open') {
-    report(!/keine\s+(?:strecke|loipe|loipen)\s+gespurt|\b0\s*\/\s*\d+\s*(?:loipen|strecken)\b|(?:^|[^\d,])0(?:[.,]0+)?\s*km\b|geschlossen|nicht befahrbar/.test(evidenceText), `${label}: open conflicts with an explicit negative/zero/closure statement`);
+    const explicitClosure = /keine\s+(?:strecke|loipe|loipen)\s+gespurt|\b0\s*\/\s*\d+\s*(?:loipen|strecken)\b|geschlossen|nicht befahrbar/.test(evidenceText);
+    const zeroGroomedDistance = /(?:^|[^\d,])0(?:[.,]0+)?\s*km\b/.test(evidenceText);
+    // A resort may report a positive qualitative trail condition while its
+    // separate grooming-distance field is zero. Keep both facts; the explicit
+    // trail condition remains usable unless the report also says closed.
+    const veryGoodTrailCondition = /loipenzustand[^;]{0,24}sehr\s+gut|sehr\s+guter\s+loipenzustand/.test(evidenceText);
+    report(!explicitClosure && (!zeroGroomedDistance || veryGoodTrailCondition), `${label}: open conflicts with an explicit negative/zero/closure statement`);
   }
 
   if (resort) {

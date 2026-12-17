@@ -84,7 +84,14 @@
           {
             "url": "https://www.bayrischzell.de/schneebericht",
             "tier": 1,
-            "label": "Gemeinde Bayrischzell"
+            "label": "Gemeinde Bayrischzell",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.bayrischzell.de/a-kloo-ascher-runde-1",
+            "tier": 1,
+            "label": "Kloo-Ascher Runde",
+            "requiresBrowser": true
           },
           {
             "url": "https://www.snow-online.de/langlauf/bayrischzell.html",
