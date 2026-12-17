@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "16.12.2026, 21:02 Uhr",
-  "changesSummary": "Live-Check: Vier Mittelgebietsloipen ohne verifizierten Status der Wintersaison 2026/27.",
+  "lastUpdated": "17.12.2026, 10:16 Uhr",
+  "changesSummary": "17.12.2026: 3 Liveberichte übernommen; 7 Gebiete ohne verifizierten Saisonstatus.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -12,17 +12,17 @@
       "sourceTier": 1,
       "status": "Geöffnet / gespurt",
       "details": "1.000-m-Runde klassisch und skating gespurt; 30 cm gemessene Schneehöhe.",
-      "updated": "16.12.2026, 17:59 Uhr",
-      "updatedDisplay": "16.12.2026, 17:59 Uhr",
-      "updatedCompact": "16.12., 17:59",
-      "freshnessLabel": "Tier 1 · heute 17:59 Uhr",
+      "updated": "17.12.2026, 09:14 Uhr",
+      "updatedDisplay": "17.12.2026, 09:14 Uhr",
+      "updatedCompact": "17.12., 09:14",
+      "freshnessLabel": "Tier 1 · heute 09:14 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "SC Monte Kaolino",
       "sourceUrl": "https://sc-montekaolino.com/loipeninformation/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T17:11:00Z",
-      "checkedAtDisplay": "Geprüft 16.12.2026, 18:11 Uhr"
+      "checkedAt": "2026-12-17T09:11:14Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:11 Uhr"
     },
     {
       "id": "silberhuette",
@@ -1330,15 +1330,17 @@
       "sourceTier": 1,
       "status": "Geschlossen",
       "details": "Loipenbericht: Betrieb geschlossen; klassisch und skating je 0 km gespurt; alle lokalen Loipen explizit geschlossen.",
-      "updated": "16.12.2026, 14:00 Uhr",
-      "updatedDisplay": "16.12.2026, 14:00 Uhr",
-      "updatedCompact": "16.12., 14:00",
-      "freshnessLabel": "Tier 1 · heute 14:00 Uhr",
+      "updated": "17.12.2026, 08:00 Uhr",
+      "updatedDisplay": "17.12.2026, 08:00 Uhr",
+      "updatedCompact": "17.12., 08:00",
+      "freshnessLabel": "Tier 1 · heute 08:00 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "12.12.2026",
       "sourceName": "Urlaubsregion Englmar",
       "sourceUrl": "https://www.urlaubsregion-sankt-englmar.de/informieren/ferienplanung/schnee-und-loipenbericht.html",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-17T09:11:14Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:11 Uhr"
     },
     {
       "id": "rusel",
@@ -1359,8 +1361,8 @@
       "sourceName": "Ski & Bike",
       "sourceUrl": "https://skiundbike.de",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T17:16:46Z",
-      "checkedAtDisplay": "Geprüft 16.12.2026, 18:16 Uhr"
+      "checkedAt": "2026-12-17T09:11:14Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:11 Uhr"
     },
     {
       "id": "st-oswald-riedlhuette",
