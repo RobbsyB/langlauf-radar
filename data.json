@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "17.12.2026, 14:47 Uhr",
-  "changesSummary": "Korrektur Bayrischzell: Kloo-Ascher Runde mit Loipenzustand sehr gut; Detailseitenprüfung für künftige Scans ergänzt.",
+  "lastUpdated": "17.12.2026, 19:57 Uhr",
+  "changesSummary": "Live-Status geprüft: Rotbühl und Gsiesertal geöffnet; Silberhütte und Isny teilweise geöffnet. Sechs Gebiete ohne aktuellen Saisonbericht.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -12,17 +12,17 @@
       "sourceTier": 1,
       "status": "Geöffnet / gespurt",
       "details": "1.000-m-Runde klassisch und skating gespurt; 30 cm gemessene Schneehöhe.",
-      "updated": "17.12.2026, 09:14 Uhr",
-      "updatedDisplay": "17.12.2026, 09:14 Uhr",
-      "updatedCompact": "17.12., 09:14",
-      "freshnessLabel": "Tier 1 · heute 09:14 Uhr",
+      "updated": "17.12.2026, 19:29 Uhr",
+      "updatedDisplay": "17.12.2026, 19:29 Uhr",
+      "updatedCompact": "17.12., 19:29",
+      "freshnessLabel": "Tier 1 · heute 19:29 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "SC Monte Kaolino",
       "sourceUrl": "https://sc-montekaolino.com/loipeninformation/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:11:14Z",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 10:11 Uhr"
+      "checkedAt": "2026-12-17T18:39:55Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 19:39 Uhr"
     },
     {
       "id": "silberhuette",
@@ -43,8 +43,8 @@
       "sourceName": "SLZ Silberhütte",
       "sourceUrl": "https://www.slz-silberhuette.org/de/loipenstatus/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:15:22Z",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 10:15 Uhr"
+      "checkedAt": "2026-12-17T18:39:55Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 19:39 Uhr"
     },
     {
       "id": "bretterschachten",
@@ -251,18 +251,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Waldloipe (2,0 km) frisch gespurt, Klassik und Skating, Zustand gut; übrige angezeigte Isny-Loipen geschlossen.",
-      "updated": "16.12.2026",
-      "updatedDisplay": "16.12.2026",
-      "updatedCompact": "16.12.",
-      "freshnessLabel": "Tier 1 · gestern",
+      "details": "Waldloipe (2,0 km) gespurt, Klassik und Skating, Zustand gut; der Bericht kennzeichnet die Loipen als teilweise geöffnet.",
+      "updated": "17.12.2026",
+      "updatedDisplay": "17.12.2026",
+      "updatedCompact": "17.12.",
+      "freshnessLabel": "Tier 1 · heute",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Isny Loipenbericht",
       "sourceUrl": "https://www.isny.de/freizeit-urlaub/wintersport/schneehoehen-loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:28:33Z",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 10:28 Uhr"
+      "checkedAt": "2026-12-17T18:50:38Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 19:50 Uhr"
     },
     {
       "id": "graswangtal-ettal-oberammergau",
@@ -1263,7 +1263,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Fünf lokale Routen sind als aktuell geöffnet gelistet: Brückenwirt–St. Magdalena Talschluss (Sonnenseite), Rundkurs St. Magdalena, Hotel Tyrol–Skilift Pichl, Anbindung Taisten an die Gsiesertal-Loipe und Brückenwirt–Untersinnenhof (Schattenseite).",
+      "details": "Aktuell geöffnet: Brückenwirt – St. Magdalena Talschluss (Sonnenseite), Rundkurs St. Magdalena, Hotel Tyrol – Skilift Pichl, Anbindung Taisten an die Gsiesertal-Loipe und Brückenwirt – Untersinnenhof (Schattenseite).",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1273,8 +1273,8 @@
       "sourceName": "Gsiesertal Loipen",
       "sourceUrl": "https://www.gsieser-tal.com/de/aktiv-erleben/langlaufen/loipen.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:38:10Z",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 10:38 Uhr"
+      "checkedAt": "2026-12-17T18:47:07Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 19:47 Uhr"
     },
     {
       "id": "suedtirol-arena-antholzertal",
