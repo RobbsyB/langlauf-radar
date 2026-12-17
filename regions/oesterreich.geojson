@@ -32,6 +32,16 @@
             "tier": 2,
             "label": "OpenStreetMap"
           }
+        ],
+        "webcams": [
+          {
+            "id": "seefeld-dorfplatz",
+            "name": "Seefeld in Tirol, Dorfplatz",
+            "lat": 47.3291666667,
+            "lng": 11.1877777778,
+            "pageUrl": "https://seefeld-dorfplatz.panomax.com/?night=1",
+            "altitudeM": 1180
+          }
         ]
       }
     },
