@@ -211,6 +211,39 @@
       "id": "energamo-lipnolopet"
     },
     {
+      "id": "bkw-swiss-cup-davos-2026",
+      "title": "BKW Swiss Cup · Davos",
+      "seriesId": "swiss",
+      "startDate": "2026-11-21",
+      "endDate": "2026-11-22",
+      "timeZone": "Europe/Zurich",
+      "venue": "Davos, Schweiz",
+      "lat": 46.8027,
+      "lng": 9.836,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/",
+      "raceDays": [
+        {
+          "date": "2026-11-21",
+          "races": [
+            {
+              "name": "Einzelstart",
+              "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-22",
+          "races": [
+            {
+              "name": "Einzelstart",
+              "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "seriesId": "ibu",
       "lng": 12.3,
       "endDate": "2026-11-26",
@@ -421,14 +454,48 @@
       "id": "ibu-hochfilzen"
     },
     {
-      "seriesId": "fesa",
       "lng": 8.24,
-      "endDate": "2026-12-04",
+      "endDate": "2026-12-06",
       "venue": "Goms, Schweiz",
       "raceDays": [
         {
-          "races": [],
-          "date": "2026-12-04"
+          "date": "2026-12-04",
+          "races": [
+            {
+              "name": "Sprint",
+              "seriesIds": [
+                "fesa",
+                "swiss"
+              ],
+              "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "races": [
+            {
+              "name": "Einzelstart",
+              "seriesIds": [
+                "fesa",
+                "swiss"
+              ],
+              "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "races": [
+            {
+              "name": "Einzelstart",
+              "seriesIds": [
+                "fesa",
+                "swiss"
+              ],
+              "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/"
+            }
+          ]
         }
       ],
       "locationPrecision": "town",
@@ -436,8 +503,12 @@
       "startDate": "2026-12-04",
       "lat": 46.46,
       "sourceUrl": "https://www.fesa.ski/en/events",
-      "title": "FESA Alpen Cup Langlauf · Goms",
-      "id": "fesa-goms"
+      "title": "FESA Alpen Cup / BKW Swiss Cup · Goms",
+      "id": "fesa-goms",
+      "seriesIds": [
+        "fesa",
+        "swiss"
+      ]
     },
     {
       "seriesId": "xc",
@@ -891,6 +962,41 @@
             {
               "time": "13:15",
               "name": "Frauen · 4 × 6 km Staffel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bkw-swiss-cup-campra-sm-2027",
+      "title": "BKW Swiss Cup / Schweizer Meisterschaften · Campra",
+      "seriesId": "swiss",
+      "startDate": "2027-01-02",
+      "endDate": "2027-01-03",
+      "timeZone": "Europe/Zurich",
+      "venue": "Campra, Schweiz",
+      "lat": 46.5199778,
+      "lng": 8.8772581,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/",
+      "raceDays": [
+        {
+          "date": "2027-01-02",
+          "races": [
+            {
+              "name": "Sprint",
+              "details": "Schweizer Meisterschaften",
+              "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-03",
+          "races": [
+            {
+              "name": "Massenstart",
+              "details": "Schweizer Meisterschaften",
+              "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/"
             }
           ]
         }
@@ -1963,6 +2069,39 @@
       "title": "Billingens Långlopp"
     },
     {
+      "id": "bkw-swiss-cup-riffenmatt-2027",
+      "title": "BKW Swiss Cup · Riffenmatt/Gantrisch",
+      "seriesId": "swiss",
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-31",
+      "timeZone": "Europe/Zurich",
+      "venue": "Riffenmatt/Gantrisch, Schweiz",
+      "lat": 46.7653088,
+      "lng": 7.3533298,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/",
+      "raceDays": [
+        {
+          "date": "2027-01-30",
+          "races": [
+            {
+              "name": "Sprint",
+              "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-31",
+          "races": [
+            {
+              "name": "Massenstart",
+              "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "endDate": "2027-01-31",
       "startDate": "2027-01-31",
       "lng": 11.46,
@@ -2689,6 +2828,39 @@
       "title": "Holmenkollmarsjen"
     },
     {
+      "id": "bkw-swiss-cup-sedrun-2027",
+      "title": "BKW Swiss Cup · Sedrun",
+      "seriesId": "swiss",
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-21",
+      "timeZone": "Europe/Zurich",
+      "venue": "Sedrun, Schweiz",
+      "lat": 46.6809591,
+      "lng": 8.7762198,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/",
+      "raceDays": [
+        {
+          "date": "2027-02-20",
+          "races": [
+            {
+              "name": "Einzelstart",
+              "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/"
+            }
+          ]
+        },
+        {
+          "date": "2027-02-21",
+          "races": [
+            {
+              "name": "Verfolgungsstart mit Pause",
+              "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "endDate": "2027-02-21",
       "startDate": "2027-02-21",
       "lng": 16.78,
@@ -3125,6 +3297,39 @@
       ]
     },
     {
+      "id": "bkw-swiss-cup-campra-march-2027",
+      "title": "BKW Swiss Cup · Campra",
+      "seriesId": "swiss",
+      "startDate": "2027-03-06",
+      "endDate": "2027-03-07",
+      "timeZone": "Europe/Zurich",
+      "venue": "Campra, Schweiz",
+      "lat": 46.5199778,
+      "lng": 8.8772581,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/",
+      "raceDays": [
+        {
+          "date": "2027-03-06",
+          "races": [
+            {
+              "name": "Sprint",
+              "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/"
+            }
+          ]
+        },
+        {
+          "date": "2027-03-07",
+          "races": [
+            {
+              "name": "Massenstart",
+              "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "endDate": "2027-03-07",
       "startDate": "2027-03-07",
       "lng": 13.27,
@@ -3391,6 +3596,30 @@
       "id": "nordenskioldsloppet",
       "sourceUrl": "https://skiclassics.com/events/",
       "title": "Nordenskiöldsloppet"
+    },
+    {
+      "id": "bkw-swiss-cup-langis-2027",
+      "title": "BKW Swiss Cup · Langis",
+      "seriesId": "swiss",
+      "startDate": "2027-03-27",
+      "endDate": "2027-03-27",
+      "timeZone": "Europe/Zurich",
+      "venue": "Langis, Schweiz",
+      "lat": 46.8929885,
+      "lng": 8.1252606,
+      "locationPrecision": "town",
+      "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/",
+      "raceDays": [
+        {
+          "date": "2027-03-27",
+          "races": [
+            {
+              "name": "Sprint",
+              "sourceUrl": "https://www.swiss-ski.ch/langlauf/termine/"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "norges-cup-hovden-2027",
