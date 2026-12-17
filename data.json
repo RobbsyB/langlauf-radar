@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "17.12.2026, 11:00 Uhr",
-  "changesSummary": "Statusprüfung für 8 Gebiete in Italien und Österreich aktualisiert; bei 2 Gebieten kein verlässliches Saison-Update.",
+  "lastUpdated": "17.12.2026, 11:05 Uhr",
+  "changesSummary": "Statusprüfung für zehn österreichische Gebiete aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -275,7 +275,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "18 von 25 Loipen in Ramsau am Dachstein geöffnet oder teilweise geöffnet; vier markierte Loipen sind teilweise geöffnet, mehrere geschlossen.",
+      "details": "18 von 25 Loipen der Region Ramsau geöffnet oder teilweise geöffnet; zugleich lokale Strecken geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -285,8 +285,8 @@
       "sourceName": "Ramsau Loipenbericht",
       "sourceUrl": "https://www.schladming-dachstein.at/de/aktivitaeten/langlaufen/geoeffnete-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T18:18:08Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 19:18 Uhr"
+      "checkedAt": "2026-12-17T10:01:58.252Z",
+      "checkedAtDisplay": "Geprüft: 17.12.2026 11:01"
     },
     {
       "id": "achensee",
@@ -297,18 +297,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "4 von 24 Loipen geöffnet; offene Routen in Pertisau, übrige gezeigte Ortsteile geschlossen.",
-      "updated": "16.12.2026, 19:16 Uhr",
-      "updatedDisplay": "16.12.2026, 19:16 Uhr",
-      "updatedCompact": "16.12., 19:16",
+      "details": "Pertisau-Loipen geöffnet; Achenkirch 0/4 und Maurach 0/6.",
+      "updated": "17.12.2026, 10:16 Uhr",
+      "updatedDisplay": "17.12.2026, 10:16 Uhr",
+      "updatedCompact": "17.12.10:16",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Achensee",
       "sourceUrl": "https://www.achensee.com/de/live/schneebericht/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T18:23:30Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 19:23 Uhr"
+      "checkedAt": "2026-12-17T10:01:58.252Z",
+      "checkedAtDisplay": "Geprüft: 17.12.2026 11:01"
     },
     {
       "id": "tannheimer-tal",
@@ -319,7 +319,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Skating 1/21 (1,3/105,1 km) und klassisch 1/20 (1,3/100,1 km); übrige Loipen geschlossen.",
+      "details": "Skating 1/21 (1,3/105,1 km) und klassisch 1/20 (1,3/100,1 km) offen; übrige Loipen geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -329,8 +329,8 @@
       "sourceName": "Tannheimer Loipen",
       "sourceUrl": "https://www.tannheimertal.com/de/erleben/winter/langlaufen/geoeffnete-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T18:23:30Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 19:23 Uhr"
+      "checkedAt": "2026-12-17T10:01:58.252Z",
+      "checkedAtDisplay": "Geprüft: 17.12.2026 11:01"
     },
     {
       "id": "koasalauf-st-johann-tirol",
@@ -341,7 +341,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Drei lokale Routen geöffnet (Höhenloipe Gasteig, Kramerhofloipe, Lärchenhofloipe); weitere lokale Routen in St. Johann, Oberndorf, Kirchdorf und Erpfendorf gesperrt.",
+      "details": "Kirchdorf und Erpfendorf: vier benannte Loipen offen; weitere lokale Routen geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -351,8 +351,8 @@
       "sourceName": "St. Johann Loipen",
       "sourceUrl": "https://www.kitzbueheler-alpen.com/de/stjo/aktuelles/loipen-status.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T18:23:30Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 19:23 Uhr"
+      "checkedAt": "2026-12-17T10:01:58.252Z",
+      "checkedAtDisplay": "Geprüft: 17.12.2026 11:01"
     },
     {
       "id": "pillerseetal",
@@ -363,7 +363,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Mehrere lokale Routen in Hochfilzen, St. Ulrich, St. Jakob und Fieberbrunn geöffnet; Fieberbrunn teilweise/offene und gesperrte Abschnitte; Waidring-Routen gesperrt.",
+      "details": "Hochfilzen, St. Ulrich und St. Jakob offen; Fieberbrunn gemischt; Waidring geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -373,8 +373,8 @@
       "sourceName": "Pillerseetal Loipen",
       "sourceUrl": "https://www.kitzbueheler-alpen.com/de/pital/aktuelles/loipen-status.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T18:23:30Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 19:23 Uhr"
+      "checkedAt": "2026-12-17T10:01:58.252Z",
+      "checkedAtDisplay": "Geprüft: 17.12.2026 11:01"
     },
     {
       "id": "niederthai",
@@ -385,7 +385,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Region Umhausen–Niederthai: 6,6 von 14,3 km geöffnet; aktueller Regionsstatus zeigt auch nicht geöffnete Strecken.",
+      "details": "Umhausen–Niederthai: 6,6 von 14,3 km geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -395,8 +395,8 @@
       "sourceName": "Ötztal",
       "sourceUrl": "https://www.oetztal.com/de/live-infos/loipenstatus",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T18:23:30Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 19:23 Uhr"
+      "checkedAt": "2026-12-17T10:01:58.252Z",
+      "checkedAtDisplay": "Geprüft: 17.12.2026 11:01"
     },
     {
       "id": "galtuer-paznaun",
@@ -407,18 +407,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Alle 11 lokal benannten Galtür-Loipen sind geöffnet; Loipen von Ischgl, Samnaun und Silvretta-Bielerhöhe sind nicht Teil dieser Gebietsmeldung.",
-      "updated": "16.12.2026, 19:20 Uhr",
-      "updatedDisplay": "16.12.2026, 19:20 Uhr",
-      "updatedCompact": "16.12., 19:20",
+      "details": "Alle lokal benannten Galtür-Loipen geöffnet; Stand 17.12.2026, 10:35 Uhr.",
+      "updated": "17.12.2026, 10:35 Uhr",
+      "updatedDisplay": "17.12.2026, 10:35 Uhr",
+      "updatedCompact": "17.12.10:35",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Galtür Loipenstatus",
       "sourceUrl": "https://www.galtuer.com/de/winter/skigebiet-silvapark/geoeffnete-anlagen?type=cross-country",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T18:23:30Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 19:23 Uhr"
+      "checkedAt": "2026-12-17T10:01:58.252Z",
+      "checkedAtDisplay": "Geprüft: 17.12.2026 11:01"
     },
     {
       "id": "nauders-reschenpass",
@@ -429,7 +429,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "7 von 10 lokalen Routen geöffnet; Moasloipe und beschneite Reschenloipe in Vorbereitung; Reschenloipe zum Reschensee geschlossen. Die separat gelistete Höhenloipe Langtaufers wurde dem benachbarten Resort zugeordnet.",
+      "details": "Lokale Loipen offen, zwei in Vorbereitung, Reschenloipe zum Reschensee geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -439,8 +439,8 @@
       "sourceName": "Nauders",
       "sourceUrl": "https://www.nauders.com/en/Your-Nauders/In-Winter/Cross-Country-Skiing",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T18:34:29Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 19:34 Uhr"
+      "checkedAt": "2026-12-17T10:01:58.252Z",
+      "checkedAtDisplay": "Geprüft: 17.12.2026 11:01"
     },
     {
       "id": "obertilliach",
@@ -451,7 +451,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Biathlonzentrum, Aufwärmrunde und Schwalenrunde geöffnet; Höhenloipe Golzentipp, Dorfrunde, Fiolrunde, Gailrunde, Kartitscher-Sattel-Runde und Leitertalrunde gesperrt.",
+      "details": "Vier von zehn Obertilliacher Loipen offen; sechs geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -461,8 +461,8 @@
       "sourceName": "Osttirol Loipen",
       "sourceUrl": "https://www.osttirol.com/aktiv-outdoor/langlaufen-und-biathlon/alle-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T19:23:53Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 20:23 Uhr"
+      "checkedAt": "2026-12-17T10:01:58.252Z",
+      "checkedAtDisplay": "Geprüft: 17.12.2026 11:01"
     },
     {
       "id": "virgental",
@@ -1725,18 +1725,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle gelisteten Loipen in Kössen, Walchsee und Schwendt geschlossen.",
-      "updated": "16.12.2026, 19:20 Uhr",
-      "updatedDisplay": "16.12.2026, 19:20 Uhr",
-      "updatedCompact": "16.12., 19:20",
+      "details": "Alle 23 gelisteten Loipen geschlossen; Stand 17.12.2026, 10:35 Uhr.",
+      "updated": "17.12.2026, 10:35 Uhr",
+      "updatedDisplay": "17.12.2026, 10:35 Uhr",
+      "updatedCompact": "17.12.10:35",
       "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Kaiserwinkl",
       "sourceUrl": "https://www.kaiserwinkl.com/de/langlaufen-tirol/geoeffnete-loipen.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T18:23:30Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 19:23 Uhr"
+      "checkedAt": "2026-12-17T10:01:58.252Z",
+      "checkedAtDisplay": "Geprüft: 17.12.2026 11:01"
     },
     {
       "id": "altenmarkt-zauchensee",
