@@ -33,6 +33,7 @@ if (!input || args.includes('--help')) {
       const collection = JSON.parse(originalText);
       const resultById = new Map(report.results.map(result => [result.id, result]));
       const added = [];
+      const appended = [];
       const updated = [];
       for (const feature of collection.features || []) {
         const properties = feature.properties || {};
@@ -40,15 +41,35 @@ if (!input || args.includes('--help')) {
         const result = resultById.get(properties.id);
         if (!result || result.decision !== 'found') continue;
         if (Array.isArray(properties.webcams) && properties.webcams.length) {
-          if (result.updateExisting !== true) throw new Error(properties.id + ' already has webcams; updateExisting must be explicitly true to enrich them');
-          for (const webcam of result.webcams) {
-            const existing = properties.webcams.find(candidate => candidate.id === webcam.id);
-            if (!existing) throw new Error(properties.id + '/' + webcam.id + ' does not match an existing webcam ID');
-            if (!webcam.imageUrl) throw new Error(properties.id + '/' + webcam.id + ' update requires a verified imageUrl');
-            existing.pageUrl = webcam.pageUrl;
-            existing.imageUrl = webcam.imageUrl;
-            if (webcam.imageClickThroughUrl !== undefined) existing.imageClickThroughUrl = webcam.imageClickThroughUrl;
-            updated.push({ id: properties.id, webcamId: webcam.id });
+          if (result.updateExisting === true) {
+            for (const webcam of result.webcams) {
+              const existing = properties.webcams.find(candidate => candidate.id === webcam.id);
+              if (!existing) throw new Error(properties.id + '/' + webcam.id + ' does not match an existing webcam ID');
+              if (!webcam.imageUrl) throw new Error(properties.id + '/' + webcam.id + ' update requires a verified imageUrl');
+              existing.pageUrl = webcam.pageUrl;
+              existing.imageUrl = webcam.imageUrl;
+              if (webcam.imageClickThroughUrl !== undefined) existing.imageClickThroughUrl = webcam.imageClickThroughUrl;
+              updated.push({ id: properties.id, webcamId: webcam.id });
+            }
+          } else {
+            const existingIds = new Set(properties.webcams.map(webcam => webcam.id));
+            const cleanWebcams = result.webcams.map(webcam => {
+              if (existingIds.has(webcam.id)) throw new Error(properties.id + '/' + webcam.id + ' already exists; refusing to overwrite it');
+              existingIds.add(webcam.id);
+              const clean = {
+                id: webcam.id,
+                name: webcam.name.trim(),
+                lat: webcam.lat,
+                lng: webcam.lng,
+                pageUrl: webcam.pageUrl
+              };
+              if (webcam.altitudeM !== undefined) clean.altitudeM = webcam.altitudeM;
+              if (webcam.imageUrl !== undefined) clean.imageUrl = webcam.imageUrl;
+              if (webcam.imageClickThroughUrl !== undefined) clean.imageClickThroughUrl = webcam.imageClickThroughUrl;
+              return clean;
+            });
+            properties.webcams.push(...cleanWebcams);
+            appended.push({ id: properties.id, webcams: cleanWebcams.length });
           }
           continue;
         }
@@ -67,11 +88,12 @@ if (!input || args.includes('--help')) {
         });
         added.push({ id: properties.id, webcams: properties.webcams.length });
       }
-      if (added.length === 0 && updated.length === 0) {
+      if (added.length === 0 && appended.length === 0 && updated.length === 0) {
         console.log('No new webcam records to apply.');
       } else if (!apply) {
         console.log('Dry run. The following resorts would be updated:');
         for (const item of added) console.log('- ' + item.id + ': ' + item.webcams + ' webcam(s)');
+        for (const item of appended) console.log('- ' + item.id + ': append ' + item.webcams + ' webcam(s)');
         for (const item of updated) console.log('- ' + item.id + '/' + item.webcamId + ': refresh image URL and page URL');
         console.log('Re-run with --apply to write ' + path.relative(root, regionPath) + '.');
       } else {
@@ -87,6 +109,7 @@ if (!input || args.includes('--help')) {
         }
         console.log('Applied webcam metadata to ' + path.relative(root, regionPath) + ':');
         for (const item of added) console.log('- ' + item.id + ': ' + item.webcams + ' webcam(s)');
+        for (const item of appended) console.log('- ' + item.id + ': appended ' + item.webcams + ' webcam(s)');
         for (const item of updated) console.log('- ' + item.id + '/' + item.webcamId + ': refreshed image URL and page URL');
       }
     } catch (error) {

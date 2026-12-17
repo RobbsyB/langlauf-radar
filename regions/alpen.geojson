@@ -108,6 +108,14 @@
             "pageUrl": "https://www.bergfex.de/sudelfeld-bayrischzell/webcams/c10809/",
             "imageUrl": "http://voralpen.de/bilder/zipfl.jpg",
             "altitudeM": 833
+          },
+          {
+            "id": "jenny",
+            "name": "Jenny",
+            "lat": 47.6341667,
+            "lng": 12.0123333,
+            "pageUrl": "https://www.bayrischzell.de/webcam-bayrischzell",
+            "imageUrl": "https://www.voralpen.de/bilder/Jenny.jpg"
           }
         ]
       }
