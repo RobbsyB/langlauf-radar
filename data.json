@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "17.12.2026, 10:56 Uhr",
-  "changesSummary": "Statusprüfung für 8 italienische Gebiete aktualisiert; bei 2 Gebieten kein verlässliches Saison-Update.",
+  "lastUpdated": "17.12.2026, 11:00 Uhr",
+  "changesSummary": "Statusprüfung für 8 Gebiete in Italien und Österreich aktualisiert; bei 2 Gebieten kein verlässliches Saison-Update.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -1111,7 +1111,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "11 Nordic Arena–Gemärk (15,4 km) geöffnet; auf dem Abschnitt ab Kriegerfriedhof nur skating präpariert; Toblacher Stadionrunde (1,4 km) momentan geschlossen.",
+      "details": "11B Val Fonda Runde (2,1 km), 04 Nathalie (5,2 km) und 11 Nordic Arena–Gemärk (15,4 km) geöffnet; Toblacher Stadionrunde (1,4 km) und 14 Skiwanderweg Schluderbach–Plätzwiese (7 km) momentan geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1121,8 +1121,8 @@
       "sourceName": "Dolomiti NordicSki",
       "sourceUrl": "https://www.dolomitinordicski.com/de/loipen?region=6",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T17:26:51Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 18:26 Uhr"
+      "checkedAt": "2026-12-17T09:38:10Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:38 Uhr"
     },
     {
       "id": "gsiesertal",
@@ -1143,8 +1143,8 @@
       "sourceName": "Gsiesertal Loipen",
       "sourceUrl": "https://www.gsieser-tal.com/de/aktiv-erleben/langlaufen/loipen.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T18:31:56Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 19:31 Uhr"
+      "checkedAt": "2026-12-17T09:38:10Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:38 Uhr"
     },
     {
       "id": "suedtirol-arena-antholzertal",
@@ -1177,18 +1177,18 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Die offizielle Karte zeigt lokal 1 Compatsch–Ritsch–Compatsch (5/5 km) und 8 Panorama (11,3/11,3 km) geöffnet; 7 Hartl, 9 Joch und 10 Ritsch–Saltria geschlossen. Route 11 Monte Pana–Saltria ist als Teilstück Gröden gekennzeichnet und ausgeschlossen.",
+      "details": "Offen: Ritsch (1,4 km), Übungsloipe Ritsch (2,106 km), Verbindungsloipe Sonne (2,4 km), Compatsch–Ritsch–Compatsch (5,4 km), Möser (5,5 km), Panorama (11,3 km); Kastelruth, Saltria–Monte Pana, Ritsch–Saltria, Saltria, Wolfsbühl und Hartl geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "Seiser Alm Loipen",
-      "sourceUrl": "https://www.seiseralm.it/de/aktiv/winter/langlaufen/langlaufloipen.html",
+      "sourceName": "Val Gardena",
+      "sourceUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T18:39:56Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 19:39 Uhr"
+      "checkedAt": "2026-12-17T09:38:10Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:38 Uhr"
     },
     {
       "id": "biathlonzentrum-martelltal",
@@ -1199,18 +1199,18 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Die gelisteten Loipen an St. Maria in der Schmelz und im Biathlonzentrum sind geöffnet.",
+      "details": "Biathlonzentrum (2 km) geöffnet und präpariert; klassisch und skating möglich.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "nordic³",
+      "sourceName": "nordic³ Loipenbericht",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T19:40:20Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 20:40 Uhr"
+      "checkedAt": "2026-12-17T09:38:10Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:38 Uhr"
     },
     {
       "id": "schlinig",
@@ -1221,18 +1221,18 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Alle sechs gelisteten Schliniger Loipen und das Nordische Skizentrum sind geöffnet.",
+      "details": "Monterodes (1,12 km), Nordisches Skizentrum (22 km), Almloipe (9,17 km), Rasass (2,473 km), Fölla (4,023 km) und Sesvenna (6,09 km) geöffnet und präpariert.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "nordic³",
+      "sourceName": "nordic³ Loipenbericht",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T19:40:20Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 20:40 Uhr"
+      "checkedAt": "2026-12-17T09:38:10Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:38 Uhr"
     },
     {
       "id": "langtaufers",
@@ -1243,18 +1243,18 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Weisskugel-, Höhen-, La-Venosta- und Karlin-Loipe geöffnet.",
+      "details": "Höhenloipe (9,847 km), La Venosta (7,5 km), Karlin (4,5 km) und Weisskugel (5 km) geöffnet und präpariert.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "nordic³",
+      "sourceName": "nordic³ Loipenbericht",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T19:40:20Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 20:40 Uhr"
+      "checkedAt": "2026-12-17T09:38:10Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:38 Uhr"
     },
     {
       "id": "tauferer-ahrntal",
@@ -1265,7 +1265,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Rundloipe Rein in Taufers, Weißenbach und Sonnenloipe Kasern geöffnet; Loipe Mühlwald–Lappach geschlossen.",
+      "details": "Rein in Taufers (16 km), Weißenbach (10 km) und Sonnenloipe Kasern (10 km) geöffnet; Mühlwald–Lappach (14,7 km) geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1275,8 +1275,8 @@
       "sourceName": "Ahrntal",
       "sourceUrl": "https://www.ahrntal.com/de/urlaub/winterurlaub-im-ahrntal/langlaufen.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T19:40:20Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 20:40 Uhr"
+      "checkedAt": "2026-12-17T09:38:10Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:38 Uhr"
     },
     {
       "id": "ridnauntal",
@@ -1297,8 +1297,8 @@
       "sourceName": "Ratschings",
       "sourceUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T19:40:20Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 20:40 Uhr"
+      "checkedAt": "2026-12-17T09:41:30Z",
+      "checkedAtDisplay": "Geprüft 17.12.2026, 10:41 Uhr"
     },
     {
       "id": "ratschings-jaufental",
