@@ -1082,13 +1082,15 @@
     };
     const FILTERS_STORAGE_KEY = 'langlauf-radar:filters:v1';
     const shareParams = new URLSearchParams(window.location.search);
-    const shareParamNames = ['q', 'region', 'status', 'freshness', 'trails', 'webcams', 'bounds', 'view', 'resort'];
+    const shareParamNames = ['q', 'region', 'status', 'freshness', 'trails', 'webcams', 'bounds', 'view', 'resort', 'event'];
     let sharedUrlActive = shareParamNames.some(name => shareParams.has(name));
     let sharedUrlInitialized = false;
     let applyingSharedView = false;
     let sharedBounds = null;
     let sharedView = null;
     let sharedResortId = null;
+    let sharedEventId = null;
+    let selectedEventId = null;
     let filterStorageWarningShown = false;
     function warnFilterStorage(error) {
       if (filterStorageWarningShown) return;
@@ -1113,6 +1115,8 @@
         sharedView = parseSharedView(shareParams.get('view'));
         const requestedResortId = shareParams.get('resort');
         sharedResortId = requestedResortId && knownResortIds.has(requestedResortId) ? requestedResortId : null;
+        sharedEventId = shareParams.get('event') || null;
+        selectedEventId = sharedEventId;
         return;
       }
       try {
@@ -1187,15 +1191,22 @@
       if (freshness.length) url.searchParams.set('freshness', freshness.join(','));
       if (filterState.trailsOnly) url.searchParams.set('trails', '1');
       if (filterState.webcamsOnly) url.searchParams.set('webcams', '1');
-      const center = map.getCenter();
-      url.searchParams.set('view', [center.lat.toFixed(6), center.lng.toFixed(6), map.getZoom().toFixed(2)].join(','));
-      const bounds = map.getBounds();
+      const mapVisible = window.innerWidth > 768 || container.dataset.mobileView === 'map';
+      const center = mapVisible ? map.getCenter() : savedCenter;
+      const zoom = mapVisible ? map.getZoom() : savedZoom;
+      url.searchParams.set('view', [center.lat.toFixed(6), center.lng.toFixed(6), zoom.toFixed(2)].join(','));
+      const bounds = mapVisible ? map.getBounds() : sharedBounds;
       if (bounds.isValid()) {
         url.searchParams.set('bounds', [bounds.getWest(), bounds.getSouth(), bounds.getEast(), bounds.getNorth()]
           .map(number => number.toFixed(5)).join(','));
       }
       const selectedId = selectedAreaId || mobileInfo.selectedItem?.id || expandedRowId || sharedResortId;
       if (selectedId && knownResortIds.has(selectedId) && visibleResortIds.has(selectedId)) url.searchParams.set('resort', selectedId);
+      const selectedEvent = mobileInfo.selectedEvent?.id || selectedEventId || sharedEventId;
+      if (selectedEvent) {
+        url.searchParams.set('event', selectedEvent);
+        url.searchParams.delete('resort');
+      }
       sharedBounds = parseSharedBounds(url.searchParams.get('bounds'));
       sharedView = parseSharedView(url.searchParams.get('view'));
       sharedResortId = url.searchParams.get('resort');
@@ -1267,6 +1278,12 @@
       markers[item.id]?.setRadius(radius);
     }
     function pinSelectedArea(item, flyTo = false) {
+      if (selectedEventId) {
+        map.closePopup();
+        selectedEventId = null;
+        sharedEventId = null;
+        if (mobileInfo.selectedEvent) mobileInfo.hide();
+      }
       if (selectedAreaId !== item.id) clearSelectedArea();
       selectedAreaId = item.id;
       document.querySelectorAll('tr.loipe-row').forEach(row => row.classList.remove('selected-row', 'active-highlight'));
@@ -1338,6 +1355,8 @@
         if (previousItem) rows[previousItem.id]?.classList.remove('selected-row');
         this.selectedItem = null;
         this.selectedEvent = event;
+        selectedEventId = event.id;
+        sharedEventId = event.id;
         clearSelectedArea();
         mobileInfoPanel.innerHTML = eventPopupMarkup(event, series);
         mobileInfoPanel.classList.add('is-event', 'is-open');
@@ -1345,6 +1364,7 @@
         mapPane.classList.add('mobile-event-info-open');
         bindEventSeriesLogoFallback(mobileInfoPanel);
         requestAnimationFrame(positionLegendAboveEventPanel);
+        if (!applyingSharedView) updateSharedUrl({ activate: true });
       },
       refresh(item) {
         if (this.selectedItem === item) this.show(item);
@@ -1359,8 +1379,14 @@
         });
       },
       hide() {
+        const previousEventId = this.selectedEvent?.id;
         this.selectedItem = null;
         this.selectedEvent = null;
+        if (previousEventId && selectedEventId === previousEventId) {
+          selectedEventId = null;
+          sharedEventId = null;
+          if (!applyingSharedView) updateSharedUrl();
+        }
         mobileInfoPanel.classList.remove('is-event');
         mobileInfoPanel.classList.remove('is-open');
         mapPane.classList.remove('mobile-info-open');
@@ -1454,6 +1480,7 @@
     const eventsLegendList = document.getElementById('events-legend-list');
     const eventsEmptyState = document.getElementById('events-empty-state');
     const eventLayerGroup = L.layerGroup();
+    const eventMarkersById = new Map();
     const eventRecords = Array.isArray(eventsData?.events) ? eventsData.events : [];
     let upcomingEvents = [];
     const eventSeries = {
@@ -1618,6 +1645,7 @@
     function renderEventLayer(fitMapToEvents = false) {
       upcomingEvents = findEventsForSelectedMonth();
       eventLayerGroup.clearLayers();
+      eventMarkersById.clear();
       const seriesSeen = new Set();
       const bounds = [];
       upcomingEvents.forEach(event => {
@@ -1647,6 +1675,17 @@
         marker.bindPopup(eventPopupMarkup(event, series), { maxWidth: 280, minWidth: 205, closeButton: true, className: 'event-map-popup' });
         marker.on('popupopen', popupEvent => {
           bindEventSeriesLogoFallback(popupEvent.popup.getElement());
+          selectedEventId = event.id;
+          sharedEventId = event.id;
+          if (!applyingSharedView) updateSharedUrl({ activate: true });
+        });
+        marker.on('popupclose', () => {
+          if (mobileInfo.selectedEvent?.id === event.id) return;
+          if (selectedEventId === event.id) {
+            selectedEventId = null;
+            sharedEventId = null;
+            if (!applyingSharedView) updateSharedUrl();
+          }
         });
         marker.on('click', () => {
           if (window.innerWidth <= 768) {
@@ -1656,6 +1695,7 @@
         });
         marker.on('add', () => bindEventSeriesLogoFallback(marker.getElement()));
         eventLayerGroup.addLayer(marker);
+        eventMarkersById.set(event.id, marker);
       });
       eventsLegendList.innerHTML = [...seriesSeen].map(seriesId => {
         const series = eventSeries[seriesId] || { label: 'Wettkampf', code: 'EV', color: '#475569' };
@@ -1679,6 +1719,21 @@
       else if (fitMapToEvents && bounds.length === 1) map.setView(bounds[0], 7);
     }
     populateEventMonthOptions();
+    if (sharedEventId) {
+      const requestedEvent = eventRecords.find(event => event.id === sharedEventId);
+      if (requestedEvent) {
+        const monthKey = eventDateKey(requestedEvent, 'startDate')?.slice(0, 7);
+        if (monthKey && eventMonthOptions.some(option => option.key === monthKey)) {
+          selectedEventMonthKey = monthKey;
+          updateEventMonthControl();
+        }
+        selectedEventId = requestedEvent.id;
+        eventToggleButton.setAttribute('aria-pressed', 'true');
+      } else {
+        sharedEventId = null;
+        selectedEventId = null;
+      }
+    }
     renderEventLayer(false);
     eventMonthPrevious.addEventListener('click', () => stepEventMonth(-1));
     eventMonthNext.addEventListener('click', () => stepEventMonth(1));
@@ -2517,9 +2572,11 @@
     const showSharedResort = () => {
       applyingSharedView = true;
       const item = sharedResortId ? resortById[sharedResortId] : null;
+      const event = sharedEventId ? eventRecords.find(candidate => candidate.id === sharedEventId) : null;
       if (sharedView) map.setView([sharedView.latitude, sharedView.longitude], sharedView.zoom, { animate: false });
       else if (sharedBounds?.isValid()) map.fitBounds(sharedBounds, { animate: false });
       else if (item) map.setView([item.lat, item.lng], 13, { animate: false });
+      else if (event) map.setView([Number(event.lat), Number(event.lng)], 8, { animate: false });
       if (item && visibleResortIds.has(item.id)) {
         loadResortTrails(item.id);
         if (window.innerWidth <= 768) {
@@ -2530,15 +2587,30 @@
           pinSelectedArea(item);
         }
       }
+      if (event) {
+        const seriesId = eventSeriesIds(event)[0] || 'other';
+        const series = eventSeries[seriesId] || { label: 'Wettkampf', code: 'EV', color: '#475569' };
+        if (window.innerWidth <= 768) mobileInfo.showEvent(event, series);
+        else eventMarkersById.get(event.id)?.openPopup();
+      }
       if (window.innerWidth <= 768) {
         savedCenter = map.getCenter();
         savedZoom = map.getZoom();
       }
       applyingSharedView = false;
     };
-    if (sharedUrlActive && (sharedView || sharedBounds || sharedResortId)) {
-      if (window.innerWidth <= 768) setMobileView('map', { restoreView: false, afterMapShown: showSharedResort });
-      else showSharedResort();
+    if (sharedUrlActive) {
+      if (window.innerWidth <= 768) {
+        if (sharedResortId || sharedEventId) setMobileView('map', { restoreView: false, afterMapShown: showSharedResort });
+        else if (sharedView) {
+          savedCenter = L.latLng(sharedView.latitude, sharedView.longitude);
+          savedZoom = sharedView.zoom;
+        } else if (sharedBounds?.isValid()) {
+          savedCenter = sharedBounds.getCenter();
+        }
+      } else if (sharedView || sharedBounds || sharedResortId || sharedEventId) {
+        showSharedResort();
+      }
     }
     sharedUrlInitialized = true;
     map.on('zoomend', () => {
