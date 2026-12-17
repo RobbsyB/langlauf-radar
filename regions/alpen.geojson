@@ -98,6 +98,16 @@
             "tier": 2,
             "label": "Snow-Online"
           }
+        ],
+        "webcams": [
+          {
+            "id": "loipenzentrum-stocker",
+            "name": "Loipenzentrum Stocker",
+            "lat": 47.6396111111,
+            "lng": 12.01275,
+            "pageUrl": "https://www.bergfex.de/sudelfeld-bayrischzell/webcams/c10809/",
+            "altitudeM": 833
+          }
         ]
       }
     },
