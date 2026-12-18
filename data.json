@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "18.12.2026, 13:20 Uhr",
-  "changesSummary": "Bad Hindelang: Nachtloipe 1 km geöffnet; die übrigen 8 von 9 Loipen geschlossen.",
+  "lastUpdated": "18.12.2026, 13:56 Uhr",
+  "changesSummary": "Arosa 16/35 km; Pillerseetal und Niederthai teilweise geöffnet; Lenggries-Jachenau geschlossen; Isny, Ammergau und Gebiete ohne Saisonbericht aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -275,18 +275,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Waldloipe (2,0 km) gespurt, Klassik und Skating, Zustand gut; der Bericht kennzeichnet die Loipen als teilweise geöffnet.",
-      "updated": "17.12.2026",
-      "updatedDisplay": "17.12.2026",
-      "updatedCompact": "17.12.",
+      "details": "Waldloipe (2,0 km) mit Zustand gut; zuletzt gespurt 18.12.2026 um 06:00 Uhr; wegen Wettkampf ab 16:00 Uhr gesperrt.",
+      "updated": "18.12.2026",
+      "updatedDisplay": "18.12.2026",
+      "updatedCompact": "18.12.",
       "freshnessLabel": "Tier 1 · heute",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Isny Loipenbericht",
       "sourceUrl": "https://www.isny.de/freizeit-urlaub/wintersport/schneehoehen-loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T18:50:38Z",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 19:50 Uhr"
+      "checkedAt": "2026-12-18T12:39:00Z",
+      "checkedAtDisplay": "Geprüft 18.12.2026, 13:39 Uhr"
     },
     {
       "id": "graswangtal-ettal-oberammergau",
@@ -297,18 +297,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "1 von 11 Loipen offen; Kunstschneeloipe Ettaler Mühle mit 0,6/0,6 km klassisch und skating geöffnet.",
-      "updated": "15.12.2026, 21:47 Uhr",
-      "updatedDisplay": "15.12.2026, 21:47 Uhr",
-      "updatedCompact": "15.12., 21:47",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "details": "Kunstschneeloipe an der Ettaler Mühle (0,6 km) klassisch und skating geöffnet; TourInfra meldet 1 von 11 Loipen offen; letzte Änderung 17.12.2026 um 23:08 Uhr.",
+      "updated": "17.12.2026, 23:08 Uhr",
+      "updatedDisplay": "17.12.2026, 23:08 Uhr",
+      "updatedCompact": "17.12., 23:08",
+      "freshnessLabel": "Tier 1 · gestern 23:08 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "TourInfra Ammergau",
       "sourceUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T17:33:33Z",
-      "checkedAtDisplay": "Geprüft: 16.12.2026, 18:33 Uhr"
+      "checkedAt": "2026-12-18T12:39:00Z",
+      "checkedAtDisplay": "Geprüft 18.12.2026, 13:39 Uhr"
     },
     {
       "id": "bad-hindelang",
@@ -473,7 +473,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Die Statusübersicht führt geöffnete Loipen in mehreren Orten auf; L6 Weißachloipe Fieberbrunn „mittel“ ist teilweise geöffnet.",
+      "details": "Hochfilzen (5), St. Ulrich (6) und St. Jakob (2) mit geöffneten Routen; Fieberbrunn mit fünf geöffneten, einer teilweise geöffneten und einer gesperrten Route; Waidrings fünf gelistete Routen gesperrt.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -483,8 +483,8 @@
       "sourceName": "Pillerseetal Loipen",
       "sourceUrl": "https://www.kitzbueheler-alpen.com/de/pital/aktuelles/loipen-status.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T18:58:56Z",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 19:58 Uhr"
+      "checkedAt": "2026-12-18T12:25:21Z",
+      "checkedAtDisplay": "Geprüft 18.12.2026, 13:25 Uhr"
     },
     {
       "id": "niederthai",
@@ -495,7 +495,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Umhausen–Niederthai: 6,6 von 14,3 km geöffnet.",
+      "details": "6,6 von 14,3 km geöffnet; Biathlonloipe, Lehenloipe, Sonnenplateauloipe und Tellerboden Nachtloipe sind geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -505,8 +505,8 @@
       "sourceName": "Ötztal",
       "sourceUrl": "https://www.oetztal.com/de/live-infos/loipenstatus",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T10:01:58.252Z",
-      "checkedAtDisplay": "Geprüft: 17.12.2026 11:01"
+      "checkedAt": "2026-12-18T12:25:21Z",
+      "checkedAtDisplay": "Geprüft 18.12.2026, 13:25 Uhr"
     },
     {
       "id": "galtuer-paznaun",
@@ -1199,18 +1199,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "16 von 35 km offen; offen: Übungsgelände Maran, Isel-Loipe leicht/schwer, Trainingsloipe/Nachtloipe Maran, Herzloipe Isel; geschlossen: Ochsenalp, obere/untere Sonnenloipe uf Prätsch, Prätschalp.",
-      "updated": "17.12.2026, 10:10 Uhr",
-      "updatedDisplay": "17.12.2026, 10:10 Uhr",
-      "updatedCompact": "17.12., 10:10",
-      "freshnessLabel": "Tier 1 · heute 10:10 Uhr",
+      "details": "Klassisch 16 von 35 km geöffnet; Skating 16 von 35 km geöffnet; Bericht zuletzt aktualisiert am 18.12.2026 um 13:50 Uhr.",
+      "updated": "18.12.2026, 13:50 Uhr",
+      "updatedDisplay": "18.12.2026, 13:50 Uhr",
+      "updatedCompact": "18.12., 13:50",
+      "freshnessLabel": "Tier 1 · heute 13:50 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Arosa",
       "sourceUrl": "https://arosalenzerheide.swiss/de/Arosa/Winter/Langlaufen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:19:30Z",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 10:19 Uhr"
+      "checkedAt": "2026-12-18T12:54:30Z",
+      "checkedAtDisplay": "Geprüft 18.12.2026, 13:54 Uhr"
     },
     {
       "id": "nordic-surselva-sedrun",
@@ -1789,18 +1789,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Lenggries: Loipen wegen Überschwemmungen derzeit nicht geöffnet; Jachenau: zu wenig Schnee für Saisonstart 2026/27.",
-      "updated": "17.12.2026, 10:00 Uhr",
-      "updatedDisplay": "17.12.2026, 10:00 Uhr",
-      "updatedCompact": "17.12., 10:00",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "details": "Lenggrieser Loipen wegen Überschwemmungen nicht geöffnet und nicht spurbar; Jachenau meldet zu wenig Schnee für Saisonstart 2026/27.",
+      "updated": "18.12.2026, 10:01 Uhr",
+      "updatedDisplay": "18.12.2026, 10:01 Uhr",
+      "updatedCompact": "18.12., 10:01",
+      "freshnessLabel": "Tier 1 · heute 10:01 Uhr",
       "freshnessClass": "freshness-current",
-      "lastSnowfall": "",
-      "sourceName": "Lenggries / Jachenau",
-      "sourceUrl": "https://www.jachenau.de/loipenbericht",
+      "lastSnowfall": "14.12.2026",
+      "sourceName": "Lenggries",
+      "sourceUrl": "https://www.lenggries.de/aktiv/winter/langlauf-skaten",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:49:47Z",
-      "checkedAtDisplay": "Geprüft: 17.12.2026, 10:49 Uhr"
+      "checkedAt": "2026-12-18T12:47:00Z",
+      "checkedAtDisplay": "Geprüft 18.12.2026, 13:47 Uhr"
     },
     {
       "id": "saulgrub-bad-kohlgrub-bad-bayersoien",
@@ -1811,7 +1811,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle 10 lokalen Loipen in Saulgrub, Bad Kohlgrub und Bad Bayersoien geschlossen.",
+      "details": "Alle 10 lokalen Loipen von Bad Bayersoien, Bad Kohlgrub, Saulgrub und Altenau geschlossen; vollständige TourInfra-Liste geprüft.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1821,8 +1821,8 @@
       "sourceName": "TourInfra Ammergau",
       "sourceUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:49:47Z",
-      "checkedAtDisplay": "Geprüft: 17.12.2026, 10:49 Uhr"
+      "checkedAt": "2026-12-18T12:39:00Z",
+      "checkedAtDisplay": "Geprüft 18.12.2026, 13:39 Uhr"
     },
     {
       "id": "oberammergau-unterammergau-saulgrub",
@@ -1833,7 +1833,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle 11 Loipen in Oberammergau, Unterammergau und Saulgrub geschlossen.",
+      "details": "Alle 11 lokalen Loipen von Oberammergau, Unterammergau, Altenau und Saulgrub geschlossen; vollständige TourInfra-Liste geprüft.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1843,8 +1843,8 @@
       "sourceName": "TourInfra Ammergau",
       "sourceUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:49:47Z",
-      "checkedAtDisplay": "Geprüft: 17.12.2026, 10:49 Uhr"
+      "checkedAt": "2026-12-18T12:39:00Z",
+      "checkedAtDisplay": "Geprüft 18.12.2026, 13:39 Uhr"
     },
     {
       "id": "moesern-buchen-scharnitz-reith",
