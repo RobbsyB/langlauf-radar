@@ -7,28 +7,31 @@ Das Langlauf-Radar bündelt Informationen zu Langlaufgebieten in einer interakti
 ### 1. Änderungen bei Favoriten
 Eine Übersicht zeigt, was sich bei gespeicherten Favoriten seit dem letzten Besuch geändert hat, zum Beispiel eine Öffnung, Schließung oder neue Meldung. Jede Änderung enthält Quelle und Prüfzeit; der Status wird vom Status-Scan geliefert und vom Frontend nicht neu interpretiert.
 
-### 2. Teilbare Filteransicht
-Ein Link kann ausgewählte Filter wie Suche, Region, Status und Loipenverlauf enthalten. Favoriten bleiben persönliche Einstellungen im jeweiligen Browser und werden nicht in den Link aufgenommen.
-
-### 3. Gebiete in der Nähe
+### 2. Gebiete in der Nähe
 Nach optionaler Standortfreigabe kann die Liste Gebiete nach Entfernung sortieren und eine Navigation zum Einstiegspunkt anbieten. Die Standortfunktion verändert weder den gemeldeten Status noch die Quellenangaben.
 
-### 4. Mehr Loipen-Details
-Loipenverläufe können um Streckenlänge, Nachtloipen und Präparierungsinformationen ergänzt werden, sobald diese Daten verlässlich verfügbar sind. Pistenraupen-Positionen sind eine mögliche spätere Erweiterung, sofern es dafür geeignete Live-Datenquellen gibt.
+### 3. Zusätzliche Trail-Daten und Pistenraupen
+Die Karte zeigt bereits Loipenverläufe und hebt als Nachtloipen markierte Strecken hervor; verfügbare Angaben zu Klassik oder Skating erscheinen im Strecken-Popup. Noch ausstehend sind verlässliche Streckenlängen, aktuelle Präparierungsstände und echte Pistenraupenpositionen. Die App kann optional `groomers.json` einlesen, benötigt für Live-Positionen aber eine geeignete Datenquelle.
 
-### 5. Übersicht zur Datenqualität
+### 4. Übersicht zur Datenqualität
 Eine interne Übersicht macht fehlende Quellen, lange zurückliegende Prüfungen und fehlerhafte Datensätze sichtbar. Sie unterstützt die Pflege der Daten, ohne im Frontend selbst einen Loipenstatus abzuleiten.
 
-### 6. Spendenbutton
-Ein Spendenbutton gibt Besucherinnen und Besuchern die Möglichkeit, den Betrieb und die Weiterentwicklung von Langlauf-Radar freiwillig zu unterstützen.
-
-### 7. Loipen nach Präparierungsstand einfärben
+### 5. Loipen nach Präparierungsstand einfärben
 Die Karte zeigt anhand der gemeldeten Präparierungsdaten, welche Loipen frisch präpariert wurden oder für welche keine Angaben vorliegen. Eine Legende erklärt die Farben.
 
-### 8. Mehrsprachige Oberfläche
+### 6. Mehrsprachige Oberfläche
 Die Oberfläche soll neben Deutsch auch auf Englisch, Italienisch und Französisch verfügbar sein. Die gewünschte Sprache lässt sich auf der Website auswählen.
 
 ## Umgesetzte Features
+
+### Geteilte Ansicht mit Filterparametern (umgesetzt)
+Der Teilen-Button erstellt einen Link mit Suche, Region, Status, Datenstand und Loipen- oder Webcamfilter sowie Kartenausschnitt und gegebenenfalls ausgewähltem Gebiet oder Rennen. Favoriten bleiben persönliche Einstellungen im jeweiligen Browser und werden nicht in den Link aufgenommen.
+
+### Spendenbutton (umgesetzt)
+Der Unterstützen-Button im Seitenkopf führt zu Langlauf-Radars Ko-fi-Seite. Betrag und verfügbare Zahlungsart wählt die unterstützende Person dort aus.
+
+### GeoJSON-Loipenverläufe und Nachtloipen (umgesetzt)
+Die Karte zeigt Loipenlinien aus den GeoJSON-Daten; als Nachtloipen markierte Strecken werden gestrichelt hervorgehoben. Im Strecken-Popup stehen der Name, verfügbare Angaben zum Laufstil und die Quelle.
 
 ### Veranstaltungskalender mit Monatsauswahl (umgesetzt)
 Eine laufend aktualisierte Übersicht zeigt die Termine des ausgewählten Saisonmonats im Langlauf und verwandten Wintersportarten. Die Karte springt beim Monatswechsel nicht auf einen anderen Ausschnitt. Auf dem Handy bleiben Popups kompakt; die ausführliche Liste der Renntage wird dort ausgeblendet.
