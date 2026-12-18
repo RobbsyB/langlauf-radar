@@ -557,6 +557,34 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.3699251,
+          47.5062921
+        ]
+      },
+      "properties": {
+        "id": "bad-hindelang",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Bad Hindelang",
+        "sortOrder": 38,
+        "defaultUrl": "https://www.badhindelang.de/bergbericht-winter/liste",
+        "sources": [
+          {
+            "url": "https://www.badhindelang.de/bergbericht-winter/liste",
+            "tier": 1,
+            "label": "Bad Hindelang Winter-Bergbericht",
+            "requiresBrowser": true,
+            "resortIds": [
+              "bad-hindelang"
+            ]
+          }
+        ]
+      }
     }
   ]
 }
