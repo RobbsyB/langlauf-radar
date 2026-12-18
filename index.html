@@ -1174,11 +1174,6 @@
     function updateSharedUrl({ activate = false } = {}) {
       if (activate) {
         sharedUrlActive = true;
-        if (filterState.favoritesOnly) {
-          filterState.favoritesOnly = false;
-          syncFilterControls();
-          applyFilters();
-        }
       }
       if (!sharedUrlActive || !sharedUrlInitialized || (applyingSharedView && !activate)) return window.location.href;
       const url = new URL(window.location.href);
@@ -1196,7 +1191,7 @@
       const zoom = mapVisible ? map.getZoom() : savedZoom;
       url.searchParams.set('view', [center.lat.toFixed(6), center.lng.toFixed(6), zoom.toFixed(2)].join(','));
       const bounds = mapVisible ? map.getBounds() : sharedBounds;
-      if (bounds.isValid()) {
+      if (bounds?.isValid()) {
         url.searchParams.set('bounds', [bounds.getWest(), bounds.getSouth(), bounds.getEast(), bounds.getNorth()]
           .map(number => number.toFixed(5)).join(','));
       }
