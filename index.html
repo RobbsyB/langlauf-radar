@@ -251,6 +251,11 @@
     .mobile-tabs, .mobile-info-panel { display: none; }
     .desktop-filter-toolbar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 0 10px; background: #fff; }
     .desktop-filter-control { display: flex; align-items: center; min-width: 0; }
+    .map-viewport-filter { display: none; align-items: center; gap: 5px; min-height: 34px; margin-left: 8px; padding: 5px 9px; border: 1px solid #bfdbfe; border-radius: 999px; background: var(--brand-tint); color: #1e40af; font: inherit; font-size: 0.72rem; font-weight: 600; white-space: nowrap; cursor: pointer; }
+    .map-viewport-filter:hover { background: #dbeafe; }
+    .map-viewport-filter:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
+    .map-viewport-filter:not([hidden]) { display: inline-flex; }
+    .map-viewport-filter-clear { font-size: 1rem; line-height: 1; }
     .desktop-search-control { display: flex; align-items: center; gap: 8px; min-width: 0; }
     .search-input-wrap { position: relative; flex: 0 1 auto; min-width: 0; }
     .search-clear { position: absolute; top: 50%; right: 6px; z-index: 1; display: grid; place-items: center; width: 26px; height: 26px; padding: 0; transform: translateY(-50%); border: 0; border-radius: 50%; background: transparent; color: #64748b; font: inherit; font-size: 1.15rem; line-height: 1; cursor: pointer; }
@@ -269,6 +274,7 @@
     .filter-empty-state-content strong { color: #334155; font-size: 0.82rem; }
     .filter-empty-state-content span { font-size: 0.76rem; }
     .filter-empty-state-content button { min-height: 30px; padding: 5px 9px; border: 0; border-radius: 8px; background: var(--brand-tint); color: var(--brand-action); font-size: 0.76rem; font-weight: 700; cursor: pointer; }
+    .filter-empty-state.viewport-empty .filter-empty-state-content button { background: #e2e8f0; color: #334155; }
     .filter-trigger { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 38px; padding: 7px 12px; border: 1px solid #cbd5e1; border-radius: 9px; background: #fff; color: #0f172a; font-size: 0.84rem; font-weight: 700; cursor: pointer; }
     .filter-trigger:hover, .filter-trigger[aria-expanded="true"] { border-color: #94a3b8; background: #f8fafc; }
     .filter-trigger:focus-visible, .filter-panel button:focus-visible, .filter-panel select:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
@@ -575,6 +581,9 @@
       <div class="desktop-filter-control">
         <button id="desktop-filter-toggle" class="filter-trigger" type="button" aria-expanded="false" aria-controls="resort-filter-panel">
           Filter <span id="desktop-filter-count" class="filter-count" hidden>0</span>
+        </button>
+        <button id="map-viewport-filter" class="map-viewport-filter" type="button" hidden aria-label="Kartenausschnittsfilter aufheben">
+          Im Kartenausschnitt <span id="map-viewport-filter-count">0</span><span class="map-viewport-filter-clear" aria-hidden="true">×</span>
         </button>
         <button class="share-view-button" type="button" data-share-view aria-label="Ansicht teilen" title="Ansicht teilen" style="margin-left:8px"><svg class="share-view-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span class="share-view-label">Ansicht teilen</span></button>
       </div>
@@ -1067,6 +1076,9 @@
     const filterWebcamsOnly = document.getElementById('filter-webcams-only');
     const activeFilterChips = document.getElementById('active-filter-chips');
     const filterEmptyState = document.getElementById('filter-empty-state');
+    const filterEmptyResetButton = document.getElementById('filter-empty-reset');
+    const mapViewportFilterButton = document.getElementById('map-viewport-filter');
+    const mapViewportFilterCount = document.getElementById('map-viewport-filter-count');
     const availabilityValues = ['open', 'partial', 'closed', 'unknown'];
     const freshnessValues = ['freshness-current', 'freshness-older', 'freshness-none'];
     const availabilityLabels = {
@@ -1082,7 +1094,7 @@
     };
     const FILTERS_STORAGE_KEY = 'langlauf-radar:filters:v1';
     const shareParams = new URLSearchParams(window.location.search);
-    const shareParamNames = ['q', 'region', 'status', 'freshness', 'trails', 'webcams', 'bounds', 'view', 'resort', 'event'];
+    const shareParamNames = ['q', 'region', 'status', 'freshness', 'trails', 'webcams', 'bounds', 'view', 'resort', 'event', 'extent'];
     let sharedUrlActive = shareParamNames.some(name => shareParams.has(name));
     let sharedUrlInitialized = false;
     let applyingSharedView = false;
@@ -1091,6 +1103,9 @@
     let sharedResortId = null;
     let sharedEventId = null;
     let selectedEventId = null;
+    let mapViewportFilterActive = false;
+    let mapViewportFilterBounds = null;
+    let mapViewportFilterTimer = 0;
     let filterStorageWarningShown = false;
     function warnFilterStorage(error) {
       if (filterStorageWarningShown) return;
@@ -1117,6 +1132,7 @@
         sharedResortId = requestedResortId && knownResortIds.has(requestedResortId) ? requestedResortId : null;
         sharedEventId = shareParams.get('event') || null;
         selectedEventId = sharedEventId;
+        mapViewportFilterActive = shareParams.get('extent') === '1';
         return;
       }
       try {
@@ -1186,6 +1202,7 @@
       if (freshness.length) url.searchParams.set('freshness', freshness.join(','));
       if (filterState.trailsOnly) url.searchParams.set('trails', '1');
       if (filterState.webcamsOnly) url.searchParams.set('webcams', '1');
+      if (mapViewportFilterActive) url.searchParams.set('extent', '1');
       const mapVisible = window.innerWidth > 768 || container.dataset.mobileView === 'map';
       const center = mapVisible ? map.getCenter() : savedCenter;
       const zoom = mapVisible ? map.getZoom() : savedZoom;
@@ -1430,15 +1447,42 @@
       }
     }
     mobileTabs.forEach(tab => tab.addEventListener('click', () => setMobileView(tab.dataset.mobileView)));
+    function refreshMapViewportFilter({ activate = false, immediate = false } = {}) {
+      if (activate && window.innerWidth > 768) mapViewportFilterActive = true;
+      if (!mapViewportFilterActive) return;
+      if (window.innerWidth <= 768) {
+        applyFilters();
+        return;
+      }
+      window.clearTimeout(mapViewportFilterTimer);
+      const update = () => {
+        mapViewportFilterBounds = map.getBounds();
+        applyFilters();
+        if (!immediate) tablePane.scrollTop = 0;
+      };
+      if (immediate) update();
+      else mapViewportFilterTimer = window.setTimeout(update, 140);
+    }
+    function clearMapViewportFilter() {
+      mapViewportFilterActive = false;
+      mapViewportFilterBounds = null;
+      window.clearTimeout(mapViewportFilterTimer);
+      applyFilters();
+      tablePane.scrollTop = 0;
+    }
+    mapViewportFilterButton.addEventListener('click', clearMapViewportFilter);
+    map.on('resize', () => refreshMapViewportFilter());
     map.on('moveend', () => {
       if (window.innerWidth <= 768 && container.dataset.mobileView === 'map') {
         savedCenter = map.getCenter();
         savedZoom = map.getZoom();
       }
-      if (sharedMapInteracted) {
+      const userInteracted = sharedMapInteracted;
+      if (userInteracted) {
         sharedMapInteracted = false;
         updateSharedUrl({ activate: true });
       }
+      if (userInteracted || mapViewportFilterActive) refreshMapViewportFilter({ activate: userInteracted });
     });
     map.getContainer().addEventListener('pointerdown', () => { sharedMapInteracted = true; }, { passive: true });
     map.getContainer().addEventListener('pointerup', () => {
@@ -2098,14 +2142,20 @@
       persistFilterState();
       const filteredItems = merged.filter(matchesFilters);
       const nextVisibleIds = new Set(filteredItems.map(item => item.id));
-      if (sharedResortId && !nextVisibleIds.has(sharedResortId)) sharedResortId = null;
+      const useViewportFilter = mapViewportFilterActive && window.innerWidth > 768 && mapViewportFilterBounds?.isValid();
+      const listVisibleItems = useViewportFilter
+        ? filteredItems.filter(item => mapViewportFilterBounds.contains([item.lat, item.lng]))
+        : filteredItems;
+      const listVisibleIds = new Set(listVisibleItems.map(item => item.id));
+      if (sharedResortId && (!nextVisibleIds.has(sharedResortId) || (useViewportFilter && !listVisibleIds.has(sharedResortId)))) sharedResortId = null;
 
       merged.forEach(item => {
         const visible = nextVisibleIds.has(item.id);
+        const listVisible = listVisibleIds.has(item.id);
         const row = rows[item.id];
         const detailRow = detailRows[item.id];
         const marker = markers[item.id];
-        if (!visible) {
+        if (!listVisible) {
           if (expandedRowId === item.id) closeAccordion(item.id);
           if (selectedAreaId === item.id) clearSelectedArea();
           if (mobileInfo.selectedItem?.id === item.id) {
@@ -2113,8 +2163,8 @@
             mobileInfo.hide();
           }
         }
-        if (row) row.hidden = !visible;
-        if (detailRow) detailRow.hidden = !visible || expandedRowId !== item.id;
+        if (row) row.hidden = !listVisible;
+        if (detailRow) detailRow.hidden = !listVisible || expandedRowId !== item.id;
         if (marker && visible && !map.hasLayer(marker)) marker.addTo(map);
         else if (marker && !visible && map.hasLayer(marker)) map.removeLayer(marker);
       });
@@ -2131,17 +2181,26 @@
       });
       updateTrailLayerVisibility();
       updateWebcamLayerVisibility();
-      updateFilterCounts(filteredItems);
-      filterEmptyState.hidden = filteredItems.length > 0;
+      updateFilterCounts(listVisibleItems);
+      filterEmptyState.hidden = listVisibleItems.length > 0;
       const emptyTitle = filterEmptyState.querySelector('strong');
       const emptyMessage = filterEmptyState.querySelector('span');
-      if (filterState.favoritesOnly && favoriteIds.size === 0) {
+      const emptyBecauseViewport = Boolean(useViewportFilter && !listVisibleItems.length && filteredItems.length);
+      filterEmptyState.classList.toggle('viewport-empty', emptyBecauseViewport);
+      filterEmptyResetButton.textContent = emptyBecauseViewport ? 'Kartenausschnitt aufheben' : 'Filter zurücksetzen';
+      if (emptyBecauseViewport) {
+        emptyTitle.textContent = 'Keine Gebiete im Kartenausschnitt';
+        emptyMessage.textContent = 'Verschiebe die Karte oder zoome heraus, um weitere Gebiete zu sehen.';
+      } else if (filterState.favoritesOnly && favoriteIds.size === 0) {
         emptyTitle.textContent = 'Noch keine Favoriten gespeichert';
         emptyMessage.textContent = 'Markiere Gebiete mit dem Stern, um sie hier zu sammeln.';
       } else {
         emptyTitle.textContent = 'Keine Gebiete gefunden';
         emptyMessage.textContent = 'Ändere die Filter oder setze sie zurück.';
       }
+      mapViewportFilterCount.textContent = String(listVisibleItems.length);
+      mapViewportFilterButton.hidden = !mapViewportFilterActive || window.innerWidth <= 768;
+      mapViewportFilterButton.setAttribute('aria-label', `Kartenausschnittsfilter aufheben. ${listVisibleItems.length} Skigebiete angezeigt.`);
       if (fitMap) {
         if (mapPane.clientWidth && mapPane.clientHeight) {
           if (sharedUrlActive) map.once('moveend', () => updateSharedUrl());
@@ -2260,7 +2319,10 @@
         applyFilters({ fitMap: true, shareUrl: true });
       };
       document.getElementById('filter-reset').addEventListener('click', resetFilters);
-      document.getElementById('filter-empty-reset').addEventListener('click', resetFilters);
+      filterEmptyResetButton.addEventListener('click', () => {
+        if (mapViewportFilterActive && merged.some(matchesFilters)) clearMapViewportFilter();
+        else resetFilters();
+      });
       document.querySelectorAll('[data-share-view]').forEach(button => button.addEventListener('click', shareCurrentView));
       document.addEventListener('pointerdown', event => {
         if (window.innerWidth > 768 && !filterPanel.hidden &&
@@ -2589,6 +2651,7 @@
         if (window.innerWidth <= 768) mobileInfo.showEvent(event, series);
         else eventMarkersById.get(event.id)?.openPopup();
       }
+      if (window.innerWidth > 768 && mapViewportFilterActive) refreshMapViewportFilter({ immediate: true });
       if (window.innerWidth <= 768) {
         savedCenter = map.getCenter();
         savedZoom = map.getZoom();
@@ -2604,7 +2667,7 @@
         } else if (sharedBounds?.isValid()) {
           savedCenter = sharedBounds.getCenter();
         }
-      } else if (sharedView || sharedBounds || sharedResortId || sharedEventId) {
+      } else if (sharedView || sharedBounds || sharedResortId || sharedEventId || mapViewportFilterActive) {
         showSharedResort();
       }
     }
