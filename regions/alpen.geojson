@@ -400,12 +400,13 @@
         "featureType": "resort",
         "name": "Langlaufzentrum Aschauerweiher",
         "sortOrder": 33,
-        "defaultUrl": "https://www.berchtesgaden.de/touren/langlaufzentrum-aschauerweiher-bischofswiesen",
+        "defaultUrl": "https://www.berchtesgaden.de/schneebericht",
         "sources": [
           {
-            "url": "https://www.berchtesgaden.de/touren/langlaufzentrum-aschauerweiher-bischofswiesen",
+            "url": "https://www.berchtesgaden.de/schneebericht",
             "tier": 1,
-            "label": "Berchtesgaden"
+            "label": "Berchtesgaden",
+            "requiresBrowser": true
           },
           {
             "url": "https://www.ramsau.de/winter/langlauf/langlaufzentrum-aschauerweiher.html",
