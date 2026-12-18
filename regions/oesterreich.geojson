@@ -696,8 +696,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          11.1866104,
-          47.3618845
+          11.1503611,
+          47.3134167
         ]
       },
       "properties": {
@@ -718,7 +718,7 @@
             ]
           },
           {
-            "url": "https://www.openstreetmap.org/?mlat=47.3618845&mlon=11.1866104#map=16/47.3618845/11.1866104",
+            "url": "https://www.openstreetmap.org/?mlat=47.3134167&mlon=11.1503611#map=16/47.3134167/11.1503611",
             "tier": 2,
             "label": "OpenStreetMap"
           }
