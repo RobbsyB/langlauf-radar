@@ -747,6 +747,1746 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.928,
+          46.108
+        ]
+      },
+      "properties": {
+        "id": "saas-fee",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Saas-Fee",
+        "sortOrder": 22,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.108&mlon=7.928#map=16/46.108/7.928",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.353,
+          47.205
+        ]
+      },
+      "properties": {
+        "id": "wildhaus",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Wildhaus",
+        "sortOrder": 23,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.205&mlon=9.353#map=16/47.205/9.353",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.694,
+          47.398
+        ]
+      },
+      "properties": {
+        "id": "reigoldswil-wasserfallen",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Reigoldswil Wasserfallen",
+        "sortOrder": 24,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.398&mlon=7.694#map=16/47.398/7.694",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.253,
+          46.951
+        ]
+      },
+      "properties": {
+        "id": "pilatus",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Pilatus",
+        "sortOrder": 25,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.951&mlon=8.253#map=16/46.951/8.253",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.943,
+          46.526
+        ]
+      },
+      "properties": {
+        "id": "les-paccots",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Les Paccots",
+        "sortOrder": 26,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.526&mlon=6.943#map=16/46.526/6.943",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.84,
+          46.825
+        ]
+      },
+      "properties": {
+        "id": "schangnau-bumbach",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Schangnau Bumbach",
+        "sortOrder": 27,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.825&mlon=7.84#map=16/46.825/7.84",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.996,
+          47.256
+        ]
+      },
+      "properties": {
+        "id": "saignelegier",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Saignelégier",
+        "sortOrder": 28,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.256&mlon=6.996#map=16/47.256/6.996",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.012,
+          46.341
+        ]
+      },
+      "properties": {
+        "id": "leysin",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Leysin",
+        "sortOrder": 29,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.341&mlon=7.012#map=16/46.341/7.012",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.159,
+          46.446
+        ]
+      },
+      "properties": {
+        "id": "st-cergue",
+        "featureType": "resort",
+        "name": "Langlaufgebiet St-Cergue",
+        "sortOrder": 30,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.446&mlon=6.159#map=16/46.446/6.159",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.87,
+          46.176
+        ]
+      },
+      "properties": {
+        "id": "champery",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Champéry",
+        "sortOrder": 31,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.176&mlon=6.87#map=16/46.176/6.87",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.253,
+          46.862
+        ]
+      },
+      "properties": {
+        "id": "langis",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Langis",
+        "sortOrder": 32,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.862&mlon=8.253#map=16/46.862/8.253",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.268,
+          46.773
+        ]
+      },
+      "properties": {
+        "id": "melchsee-frutt",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Melchsee-Frutt",
+        "sortOrder": 33,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.773&mlon=8.268#map=16/46.773/8.268",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.485,
+          47.055
+        ]
+      },
+      "properties": {
+        "id": "rigi",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Rigi",
+        "sortOrder": 34,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.055&mlon=8.485#map=16/47.055/8.485",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.205,
+          46.735
+        ]
+      },
+      "properties": {
+        "id": "hasliberg",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Hasliberg",
+        "sortOrder": 35,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.735&mlon=8.205#map=16/46.735/8.205",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.276,
+          46.611
+        ]
+      },
+      "properties": {
+        "id": "jaun-dorf",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Jaun – Dorf",
+        "sortOrder": 36,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.611&mlon=7.276#map=16/46.611/7.276",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.675,
+          47.105
+        ]
+      },
+      "properties": {
+        "id": "rothenthurm",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Rothenthurm",
+        "sortOrder": 37,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.105&mlon=8.675#map=16/47.105/8.675",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.057,
+          46.298
+        ]
+      },
+      "properties": {
+        "id": "villars-sur-ollon",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Villars-sur-Ollon",
+        "sortOrder": 38,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.298&mlon=7.057#map=16/46.298/7.057",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.663,
+          46.976
+        ]
+      },
+      "properties": {
+        "id": "stoos",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Stoos",
+        "sortOrder": 39,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.976&mlon=8.663#map=16/46.976/8.663",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.789,
+          47.006
+        ]
+      },
+      "properties": {
+        "id": "ibergeregg",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Ibergeregg",
+        "sortOrder": 40,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.006&mlon=8.789#map=16/47.006/8.789",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.041,
+          46.624
+        ]
+      },
+      "properties": {
+        "id": "grindelwald",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Grindelwald",
+        "sortOrder": 41,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.624&mlon=8.041#map=16/46.624/8.041",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.068,
+          46.19
+        ]
+      },
+      "properties": {
+        "id": "rosswald",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Rosswald",
+        "sortOrder": 42,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.19&mlon=8.068#map=16/46.19/8.068",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.26,
+          46.81
+        ]
+      },
+      "properties": {
+        "id": "laax",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Laax",
+        "sortOrder": 43,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.81&mlon=9.26#map=16/46.81/9.26",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3,
+          46.183
+        ]
+      },
+      "properties": {
+        "id": "nendaz",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Nendaz",
+        "sortOrder": 44,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.183&mlon=7.3#map=16/46.183/7.3",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.72,
+          46.59
+        ]
+      },
+      "properties": {
+        "id": "kiental",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Kiental",
+        "sortOrder": 45,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.59&mlon=7.72#map=16/46.59/7.72",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.22,
+          46.619
+        ]
+      },
+      "properties": {
+        "id": "charmey",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Charmey",
+        "sortOrder": 46,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.619&mlon=7.22#map=16/46.619/7.22",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.16,
+          46.35
+        ]
+      },
+      "properties": {
+        "id": "les-diablerets",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Les Diablerets",
+        "sortOrder": 47,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.35&mlon=7.16#map=16/46.35/7.16",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.286,
+          46.669
+        ]
+      },
+      "properties": {
+        "id": "schwarzsee",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Schwarzsee",
+        "sortOrder": 48,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.669&mlon=7.286#map=16/46.669/7.286",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.19,
+          46.461
+        ]
+      },
+      "properties": {
+        "id": "san-bernardino",
+        "featureType": "resort",
+        "name": "Langlaufgebiet San Bernardino",
+        "sortOrder": 49,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.461&mlon=9.19#map=16/46.461/9.19",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.998,
+          46.94
+        ]
+      },
+      "properties": {
+        "id": "braunwald",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Braunwald",
+        "sortOrder": 50,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.94&mlon=8.998#map=16/46.94/8.998",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.79,
+          46.51
+        ]
+      },
+      "properties": {
+        "id": "cari",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Carì",
+        "sortOrder": 51,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.51&mlon=8.79#map=16/46.51/8.79",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7,
+          46.56
+        ]
+      },
+      "properties": {
+        "id": "moleson-sur-gruyeres",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Moléson-sur-Gruyères",
+        "sortOrder": 52,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.56&mlon=7#map=16/46.56/7",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.187,
+          47.157
+        ]
+      },
+      "properties": {
+        "id": "les-pres-dorvin",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Les Prés d’Orvin",
+        "sortOrder": 53,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.157&mlon=7.187#map=16/47.157/7.187",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.297,
+          46.794
+        ]
+      },
+      "properties": {
+        "id": "scuol",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Scuol",
+        "sortOrder": 54,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.794&mlon=10.297#map=16/46.794/10.297",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.743,
+          46.833
+        ]
+      },
+      "properties": {
+        "id": "heimenschwand",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Heimenschwand",
+        "sortOrder": 55,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.833&mlon=7.743#map=16/46.833/7.743",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.603,
+          46.981
+        ]
+      },
+      "properties": {
+        "id": "la-brevine",
+        "featureType": "resort",
+        "name": "Langlaufgebiet La Brévine",
+        "sortOrder": 56,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.981&mlon=6.603#map=16/46.981/6.603",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.75,
+          46.63
+        ]
+      },
+      "properties": {
+        "id": "berguen-bravuogn",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Bergün / Bravuogn",
+        "sortOrder": 57,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.63&mlon=9.75#map=16/46.63/9.75",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.749,
+          46.02
+        ]
+      },
+      "properties": {
+        "id": "zermatt",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Zermatt",
+        "sortOrder": 58,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.02&mlon=7.749#map=16/46.02/7.749",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.142,
+          47.149
+        ]
+      },
+      "properties": {
+        "id": "amden",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Amden",
+        "sortOrder": 59,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.149&mlon=9.142#map=16/47.149/9.142",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.407,
+          46.821
+        ]
+      },
+      "properties": {
+        "id": "engelberg",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Engelberg",
+        "sortOrder": 60,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.821&mlon=8.407#map=16/46.821/8.407",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.998,
+          47.266
+        ]
+      },
+      "properties": {
+        "id": "goldingen-atmaennig",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Goldingen Atzmännig",
+        "sortOrder": 61,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.266&mlon=8.998#map=16/47.266/8.998",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.03,
+          46.82
+        ]
+      },
+      "properties": {
+        "id": "soerenberg",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Sörenberg",
+        "sortOrder": 62,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.82&mlon=8.03#map=16/46.82/8.03",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.85,
+          46.704
+        ]
+      },
+      "properties": {
+        "id": "disentis",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Disentis",
+        "sortOrder": 63,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.704&mlon=8.85#map=16/46.704/8.85",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.55,
+          46.884
+        ]
+      },
+      "properties": {
+        "id": "buttes-la-robella",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Buttes La Robella",
+        "sortOrder": 64,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.884&mlon=6.55#map=16/46.884/6.55",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.598,
+          46.596
+        ]
+      },
+      "properties": {
+        "id": "savognin",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Savognin",
+        "sortOrder": 65,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.596&mlon=9.598#map=16/46.596/9.598",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.2,
+          47.376
+        ]
+      },
+      "properties": {
+        "id": "degersheim",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Degersheim",
+        "sortOrder": 66,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.376&mlon=9.2#map=16/47.376/9.2",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.88,
+          47.065
+        ]
+      },
+      "properties": {
+        "id": "vue-des-alpes-tete-de-ran",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Vue-des-Alpes / Tête-de-Ran",
+        "sortOrder": 67,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.065&mlon=6.88#map=16/47.065/6.88",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.17,
+          46.92
+        ]
+      },
+      "properties": {
+        "id": "elm",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Elm",
+        "sortOrder": 68,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.92&mlon=9.17#map=16/46.92/9.17",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.61,
+          46.529
+        ]
+      },
+      "properties": {
+        "id": "airolo",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Airolo",
+        "sortOrder": 69,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.529&mlon=8.61#map=16/46.529/8.61",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.188,
+          46.726
+        ]
+      },
+      "properties": {
+        "id": "meiringen",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Meiringen",
+        "sortOrder": 70,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.726&mlon=8.188#map=16/46.726/8.188",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.49,
+          46.317
+        ]
+      },
+      "properties": {
+        "id": "bosco-gurin",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Bosco Gurin",
+        "sortOrder": 71,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.317&mlon=8.49#map=16/46.317/8.49",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.33,
+          47.32
+        ]
+      },
+      "properties": {
+        "id": "jakobsbad",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Jakobsbad",
+        "sortOrder": 72,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.32&mlon=9.33#map=16/47.32/9.33",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.93,
+          46.43
+        ]
+      },
+      "properties": {
+        "id": "caux",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Caux",
+        "sortOrder": 73,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.43&mlon=6.93#map=16/46.43/6.93",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.36,
+          46.945
+        ]
+      },
+      "properties": {
+        "id": "samnaun",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Samnaun",
+        "sortOrder": 74,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.945&mlon=10.36#map=16/46.945/10.36",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.443,
+          47.083
+        ]
+      },
+      "properties": {
+        "id": "kuessnacht-am-rigi",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Küssnacht am Rigi",
+        "sortOrder": 75,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.083&mlon=8.443#map=16/47.083/8.443",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.56,
+          46.49
+        ]
+      },
+      "properties": {
+        "id": "adelboden",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Adelboden",
+        "sortOrder": 76,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.49&mlon=7.56#map=16/46.49/7.56",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.804,
+          47.039
+        ]
+      },
+      "properties": {
+        "id": "oberiberg",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Oberiberg",
+        "sortOrder": 77,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.039&mlon=8.804#map=16/47.039/8.804",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.696,
+          46.66
+        ]
+      },
+      "properties": {
+        "id": "aeschi-be",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Aeschi BE",
+        "sortOrder": 78,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=46.66&mlon=7.696#map=16/46.66/7.696",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.64,
+          47.085
+        ]
+      },
+      "properties": {
+        "id": "sattel-hochstuckli",
+        "featureType": "resort",
+        "name": "Langlaufgebiet Sattel-Hochstuckli",
+        "sortOrder": 79,
+        "defaultUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+        "sources": [
+          {
+            "url": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+            "tier": 1,
+            "label": "Schweiz Tourismus",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/?mlat=47.085&mlon=8.64#map=16/47.085/8.64",
+            "tier": 2,
+            "label": "OpenStreetMap"
+          }
+        ]
+      }
     }
   ]
 }
