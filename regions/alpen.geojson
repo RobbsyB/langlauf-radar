@@ -330,6 +330,33 @@
             "label": "Alpenwelt",
             "requiresBrowser": true
           }
+        ],
+        "webcams": [
+          {
+            "id": "mittenwald-kranzberg-sesselbahn",
+            "name": "Mittenwald – Talstation Kranzberg-Sesselbahn",
+            "lat": 47.444959,
+            "lng": 11.256836,
+            "pageUrl": "https://alpenwelt-karwendel.panomax.com/mittenwald",
+            "imageUrl": "https://live-image.panomax.com/cams/717/recent_reduced.jpg"
+          },
+          {
+            "id": "kruen-rathaus",
+            "name": "Krün – Rathaus",
+            "lat": 47.50427,
+            "lng": 11.281401,
+            "pageUrl": "https://alpenwelt-karwendel.panomax.com/kruen",
+            "imageUrl": "https://live-image.panomax.com/cams/718/recent_reduced.jpg"
+          },
+          {
+            "id": "wallgau-maxhuette",
+            "name": "Wallgau – Berggasthof Maxhütte",
+            "lat": 47.528551,
+            "lng": 11.290064,
+            "pageUrl": "https://alpenwelt-karwendel.panomax.com/wallgau",
+            "altitudeM": 1022,
+            "imageUrl": "https://live-image.panomax.com/cams/719/recent_reduced.jpg"
+          }
         ]
       }
     },
@@ -555,6 +582,16 @@
             "resortIds": [
               "graswangtal-ettal-oberammergau"
             ]
+          }
+        ],
+        "webcams": [
+          {
+            "id": "ettal-kloster",
+            "name": "Ettal – Kloster",
+            "lat": 47.57,
+            "lng": 11.095277777777778,
+            "pageUrl": "https://webcam.ettal.de/",
+            "imageUrl": "https://webcam.ettal.de/webcam/current1.jpg"
           }
         ]
       }

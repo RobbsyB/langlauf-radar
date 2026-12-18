@@ -41,6 +41,14 @@
             "lng": 11.1877777778,
             "pageUrl": "https://seefeld-dorfplatz.panomax.com/?night=1",
             "altitudeM": 1180
+          },
+          {
+            "id": "seefeld-seekirchl",
+            "name": "Seefeld – Seekirchl",
+            "lat": 47.327845,
+            "lng": 11.179408,
+            "pageUrl": "https://seefeld.panomax.com/seekirchl?night=1",
+            "imageUrl": "https://live-image.panomax.com/cams/431/recent_reduced.jpg"
           }
         ]
       }
@@ -80,6 +88,23 @@
             "url": "https://www.openstreetmap.org/?mlat=47.3729354&mlon=11.15086956#map=16/47.3729354/11.15086956",
             "tier": 2,
             "label": "OpenStreetMap"
+          }
+        ],
+        "webcams": [
+          {
+            "id": "leutasch-weidach",
+            "name": "Leutasch – Weidach",
+            "lat": 47.370224,
+            "lng": 11.158455,
+            "pageUrl": "https://leutasch.panomax.com/",
+            "imageUrl": "https://live-image.panomax.com/cams/654/recent_reduced.jpg"
+          },
+          {
+            "id": "leutasch-blick-suedosten",
+            "name": "Leutasch – Blick nach Südosten",
+            "lat": 47.37515086525073,
+            "lng": 11.146939223081523,
+            "pageUrl": "https://www.foto-webcam.eu/webcam/leutasch/"
           }
         ]
       }
@@ -143,6 +168,15 @@
             "url": "https://www.openstreetmap.org/?mlat=47.4395848&mlon=11.6881811#map=16/47.4395848/11.6881811",
             "tier": 2,
             "label": "OpenStreetMap"
+          }
+        ],
+        "webcams": [
+          {
+            "id": "pertisau-langlaufzentrum",
+            "name": "Pertisau – Langlaufzentrum",
+            "lat": 47.43945032244088,
+            "lng": 11.686147539865498,
+            "pageUrl": "https://www.achensee.com/en/live/webcams/"
           }
         ]
       }
@@ -687,6 +721,15 @@
             "url": "https://www.openstreetmap.org/?mlat=47.3618845&mlon=11.1866104#map=16/47.3618845/11.1866104",
             "tier": 2,
             "label": "OpenStreetMap"
+          }
+        ],
+        "webcams": [
+          {
+            "id": "friedensglocke-moesern",
+            "name": "Friedensglocke Mösern – Blick nach Westen ins Inntal",
+            "lat": 47.31361111111111,
+            "lng": 11.141944444444444,
+            "pageUrl": "https://www.foto-webcam.eu/webcam/moesern/"
           }
         ]
       }
