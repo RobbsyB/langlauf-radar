@@ -188,6 +188,9 @@
     .webcam-preview-placeholder .webcam-image-caption { background: transparent; color: #334155; }
     .webcam-preview-placeholder .webcam-image-caption strong { text-shadow: none; }
     .webcam-preview img { display: block; width: 100%; height: 100%; object-fit: cover; }
+    .webcam-preview.webcam-preview-foto-webcam { flex: 0 0 auto; height: auto; aspect-ratio: 16 / 9; cursor: pointer; }
+    .webcam-preview.webcam-preview-foto-webcam img, .webcam-popup img.webcam-image-foto-webcam { object-fit: contain; }
+    .webcam-page-link-attribution { font-size: 0.72rem; }
     .webcam-image-caption { position: absolute; right: 0; bottom: 0; left: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 1px; padding: 16px 6px 5px; background: linear-gradient(transparent,rgba(15,23,42,0.86)); color: #fff; text-align: left; pointer-events: none; }
     .webcam-image-caption strong { display: block; max-width: 100%; overflow: hidden; font-size: 0.62rem; font-weight: 700; line-height: 1.15; text-overflow: ellipsis; text-shadow: 0 1px 2px #0008; white-space: nowrap; }
     .webcam-image-caption small { display: block; color: #e2e8f0; font-size: 0.54rem; line-height: 1.1; }
@@ -881,6 +884,12 @@
     function webcamPageUrl(webcam) {
       return safeHttpUrl(webcam.pageUrl || '');
     }
+    function isFotoWebcamUrl(value) {
+      const safeUrl = safeHttpUrl(value);
+      if (!safeUrl) return false;
+      const host = new URL(safeUrl).hostname.toLowerCase();
+      return host === 'foto-webcam.eu' || host === 'www.foto-webcam.eu';
+    }
     function webcamKey(item, webcam, index) {
       return `${item.id}:${webcam.id || index}`;
     }
@@ -942,17 +951,20 @@
         const key = webcamKey(item, webcam, index);
         const imageUrl = webcamImageUrl(webcam);
         const pageUrl = webcamPageUrl(webcam);
-        const imageClickThroughUrl = safeHttpUrl(webcam.imageClickThroughUrl || '');
+        const fotoWebcam = isFotoWebcamUrl(pageUrl) || isFotoWebcamUrl(imageUrl);
+        const imageClickThroughUrl = safeHttpUrl(webcam.imageClickThroughUrl || (fotoWebcam ? pageUrl : ''));
         webcamLookup.set(key, { item, webcam });
         const elevation = Number.isFinite(Number(webcam.altitudeM)) ? `${Math.round(Number(webcam.altitudeM))} m` : '';
         const caption = `<span class="webcam-image-caption"><strong>${escapeHtml(webcam.name || item.name)}</strong>${elevation ? `<small>${escapeHtml(elevation)}</small>` : ''}</span>`;
+        const previewClass = `webcam-preview${imageClickThroughUrl ? ' webcam-preview-link' : ''}${fotoWebcam ? ' webcam-preview-foto-webcam' : ''}`;
+        const imageClass = fotoWebcam ? 'webcam-image-foto-webcam' : '';
         const preview = imageUrl
           ? (imageClickThroughUrl
-            ? `<a class="webcam-preview webcam-preview-link" href="${escapeHtml(imageClickThroughUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Webcam-Seite öffnen: ${escapeHtml(webcam.name || item.name)}"><img src="${escapeHtml(imageUrl)}" alt="${escapeHtml(webcam.name || item.name)}" loading="lazy">${caption}</a>`
-            : `<button class="webcam-preview" type="button" data-webcam-preview="${escapeHtml(key)}" aria-label="Webcam-Bild vergrößern: ${escapeHtml(webcam.name || item.name)}"><img src="${escapeHtml(imageUrl)}" alt="${escapeHtml(webcam.name || item.name)}" loading="lazy">${caption}</button>`)
+            ? `<a class="${previewClass}" href="${escapeHtml(imageClickThroughUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Webcam-Seite öffnen: ${escapeHtml(webcam.name || item.name)}"><img class="${imageClass}" src="${escapeHtml(imageUrl)}" alt="${escapeHtml(webcam.name || item.name)}" loading="lazy">${caption}</a>`
+            : `<button class="${previewClass}" type="button" data-webcam-preview="${escapeHtml(key)}" aria-label="Webcam-Bild vergrößern: ${escapeHtml(webcam.name || item.name)}"><img class="${imageClass}" src="${escapeHtml(imageUrl)}" alt="${escapeHtml(webcam.name || item.name)}" loading="lazy">${caption}</button>`)
           : `<div class="webcam-preview webcam-preview-placeholder" role="img" aria-label="${escapeHtml(webcam.name || item.name)}">${caption}</div>`;
         const pageLink = pageUrl
-          ? `<a class="webcam-page-link" href="${escapeHtml(pageUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Webcam-Seite öffnen: ${escapeHtml(webcam.name || item.name)}" title="Webcam-Seite öffnen">Zur Webcam ↗</a>`
+          ? `<a class="webcam-page-link${fotoWebcam ? ' webcam-page-link-attribution' : ''}" href="${escapeHtml(pageUrl)}" target="_blank" rel="noopener noreferrer" aria-label="${fotoWebcam ? 'Quelle www.foto-webcam.eu öffnen' : `Webcam-Seite öffnen: ${escapeHtml(webcam.name || item.name)}`}" title="Webcam-Seite öffnen">${fotoWebcam ? 'www.foto-webcam.eu ↗' : 'Zur Webcam ↗'}</a>`
           : '';
         return `<article class="webcam-card">${preview}<div class="webcam-card-footer">${pageLink}</div></article>`;
       }).join('');
@@ -990,14 +1002,16 @@
       const imageUrl = webcamImageUrl(webcam);
       const elevation = Number.isFinite(Number(webcam.altitudeM)) ? ` · ${Math.round(Number(webcam.altitudeM))} m` : '';
       const pageUrl = webcamPageUrl(webcam);
-      const imageClickThroughUrl = safeHttpUrl(webcam.imageClickThroughUrl || '');
+      const fotoWebcam = isFotoWebcamUrl(pageUrl) || isFotoWebcamUrl(imageUrl);
+      const imageClickThroughUrl = safeHttpUrl(webcam.imageClickThroughUrl || (fotoWebcam ? pageUrl : ''));
+      const imageClass = fotoWebcam ? 'webcam-image-foto-webcam' : '';
       const preview = imageUrl
         ? (imageClickThroughUrl
-          ? `<a class="webcam-popup-preview webcam-popup-preview-link" href="${escapeHtml(imageClickThroughUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Webcam-Seite öffnen"><img src="${escapeHtml(imageUrl)}" alt="${escapeHtml(webcam.name || 'Webcam')}" loading="lazy"></a>`
-          : `<button class="webcam-popup-preview" type="button" data-webcam-preview="${escapeHtml(key)}" aria-label="Webcam-Bild vergrößern"><img src="${escapeHtml(imageUrl)}" alt="${escapeHtml(webcam.name || 'Webcam')}" loading="lazy"></button>`)
+          ? `<a class="webcam-popup-preview webcam-popup-preview-link" href="${escapeHtml(imageClickThroughUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Webcam-Seite öffnen"><img class="${imageClass}" src="${escapeHtml(imageUrl)}" alt="${escapeHtml(webcam.name || 'Webcam')}" loading="lazy"></a>`
+          : `<button class="webcam-popup-preview" type="button" data-webcam-preview="${escapeHtml(key)}" aria-label="Webcam-Bild vergrößern"><img class="${imageClass}" src="${escapeHtml(imageUrl)}" alt="${escapeHtml(webcam.name || 'Webcam')}" loading="lazy"></button>`)
         : '';
       const link = pageUrl
-        ? `<a href="${escapeHtml(pageUrl)}" target="_blank" rel="noopener noreferrer">Webcam-Seite ↗</a>`
+        ? `<a href="${escapeHtml(pageUrl)}" target="_blank" rel="noopener noreferrer">${fotoWebcam ? 'www.foto-webcam.eu ↗' : 'Webcam-Seite ↗'}</a>`
         : '';
       return `<div class="webcam-popup">${preview}<strong>${escapeHtml(webcam.name || 'Webcam')}</strong><span>${escapeHtml(item.name)}${escapeHtml(elevation)}</span>${link}</div>`;
     }

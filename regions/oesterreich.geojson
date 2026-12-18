@@ -104,7 +104,9 @@
             "name": "Leutasch – Blick nach Südosten",
             "lat": 47.37515086525073,
             "lng": 11.146939223081523,
-            "pageUrl": "https://www.foto-webcam.eu/webcam/leutasch/"
+            "pageUrl": "https://www.foto-webcam.eu/webcam/leutasch/",
+            "imageUrl": "https://www.foto-webcam.eu/webcam/leutasch/current/720.jpg",
+            "imageClickThroughUrl": "https://www.foto-webcam.eu/webcam/leutasch/"
           }
         ]
       }
@@ -729,7 +731,9 @@
             "name": "Friedensglocke Mösern – Blick nach Westen ins Inntal",
             "lat": 47.31361111111111,
             "lng": 11.141944444444444,
-            "pageUrl": "https://www.foto-webcam.eu/webcam/moesern/"
+            "pageUrl": "https://www.foto-webcam.eu/webcam/moesern/",
+            "imageUrl": "https://www.foto-webcam.eu/webcam/moesern/current/720.jpg",
+            "imageClickThroughUrl": "https://www.foto-webcam.eu/webcam/moesern/"
           }
         ]
       }
