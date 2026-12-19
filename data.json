@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "19.12.2026, 12:45 Uhr",
-  "changesSummary": "Berichte aktualisiert: Langlaufregion Ramsau am Dachstein, Langlaufzentrum Niederthai, Langlauf- und Biathlonzentrum Obertilliach, Langlaufgebiet Virgental, Langlaufgebiet Altenmarkt-Zauchensee, Langlaufregion Wipptal, Nordic Arena Toblach Drei Zinnen, Hochplateau Plätzwiese Prags, Centro Sci Fondo Livigno; ohne verifiziertes Saison-Update: Langlaufgebiet Mettmach.",
+  "lastUpdated": "19.12.2026, 12:52 Uhr",
+  "changesSummary": "Berichte aktualisiert: Železná Ruda, Loipengebiet St. Oswald - Riedlhütte, Langlaufzentrum Lohberg-Scheiben, Beskydská magistrála, Kvilda, Jizerská magistrála, Jesenická magistrála, Krkonošská magistrála; ohne verifiziertes Saison-Update: Loipengebiet Bayerisch Eisenstein (Hohenzollern Skistadion), Loipengebiet Haidmühle–Bischofsreut–Frauenberg.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -118,21 +118,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 6,
-      "ampel": "unknown",
+      "ampel": "green",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet / gespurt",
-      "details": "Bílé Stopy zeigt für Železná Ruda 13 km gespurt von insgesamt 30,6 km.",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
+      "status": "Teilweise geöffnet",
+      "details": "Železná Ruda: 8,2 von 12,1 km innerhalb von sieben Tagen gespurt; lokale Strecken zuletzt vor 20–21 Stunden präpariert; geschätzte Spurbedingung: sulzig.",
+      "updated": "18.12.2026",
+      "updatedDisplay": "18.12.2026",
+      "updatedCompact": "18.12.",
+      "freshnessLabel": "Tier 1 · gespurt vor etwa 20 h",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://bilestopy.com",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:15:22Z",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 10:15 Uhr"
+      "checkedAt": "2026-12-19T11:16:39Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 12:16 Uhr"
     },
     {
       "id": "finsterau",
@@ -165,18 +165,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet / gespurt",
-      "details": "4/4 Loipen offen; blaue, gelbe und grüne Scheibensattel-Rundkurse sowie Bayerwaldloipe-Teilstrecke zeigen volle Kilometer klassisch/skating.",
-      "updated": "17.12.2026, 09:26 Uhr",
-      "updatedDisplay": "17.12.2026, 09:26 Uhr",
-      "updatedCompact": "17.12., 09:26",
-      "freshnessLabel": "Tier 1 · heute 09:26 Uhr",
+      "details": "Langlaufzentrum Lohberg-Scheiben: alle vier Loipen offen; klassisch und skating je 18,9/18,9 km präpariert; Scheiben-Rundkurse blau, gelb, grün und Bayerwaldloipe-Abschnitt Scheiben–Brennes geöffnet.",
+      "updated": "18.12.2026, 08:36 Uhr",
+      "updatedDisplay": "18.12.2026, 08:36 Uhr",
+      "updatedCompact": "18.12., 08:36",
+      "freshnessLabel": "Tier 1 · gestern 08:36 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Bayerischer Wald",
-      "sourceUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+      "sourceUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht?ti=sportareal-71",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:15:22Z",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 10:15 Uhr"
+      "checkedAt": "2026-12-19T11:22:50Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 12:22 Uhr"
     },
     {
       "id": "klingenthal",
@@ -2013,7 +2013,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise gespurt",
-      "details": "Bílé Stopy: Bereich Moravskoslezské Beskydy; 71,2 von 209,2 km gespurt; Bereichseintrag vor 21 Stunden aktualisiert.",
+      "details": "Moravskoslezské Beskydy: 69,9 von 209,2 km in den letzten 7 Tagen gespurt; zuletzt vor 21 h präpariert.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2023,8 +2023,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://www.bilestopy.com/?lang=cs",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:28:50Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:28 Uhr"
+      "checkedAt": "2026-12-19T11:46:16Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 12:46 Uhr"
     },
     {
       "id": "kvilda",
@@ -2035,7 +2035,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise gespurt",
-      "details": "Bílé Stopy: Bereich Šumava; 171,7 von 620,4 km gespurt; Bereichseintrag vor 15 Stunden aktualisiert.",
+      "details": "Kvilda: 21,8 von 31,6 km in den letzten 7 Tagen gespurt; zuletzt vor 20 h präpariert. Spurbedingung laut Wetterabschätzung sulzig.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2045,8 +2045,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://www.bilestopy.com/?lang=cs",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:28:50Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:28 Uhr"
+      "checkedAt": "2026-12-19T11:46:16Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 12:46 Uhr"
     },
     {
       "id": "jizerska-magistrala",
@@ -2057,7 +2057,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise gespurt",
-      "details": "Bílé Stopy: Bereich Jizerské hory; 166,6 von 322,7 km gespurt; Bereichseintrag vor 1 Stunde aktualisiert.",
+      "details": "Jizerské hory: 165,7 von 322,7 km in den letzten 7 Tagen gespurt; zuletzt vor 28 min bearbeitet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2067,8 +2067,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://www.bilestopy.com/?lang=cs",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:28:50Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:28 Uhr"
+      "checkedAt": "2026-12-19T11:46:16Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 12:46 Uhr"
     },
     {
       "id": "jesenicka-magistrala",
@@ -2079,7 +2079,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise gespurt",
-      "details": "Bílé Stopy: Bereich Hrubý Jeseník; 61,1 von 247,9 km gespurt; Bereichseintrag vor 5 Stunden aktualisiert.",
+      "details": "Hrubý Jeseník: 61,1 von 247,9 km in den letzten 7 Tagen gespurt; zuletzt vor 6 h präpariert.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2089,8 +2089,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://www.bilestopy.com/?lang=cs",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:28:50Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:28 Uhr"
+      "checkedAt": "2026-12-19T11:46:16Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 12:46 Uhr"
     },
     {
       "id": "krkonosska-magistrala",
@@ -2101,7 +2101,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise gespurt",
-      "details": "Bílé Stopy: Bereich Krkonoše; 387,4 von 671,7 km gespurt; Bereichseintrag vor 27 Minuten aktualisiert.",
+      "details": "Krkonoše: 386,2 von 671,7 km in den letzten 7 Tagen gespurt; zuletzt vor 15 min präpariert.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2111,8 +2111,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://www.bilestopy.com/?lang=cs",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:28:50Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:28 Uhr"
+      "checkedAt": "2026-12-19T11:46:16Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 12:46 Uhr"
     },
     {
       "id": "schoensee",
@@ -2142,21 +2142,21 @@
       "markerColor": "#dc2626",
       "markerRadius": 6,
       "displayOrder": 98,
-      "ampel": "unknown",
+      "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle 13 Loipen im Gebiet St Oswald-Riedlhütte sind im aktuellen Tier-1-Bericht geschlossen.",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
+      "details": "Alle 13 lokalen Loipen geschlossen (0/13 gespurt).",
+      "updated": "17.12.2026, 10:03 Uhr",
+      "updatedDisplay": "17.12.2026, 10:03 Uhr",
+      "updatedCompact": "17.12., 10:03",
+      "freshnessLabel": "Tier 1 · vor 2 Tagen, 10:03 Uhr",
+      "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "Bayerischer Wald",
       "sourceUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-17T09:15:22Z",
-      "checkedAtDisplay": "Geprüft 17.12.2026, 10:15 Uhr"
+      "checkedAt": "2026-12-19T11:22:50Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 12:22 Uhr"
     },
     {
       "id": "steinwald",
