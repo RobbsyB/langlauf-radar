@@ -377,19 +377,22 @@
       thead { display: none; }
       .filter-empty-state { display: block; margin: 0 0 8px; }
       .filter-empty-state td { display: block; width: 100%; }
-      tr.loipe-row { display: grid; grid-template-columns: minmax(0,1fr) 40px 72px; grid-template-areas: "area favorite weather"; align-items: center; gap: 8px; margin: 0 0 6px; padding: 8px; border: 1px solid #e2e8f0; border-radius: 9px; background: #fff; box-shadow: 0 1px 4px rgba(15,23,42,0.06); }
+      tr.loipe-row { display: grid; grid-template-columns: minmax(0,1fr) 40px 80px; grid-template-areas: "area favorite weather"; align-items: center; gap: 8px; margin: 0 0 8px; padding: 9px 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; box-shadow: 0 1px 4px rgba(15,23,42,0.06); }
       .loipe-row .area-cell { grid-area: area; }
-      .loipe-row .favorite-cell { display: flex; grid-area: favorite; align-items: center; justify-content: center; padding: 0 !important; }
-      .loipe-row .weather-cell { grid-area: weather; }
-      tr.loipe-row[aria-expanded="true"] { grid-template-columns: minmax(0,1fr) 40px 72px; }
+      .loipe-row .favorite-cell { display: flex; grid-area: favorite; width: 40px; align-items: center; justify-content: center; padding: 0 !important; }
+      .loipe-row .weather-cell { display: flex; grid-area: weather; width: 80px; align-items: center; justify-self: stretch; padding: 0 !important; }
+      tr.loipe-row[aria-expanded="true"] { grid-template-columns: minmax(0,1fr) 40px 80px; }
       tr.loipe-row:hover { background: #fff !important; }
       tr.loipe-row.active-highlight { background: #fef08a !important; border-color: #eab308; }
       tr.loipe-row td { display: block; width: auto; min-width: 0; padding: 0; border: 0; }
       tr.loipe-row td + td { margin-top: 0; }
-      .summary-area { gap: 5px; }
-      .status-dot-small { flex-basis: 8px; width: 8px; height: 8px; }
-      .summary-area .area-name { font-size: 0.76rem; }
-      .weather-today { font-size: 0.7rem; }
+      .summary-area { gap: 6px; }
+      .status-dot-small { flex-basis: 9px; width: 9px; height: 9px; }
+      .summary-area .area-name { font-size: 0.82rem; line-height: 1.25; }
+      .weather-today { display: block; width: 100%; font-size: 0.74rem; }
+      .weather-today > .today-weather-content { display: grid; grid-template-columns: 1.25em minmax(0,1fr); align-items: center; gap: 4px; width: 100%; }
+      .today-weather-icon { display: block; text-align: center; line-height: 1.1; }
+      .today-weather-range { display: block; min-width: 0; overflow: hidden; font-variant-numeric: tabular-nums; text-overflow: clip; white-space: nowrap; }
       tr.accordion-detail-row { display: block; margin: -6px 0 8px; }
       tr.accordion-detail-row td { display: block; width: 100%; padding: 0 6px 8px !important; border: 0; }
       .accordion-content { padding: 10px; border-radius: 0 0 9px 9px; }
@@ -415,7 +418,7 @@
       .details-list { padding-left: 16px; }
       .mobile-day-label { display: inline; }
       .desktop-day-label { display: none; }
-      .weather-cell { justify-self: end; padding: 0 !important; border-radius: 0 !important; background: transparent !important; }
+      .weather-cell { border-radius: 0 !important; background: transparent !important; }
       .weather-days { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 6px; }
       .weather-day { min-width: 0; }
       .weather-temp { font-size: 0.76rem; }
@@ -587,6 +590,15 @@
       .leaflet-popup-close-button { color: #cbd5e1 !important; }
       * { scrollbar-color: #475569 #111c2d; }
       ::selection { background: #155e75; color: #ecfeff; }
+    }
+    @media (max-width: 768px) and (prefers-color-scheme: dark) {
+      .container[data-mobile-view="list"] tr.loipe-row { border-color: #334155; background: #111c2d; box-shadow: 0 2px 7px rgba(0,0,0,0.24); color: #e2e8f0; }
+      .container[data-mobile-view="list"] tr.loipe-row:hover { background: #172338 !important; color: #f8fafc; }
+      .container[data-mobile-view="list"] tr.loipe-row.selected-row { border-color: #0ea5e9; background: #111c2d !important; color: #f1f5f9; }
+      .container[data-mobile-view="list"] tr.loipe-row.active-highlight { border-color: #ca8a04; background: #3a321b !important; color: #fef3c7; }
+      .container[data-mobile-view="list"] .favorite-toggle { color: #b6c4d6; }
+      .container[data-mobile-view="list"] .favorite-toggle[aria-pressed="true"] { color: #facc15; }
+      .container[data-mobile-view="list"] .weather-today { color: #f1f5f9; }
     }
   </style>
   <script data-goatcounter="https://robbsyb.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -2905,7 +2917,7 @@
           const markup = `<div class="weather-days">${daysMarkup.join('')}</div>`;
           const todayMin = formatTemperature(daily.temperature_2m_min?.[0]);
           const todayMax = formatTemperature(daily.temperature_2m_max?.[0]);
-          const todayMarkup = `<span aria-label="Heute ${todayMin} bis ${todayMax}">${weatherIcon(daily.weather_code?.[0])} ${todayMin}/${todayMax}</span>`;
+          const todayMarkup = `<span class="today-weather-content" aria-label="Heute ${todayMin} bis ${todayMax}"><span class="today-weather-icon" aria-hidden="true">${weatherIcon(daily.weather_code?.[0])}</span> <span class="today-weather-range">${todayMin}/${todayMax}</span></span>`;
 
           item.liveWeatherHtml = markup;
           if (todayCell) todayCell.innerHTML = todayMarkup;
