@@ -33,5 +33,10 @@
     "id": "tschechien",
     "name": "Tschechien",
     "file": "regions/tschechien.geojson"
+  },
+  {
+    "id": "frankreich",
+    "name": "Frankreich",
+    "file": "regions/frankreich.geojson"
   }
 ]

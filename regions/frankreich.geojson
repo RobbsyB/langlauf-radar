@@ -1,0 +1,933 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/valberg-statanmsm01060023/",
+        "name": "Valberg",
+        "sources": [
+          {
+            "label": "Offizielle Website",
+            "tier": 1,
+            "url": "https://www.valberg.com/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/valberg-statanmsm01060023/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "valberg",
+        "sortOrder": 1
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9301384,
+          44.0956228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/besse-super-besse-statanmsm01630000/",
+        "name": "Besse Super Besse",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.sancy.com/pratique/enneigement/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/besse-super-besse-statanmsm01630000/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "besse-super-besse",
+        "sortOrder": 2
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.8561577,
+          45.5114582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/areches-beaufort-statanmsm01730002/",
+        "name": "Arêches-Beaufort",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.areches-beaufort.com/a-faire/toutes-les-glisses/ski-de-fond/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/areches-beaufort-statanmsm01730002/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "areches-beaufort",
+        "sortOrder": 3
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5663191,
+          45.6629892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/champagny-en-vanoise-statanmsm01730009/",
+        "name": "Champagny-en-Vanoise",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.la-plagne.com/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/champagny-en-vanoise-statanmsm01730009/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "champagny-en-vanoise",
+        "sortOrder": 4
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7436826,
+          45.4606578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/saint-maurice-sur-moselle-statanmsm01880008/",
+        "name": "Saint-Maurice-sur-Moselle",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.ballons-hautes-vosges.com/bulletin-neige.html"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/saint-maurice-sur-moselle-statanmsm01880008/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "saint-maurice-sur-moselle",
+        "sortOrder": 5
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8244935,
+          47.8588336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/monts-jura-statanmsm01010012/",
+        "name": "Monts Jura",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.paysdegex-montsjura.com/station-monts-jura/se-preparer/bulletin-neige-ouvertures-des-pistes/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/monts-jura-statanmsm01010012/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "monts-jura",
+        "sortOrder": 6
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.0533451,
+          46.3891622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/montgenevre-statanmsm01050018/",
+        "name": "Montgenèvre",
+        "sources": [
+          {
+            "label": "Offizielle Website",
+            "tier": 1,
+            "url": "https://montgenevre.com/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/montgenevre-statanmsm01050018/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "montgenevre",
+        "sortOrder": 7
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7217996,
+          44.9311709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/serre-chevalier-briancon-statanmsm01050027/",
+        "name": "Serre Chevalier Briançon",
+        "sources": [
+          {
+            "label": "Offizielle Website",
+            "tier": 1,
+            "url": "https://www.serre-chevalier.com"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/serre-chevalier-briancon-statanmsm01050027/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "serre-chevalier-briancon",
+        "sortOrder": 8
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5599533,
+          44.9479556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/les-7-laux-statanmsm01380020/",
+        "name": "Les 7 Laux",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.les7laux.com/hiver/ski/infos-pistes/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/les-7-laux-statanmsm01380020/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "les-7-laux",
+        "sortOrder": 9
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.9954353,
+          45.2567786
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/chamrousse-statanmsm01380005/",
+        "name": "Chamrousse",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/chamrousse-statanmsm01380005/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "chamrousse",
+        "sortOrder": 10
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8767191,
+          45.0994887
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/isola-2000-statanmsm01060010/",
+        "name": "Isola 2000",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://isola2000.com/informations-meteo-et-etat-des-pistes/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/isola-2000-statanmsm01060010/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "isola-2000",
+        "sortOrder": 11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.1454412,
+          44.1869246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/les-saisies-statanmsm01730031/",
+        "name": "Les Saisies",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.lessaisies.com/une-fois-sur-place/les-saisies-sous-la-neige/ski-de-fond/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/les-saisies-statanmsm01730031/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "les-saisies",
+        "sortOrder": 12
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.5394475,
+          45.7573298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/ventron-statanmsm01880009/",
+        "name": "Ventron",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.labresse.net/fiches/776005193-domaine-nordique-de-ventron/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/ventron-statanmsm01880009/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "ventron",
+        "sortOrder": 13
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8720298,
+          47.9414254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/aussois-statanmsm01730003/",
+        "name": "Aussois",
+        "sources": [
+          {
+            "label": "Offizielle Website",
+            "tier": 1,
+            "url": "https://www.aussois.com/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/aussois-statanmsm01730003/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "aussois",
+        "sortOrder": 14
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7413988,
+          45.2275415
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/la-bresse-hohneck-statanmsm01880004/",
+        "name": "La Bresse-Hohneck",
+        "sources": [
+          {
+            "label": "La Bresse",
+            "tier": 1,
+            "url": "https://www.labresse.net/fiches/776002481-domaine-nordique-la-bresse-lispach/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/la-bresse-hohneck-statanmsm01880004/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "la-bresse-hohneck",
+        "sortOrder": 15
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9449555,
+          48.0487551
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/peisey-vallandry-statanmsm01730037/",
+        "name": "Peisey-Vallandry",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.peisey-vallandry.com/l-offre-nordique.html"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/peisey-vallandry-statanmsm01730037/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "peisey-vallandry",
+        "sortOrder": 16
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7552739,
+          45.5466581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/champ-du-feu-statanmsm2v500956/",
+        "name": "Champ du Feu",
+        "sources": [
+          {
+            "label": "Offizielle Website",
+            "tier": 1,
+            "url": "https://www.valleedelabruche.fr"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/champ-du-feu-statanmsm2v500956/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "champ-du-feu",
+        "sortOrder": 17
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.2690472,
+          48.3943784
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/les-contamines-montjoie-statanmsm01740019/",
+        "name": "Les Contamines-Montjoie",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.lescontamines.com/hiver/skier/domaine-nordique/ouvertures-des-pistes-de-ski-de-fond"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/les-contamines-montjoie-statanmsm01740019/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "les-contamines-montjoie",
+        "sortOrder": 18
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7152436,
+          45.7920517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/villard-de-lans-correncon-statanmsm01380036/",
+        "name": "Villard-de-Lans–Corrençon",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.villarddelans-correnconenvercors.com/live/info-pistes/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/villard-de-lans-correncon-statanmsm01380036/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "villard-de-lans-correncon",
+        "sortOrder": 19
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5272737,
+          45.031815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/font-romeu-statanmsm01660011/",
+        "name": "Font-Romeu",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://font-romeu.fr/skier/ski-nordique/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/font-romeu-statanmsm01660011/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "font-romeu",
+        "sortOrder": 20
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.0202508,
+          42.5298283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/le-devoluy-statanmsm01050028/",
+        "name": "Le Dévoluy",
+        "sources": [
+          {
+            "label": "Offizielle Website",
+            "tier": 1,
+            "url": "https://www.ledevoluy.com"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/le-devoluy-statanmsm01050028/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "le-devoluy",
+        "sortOrder": 21
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8552856,
+          44.665198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/puy-saint-vincent-statanmsm01050022/",
+        "name": "Puy-Saint-Vincent",
+        "sources": [
+          {
+            "label": "Offizielle Website",
+            "tier": 1,
+            "url": "https://www.puysaintvincent.com"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/puy-saint-vincent-statanmsm01050022/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "puy-saint-vincent",
+        "sortOrder": 22
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.4926273,
+          44.8279543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/orcieres-merlette-statanmsm01050020/",
+        "name": "Orcières-Merlette",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.orcieres.com/activites/hiver/ski/ski-nordique/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/orcieres-merlette-statanmsm01050020/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "orcieres-merlette",
+        "sortOrder": 23
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.3235516,
+          44.6972064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/pralognan-la-vanoise-statanmsm01730038/",
+        "name": "Pralognan-la-Vanoise",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.pralognan.com/activites/activites-hiver/ski-nordique/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/pralognan-la-vanoise-statanmsm01730038/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "pralognan-la-vanoise",
+        "sortOrder": 24
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.7212822,
+          45.381809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/greolieres-les-neiges-statanmsm2v500v0a/",
+        "name": "Gréolières-les-Neiges",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.stations-greolieres-audibergue.com/station-greolieres-hiver/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/greolieres-les-neiges-statanmsm2v500v0a/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "greolieres-les-neiges",
+        "sortOrder": 25
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.9701607,
+          43.8307735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/saint-francois-longchamp-statanmsm01730040/",
+        "name": "Saint-François-Longchamp",
+        "sources": [
+          {
+            "label": "Offizielle Website",
+            "tier": 1,
+            "url": "https://www.saintfrancoislongchamp.com"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/saint-francois-longchamp-statanmsm01730040/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "saint-francois-longchamp",
+        "sortOrder": 26
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.3620514,
+          45.4172599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/le-col-de-marcieu-chartreuse-statanmsm2v5030gm/",
+        "name": "Le Col de Marcieu–Chartreuse",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.france-montagnes.com/sit/le-col-de-marcieu-chartreuse-statanmsm2v5030gm/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/le-col-de-marcieu-chartreuse-statanmsm2v5030gm/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "le-col-de-marcieu-chartreuse",
+        "sortOrder": 27
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.918806,
+          45.3558184
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/lans-en-vercors-statanmsm2v502nr8/",
+        "name": "Lans-en-Vercors",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.vercors-experience.com/damage-ouverture-pistes-nordiques-allieres-val-de-lans.html"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/lans-en-vercors-statanmsm2v502nr8/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "lans-en-vercors",
+        "sortOrder": 28
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.5885485,
+          45.1279159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/le-mont-dore-statanmsm01630008/",
+        "name": "Le Mont-Dore",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.sancy.com/pratique/enneigement/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/le-mont-dore-statanmsm01630008/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "mont-dore",
+        "sortOrder": 29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.8094117,
+          45.5749966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/le-lac-blanc-statanmsm01680002/",
+        "name": "Le Lac Blanc",
+        "sources": [
+          {
+            "label": "Lac Blanc",
+            "tier": 1,
+            "url": "https://www.lac-blanc.com/hiver/ski-et-snowboard/bulletin-neige/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/le-lac-blanc-statanmsm01680002/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "lac-blanc",
+        "sortOrder": 30
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.0765427,
+          48.1459559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/gerardmer-statanmsm01880003/",
+        "name": "Gérardmer",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.gerardmer.net/domaines-nordiques.php"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/gerardmer-statanmsm01880003/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "gerardmer",
+        "sortOrder": 31
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.8777479,
+          48.0403994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "defaultUrl": "https://www.france-montagnes.com/sit/alpe-du-grand-serre-statanmsm01380002/",
+        "name": "Alpe du Grand-Serre",
+        "sources": [
+          {
+            "label": "Offizieller Loipenbericht",
+            "tier": 1,
+            "url": "https://www.matheysine-tourisme.com/fr/alpedugrandserre/infos-pistes-lalpe-du-grand-serre/"
+          },
+          {
+            "label": "France Montagnes",
+            "tier": 2,
+            "url": "https://www.france-montagnes.com/sit/alpe-du-grand-serre-statanmsm01380002/"
+          }
+        ],
+        "featureType": "resort",
+        "id": "alpe-du-grand-serre",
+        "sortOrder": 32
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.8581966,
+          45.0274177
+        ]
+      }
+    }
+  ]
+}
