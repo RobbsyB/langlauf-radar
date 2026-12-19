@@ -38,5 +38,15 @@
     "id": "frankreich",
     "name": "Frankreich",
     "file": "regions/frankreich.geojson"
+  },
+  {
+    "id": "andorra",
+    "name": "Andorra",
+    "file": "regions/andorra.geojson"
+  },
+  {
+    "id": "spanien",
+    "name": "Spanien",
+    "file": "regions/spanien.geojson"
   }
 ]

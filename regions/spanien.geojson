@@ -1,0 +1,360 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.8442944,
+          42.4589072
+        ]
+      },
+      "properties": {
+        "id": "guils-fontanera",
+        "featureType": "resort",
+        "name": "Guils Fontanera",
+        "sortOrder": 1,
+        "defaultUrl": "https://www.totnordic.com/estacio/guils-fontanera/",
+        "sources": [
+          {
+            "url": "https://www.totnordic.com/butlleti-de-neu/",
+            "tier": 1,
+            "label": "Tot Nòrdic Neu",
+            "resortIds": [
+              "guils-fontanera",
+              "lles-de-cerdanya",
+              "aransa",
+              "sant-joan-de-lerm",
+              "tuixent-la-vansa",
+              "viros-vallferrera",
+              "tavascan"
+            ]
+          },
+          {
+            "url": "https://www.totnordic.com/estacio/guils-fontanera/",
+            "tier": 1,
+            "label": "Tot Nòrdic Station",
+            "requiresBrowser": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.666198,
+          42.430943
+        ]
+      },
+      "properties": {
+        "id": "lles-de-cerdanya",
+        "featureType": "resort",
+        "name": "Lles de Cerdanya",
+        "sortOrder": 2,
+        "defaultUrl": "https://www.totnordic.com/estacio/lles-de-cerdanya/",
+        "sources": [
+          {
+            "url": "https://www.totnordic.com/butlleti-de-neu/",
+            "tier": 1,
+            "label": "Tot Nòrdic Neu",
+            "resortIds": [
+              "guils-fontanera",
+              "lles-de-cerdanya",
+              "aransa",
+              "sant-joan-de-lerm",
+              "tuixent-la-vansa",
+              "viros-vallferrera",
+              "tavascan"
+            ]
+          },
+          {
+            "url": "https://www.totnordic.com/estacio/lles-de-cerdanya/",
+            "tier": 1,
+            "label": "Tot Nòrdic Station",
+            "requiresBrowser": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.6356306,
+          42.422735
+        ]
+      },
+      "properties": {
+        "id": "aransa",
+        "featureType": "resort",
+        "name": "Aransa",
+        "sortOrder": 3,
+        "defaultUrl": "https://www.totnordic.com/estacio/aransa/",
+        "sources": [
+          {
+            "url": "https://www.totnordic.com/butlleti-de-neu/",
+            "tier": 1,
+            "label": "Tot Nòrdic Neu",
+            "resortIds": [
+              "guils-fontanera",
+              "lles-de-cerdanya",
+              "aransa",
+              "sant-joan-de-lerm",
+              "tuixent-la-vansa",
+              "viros-vallferrera",
+              "tavascan"
+            ]
+          },
+          {
+            "url": "https://www.totnordic.com/estacio/aransa/",
+            "tier": 1,
+            "label": "Tot Nòrdic Station",
+            "requiresBrowser": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2870894,
+          42.4176728
+        ]
+      },
+      "properties": {
+        "id": "sant-joan-de-lerm",
+        "featureType": "resort",
+        "name": "Sant Joan de l'Erm",
+        "sortOrder": 4,
+        "defaultUrl": "https://www.totnordic.com/estacio/sant-joan-de-lerm/",
+        "sources": [
+          {
+            "url": "https://www.totnordic.com/butlleti-de-neu/",
+            "tier": 1,
+            "label": "Tot Nòrdic Neu",
+            "resortIds": [
+              "guils-fontanera",
+              "lles-de-cerdanya",
+              "aransa",
+              "sant-joan-de-lerm",
+              "tuixent-la-vansa",
+              "viros-vallferrera",
+              "tavascan"
+            ]
+          },
+          {
+            "url": "https://www.totnordic.com/estacio/sant-joan-de-lerm/",
+            "tier": 1,
+            "label": "Tot Nòrdic Station",
+            "requiresBrowser": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.527365,
+          42.214425
+        ]
+      },
+      "properties": {
+        "id": "tuixent-la-vansa",
+        "featureType": "resort",
+        "name": "Tuixent La Vansa",
+        "sortOrder": 5,
+        "defaultUrl": "https://www.totnordic.com/estacio/tuixent-la-vansa/",
+        "sources": [
+          {
+            "url": "https://www.totnordic.com/butlleti-de-neu/",
+            "tier": 1,
+            "label": "Tot Nòrdic Neu",
+            "resortIds": [
+              "guils-fontanera",
+              "lles-de-cerdanya",
+              "aransa",
+              "sant-joan-de-lerm",
+              "tuixent-la-vansa",
+              "viros-vallferrera",
+              "tavascan"
+            ]
+          },
+          {
+            "url": "https://www.totnordic.com/estacio/tuixent-la-vansa/",
+            "tier": 1,
+            "label": "Tot Nòrdic Station",
+            "requiresBrowser": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.307103,
+          42.5220572
+        ]
+      },
+      "properties": {
+        "id": "viros-vallferrera",
+        "featureType": "resort",
+        "name": "Virós Vallferrera",
+        "sortOrder": 6,
+        "defaultUrl": "https://www.totnordic.com/estacio/viros-vallferrera/",
+        "sources": [
+          {
+            "url": "https://www.totnordic.com/butlleti-de-neu/",
+            "tier": 1,
+            "label": "Tot Nòrdic Neu",
+            "resortIds": [
+              "guils-fontanera",
+              "lles-de-cerdanya",
+              "aransa",
+              "sant-joan-de-lerm",
+              "tuixent-la-vansa",
+              "viros-vallferrera",
+              "tavascan"
+            ]
+          },
+          {
+            "url": "https://www.totnordic.com/estacio/viros-vallferrera/",
+            "tier": 1,
+            "label": "Tot Nòrdic Station",
+            "requiresBrowser": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.2191673,
+          42.6777277
+        ]
+      },
+      "properties": {
+        "id": "tavascan",
+        "featureType": "resort",
+        "name": "Tavascan",
+        "sortOrder": 7,
+        "defaultUrl": "https://www.totnordic.com/estacio/tavascan/",
+        "sources": [
+          {
+            "url": "https://www.totnordic.com/butlleti-de-neu/",
+            "tier": 1,
+            "label": "Tot Nòrdic Neu",
+            "resortIds": [
+              "guils-fontanera",
+              "lles-de-cerdanya",
+              "aransa",
+              "sant-joan-de-lerm",
+              "tuixent-la-vansa",
+              "viros-vallferrera",
+              "tavascan"
+            ]
+          },
+          {
+            "url": "https://www.totnordic.com/estacio/tavascan/",
+            "tier": 1,
+            "label": "Tot Nòrdic Station",
+            "requiresBrowser": true
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0.6121966,
+          42.6841028
+        ]
+      },
+      "properties": {
+        "id": "llanos-del-hospital",
+        "featureType": "resort",
+        "name": "Llanos del Hospital",
+        "sortOrder": 8,
+        "defaultUrl": "https://www.spain.info/es/esquiar/estacion-esqui-llanos-hospital-fondo/",
+        "sources": [
+          {
+            "url": "https://www.llanosdelhospital.com/espacionordico/",
+            "tier": 1,
+            "label": "Llanos Hospital"
+          },
+          {
+            "url": "https://www.spain.info/es/esquiar/estacion-esqui-llanos-hospital-fondo/",
+            "tier": 2,
+            "label": "Spain Info"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.8004447,
+          42.955985
+        ]
+      },
+      "properties": {
+        "id": "larra-belagua",
+        "featureType": "resort",
+        "name": "Larra-Belagua",
+        "sortOrder": 9,
+        "defaultUrl": "https://www.spain.info/es/esquiar/estacion-esqui-larra-belagua-roncalia-fondo/",
+        "sources": [
+          {
+            "url": "https://www.esquilarrabelagua.com/pistas/",
+            "tier": 1,
+            "label": "Larra-Belagua"
+          },
+          {
+            "url": "https://www.spain.info/es/esquiar/estacion-esqui-larra-belagua-roncalia-fondo/",
+            "tier": 2,
+            "label": "Spain Info"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.0298565,
+          37.1133625
+        ]
+      },
+      "properties": {
+        "id": "puerto-de-la-ragua",
+        "featureType": "resort",
+        "name": "Puerto de la Ragua",
+        "sortOrder": 10,
+        "defaultUrl": "https://www.spain.info/es/esquiar/estacion-esqui-puerto-ragua-fondo/",
+        "sources": [
+          {
+            "url": "https://www.spain.info/es/esquiar/estacion-esqui-puerto-ragua-fondo/",
+            "tier": 2,
+            "label": "Spain Info"
+          }
+        ]
+      }
+    }
+  ]
+}

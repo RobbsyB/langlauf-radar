@@ -1,0 +1,36 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.4943716,
+          42.4420394
+        ]
+      },
+      "properties": {
+        "id": "naturland-la-rabassa",
+        "featureType": "resort",
+        "name": "Naturland La Rabassa",
+        "sortOrder": 1,
+        "defaultUrl": "https://naturland.ad/en/esqui-nordic",
+        "sources": [
+          {
+            "url": "https://web.naturland.ad/en/activity-status",
+            "tier": 1,
+            "label": "Naturland Status",
+            "requiresBrowser": true,
+            "allowsUndatedClosure": true
+          },
+          {
+            "url": "https://naturland.ad/en/esqui-nordic",
+            "tier": 1,
+            "label": "Naturland Nordic"
+          }
+        ]
+      }
+    }
+  ]
+}
