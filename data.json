@@ -1,6 +1,6 @@
 {
   "lastUpdated": "19.12.2026, 14:57 Uhr",
-  "changesSummary": "Frankreich-Status: Isola 2000, Aussois, La Bresse-Hohneck, Champ du Feu, Font-Romeu.",
+  "changesSummary": "Frankreich-Status: Le Dévoluy, Puy-Saint-Vincent, Orcières-Merlette, Pralognan-la-Vanoise, Lans-en-Vercors, Le Lac Blanc.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -2445,11 +2445,121 @@
       "checkedAtDisplay": "Geprüft 19.12.2026, 14:49 Uhr"
     },
     {
+      "id": "le-devoluy",
+      "availability": "open",
+      "markerColor": "#16a34a",
+      "markerRadius": 9,
+      "displayOrder": 112,
+      "ampel": "orange",
+      "sourceTier": 2,
+      "status": "Loipen geöffnet",
+      "details": "Loipenbericht meldet 19.7 km präparierte Loipe(n).",
+      "updated": "18.12.2026",
+      "updatedDisplay": "18.12.2026",
+      "updatedCompact": "18.12",
+      "freshnessLabel": "Tier 2 · 18.12.2026",
+      "freshnessClass": "freshness-older",
+      "lastSnowfall": "",
+      "sourceName": "France Montagnes",
+      "sourceUrl": "https://www.france-montagnes.com/sit/le-devoluy-statanmsm01050028/",
+      "webcamUrl": "",
+      "checkedAt": "2026-12-19T13:49:08Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 14:49 Uhr"
+    },
+    {
+      "id": "puy-saint-vincent",
+      "availability": "open",
+      "markerColor": "#16a34a",
+      "markerRadius": 9,
+      "displayOrder": 113,
+      "ampel": "orange",
+      "sourceTier": 2,
+      "status": "Loipen geöffnet",
+      "details": "Loipenbericht meldet 23 km präparierte Loipe(n).",
+      "updated": "18.12.2026",
+      "updatedDisplay": "18.12.2026",
+      "updatedCompact": "18.12",
+      "freshnessLabel": "Tier 2 · 18.12.2026",
+      "freshnessClass": "freshness-older",
+      "lastSnowfall": "",
+      "sourceName": "France Montagnes",
+      "sourceUrl": "https://www.france-montagnes.com/sit/puy-saint-vincent-statanmsm01050022/",
+      "webcamUrl": "",
+      "checkedAt": "2026-12-19T13:49:08Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 14:49 Uhr"
+    },
+    {
+      "id": "orcieres-merlette",
+      "availability": "open",
+      "markerColor": "#16a34a",
+      "markerRadius": 9,
+      "displayOrder": 114,
+      "ampel": "orange",
+      "sourceTier": 2,
+      "status": "Loipen geöffnet",
+      "details": "Loipenbericht meldet 4 km präparierte Loipe(n).",
+      "updated": "18.12.2026",
+      "updatedDisplay": "18.12.2026",
+      "updatedCompact": "18.12",
+      "freshnessLabel": "Tier 2 · 18.12.2026",
+      "freshnessClass": "freshness-older",
+      "lastSnowfall": "",
+      "sourceName": "France Montagnes",
+      "sourceUrl": "https://www.france-montagnes.com/sit/orcieres-merlette-statanmsm01050020/",
+      "webcamUrl": "",
+      "checkedAt": "2026-12-19T13:49:08Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 14:49 Uhr"
+    },
+    {
+      "id": "pralognan-la-vanoise",
+      "availability": "open",
+      "markerColor": "#16a34a",
+      "markerRadius": 9,
+      "displayOrder": 115,
+      "ampel": "orange",
+      "sourceTier": 2,
+      "status": "Loipen geöffnet",
+      "details": "Loipenbericht meldet 12.3 km präparierte Loipe(n).",
+      "updated": "18.12.2026",
+      "updatedDisplay": "18.12.2026",
+      "updatedCompact": "18.12",
+      "freshnessLabel": "Tier 2 · 18.12.2026",
+      "freshnessClass": "freshness-older",
+      "lastSnowfall": "",
+      "sourceName": "France Montagnes",
+      "sourceUrl": "https://www.france-montagnes.com/sit/pralognan-la-vanoise-statanmsm01730038/",
+      "webcamUrl": "",
+      "checkedAt": "2026-12-19T13:49:08Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 14:49 Uhr"
+    },
+    {
+      "id": "lans-en-vercors",
+      "availability": "open",
+      "markerColor": "#16a34a",
+      "markerRadius": 9,
+      "displayOrder": 116,
+      "ampel": "orange",
+      "sourceTier": 2,
+      "status": "Loipen geöffnet",
+      "details": "Loipenbericht meldet 47 km präparierte Loipe(n).",
+      "updated": "18.12.2026",
+      "updatedDisplay": "18.12.2026",
+      "updatedCompact": "18.12",
+      "freshnessLabel": "Tier 2 · 18.12.2026",
+      "freshnessClass": "freshness-older",
+      "lastSnowfall": "",
+      "sourceName": "France Montagnes",
+      "sourceUrl": "https://www.france-montagnes.com/sit/lans-en-vercors-statanmsm2v502nr8/",
+      "webcamUrl": "",
+      "checkedAt": "2026-12-19T13:49:08Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 14:49 Uhr"
+    },
+    {
       "id": "schoensee",
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 112,
+      "displayOrder": 117,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2471,7 +2581,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 113,
+      "displayOrder": 118,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2493,7 +2603,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 114,
+      "displayOrder": 119,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2515,7 +2625,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 115,
+      "displayOrder": 120,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2537,7 +2647,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 116,
+      "displayOrder": 121,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2559,7 +2669,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 117,
+      "displayOrder": 122,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2579,7 +2689,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 118,
+      "displayOrder": 123,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2599,7 +2709,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 119,
+      "displayOrder": 124,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2621,7 +2731,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 120,
+      "displayOrder": 125,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2643,7 +2753,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 121,
+      "displayOrder": 126,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2665,7 +2775,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 122,
+      "displayOrder": 127,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2687,7 +2797,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 123,
+      "displayOrder": 128,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2709,7 +2819,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 124,
+      "displayOrder": 129,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2731,7 +2841,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 125,
+      "displayOrder": 130,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2753,7 +2863,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 126,
+      "displayOrder": 131,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2775,7 +2885,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 127,
+      "displayOrder": 132,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2797,7 +2907,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 128,
+      "displayOrder": 133,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2819,7 +2929,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 129,
+      "displayOrder": 134,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2841,7 +2951,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 130,
+      "displayOrder": 135,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2863,7 +2973,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 131,
+      "displayOrder": 136,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2885,7 +2995,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 132,
+      "displayOrder": 137,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2907,7 +3017,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 133,
+      "displayOrder": 138,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2929,7 +3039,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 134,
+      "displayOrder": 139,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2951,7 +3061,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 135,
+      "displayOrder": 140,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2973,7 +3083,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 136,
+      "displayOrder": 141,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2995,7 +3105,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 137,
+      "displayOrder": 142,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -3017,7 +3127,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 138,
+      "displayOrder": 143,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -3039,7 +3149,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 139,
+      "displayOrder": 144,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -3061,7 +3171,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 140,
+      "displayOrder": 145,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -3083,7 +3193,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 141,
+      "displayOrder": 146,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -3105,7 +3215,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 142,
+      "displayOrder": 147,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -3127,7 +3237,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 143,
+      "displayOrder": 148,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -3149,7 +3259,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 144,
+      "displayOrder": 149,
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -3167,127 +3277,29 @@
       "checkedAtDisplay": "Geprüft 19.12.2026, 12:37 Uhr"
     },
     {
-      "id": "lappersdorf",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 145,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Ohne Datenstand",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
-      "webcamUrl": ""
-    },
-    {
-      "id": "hemau",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 146,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Ohne Datenstand",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
-      "webcamUrl": ""
-    },
-    {
-      "id": "parsberg",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 147,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Ohne Datenstand",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
-      "webcamUrl": ""
-    },
-    {
-      "id": "riedenburg",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 148,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Ohne Datenstand",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
-      "webcamUrl": ""
-    },
-    {
-      "id": "neumarkt",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
-      "markerRadius": 6,
-      "displayOrder": 149,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Ohne Datenstand",
-      "freshnessClass": "freshness-none",
-      "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
-      "webcamUrl": ""
-    },
-    {
-      "id": "fahrenberg",
-      "availability": "unknown",
-      "markerColor": "#94a3b8",
+      "id": "lac-blanc",
+      "availability": "closed",
+      "markerColor": "#dc2626",
       "markerRadius": 6,
       "displayOrder": 150,
-      "ampel": "unknown",
-      "sourceTier": null,
-      "status": "Kein Saison-Update",
-      "details": "",
-      "updated": "",
-      "updatedDisplay": "–",
-      "updatedCompact": "–",
-      "freshnessLabel": "Ohne Datenstand",
-      "freshnessClass": "freshness-none",
+      "ampel": "red",
+      "sourceTier": 1,
+      "status": "Geschlossen",
+      "details": "Domaine nordique ausdrücklich geschlossen; 0 von 13 Loipen geöffnet.",
+      "updated": "19.12.2026, 09:06 Uhr",
+      "updatedDisplay": "19.12.2026, 09:06 Uhr",
+      "updatedCompact": "19.12., 09:06",
+      "freshnessLabel": "Tier 1 · heute 09:06 Uhr",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
-      "sourceName": "",
-      "sourceUrl": "",
-      "webcamUrl": ""
+      "sourceName": "Lac Blanc",
+      "sourceUrl": "https://www.lac-blanc.com/hiver/ski-et-snowboard/bulletin-neige/",
+      "webcamUrl": "",
+      "checkedAt": "2026-12-19T13:49:08Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 14:49 Uhr"
     },
     {
-      "id": "englmar",
+      "id": "lappersdorf",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3307,7 +3319,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "hohenzollern",
+      "id": "hemau",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3327,7 +3339,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "haidmuehle",
+      "id": "parsberg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3347,7 +3359,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "bozidar",
+      "id": "riedenburg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3367,7 +3379,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "notschrei",
+      "id": "neumarkt",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3387,7 +3399,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "schonach_schoenwald",
+      "id": "fahrenberg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3407,7 +3419,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "hinterzarten_titisee",
+      "id": "englmar",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3427,7 +3439,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "bernau_schwarzwald",
+      "id": "hohenzollern",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3447,7 +3459,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "lenzkirch_schluchsee",
+      "id": "haidmuehle",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3467,7 +3479,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "torfhaus_oderbrueck",
+      "id": "bozidar",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3487,7 +3499,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "altenau_dammhaus",
+      "id": "notschrei",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3507,7 +3519,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "westfeld",
+      "id": "schonach_schoenwald",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3527,7 +3539,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "willingen",
+      "id": "hinterzarten_titisee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3547,7 +3559,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "rotes_moor",
+      "id": "bernau_schwarzwald",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3567,7 +3579,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "doebraberg",
+      "id": "lenzkirch_schluchsee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3587,7 +3599,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "goesmes-walberngruen",
+      "id": "torfhaus_oderbrueck",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3607,7 +3619,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "sonnenberg-harz",
+      "id": "altenau_dammhaus",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3627,7 +3639,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "neuhaus-ahle-hochsolling",
+      "id": "westfeld",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3647,7 +3659,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "reisenbach",
+      "id": "willingen",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3667,7 +3679,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "hoher-meissner",
+      "id": "rotes_moor",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3687,7 +3699,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "heubergloipen",
+      "id": "doebraberg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3707,7 +3719,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "golfplatz-loipe-sonnenbuehl",
+      "id": "goesmes-walberngruen",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3727,7 +3739,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "taufstein-loipen",
+      "id": "sonnenberg-harz",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3747,7 +3759,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "aulemer-kreuz-loipe",
+      "id": "neuhaus-ahle-hochsolling",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3767,7 +3779,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "stuebenwasenspur",
+      "id": "reisenbach",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3787,7 +3799,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "albrechtsplatz",
+      "id": "hoher-meissner",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3807,7 +3819,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "hesseberg-loipe",
+      "id": "heubergloipen",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3827,7 +3839,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "hohe-poehn-usseln",
+      "id": "golfplatz-loipe-sonnenbuehl",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3847,7 +3859,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "langlaufgebiet-waller",
+      "id": "taufstein-loipen",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3867,7 +3879,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "nesselwang_pfronten",
+      "id": "aulemer-kreuz-loipe",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3887,7 +3899,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "fuessen_schwangau",
+      "id": "stuebenwasenspur",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3907,7 +3919,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "tegernsee_kreuth",
+      "id": "albrechtsplatz",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3927,7 +3939,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "pinzga-loipe-zell-am-see-kaprun",
+      "id": "hesseberg-loipe",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3947,7 +3959,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "hoehenloipe-schoenfeld",
+      "id": "hohe-poehn-usseln",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3967,7 +3979,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "prebersee-hohenloipe",
+      "id": "langlaufgebiet-waller",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3987,7 +3999,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "weisspriach",
+      "id": "nesselwang_pfronten",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4007,7 +4019,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "mauterndorf",
+      "id": "fuessen_schwangau",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4027,7 +4039,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "thomatal",
+      "id": "tegernsee_kreuth",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4047,7 +4059,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "mettmach",
+      "id": "pinzga-loipe-zell-am-see-kaprun",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4067,7 +4079,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "crans-montana",
+      "id": "hoehenloipe-schoenfeld",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4087,7 +4099,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "gais",
+      "id": "prebersee-hohenloipe",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4107,7 +4119,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "saas-fee",
+      "id": "weisspriach",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4127,7 +4139,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "wildhaus",
+      "id": "mauterndorf",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4147,7 +4159,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "reigoldswil-wasserfallen",
+      "id": "thomatal",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4167,7 +4179,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "pilatus",
+      "id": "mettmach",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4187,7 +4199,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "leysin",
+      "id": "crans-montana",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4207,7 +4219,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "st-cergue",
+      "id": "gais",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4227,7 +4239,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "jaun-dorf",
+      "id": "saas-fee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4247,7 +4259,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "rothenthurm",
+      "id": "wildhaus",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4267,7 +4279,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "villars-sur-ollon",
+      "id": "reigoldswil-wasserfallen",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4287,7 +4299,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "ibergeregg",
+      "id": "pilatus",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4307,7 +4319,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "rosswald",
+      "id": "leysin",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4327,7 +4339,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "nendaz",
+      "id": "st-cergue",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4347,7 +4359,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "kiental",
+      "id": "jaun-dorf",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4367,7 +4379,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "charmey",
+      "id": "rothenthurm",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4387,7 +4399,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "les-diablerets",
+      "id": "villars-sur-ollon",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4407,7 +4419,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "schwarzsee",
+      "id": "ibergeregg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4427,7 +4439,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "cari",
+      "id": "rosswald",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4447,7 +4459,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "moleson-sur-gruyeres",
+      "id": "nendaz",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4467,7 +4479,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "scuol",
+      "id": "kiental",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4487,7 +4499,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "heimenschwand",
+      "id": "charmey",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4507,7 +4519,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "zermatt",
+      "id": "les-diablerets",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4527,7 +4539,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "goldingen-atmaennig",
+      "id": "schwarzsee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4547,7 +4559,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "buttes-la-robella",
+      "id": "cari",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4567,7 +4579,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "degersheim",
+      "id": "moleson-sur-gruyeres",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4587,7 +4599,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "airolo",
+      "id": "scuol",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4607,7 +4619,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "meiringen",
+      "id": "heimenschwand",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4627,7 +4639,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "bosco-gurin",
+      "id": "zermatt",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4647,7 +4659,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "jakobsbad",
+      "id": "goldingen-atmaennig",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4667,7 +4679,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "caux",
+      "id": "buttes-la-robella",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4687,7 +4699,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "kuessnacht-am-rigi",
+      "id": "degersheim",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4707,7 +4719,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "adelboden",
+      "id": "airolo",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4727,7 +4739,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "oberiberg",
+      "id": "meiringen",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4747,7 +4759,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "sattel-hochstuckli",
+      "id": "bosco-gurin",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4767,7 +4779,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "val-di-fiemme-lago-di-tesero",
+      "id": "jakobsbad",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4787,7 +4799,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "alta-badia-armentarola",
+      "id": "caux",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4807,7 +4819,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "sappada",
+      "id": "kuessnacht-am-rigi",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4827,7 +4839,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "nove-mesto-na-morave",
+      "id": "adelboden",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4847,7 +4859,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "valberg",
+      "id": "oberiberg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4867,7 +4879,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "saint-maurice-sur-moselle",
+      "id": "sattel-hochstuckli",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4887,7 +4899,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "les-saisies",
+      "id": "val-di-fiemme-lago-di-tesero",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4907,7 +4919,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "ventron",
+      "id": "alta-badia-armentarola",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4927,7 +4939,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "peisey-vallandry",
+      "id": "sappada",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4947,7 +4959,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "les-contamines-montjoie",
+      "id": "nove-mesto-na-morave",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4967,7 +4979,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "villard-de-lans-correncon",
+      "id": "valberg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4987,7 +4999,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "le-devoluy",
+      "id": "saint-maurice-sur-moselle",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5007,7 +5019,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "puy-saint-vincent",
+      "id": "les-saisies",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5027,7 +5039,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "orcieres-merlette",
+      "id": "ventron",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5047,7 +5059,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "pralognan-la-vanoise",
+      "id": "peisey-vallandry",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5067,7 +5079,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "greolieres-les-neiges",
+      "id": "les-contamines-montjoie",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5087,7 +5099,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "saint-francois-longchamp",
+      "id": "villard-de-lans-correncon",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5107,7 +5119,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "le-col-de-marcieu-chartreuse",
+      "id": "greolieres-les-neiges",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5127,7 +5139,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "lans-en-vercors",
+      "id": "saint-francois-longchamp",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5147,7 +5159,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "mont-dore",
+      "id": "le-col-de-marcieu-chartreuse",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5167,7 +5179,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "lac-blanc",
+      "id": "mont-dore",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
