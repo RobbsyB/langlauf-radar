@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "19.12.2026, 14:06 Uhr",
-  "changesSummary": "Berichte aktualisiert: Langlaufgebiet Aeschi BE, Langlaufgebiet Vue-des-Alpes / Tête-de-Ran, Langlaufgebiet San Bernardino; ohne verifiziertes Saison-Update: Langlaufgebiet Saas-Fee, Langlaufgebiet Leysin, Langlaufgebiet St-Cergue, Langlaufgebiet Nendaz, Langlaufgebiet Charmey, Langlaufgebiet Bosco Gurin, Langlaufgebiet Adelboden.",
+  "lastUpdated": "19.12.2026, 14:13 Uhr",
+  "changesSummary": "Berichte aktualisiert: Langlaufgebiet Saignelégier, Langlaufgebiet La Brévine, Langlaufgebiet Schangnau Bumbach, Langlaufgebiet Les Prés d’Orvin; ohne verifiziertes Saison-Update: Langlaufgebiet Heimenschwand, Langlaufgebiet Rothenthurm, Langlaufgebiet Degersheim, Langlaufgebiet Küssnacht am Rigi, Langlaufgebiet Reigoldswil Wasserfallen, Langlaufgebiet Buttes La Robella.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -2639,7 +2639,7 @@
       "checkedAtDisplay": "Geprüft 17.12.2026, 20:12 Uhr"
     },
     {
-      "id": "saignelegier",
+      "id": "schangnau-bumbach",
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
@@ -2647,25 +2647,47 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Klassisch und skating: 0/49,2 km, geschlossen.",
-      "updated": "18.12.2026, 03:00 Uhr",
-      "updatedDisplay": "18.12.2026, 03:00 Uhr",
-      "updatedCompact": "18.12. 03:00",
+      "details": "Langlaufloipe Bumbach 0/10,0 km klassisch und skating; beide Zustände „Saisonschluss“.",
+      "updated": "19.12.2026, 07:58 Uhr",
+      "updatedDisplay": "19.12.2026, 07:58 Uhr",
+      "updatedCompact": "19.12., 07:58",
+      "freshnessLabel": "Tier 1 · heute 07:58 Uhr",
+      "freshnessClass": "freshness-current",
+      "lastSnowfall": "",
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "webcamUrl": "",
+      "checkedAt": "2026-12-19T13:12:00Z",
+      "checkedAtDisplay": "Geprüft: 19.12.2026, 14:12 Uhr"
+    },
+    {
+      "id": "saignelegier",
+      "availability": "closed",
+      "markerColor": "#dc2626",
+      "markerRadius": 6,
+      "displayOrder": 122,
+      "ampel": "red",
+      "sourceTier": 1,
+      "status": "Geschlossen",
+      "details": "0/49,2 km klassisch und skating; sechs benannte lokale Strecken einschließlich Saignelégier–Le Cernil und Saignelégier–Montfaucon geschlossen.",
+      "updated": "19.12.2026, 03:00 Uhr",
+      "updatedDisplay": "19.12.2026, 03:00 Uhr",
+      "updatedCompact": "19.12., 03:00",
       "freshnessLabel": "Tier 1 · heute 03:00 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-18T15:46:19.393Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 16:46 Uhr"
+      "checkedAt": "2026-12-19T13:12:00Z",
+      "checkedAtDisplay": "Geprüft: 19.12.2026, 14:12 Uhr"
     },
     {
       "id": "champery",
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 122,
+      "displayOrder": 123,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2687,7 +2709,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 123,
+      "displayOrder": 124,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2709,7 +2731,7 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 124,
+      "displayOrder": 125,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2731,51 +2753,51 @@
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 125,
+      "displayOrder": 126,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Prés-d’Orvin-Chasseral klassisch und skating: 0/49 km, geschlossen.",
-      "updated": "18.12.2026, 03:00 Uhr",
-      "updatedDisplay": "18.12.2026, 03:00 Uhr",
-      "updatedCompact": "18.12. 03:00",
+      "details": "0/49,0 km klassisch und skating; fünf Wege des Loipengebiets Prés-d’Orvin-Chasseral ausdrücklich geschlossen.",
+      "updated": "19.12.2026, 03:00 Uhr",
+      "updatedDisplay": "19.12.2026, 03:00 Uhr",
+      "updatedCompact": "19.12., 03:00",
       "freshnessLabel": "Tier 1 · heute 03:00 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-18T15:48:27.290Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 16:48 Uhr"
+      "checkedAt": "2026-12-19T13:12:00Z",
+      "checkedAtDisplay": "Geprüft: 19.12.2026, 14:12 Uhr"
     },
     {
       "id": "la-brevine",
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 126,
+      "displayOrder": 127,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Klassisch und skating: 0/103 km, geschlossen.",
-      "updated": "18.12.2026, 03:00 Uhr",
-      "updatedDisplay": "18.12.2026, 03:00 Uhr",
-      "updatedCompact": "18.12. 03:00",
+      "details": "0/103,0 km klassisch und skating; die lokale Netzliste führt alle 14 Loipen und Verbindungen als geschlossen.",
+      "updated": "19.12.2026, 03:00 Uhr",
+      "updatedDisplay": "19.12.2026, 03:00 Uhr",
+      "updatedCompact": "19.12., 03:00",
       "freshnessLabel": "Tier 1 · heute 03:00 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-18T15:48:34.423Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 16:48 Uhr"
+      "checkedAt": "2026-12-19T13:12:00Z",
+      "checkedAtDisplay": "Geprüft: 19.12.2026, 14:12 Uhr"
     },
     {
       "id": "amden",
       "availability": "closed",
       "markerColor": "#dc2626",
       "markerRadius": 6,
-      "displayOrder": 127,
+      "displayOrder": 128,
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
@@ -2791,28 +2813,6 @@
       "webcamUrl": "",
       "checkedAt": "2026-12-18T15:48:41.687Z",
       "checkedAtDisplay": "Geprüft 18.12.2026, 16:48 Uhr"
-    },
-    {
-      "id": "buttes-la-robella",
-      "availability": "closed",
-      "markerColor": "#dc2626",
-      "markerRadius": 6,
-      "displayOrder": 128,
-      "ampel": "red",
-      "sourceTier": 1,
-      "status": "Geschlossen",
-      "details": "Val-de-Travers/La Robella klassisch und skating: 0/45 km, geschlossen.",
-      "updated": "18.12.2026, 03:00 Uhr",
-      "updatedDisplay": "18.12.2026, 03:00 Uhr",
-      "updatedCompact": "18.12. 03:00",
-      "freshnessLabel": "Tier 1 · heute 03:00 Uhr",
-      "freshnessClass": "freshness-current",
-      "lastSnowfall": "",
-      "sourceName": "Schweiz Tourismus",
-      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
-      "webcamUrl": "",
-      "checkedAt": "2026-12-18T15:49:21.267Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 16:49 Uhr"
     },
     {
       "id": "vue-des-alpes-tete-de-ran",
@@ -3901,7 +3901,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "schangnau-bumbach",
+      "id": "leysin",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3921,7 +3921,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "leysin",
+      "id": "st-cergue",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3941,7 +3941,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "st-cergue",
+      "id": "jaun-dorf",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3961,7 +3961,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "jaun-dorf",
+      "id": "rothenthurm",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -3981,7 +3981,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "rothenthurm",
+      "id": "villars-sur-ollon",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4001,7 +4001,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "villars-sur-ollon",
+      "id": "ibergeregg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4021,7 +4021,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "ibergeregg",
+      "id": "rosswald",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4041,7 +4041,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "rosswald",
+      "id": "nendaz",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4061,7 +4061,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "nendaz",
+      "id": "kiental",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4081,7 +4081,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "kiental",
+      "id": "charmey",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4101,7 +4101,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "charmey",
+      "id": "les-diablerets",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4121,7 +4121,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "les-diablerets",
+      "id": "schwarzsee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4141,7 +4141,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "schwarzsee",
+      "id": "cari",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4161,7 +4161,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "cari",
+      "id": "moleson-sur-gruyeres",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4181,7 +4181,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "moleson-sur-gruyeres",
+      "id": "scuol",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4201,7 +4201,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "scuol",
+      "id": "heimenschwand",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4221,7 +4221,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "heimenschwand",
+      "id": "zermatt",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4241,7 +4241,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "zermatt",
+      "id": "goldingen-atmaennig",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4261,7 +4261,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "goldingen-atmaennig",
+      "id": "buttes-la-robella",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
