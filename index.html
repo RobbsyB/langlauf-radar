@@ -745,13 +745,37 @@
         regionId: region.id,
         regionName: region.name
       }])));
+    const standaloneWebcams = regionCollections.flatMap(({ region, collection }) => (collection.features || [])
+      .filter(feature => feature.properties?.featureType === 'webcam' && feature.geometry?.type === 'Point')
+      .map(feature => {
+        const properties = feature.properties;
+        const [longitude, latitude] = feature.geometry.coordinates;
+        return {
+          id: `standalone-webcam-${properties.id}`,
+          name: properties.name,
+          lat: latitude,
+          lng: longitude,
+          regionId: region.id,
+          standaloneWebcam: true,
+          webcams: [{
+            id: properties.id,
+            name: properties.name,
+            lat: latitude,
+            lng: longitude,
+            altitudeM: properties.altitudeM,
+            pageUrl: properties.pageUrl,
+            imageUrl: properties.imageUrl,
+            imageClickThroughUrl: properties.imageClickThroughUrl
+          }]
+        };
+      }));
     const merged = liveData.loipen.map(update => {
       const base = resortMetadataById.get(update.id);
       if (!base) throw new Error(`Kein GeoJSON-Resort für Daten-ID ${update.id}`);
       const webcams = Array.isArray(base.webcams) ? base.webcams : [];
       return { ...base, ...update, webcams };
     });
-    if (merged.some(item => item.webcams?.length)) document.body.classList.add('has-webcam-layer');
+    if (merged.some(item => item.webcams?.length) || standaloneWebcams.length) document.body.classList.add('has-webcam-layer');
     const resortById = Object.fromEntries(merged.map(item => [item.id, item]));
 
     const tbody = document.getElementById('table-body');
@@ -859,7 +883,7 @@
     const trailLayerGroup = L.layerGroup();
     const availableTrailIds = new Set(availableTrails);
     let visibleResortIds = new Set(merged.map(item => item.id));
-    webcamToggleButton.hidden = !merged.some(item => item.webcams?.length);
+    webcamToggleButton.hidden = !merged.some(item => item.webcams?.length) && standaloneWebcams.length === 0;
     webcamToggleButton.setAttribute('aria-pressed', String(webcamsEnabled));
     function safeHttpUrl(value) {
       try {
@@ -930,7 +954,7 @@
       if (shouldShow) {
         const bounds = map.getBounds();
         webcamMarkers.forEach(({ item, marker }) => {
-          if (visibleResortIds.has(item.id) && bounds.contains(marker.getLatLng())) {
+          if ((item.standaloneWebcam || visibleResortIds.has(item.id)) && bounds.contains(marker.getLatLng())) {
             webcamLayerGroup.addLayer(marker);
           }
         });
@@ -2428,6 +2452,37 @@
       }
     }).addTo(map);
 
+    function addWebcamMarker(item, webcam, index) {
+      const key = webcamKey(item, webcam, index);
+      webcamLookup.set(key, { item, webcam });
+      const latitude = Number(webcam.lat);
+      const longitude = Number(webcam.lng);
+      const position = Number.isFinite(latitude) && latitude >= -90 && latitude <= 90 && Number.isFinite(longitude) && longitude >= -180 && longitude <= 180
+        ? [latitude, longitude]
+        : [item.lat, item.lng];
+      const webcamMarker = L.marker(position, {
+        pane: 'webcamMarkersPane',
+        icon: L.divIcon({ className: 'webcam-marker-shell', html: '<span class="webcam-marker-icon" aria-hidden="true"><svg class="webcam-camera-icon" viewBox="0 0 24 24"><path d="M14.5 4h-5L8 7H4v13h16V7h-4l-1.5-3Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><circle cx="12" cy="13" r="3" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>', iconSize: [31, 31], iconAnchor: [15.5, 15.5] }),
+        title: webcam.name || `Webcam ${item.name}`,
+        keyboard: true
+      });
+      webcamMarker.bindPopup(renderWebcamPopup(item, webcam, key), { maxWidth: 220, closeButton: true });
+      webcamMarker.on('popupopen', event => {
+        const previewButton = event.popup.getElement()?.querySelector('[data-webcam-preview]');
+        if (previewButton) {
+          previewButton.querySelector('img')?.addEventListener('error', () => { previewButton.hidden = true; }, { once: true });
+          previewButton.addEventListener('click', () => openWebcamLightbox(item, webcam, previewButton));
+        }
+      });
+      webcamMarker.on('click', () => {
+        const pageUrl = webcamPageUrl(webcam);
+        const imageClickThroughUrl = safeHttpUrl(webcam.imageClickThroughUrl || (isFotoWebcamUrl(pageUrl) ? pageUrl : ''));
+        if (window.innerWidth <= 768 && !imageClickThroughUrl) openWebcamLightbox(item, webcam, webcamMarker.getElement() || webcamToggleButton);
+      });
+      webcamMarkers.push({ item, marker: webcamMarker });
+    }
+
+    standaloneWebcams.forEach(item => item.webcams.forEach((webcam, index) => addWebcamMarker(item, webcam, index)));
     merged.forEach(item => {
       const gmapsUrl = `https://${mapsHost}/maps/dir/?api=1&destination=${item.lat},${item.lng}`;
 
@@ -2454,33 +2509,7 @@
       });
 
       markers[item.id] = marker;
-      (Array.isArray(item.webcams) ? item.webcams : []).forEach((webcam, index) => {
-        const key = webcamKey(item, webcam, index);
-        webcamLookup.set(key, { item, webcam });
-        const latitude = Number(webcam.lat);
-        const longitude = Number(webcam.lng);
-        const position = Number.isFinite(latitude) && latitude >= -90 && latitude <= 90 && Number.isFinite(longitude) && longitude >= -180 && longitude <= 180
-          ? [latitude, longitude]
-          : [item.lat, item.lng];
-        const webcamMarker = L.marker(position, {
-          pane: 'webcamMarkersPane',
-          icon: L.divIcon({ className: 'webcam-marker-shell', html: '<span class="webcam-marker-icon" aria-hidden="true"><svg class="webcam-camera-icon" viewBox="0 0 24 24"><path d="M14.5 4h-5L8 7H4v13h16V7h-4l-1.5-3Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/><circle cx="12" cy="13" r="3" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>', iconSize: [31, 31], iconAnchor: [15.5, 15.5] }),
-          title: webcam.name || `Webcam ${item.name}`,
-          keyboard: true
-        });
-        webcamMarker.bindPopup(renderWebcamPopup(item, webcam, key), { maxWidth: 220, closeButton: true });
-        webcamMarker.on('popupopen', event => {
-          const previewButton = event.popup.getElement()?.querySelector('[data-webcam-preview]');
-          if (previewButton) {
-            previewButton.querySelector('img')?.addEventListener('error', () => { previewButton.hidden = true; }, { once: true });
-            previewButton.addEventListener('click', () => openWebcamLightbox(item, webcam, previewButton));
-          }
-        });
-        webcamMarker.on('click', () => {
-          if (window.innerWidth <= 768) openWebcamLightbox(item, webcam, webcamMarker.getElement() || webcamToggleButton);
-        });
-        webcamMarkers.push({ item, marker: webcamMarker });
-      });
+      (Array.isArray(item.webcams) ? item.webcams : []).forEach((webcam, index) => addWebcamMarker(item, webcam, index));
 
       marker.on('click', () => {
         loadResortTrails(item.id);
