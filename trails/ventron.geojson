@@ -1,0 +1,7297 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8535769,
+            47.9584655
+          ],
+          [
+            6.853682,
+            47.9584734
+          ],
+          [
+            6.8541132,
+            47.9585207
+          ],
+          [
+            6.8545798,
+            47.9585353
+          ],
+          [
+            6.8551686,
+            47.9585609
+          ],
+          [
+            6.8557522,
+            47.9585573
+          ],
+          [
+            6.857038,
+            47.9584841
+          ],
+          [
+            6.8574343,
+            47.9583797
+          ],
+          [
+            6.8574897,
+            47.9583374
+          ],
+          [
+            6.8576316,
+            47.9583689
+          ],
+          [
+            6.8579556,
+            47.9583512
+          ],
+          [
+            6.8583418,
+            47.9582812
+          ],
+          [
+            6.8588975,
+            47.9581827
+          ],
+          [
+            6.8590328,
+            47.9581341
+          ],
+          [
+            6.8590949,
+            47.9580829
+          ],
+          [
+            6.8592987,
+            47.9580949
+          ],
+          [
+            6.8595647,
+            47.9580557
+          ],
+          [
+            6.8600458,
+            47.9579041
+          ],
+          [
+            6.860582,
+            47.9578158
+          ],
+          [
+            6.8608906,
+            47.9576714
+          ],
+          [
+            6.8610811,
+            47.9576936
+          ],
+          [
+            6.8612002,
+            47.9576292
+          ],
+          [
+            6.8616505,
+            47.9575281
+          ],
+          [
+            6.8626291,
+            47.9571626
+          ],
+          [
+            6.8633912,
+            47.9565761
+          ],
+          [
+            6.8633962,
+            47.9564439
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8644367,
+            47.9105346
+          ],
+          [
+            6.8650164,
+            47.9107596
+          ],
+          [
+            6.8653514,
+            47.9108784
+          ],
+          [
+            6.8657953,
+            47.9110297
+          ],
+          [
+            6.8660662,
+            47.9111732
+          ],
+          [
+            6.8661757,
+            47.9112472
+          ],
+          [
+            6.8662441,
+            47.9112971
+          ],
+          [
+            6.8664216,
+            47.9114714
+          ],
+          [
+            6.8667405,
+            47.9117293
+          ],
+          [
+            6.8671877,
+            47.9119937
+          ],
+          [
+            6.8676975,
+            47.9122803
+          ],
+          [
+            6.8678658,
+            47.9123626
+          ],
+          [
+            6.8680477,
+            47.9124498
+          ],
+          [
+            6.8681985,
+            47.9124875
+          ],
+          [
+            6.8683769,
+            47.9126357
+          ],
+          [
+            6.8686411,
+            47.9128908
+          ],
+          [
+            6.8686694,
+            47.9129445
+          ],
+          [
+            6.8687099,
+            47.9129889
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Chemin du Haut-Riant",
+        "grooming": "backcountry",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.857944,
+            47.9313211
+          ],
+          [
+            6.8579446,
+            47.9313647
+          ],
+          [
+            6.8578943,
+            47.9314496
+          ],
+          [
+            6.8576387,
+            47.9317133
+          ],
+          [
+            6.8574009,
+            47.9318396
+          ],
+          [
+            6.8572015,
+            47.9319416
+          ],
+          [
+            6.8571424,
+            47.9320871
+          ],
+          [
+            6.8571335,
+            47.9321445
+          ],
+          [
+            6.857057,
+            47.932248
+          ],
+          [
+            6.8568756,
+            47.9323793
+          ],
+          [
+            6.8562117,
+            47.9328527
+          ],
+          [
+            6.8560508,
+            47.933045
+          ],
+          [
+            6.8560106,
+            47.9331406
+          ],
+          [
+            6.8560382,
+            47.9332857
+          ],
+          [
+            6.8561472,
+            47.9334357
+          ],
+          [
+            6.8562608,
+            47.9335716
+          ],
+          [
+            6.8564353,
+            47.9337229
+          ],
+          [
+            6.8566678,
+            47.9338692
+          ],
+          [
+            6.8569126,
+            47.9339866
+          ],
+          [
+            6.8573671,
+            47.9340969
+          ],
+          [
+            6.8577015,
+            47.9341393
+          ],
+          [
+            6.8579781,
+            47.9341402
+          ],
+          [
+            6.8583646,
+            47.9341253
+          ],
+          [
+            6.8589845,
+            47.9341137
+          ],
+          [
+            6.8593483,
+            47.9340758
+          ],
+          [
+            6.8596089,
+            47.9339803
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8601338,
+            47.9334656
+          ],
+          [
+            6.8601352,
+            47.9337272
+          ],
+          [
+            6.860025,
+            47.9338304
+          ],
+          [
+            6.8596089,
+            47.9339803
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8687099,
+            47.9129889
+          ],
+          [
+            6.868693,
+            47.9132317
+          ],
+          [
+            6.8686037,
+            47.9135016
+          ],
+          [
+            6.8686088,
+            47.913711
+          ],
+          [
+            6.868625,
+            47.9137849
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Chemin du Haut-Riant",
+        "grooming": "backcountry",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.862697,
+            47.9088719
+          ],
+          [
+            6.8627425,
+            47.908979
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8622955,
+            47.9127686
+          ],
+          [
+            6.8622102,
+            47.9126157
+          ],
+          [
+            6.8621635,
+            47.9121941
+          ],
+          [
+            6.8620912,
+            47.9120281
+          ],
+          [
+            6.8620215,
+            47.9119354
+          ],
+          [
+            6.861876,
+            47.9118007
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8579895,
+            47.93093
+          ],
+          [
+            6.8579266,
+            47.9311254
+          ],
+          [
+            6.8579434,
+            47.9312761
+          ],
+          [
+            6.857944,
+            47.9313211
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8601338,
+            47.9334656
+          ],
+          [
+            6.8597398,
+            47.9330904
+          ],
+          [
+            6.8586025,
+            47.9316239
+          ],
+          [
+            6.8582344,
+            47.9311274
+          ],
+          [
+            6.8581478,
+            47.9309518
+          ],
+          [
+            6.8581329,
+            47.9308307
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8550898,
+            47.9064016
+          ],
+          [
+            6.8549698,
+            47.906355
+          ],
+          [
+            6.8545466,
+            47.9062714
+          ],
+          [
+            6.8542953,
+            47.9061644
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8652572,
+            47.9560587
+          ],
+          [
+            6.8653497,
+            47.9560776
+          ],
+          [
+            6.8654796,
+            47.9560881
+          ],
+          [
+            6.8658747,
+            47.9560177
+          ],
+          [
+            6.8660335,
+            47.9560196
+          ],
+          [
+            6.866345,
+            47.95618
+          ],
+          [
+            6.8665003,
+            47.9562102
+          ],
+          [
+            6.867238,
+            47.9561655
+          ],
+          [
+            6.8675946,
+            47.9562139
+          ],
+          [
+            6.8691513,
+            47.9572191
+          ],
+          [
+            6.8701623,
+            47.9576343
+          ],
+          [
+            6.8706608,
+            47.9577004
+          ],
+          [
+            6.8709815,
+            47.9576909
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8472037,
+            47.9573698
+          ],
+          [
+            6.8473033,
+            47.9574569
+          ],
+          [
+            6.847411,
+            47.9577239
+          ],
+          [
+            6.8473771,
+            47.9578477
+          ],
+          [
+            6.8473433,
+            47.9579594
+          ],
+          [
+            6.8473273,
+            47.9580451
+          ],
+          [
+            6.8474772,
+            47.9581759
+          ],
+          [
+            6.8475167,
+            47.9582974
+          ],
+          [
+            6.8475519,
+            47.9583297
+          ],
+          [
+            6.8478013,
+            47.9584815
+          ],
+          [
+            6.8481795,
+            47.958523
+          ],
+          [
+            6.8482561,
+            47.9585386
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8514146,
+            47.9207902
+          ],
+          [
+            6.8514753,
+            47.9207292
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8629221,
+            47.908078
+          ],
+          [
+            6.8628198,
+            47.9084779
+          ],
+          [
+            6.862697,
+            47.9088719
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8411911,
+            47.957178
+          ],
+          [
+            6.8415801,
+            47.9570862
+          ],
+          [
+            6.8422928,
+            47.9570125
+          ],
+          [
+            6.8435517,
+            47.9571041
+          ],
+          [
+            6.8443279,
+            47.95725
+          ],
+          [
+            6.8447091,
+            47.9572271
+          ],
+          [
+            6.8450471,
+            47.9571773
+          ],
+          [
+            6.8459804,
+            47.9570946
+          ],
+          [
+            6.846324,
+            47.957103
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8607688,
+            47.9268286
+          ],
+          [
+            6.8606005,
+            47.926847
+          ],
+          [
+            6.8603384,
+            47.9268424
+          ],
+          [
+            6.8600915,
+            47.9268127
+          ],
+          [
+            6.8599123,
+            47.9267864
+          ],
+          [
+            6.8597285,
+            47.9267341
+          ],
+          [
+            6.8595336,
+            47.9266689
+          ],
+          [
+            6.8593525,
+            47.9265867
+          ],
+          [
+            6.8591117,
+            47.9263935
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.846324,
+            47.957103
+          ],
+          [
+            6.8467094,
+            47.957112
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8467094,
+            47.957112
+          ],
+          [
+            6.8469266,
+            47.957272
+          ],
+          [
+            6.8472037,
+            47.9573698
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8532881,
+            47.9583838
+          ],
+          [
+            6.8535769,
+            47.9584655
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Route des Rosiers",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8482561,
+            47.9585386
+          ],
+          [
+            6.8484955,
+            47.958516
+          ],
+          [
+            6.8488507,
+            47.9584228
+          ],
+          [
+            6.8490363,
+            47.958348
+          ],
+          [
+            6.8491966,
+            47.9583465
+          ],
+          [
+            6.8494321,
+            47.9583257
+          ],
+          [
+            6.8498993,
+            47.9584817
+          ],
+          [
+            6.8500836,
+            47.958446
+          ],
+          [
+            6.8504466,
+            47.9584156
+          ],
+          [
+            6.8505469,
+            47.9584114
+          ],
+          [
+            6.8507611,
+            47.9583984
+          ],
+          [
+            6.8513637,
+            47.9583299
+          ],
+          [
+            6.8516448,
+            47.9583347
+          ],
+          [
+            6.8519622,
+            47.9583534
+          ],
+          [
+            6.8523012,
+            47.95838
+          ],
+          [
+            6.8525379,
+            47.9584017
+          ],
+          [
+            6.8527102,
+            47.9584478
+          ],
+          [
+            6.8529114,
+            47.9584688
+          ],
+          [
+            6.8531192,
+            47.9584717
+          ],
+          [
+            6.8532291,
+            47.9584072
+          ],
+          [
+            6.8532881,
+            47.9583838
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8694378,
+            47.9106611
+          ],
+          [
+            6.8697761,
+            47.9109837
+          ],
+          [
+            6.8700117,
+            47.9113084
+          ],
+          [
+            6.870222,
+            47.9115343
+          ],
+          [
+            6.870395,
+            47.9116851
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "backcountry",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8625877,
+            47.9131785
+          ],
+          [
+            6.8622955,
+            47.9127686
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8616457,
+            47.9143627
+          ],
+          [
+            6.862221,
+            47.9136578
+          ],
+          [
+            6.8625223,
+            47.9133924
+          ],
+          [
+            6.8625903,
+            47.9132624
+          ],
+          [
+            6.8625877,
+            47.9131785
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8542953,
+            47.9061644
+          ],
+          [
+            6.8546161,
+            47.9061432
+          ],
+          [
+            6.855098,
+            47.9060616
+          ],
+          [
+            6.8553316,
+            47.9060276
+          ],
+          [
+            6.8555959,
+            47.9059892
+          ],
+          [
+            6.8559606,
+            47.9059524
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8596382,
+            47.9242641
+          ],
+          [
+            6.8597249,
+            47.9241762
+          ],
+          [
+            6.8599172,
+            47.9241064
+          ],
+          [
+            6.8600918,
+            47.9240648
+          ],
+          [
+            6.8603462,
+            47.9240567
+          ],
+          [
+            6.8608485,
+            47.9240731
+          ],
+          [
+            6.8611418,
+            47.9241142
+          ],
+          [
+            6.8615889,
+            47.9242241
+          ],
+          [
+            6.8616619,
+            47.924242
+          ],
+          [
+            6.8619403,
+            47.9243154
+          ],
+          [
+            6.8620911,
+            47.9243787
+          ],
+          [
+            6.8624038,
+            47.9245665
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8624038,
+            47.9245665
+          ],
+          [
+            6.8620214,
+            47.9246798
+          ],
+          [
+            6.8619428,
+            47.9247756
+          ],
+          [
+            6.8617888,
+            47.9250697
+          ],
+          [
+            6.8616418,
+            47.9254483
+          ],
+          [
+            6.8615775,
+            47.9255776
+          ],
+          [
+            6.8612101,
+            47.9256545
+          ],
+          [
+            6.8609161,
+            47.9257561
+          ],
+          [
+            6.8605257,
+            47.9259746
+          ],
+          [
+            6.8601996,
+            47.92619
+          ],
+          [
+            6.8601904,
+            47.9263501
+          ],
+          [
+            6.8602731,
+            47.9265901
+          ],
+          [
+            6.8607688,
+            47.9268286
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8564904,
+            47.9285123
+          ],
+          [
+            6.8564116,
+            47.9284382
+          ],
+          [
+            6.8563717,
+            47.9282805
+          ],
+          [
+            6.85628,
+            47.9281576
+          ],
+          [
+            6.8560806,
+            47.9281229
+          ],
+          [
+            6.8557856,
+            47.9281443
+          ],
+          [
+            6.8555383,
+            47.9281683
+          ],
+          [
+            6.855327,
+            47.9281656
+          ],
+          [
+            6.8549084,
+            47.9282859
+          ],
+          [
+            6.8538756,
+            47.9286359
+          ],
+          [
+            6.8533932,
+            47.9287534
+          ],
+          [
+            6.853142,
+            47.9287935
+          ],
+          [
+            6.8527791,
+            47.9287133
+          ],
+          [
+            6.852197,
+            47.928505
+          ],
+          [
+            6.8518501,
+            47.9284221
+          ],
+          [
+            6.8515406,
+            47.9282956
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8651341,
+            47.9248048
+          ],
+          [
+            6.865099,
+            47.9248535
+          ],
+          [
+            6.8650419,
+            47.9248454
+          ],
+          [
+            6.8649007,
+            47.9247749
+          ],
+          [
+            6.8647955,
+            47.9246843
+          ],
+          [
+            6.8647294,
+            47.9245514
+          ],
+          [
+            6.8646753,
+            47.9244326
+          ],
+          [
+            6.8645371,
+            47.9243863
+          ],
+          [
+            6.8643147,
+            47.9243561
+          ],
+          [
+            6.8641284,
+            47.9243118
+          ],
+          [
+            6.8638068,
+            47.9243057
+          ],
+          [
+            6.8632238,
+            47.9243742
+          ],
+          [
+            6.8626559,
+            47.9245091
+          ],
+          [
+            6.8624038,
+            47.9245665
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.855468,
+            47.9065485
+          ],
+          [
+            6.8551496,
+            47.9064248
+          ],
+          [
+            6.8550898,
+            47.9064016
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8181837,
+            47.8995839
+          ],
+          [
+            6.8183017,
+            47.8996308
+          ],
+          [
+            6.818536,
+            47.8997167
+          ],
+          [
+            6.8187523,
+            47.899772
+          ],
+          [
+            6.8191074,
+            47.8998496
+          ],
+          [
+            6.8195196,
+            47.8998647
+          ],
+          [
+            6.8199605,
+            47.8998034
+          ],
+          [
+            6.8210116,
+            47.8996027
+          ],
+          [
+            6.8215188,
+            47.8995788
+          ],
+          [
+            6.8218592,
+            47.8996188
+          ],
+          [
+            6.8221842,
+            47.8997516
+          ],
+          [
+            6.8225841,
+            47.900119
+          ],
+          [
+            6.8227704,
+            47.9004701
+          ],
+          [
+            6.8230608,
+            47.9011635
+          ],
+          [
+            6.8233505,
+            47.901667
+          ],
+          [
+            6.824005,
+            47.9022136
+          ],
+          [
+            6.8244896,
+            47.9024379
+          ],
+          [
+            6.8250317,
+            47.9025838
+          ],
+          [
+            6.8260649,
+            47.9027027
+          ],
+          [
+            6.827052,
+            47.9027171
+          ],
+          [
+            6.8272799,
+            47.9026942
+          ],
+          [
+            6.8276957,
+            47.9026524
+          ],
+          [
+            6.8280099,
+            47.9025023
+          ],
+          [
+            6.8282957,
+            47.9023051
+          ],
+          [
+            6.8285862,
+            47.9022352
+          ],
+          [
+            6.8288652,
+            47.9022047
+          ],
+          [
+            6.8294039,
+            47.9021076
+          ],
+          [
+            6.829805,
+            47.9020776
+          ],
+          [
+            6.8299575,
+            47.9020662
+          ],
+          [
+            6.8303135,
+            47.9019835
+          ],
+          [
+            6.8305424,
+            47.9019614
+          ],
+          [
+            6.8308049,
+            47.9019362
+          ],
+          [
+            6.8314323,
+            47.9020069
+          ],
+          [
+            6.8322405,
+            47.9019028
+          ],
+          [
+            6.8337253,
+            47.901818
+          ],
+          [
+            6.8342759,
+            47.9017714
+          ],
+          [
+            6.8347553,
+            47.9017821
+          ],
+          [
+            6.8350425,
+            47.9018307
+          ],
+          [
+            6.8352381,
+            47.9018972
+          ],
+          [
+            6.835517,
+            47.9019996
+          ],
+          [
+            6.8355586,
+            47.9021183
+          ],
+          [
+            6.835568,
+            47.9022119
+          ],
+          [
+            6.8354956,
+            47.9023863
+          ],
+          [
+            6.8349075,
+            47.9029475
+          ],
+          [
+            6.8347016,
+            47.9032997
+          ],
+          [
+            6.8343368,
+            47.9038391
+          ],
+          [
+            6.8343368,
+            47.9040693
+          ],
+          [
+            6.8344978,
+            47.9043066
+          ],
+          [
+            6.8348089,
+            47.9045871
+          ],
+          [
+            6.8356994,
+            47.904918
+          ],
+          [
+            6.8370405,
+            47.9052992
+          ],
+          [
+            6.8378774,
+            47.9055293
+          ],
+          [
+            6.8391219,
+            47.9057235
+          ],
+          [
+            6.8407634,
+            47.9059321
+          ],
+          [
+            6.84248,
+            47.9062629
+          ],
+          [
+            6.8427745,
+            47.9062996
+          ],
+          [
+            6.8430747,
+            47.9062946
+          ],
+          [
+            6.8432922,
+            47.9062844
+          ],
+          [
+            6.8440035,
+            47.9065794
+          ],
+          [
+            6.8449262,
+            47.9068527
+          ],
+          [
+            6.8463494,
+            47.9071816
+          ],
+          [
+            6.8470117,
+            47.9072069
+          ],
+          [
+            6.8474752,
+            47.9070689
+          ],
+          [
+            6.8476621,
+            47.9068167
+          ],
+          [
+            6.8477201,
+            47.9065381
+          ],
+          [
+            6.8477442,
+            47.9064218
+          ],
+          [
+            6.8478477,
+            47.9062113
+          ],
+          [
+            6.8479428,
+            47.9061557
+          ],
+          [
+            6.8480861,
+            47.9061346
+          ],
+          [
+            6.8486742,
+            47.9062042
+          ],
+          [
+            6.8492412,
+            47.9065529
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8550898,
+            47.9064016
+          ],
+          [
+            6.8549698,
+            47.906355
+          ],
+          [
+            6.8545466,
+            47.9062714
+          ],
+          [
+            6.8542953,
+            47.9061644
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8542953,
+            47.9061644
+          ],
+          [
+            6.8546161,
+            47.9061432
+          ],
+          [
+            6.855098,
+            47.9060616
+          ],
+          [
+            6.8553316,
+            47.9060276
+          ],
+          [
+            6.8555959,
+            47.9059892
+          ],
+          [
+            6.8559606,
+            47.9059524
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8508738,
+            47.9069806
+          ],
+          [
+            6.8514815,
+            47.9069677
+          ],
+          [
+            6.8520679,
+            47.90686
+          ],
+          [
+            6.8523353,
+            47.9067776
+          ],
+          [
+            6.8527012,
+            47.9066558
+          ],
+          [
+            6.8531515,
+            47.9065301
+          ],
+          [
+            6.853618,
+            47.9063854
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8498237,
+            47.9068527
+          ],
+          [
+            6.8503129,
+            47.9069684
+          ],
+          [
+            6.8508738,
+            47.9069806
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8492412,
+            47.9065529
+          ],
+          [
+            6.8495833,
+            47.9067762
+          ],
+          [
+            6.8498237,
+            47.9068527
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.853618,
+            47.9063854
+          ],
+          [
+            6.8541562,
+            47.9062478
+          ],
+          [
+            6.8542091,
+            47.906231
+          ],
+          [
+            6.8542953,
+            47.9061644
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8662266,
+            47.9031067
+          ],
+          [
+            6.8662568,
+            47.903421
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8629221,
+            47.908078
+          ],
+          [
+            6.8630255,
+            47.9082694
+          ],
+          [
+            6.8631318,
+            47.9084066
+          ],
+          [
+            6.8632217,
+            47.9084699
+          ],
+          [
+            6.8635771,
+            47.9086403
+          ],
+          [
+            6.8638962,
+            47.908801
+          ],
+          [
+            6.8640207,
+            47.9088444
+          ],
+          [
+            6.8641577,
+            47.9088677
+          ],
+          [
+            6.8646077,
+            47.9089227
+          ],
+          [
+            6.8647331,
+            47.9089549
+          ],
+          [
+            6.8649343,
+            47.9090502
+          ],
+          [
+            6.8652038,
+            47.9092339
+          ],
+          [
+            6.8653983,
+            47.9093307
+          ],
+          [
+            6.8656549,
+            47.9093773
+          ],
+          [
+            6.8658197,
+            47.9093899
+          ],
+          [
+            6.8659722,
+            47.9093613
+          ],
+          [
+            6.8662345,
+            47.9092999
+          ],
+          [
+            6.8663735,
+            47.9092852
+          ],
+          [
+            6.8666392,
+            47.9092867
+          ],
+          [
+            6.8668406,
+            47.9092798
+          ],
+          [
+            6.8670997,
+            47.9092645
+          ],
+          [
+            6.8676761,
+            47.9092889
+          ],
+          [
+            6.8679035,
+            47.9094242
+          ],
+          [
+            6.8681722,
+            47.9094896
+          ],
+          [
+            6.8683809,
+            47.9095501
+          ],
+          [
+            6.8687189,
+            47.9097262
+          ],
+          [
+            6.8689012,
+            47.9098988
+          ],
+          [
+            6.8691796,
+            47.9100699
+          ],
+          [
+            6.8692553,
+            47.9102045
+          ],
+          [
+            6.8693197,
+            47.910449
+          ],
+          [
+            6.86943,
+            47.910648
+          ],
+          [
+            6.8694378,
+            47.9106611
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8559606,
+            47.9059524
+          ],
+          [
+            6.8563334,
+            47.9059079
+          ],
+          [
+            6.856809,
+            47.9058374
+          ],
+          [
+            6.8575697,
+            47.9056524
+          ],
+          [
+            6.8587321,
+            47.9054905
+          ],
+          [
+            6.8591175,
+            47.905403
+          ],
+          [
+            6.8593375,
+            47.9053554
+          ],
+          [
+            6.8595725,
+            47.9053446
+          ],
+          [
+            6.8597281,
+            47.9053716
+          ],
+          [
+            6.8599318,
+            47.9053566
+          ],
+          [
+            6.860626,
+            47.9053398
+          ],
+          [
+            6.860903,
+            47.9053759
+          ],
+          [
+            6.8611523,
+            47.9054154
+          ],
+          [
+            6.8614333,
+            47.9054653
+          ],
+          [
+            6.8618397,
+            47.9056363
+          ],
+          [
+            6.8622122,
+            47.9058216
+          ],
+          [
+            6.8623767,
+            47.9059351
+          ],
+          [
+            6.8624979,
+            47.9060739
+          ],
+          [
+            6.8625234,
+            47.9061748
+          ],
+          [
+            6.8625237,
+            47.9062835
+          ],
+          [
+            6.862491,
+            47.9065045
+          ],
+          [
+            6.8624191,
+            47.9066862
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.859955,
+            47.9115685
+          ],
+          [
+            6.8590781,
+            47.911283
+          ],
+          [
+            6.8588296,
+            47.9111726
+          ],
+          [
+            6.8581459,
+            47.9107863
+          ],
+          [
+            6.8576137,
+            47.9103893
+          ],
+          [
+            6.857125,
+            47.9099231
+          ],
+          [
+            6.8564141,
+            47.909571
+          ],
+          [
+            6.8557923,
+            47.9089238
+          ],
+          [
+            6.8555127,
+            47.9084631
+          ],
+          [
+            6.8554881,
+            47.908133
+          ],
+          [
+            6.8555612,
+            47.9077827
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8662568,
+            47.903421
+          ],
+          [
+            6.8662599,
+            47.9036715
+          ],
+          [
+            6.8661029,
+            47.9044793
+          ],
+          [
+            6.866091,
+            47.9046989
+          ],
+          [
+            6.8661654,
+            47.9049873
+          ],
+          [
+            6.8662213,
+            47.9052236
+          ],
+          [
+            6.8662586,
+            47.9054755
+          ],
+          [
+            6.8662589,
+            47.9058341
+          ],
+          [
+            6.8662834,
+            47.9059667
+          ],
+          [
+            6.866298,
+            47.9060426
+          ],
+          [
+            6.8663312,
+            47.9060934
+          ],
+          [
+            6.8663907,
+            47.9061357
+          ],
+          [
+            6.8664645,
+            47.90616
+          ],
+          [
+            6.8665605,
+            47.9061684
+          ],
+          [
+            6.8667112,
+            47.9061571
+          ],
+          [
+            6.8668665,
+            47.9061364
+          ],
+          [
+            6.8670747,
+            47.9060908
+          ],
+          [
+            6.8671542,
+            47.9060838
+          ],
+          [
+            6.8672431,
+            47.9061035
+          ],
+          [
+            6.8673784,
+            47.9061377
+          ],
+          [
+            6.8675969,
+            47.9062364
+          ],
+          [
+            6.8678177,
+            47.906348
+          ],
+          [
+            6.8682735,
+            47.906566
+          ],
+          [
+            6.868557,
+            47.9067401
+          ],
+          [
+            6.8687919,
+            47.9069411
+          ],
+          [
+            6.8688555,
+            47.9070085
+          ],
+          [
+            6.868877,
+            47.9070854
+          ],
+          [
+            6.8689144,
+            47.9072081
+          ],
+          [
+            6.8688919,
+            47.9074742
+          ],
+          [
+            6.8689558,
+            47.9076308
+          ],
+          [
+            6.8690085,
+            47.9078007
+          ],
+          [
+            6.8690772,
+            47.9079444
+          ],
+          [
+            6.8691338,
+            47.9080408
+          ],
+          [
+            6.8692231,
+            47.9081279
+          ],
+          [
+            6.8693964,
+            47.9083062
+          ],
+          [
+            6.8697113,
+            47.90859
+          ],
+          [
+            6.8700588,
+            47.9088829
+          ],
+          [
+            6.8704675,
+            47.9092413
+          ],
+          [
+            6.8705238,
+            47.9093042
+          ],
+          [
+            6.8705615,
+            47.9093703
+          ],
+          [
+            6.8705955,
+            47.9094483
+          ],
+          [
+            6.8706204,
+            47.9095295
+          ],
+          [
+            6.8706439,
+            47.9098163
+          ],
+          [
+            6.8706501,
+            47.9099797
+          ],
+          [
+            6.8706723,
+            47.9100672
+          ],
+          [
+            6.870701,
+            47.9101344
+          ],
+          [
+            6.8709484,
+            47.9104418
+          ],
+          [
+            6.8710014,
+            47.9105371
+          ],
+          [
+            6.8710336,
+            47.910636
+          ],
+          [
+            6.8710872,
+            47.9107009
+          ],
+          [
+            6.8711542,
+            47.9107477
+          ],
+          [
+            6.8712894,
+            47.91079
+          ],
+          [
+            6.8714314,
+            47.9108175
+          ],
+          [
+            6.8715553,
+            47.9108259
+          ],
+          [
+            6.8716923,
+            47.9108161
+          ],
+          [
+            6.8718819,
+            47.9108135
+          ],
+          [
+            6.8721169,
+            47.9108461
+          ],
+          [
+            6.8723832,
+            47.910909
+          ],
+          [
+            6.8725717,
+            47.9109554
+          ],
+          [
+            6.8727462,
+            47.9110144
+          ],
+          [
+            6.8731112,
+            47.9111588
+          ],
+          [
+            6.8733138,
+            47.9112699
+          ],
+          [
+            6.8735071,
+            47.9113842
+          ],
+          [
+            6.8737614,
+            47.9115762
+          ],
+          [
+            6.8739909,
+            47.91178
+          ],
+          [
+            6.8741691,
+            47.9120041
+          ],
+          [
+            6.8743193,
+            47.9122019
+          ],
+          [
+            6.874411,
+            47.9122872
+          ],
+          [
+            6.8747967,
+            47.9125156
+          ],
+          [
+            6.8750301,
+            47.9126432
+          ],
+          [
+            6.875206,
+            47.9127144
+          ],
+          [
+            6.8756188,
+            47.9128545
+          ],
+          [
+            6.876051,
+            47.9129683
+          ],
+          [
+            6.8762921,
+            47.9130603
+          ],
+          [
+            6.8765281,
+            47.9132464
+          ],
+          [
+            6.8767524,
+            47.9133504
+          ],
+          [
+            6.8773035,
+            47.9136058
+          ],
+          [
+            6.8775567,
+            47.9136949
+          ],
+          [
+            6.8777877,
+            47.9137478
+          ],
+          [
+            6.8779735,
+            47.9137702
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8627425,
+            47.908979
+          ],
+          [
+            6.8628521,
+            47.9092514
+          ],
+          [
+            6.8629883,
+            47.9095213
+          ],
+          [
+            6.8630456,
+            47.9097101
+          ],
+          [
+            6.8630104,
+            47.9098566
+          ],
+          [
+            6.8629727,
+            47.910129
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8642103,
+            47.9030634
+          ],
+          [
+            6.8643769,
+            47.9030738
+          ],
+          [
+            6.8645445,
+            47.9030986
+          ],
+          [
+            6.8647202,
+            47.9031414
+          ],
+          [
+            6.8648373,
+            47.9031777
+          ],
+          [
+            6.8651328,
+            47.9033154
+          ],
+          [
+            6.8652614,
+            47.9033956
+          ],
+          [
+            6.8653854,
+            47.9034728
+          ],
+          [
+            6.8655436,
+            47.9036128
+          ],
+          [
+            6.8657322,
+            47.9038077
+          ],
+          [
+            6.8658296,
+            47.9039285
+          ],
+          [
+            6.8658972,
+            47.904128
+          ],
+          [
+            6.8659113,
+            47.9042597
+          ],
+          [
+            6.8659154,
+            47.904435
+          ],
+          [
+            6.8658974,
+            47.9047248
+          ],
+          [
+            6.8658819,
+            47.9049646
+          ],
+          [
+            6.8658833,
+            47.9054126
+          ],
+          [
+            6.8659162,
+            47.9055381
+          ],
+          [
+            6.8659257,
+            47.9056698
+          ],
+          [
+            6.8659128,
+            47.9058923
+          ],
+          [
+            6.8658819,
+            47.9059907
+          ],
+          [
+            6.8658073,
+            47.9062041
+          ],
+          [
+            6.8657147,
+            47.906411
+          ],
+          [
+            6.8656349,
+            47.9065801
+          ],
+          [
+            6.8656041,
+            47.906637
+          ],
+          [
+            6.8655861,
+            47.9067508
+          ],
+          [
+            6.8656352,
+            47.9068581
+          ],
+          [
+            6.8656838,
+            47.9069147
+          ],
+          [
+            6.8657361,
+            47.9069392
+          ],
+          [
+            6.8658033,
+            47.9069592
+          ],
+          [
+            6.8660265,
+            47.9069585
+          ],
+          [
+            6.8662271,
+            47.906979
+          ],
+          [
+            6.8665278,
+            47.9070379
+          ],
+          [
+            6.8668639,
+            47.9070559
+          ],
+          [
+            6.867021,
+            47.9070743
+          ],
+          [
+            6.8671639,
+            47.9071171
+          ],
+          [
+            6.8673003,
+            47.9071717
+          ],
+          [
+            6.8675298,
+            47.9072886
+          ],
+          [
+            6.8676322,
+            47.9074066
+          ],
+          [
+            6.8676636,
+            47.9074984
+          ],
+          [
+            6.8676138,
+            47.9076622
+          ],
+          [
+            6.8675588,
+            47.9077956
+          ],
+          [
+            6.8676127,
+            47.9079227
+          ],
+          [
+            6.8676996,
+            47.9080344
+          ],
+          [
+            6.867874,
+            47.9081333
+          ],
+          [
+            6.8681127,
+            47.9082268
+          ],
+          [
+            6.8682335,
+            47.9083229
+          ],
+          [
+            6.8683379,
+            47.9084593
+          ],
+          [
+            6.8684539,
+            47.9087319
+          ],
+          [
+            6.8686241,
+            47.9089442
+          ],
+          [
+            6.8688042,
+            47.9090772
+          ],
+          [
+            6.8690198,
+            47.9091781
+          ],
+          [
+            6.8692215,
+            47.9093149
+          ],
+          [
+            6.8693371,
+            47.909393
+          ],
+          [
+            6.8694012,
+            47.9094805
+          ],
+          [
+            6.8694873,
+            47.9096466
+          ],
+          [
+            6.8695737,
+            47.9100221
+          ],
+          [
+            6.8696,
+            47.9101296
+          ],
+          [
+            6.8696441,
+            47.9103493
+          ],
+          [
+            6.8697153,
+            47.9104656
+          ],
+          [
+            6.8698435,
+            47.9105506
+          ],
+          [
+            6.8699468,
+            47.9105929
+          ],
+          [
+            6.8700174,
+            47.910654
+          ],
+          [
+            6.8700454,
+            47.9107102
+          ],
+          [
+            6.8700057,
+            47.9108134
+          ],
+          [
+            6.8699114,
+            47.9108481
+          ],
+          [
+            6.8697908,
+            47.9108301
+          ],
+          [
+            6.8696701,
+            47.9107745
+          ],
+          [
+            6.8694378,
+            47.9106611
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8624191,
+            47.9066862
+          ],
+          [
+            6.8626284,
+            47.9070596
+          ],
+          [
+            6.8632245,
+            47.9075748
+          ],
+          [
+            6.8632627,
+            47.9075915
+          ],
+          [
+            6.8637363,
+            47.9079689
+          ],
+          [
+            6.8639069,
+            47.9080886
+          ],
+          [
+            6.8640355,
+            47.9081623
+          ],
+          [
+            6.864152,
+            47.9082112
+          ],
+          [
+            6.8642642,
+            47.9082401
+          ],
+          [
+            6.8643711,
+            47.90826
+          ],
+          [
+            6.8645503,
+            47.9082833
+          ],
+          [
+            6.8648455,
+            47.9083119
+          ],
+          [
+            6.8652563,
+            47.9083716
+          ],
+          [
+            6.8654824,
+            47.9083889
+          ],
+          [
+            6.8657506,
+            47.9084024
+          ],
+          [
+            6.8658485,
+            47.9084141
+          ],
+          [
+            6.8659333,
+            47.9084398
+          ],
+          [
+            6.8660006,
+            47.9084736
+          ],
+          [
+            6.8660537,
+            47.9085148
+          ],
+          [
+            6.8660933,
+            47.908583
+          ],
+          [
+            6.8661356,
+            47.9086413
+          ],
+          [
+            6.8661927,
+            47.9086844
+          ],
+          [
+            6.8662692,
+            47.9087093
+          ],
+          [
+            6.8663323,
+            47.9087171
+          ],
+          [
+            6.8663997,
+            47.9087093
+          ],
+          [
+            6.8664374,
+            47.9086941
+          ],
+          [
+            6.8664644,
+            47.9086718
+          ],
+          [
+            6.8664916,
+            47.9086412
+          ],
+          [
+            6.8664998,
+            47.9086169
+          ],
+          [
+            6.8665,
+            47.908589
+          ],
+          [
+            6.866478,
+            47.9085338
+          ],
+          [
+            6.8664239,
+            47.9084661
+          ],
+          [
+            6.8663317,
+            47.9083431
+          ],
+          [
+            6.8662538,
+            47.9082276
+          ],
+          [
+            6.8661545,
+            47.9081156
+          ],
+          [
+            6.8660817,
+            47.9080635
+          ],
+          [
+            6.8660207,
+            47.9080377
+          ],
+          [
+            6.8659624,
+            47.9080227
+          ],
+          [
+            6.8658599,
+            47.908011
+          ],
+          [
+            6.8657359,
+            47.9080116
+          ],
+          [
+            6.8653715,
+            47.908029
+          ],
+          [
+            6.8652969,
+            47.9080273
+          ],
+          [
+            6.8652224,
+            47.9080166
+          ],
+          [
+            6.8651457,
+            47.9080042
+          ],
+          [
+            6.8648147,
+            47.9079299
+          ],
+          [
+            6.8646771,
+            47.9078864
+          ],
+          [
+            6.8645637,
+            47.9078374
+          ],
+          [
+            6.8645119,
+            47.9077814
+          ],
+          [
+            6.8644885,
+            47.9077282
+          ],
+          [
+            6.8644751,
+            47.9076695
+          ],
+          [
+            6.8644782,
+            47.9073717
+          ],
+          [
+            6.8644789,
+            47.9073487
+          ],
+          [
+            6.8643533,
+            47.9067648
+          ],
+          [
+            6.8643589,
+            47.9066609
+          ],
+          [
+            6.8644036,
+            47.9065592
+          ],
+          [
+            6.8644712,
+            47.906462
+          ],
+          [
+            6.8646788,
+            47.9061085
+          ],
+          [
+            6.8647732,
+            47.9058509
+          ],
+          [
+            6.8648968,
+            47.9053432
+          ],
+          [
+            6.8649819,
+            47.9051888
+          ],
+          [
+            6.8650388,
+            47.9050979
+          ],
+          [
+            6.865109,
+            47.9049951
+          ],
+          [
+            6.8651606,
+            47.904909
+          ],
+          [
+            6.8652417,
+            47.9047263
+          ],
+          [
+            6.865286,
+            47.9046102
+          ],
+          [
+            6.865341,
+            47.9044838
+          ],
+          [
+            6.8653518,
+            47.9044289
+          ],
+          [
+            6.8653546,
+            47.904374
+          ],
+          [
+            6.865337,
+            47.9042792
+          ],
+          [
+            6.8652847,
+            47.9041758
+          ],
+          [
+            6.8652191,
+            47.9040778
+          ],
+          [
+            6.8651652,
+            47.9039844
+          ],
+          [
+            6.8650736,
+            47.9038441
+          ],
+          [
+            6.8648806,
+            47.903632
+          ],
+          [
+            6.8647994,
+            47.9035772
+          ],
+          [
+            6.8647229,
+            47.903513
+          ],
+          [
+            6.8645612,
+            47.9033571
+          ],
+          [
+            6.8643647,
+            47.9031926
+          ],
+          [
+            6.8642103,
+            47.9030634
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8557287,
+            47.909737
+          ],
+          [
+            6.8561929,
+            47.9098845
+          ],
+          [
+            6.8565536,
+            47.910079
+          ],
+          [
+            6.8570366,
+            47.9104649
+          ],
+          [
+            6.8575394,
+            47.910742
+          ],
+          [
+            6.8581009,
+            47.911015
+          ],
+          [
+            6.8586338,
+            47.9112382
+          ],
+          [
+            6.8591143,
+            47.9114085
+          ],
+          [
+            6.8596333,
+            47.9115452
+          ],
+          [
+            6.859955,
+            47.9115685
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8557287,
+            47.909737
+          ],
+          [
+            6.8558601,
+            47.9098637
+          ],
+          [
+            6.8560964,
+            47.9099977
+          ],
+          [
+            6.8563563,
+            47.9103634
+          ],
+          [
+            6.8564833,
+            47.9105481
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.855468,
+            47.9065485
+          ],
+          [
+            6.8554381,
+            47.9061928
+          ],
+          [
+            6.8559606,
+            47.9059524
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8555232,
+            47.9067522
+          ],
+          [
+            6.855504,
+            47.9066359
+          ],
+          [
+            6.855468,
+            47.9065485
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8555612,
+            47.9077827
+          ],
+          [
+            6.8556344,
+            47.9074323
+          ],
+          [
+            6.8556378,
+            47.9071663
+          ],
+          [
+            6.8555232,
+            47.9067522
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.855468,
+            47.9065485
+          ],
+          [
+            6.8551496,
+            47.9064248
+          ],
+          [
+            6.8550898,
+            47.9064016
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.862697,
+            47.9088719
+          ],
+          [
+            6.8627425,
+            47.908979
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.862697,
+            47.9088719
+          ],
+          [
+            6.8625654,
+            47.9084318
+          ],
+          [
+            6.8625646,
+            47.9078752
+          ],
+          [
+            6.8625143,
+            47.9076784
+          ],
+          [
+            6.8624408,
+            47.907389
+          ],
+          [
+            6.8624357,
+            47.907189
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8629221,
+            47.908078
+          ],
+          [
+            6.8628198,
+            47.9084779
+          ],
+          [
+            6.862697,
+            47.9088719
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8624357,
+            47.907189
+          ],
+          [
+            6.8629221,
+            47.908078
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8624191,
+            47.9066862
+          ],
+          [
+            6.8623808,
+            47.906934
+          ],
+          [
+            6.8624357,
+            47.907189
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8431159,
+            47.928077
+          ],
+          [
+            6.8427511,
+            47.9282901
+          ],
+          [
+            6.8424152,
+            47.928631
+          ],
+          [
+            6.8420987,
+            47.9289414
+          ],
+          [
+            6.8420381,
+            47.9290805
+          ],
+          [
+            6.8418075,
+            47.9290959
+          ],
+          [
+            6.8415497,
+            47.9289207
+          ],
+          [
+            6.8403944,
+            47.9285658
+          ],
+          [
+            6.8407166,
+            47.9289898
+          ],
+          [
+            6.8407417,
+            47.9292621
+          ],
+          [
+            6.8409903,
+            47.9296447
+          ],
+          [
+            6.8415643,
+            47.9299886
+          ],
+          [
+            6.8422085,
+            47.9301304
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8539514,
+            47.9203194
+          ],
+          [
+            6.8545943,
+            47.9204909
+          ],
+          [
+            6.8552059,
+            47.9205951
+          ],
+          [
+            6.8555653,
+            47.9204801
+          ],
+          [
+            6.8558925,
+            47.9201997
+          ],
+          [
+            6.8562734,
+            47.9196424
+          ],
+          [
+            6.8564397,
+            47.9191319
+          ],
+          [
+            6.8566596,
+            47.9189522
+          ],
+          [
+            6.8572658,
+            47.9188911
+          ],
+          [
+            6.8577164,
+            47.9188515
+          ],
+          [
+            6.8581349,
+            47.9190205
+          ],
+          [
+            6.8585855,
+            47.9191751
+          ],
+          [
+            6.8591487,
+            47.9194124
+          ],
+          [
+            6.859653,
+            47.9195849
+          ],
+          [
+            6.8598783,
+            47.919682
+          ],
+          [
+            6.8599925,
+            47.9197132
+          ],
+          [
+            6.8603649,
+            47.9198148
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8531161,
+            47.9233803
+          ],
+          [
+            6.853101,
+            47.9232692
+          ],
+          [
+            6.8528873,
+            47.9230273
+          ],
+          [
+            6.8528351,
+            47.9228697
+          ],
+          [
+            6.8530182,
+            47.9225868
+          ],
+          [
+            6.8533353,
+            47.9223484
+          ],
+          [
+            6.8534667,
+            47.9223251
+          ],
+          [
+            6.853613,
+            47.9223268
+          ],
+          [
+            6.8537262,
+            47.9223304
+          ],
+          [
+            6.8537764,
+            47.9223286
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8514753,
+            47.9207292
+          ],
+          [
+            6.8514293,
+            47.92057
+          ],
+          [
+            6.8515474,
+            47.920401
+          ],
+          [
+            6.8518263,
+            47.9202033
+          ],
+          [
+            6.8520516,
+            47.9201457
+          ],
+          [
+            6.8524432,
+            47.9200019
+          ],
+          [
+            6.8528724,
+            47.9200199
+          ],
+          [
+            6.8535966,
+            47.9202248
+          ],
+          [
+            6.8539514,
+            47.9203194
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8538225,
+            47.9221921
+          ],
+          [
+            6.8538085,
+            47.9221724
+          ],
+          [
+            6.8536902,
+            47.9221046
+          ],
+          [
+            6.8535021,
+            47.9220045
+          ],
+          [
+            6.853375,
+            47.9219136
+          ],
+          [
+            6.8529602,
+            47.9215894
+          ],
+          [
+            6.852849,
+            47.9215037
+          ],
+          [
+            6.8527697,
+            47.9214085
+          ],
+          [
+            6.8525918,
+            47.9212327
+          ],
+          [
+            6.8522768,
+            47.9210686
+          ],
+          [
+            6.8519734,
+            47.9209387
+          ],
+          [
+            6.8514753,
+            47.9207292
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8514146,
+            47.9207902
+          ],
+          [
+            6.8514753,
+            47.9207292
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8538406,
+            47.9223001
+          ],
+          [
+            6.8538523,
+            47.9222656
+          ],
+          [
+            6.8538225,
+            47.9221921
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8537764,
+            47.9223286
+          ],
+          [
+            6.8538406,
+            47.9223001
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8679856,
+            47.915857
+          ],
+          [
+            6.8681621,
+            47.9156865
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8622955,
+            47.9127686
+          ],
+          [
+            6.8622102,
+            47.9126157
+          ],
+          [
+            6.8621635,
+            47.9121941
+          ],
+          [
+            6.8620912,
+            47.9120281
+          ],
+          [
+            6.8620215,
+            47.9119354
+          ],
+          [
+            6.861876,
+            47.9118007
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8650238,
+            47.9140146
+          ],
+          [
+            6.8644773,
+            47.9137482
+          ],
+          [
+            6.8641392,
+            47.9135773
+          ],
+          [
+            6.8639739,
+            47.9132332
+          ],
+          [
+            6.8638906,
+            47.9131527
+          ],
+          [
+            6.8633255,
+            47.912979
+          ],
+          [
+            6.8629069,
+            47.9126925
+          ],
+          [
+            6.8626317,
+            47.9124979
+          ],
+          [
+            6.8622701,
+            47.912058
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.861876,
+            47.9118007
+          ],
+          [
+            6.8617544,
+            47.9117547
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8644367,
+            47.9105346
+          ],
+          [
+            6.8644198,
+            47.9108855
+          ],
+          [
+            6.8643927,
+            47.9110632
+          ],
+          [
+            6.864057,
+            47.9118311
+          ],
+          [
+            6.8639798,
+            47.9120274
+          ],
+          [
+            6.8639441,
+            47.9121741
+          ],
+          [
+            6.8640266,
+            47.9123053
+          ],
+          [
+            6.8641459,
+            47.9123919
+          ],
+          [
+            6.8644977,
+            47.9124731
+          ],
+          [
+            6.8648847,
+            47.9125251
+          ],
+          [
+            6.865444,
+            47.9124184
+          ],
+          [
+            6.8661093,
+            47.9123838
+          ],
+          [
+            6.8667517,
+            47.9124923
+          ],
+          [
+            6.8675456,
+            47.9126314
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8678351,
+            47.9160024
+          ],
+          [
+            6.8677624,
+            47.9163943
+          ],
+          [
+            6.8677658,
+            47.9165316
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8678351,
+            47.9160024
+          ],
+          [
+            6.8679856,
+            47.915857
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8629727,
+            47.910129
+          ],
+          [
+            6.8630216,
+            47.9101685
+          ],
+          [
+            6.8630907,
+            47.9101992
+          ],
+          [
+            6.8632136,
+            47.9102419
+          ],
+          [
+            6.8633411,
+            47.91027
+          ],
+          [
+            6.8635301,
+            47.910276
+          ],
+          [
+            6.863674,
+            47.9102731
+          ],
+          [
+            6.8638495,
+            47.91027
+          ],
+          [
+            6.863965,
+            47.9102821
+          ],
+          [
+            6.8640355,
+            47.9103062
+          ],
+          [
+            6.8641448,
+            47.9103624
+          ],
+          [
+            6.8644367,
+            47.9105346
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8651407,
+            47.9157617
+          ],
+          [
+            6.8650006,
+            47.915615
+          ],
+          [
+            6.864872,
+            47.9153657
+          ],
+          [
+            6.8648629,
+            47.9152179
+          ],
+          [
+            6.8650374,
+            47.914987
+          ],
+          [
+            6.865112,
+            47.9147462
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8651407,
+            47.9157617
+          ],
+          [
+            6.8651683,
+            47.9158476
+          ],
+          [
+            6.8653269,
+            47.9157252
+          ],
+          [
+            6.8656278,
+            47.9154605
+          ],
+          [
+            6.8660915,
+            47.9150657
+          ],
+          [
+            6.8665146,
+            47.9147259
+          ],
+          [
+            6.8667063,
+            47.9146172
+          ],
+          [
+            6.8672026,
+            47.9145446
+          ],
+          [
+            6.8673733,
+            47.9144721
+          ],
+          [
+            6.8676464,
+            47.914362
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8650238,
+            47.9140146
+          ],
+          [
+            6.8650871,
+            47.9143538
+          ],
+          [
+            6.865112,
+            47.9147462
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.862234,
+            47.9120108
+          ],
+          [
+            6.8621429,
+            47.9120116
+          ],
+          [
+            6.8620912,
+            47.9120281
+          ],
+          [
+            6.8619994,
+            47.9120938
+          ],
+          [
+            6.8619107,
+            47.9122652
+          ],
+          [
+            6.8619368,
+            47.9124348
+          ],
+          [
+            6.8620594,
+            47.9125747
+          ],
+          [
+            6.8622133,
+            47.9127093
+          ],
+          [
+            6.8622955,
+            47.9127686
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.861876,
+            47.9118007
+          ],
+          [
+            6.8620424,
+            47.9118504
+          ],
+          [
+            6.8621753,
+            47.9119341
+          ],
+          [
+            6.862234,
+            47.9120108
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.862234,
+            47.9120108
+          ],
+          [
+            6.8622701,
+            47.912058
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8625877,
+            47.9131785
+          ],
+          [
+            6.8622955,
+            47.9127686
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8616457,
+            47.9143627
+          ],
+          [
+            6.862221,
+            47.9136578
+          ],
+          [
+            6.8625223,
+            47.9133924
+          ],
+          [
+            6.8625903,
+            47.9132624
+          ],
+          [
+            6.8625877,
+            47.9131785
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8644367,
+            47.9105346
+          ],
+          [
+            6.8650164,
+            47.9107596
+          ],
+          [
+            6.8653514,
+            47.9108784
+          ],
+          [
+            6.8657953,
+            47.9110297
+          ],
+          [
+            6.8660662,
+            47.9111732
+          ],
+          [
+            6.8661757,
+            47.9112472
+          ],
+          [
+            6.8662441,
+            47.9112971
+          ],
+          [
+            6.8664216,
+            47.9114714
+          ],
+          [
+            6.8667405,
+            47.9117293
+          ],
+          [
+            6.8671877,
+            47.9119937
+          ],
+          [
+            6.8676975,
+            47.9122803
+          ],
+          [
+            6.8678658,
+            47.9123626
+          ],
+          [
+            6.8680477,
+            47.9124498
+          ],
+          [
+            6.8681985,
+            47.9124875
+          ],
+          [
+            6.8683769,
+            47.9126357
+          ],
+          [
+            6.8686411,
+            47.9128908
+          ],
+          [
+            6.8686694,
+            47.9129445
+          ],
+          [
+            6.8687099,
+            47.9129889
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8667535,
+            47.9196375
+          ],
+          [
+            6.8665892,
+            47.9200846
+          ],
+          [
+            6.8664807,
+            47.9205279
+          ],
+          [
+            6.8662918,
+            47.921449
+          ],
+          [
+            6.8660784,
+            47.9218284
+          ],
+          [
+            6.8659502,
+            47.9218788
+          ],
+          [
+            6.8658568,
+            47.9219591
+          ],
+          [
+            6.8658694,
+            47.922036
+          ],
+          [
+            6.8659817,
+            47.9220942
+          ],
+          [
+            6.8662545,
+            47.9221044
+          ],
+          [
+            6.8665002,
+            47.92206
+          ],
+          [
+            6.8666045,
+            47.9219422
+          ],
+          [
+            6.8666567,
+            47.9218331
+          ],
+          [
+            6.8667152,
+            47.9217109
+          ],
+          [
+            6.8668337,
+            47.9215489
+          ],
+          [
+            6.8669558,
+            47.9214339
+          ],
+          [
+            6.867045,
+            47.9213435
+          ],
+          [
+            6.8671959,
+            47.9210698
+          ],
+          [
+            6.8672254,
+            47.9209918
+          ],
+          [
+            6.8671532,
+            47.9208654
+          ],
+          [
+            6.8671376,
+            47.9207289
+          ],
+          [
+            6.867317,
+            47.9204767
+          ],
+          [
+            6.8674904,
+            47.9203579
+          ],
+          [
+            6.8676278,
+            47.920287
+          ],
+          [
+            6.8677244,
+            47.920159
+          ],
+          [
+            6.8679221,
+            47.9197551
+          ],
+          [
+            6.8680998,
+            47.9194552
+          ],
+          [
+            6.8683656,
+            47.9192042
+          ],
+          [
+            6.8685739,
+            47.918955
+          ],
+          [
+            6.8687425,
+            47.9189052
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8603649,
+            47.9198148
+          ],
+          [
+            6.8607117,
+            47.919794
+          ],
+          [
+            6.8612757,
+            47.9197181
+          ],
+          [
+            6.8614196,
+            47.9195818
+          ],
+          [
+            6.861605,
+            47.9193514
+          ],
+          [
+            6.8618576,
+            47.919225
+          ],
+          [
+            6.8622019,
+            47.9191451
+          ],
+          [
+            6.8625177,
+            47.9189841
+          ],
+          [
+            6.8627565,
+            47.9189151
+          ],
+          [
+            6.8633505,
+            47.9186899
+          ],
+          [
+            6.8636371,
+            47.9185752
+          ],
+          [
+            6.8640794,
+            47.9185056
+          ],
+          [
+            6.8646078,
+            47.9184144
+          ],
+          [
+            6.8650774,
+            47.9182496
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8681621,
+            47.9156865
+          ],
+          [
+            6.8684005,
+            47.9157515
+          ],
+          [
+            6.8687024,
+            47.9157775
+          ],
+          [
+            6.8688492,
+            47.9158443
+          ],
+          [
+            6.8690309,
+            47.9158901
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8688837,
+            47.9165872
+          ],
+          [
+            6.8684828,
+            47.9169676
+          ],
+          [
+            6.8677801,
+            47.9179131
+          ],
+          [
+            6.867447,
+            47.91827
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8687425,
+            47.9189052
+          ],
+          [
+            6.8684987,
+            47.9193604
+          ],
+          [
+            6.8682792,
+            47.920063
+          ],
+          [
+            6.8681717,
+            47.9206994
+          ],
+          [
+            6.868059,
+            47.9217851
+          ],
+          [
+            6.8680751,
+            47.9219432
+          ],
+          [
+            6.868212,
+            47.9222847
+          ],
+          [
+            6.8681985,
+            47.9223288
+          ],
+          [
+            6.8681715,
+            47.9224165
+          ],
+          [
+            6.8672973,
+            47.9229804
+          ],
+          [
+            6.8670759,
+            47.9231821
+          ],
+          [
+            6.8668852,
+            47.9233855
+          ],
+          [
+            6.8667157,
+            47.9234591
+          ],
+          [
+            6.8660709,
+            47.9235936
+          ],
+          [
+            6.8658217,
+            47.9237613
+          ],
+          [
+            6.8656826,
+            47.9238827
+          ],
+          [
+            6.8656162,
+            47.9239913
+          ],
+          [
+            6.8653194,
+            47.9243801
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8676671,
+            47.9170043
+          ],
+          [
+            6.8680686,
+            47.916586
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.868394,
+            47.9148451
+          ],
+          [
+            6.8683192,
+            47.9149967
+          ],
+          [
+            6.8682335,
+            47.9152129
+          ],
+          [
+            6.8681978,
+            47.9153501
+          ],
+          [
+            6.8682069,
+            47.9154736
+          ],
+          [
+            6.8681621,
+            47.9156865
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8677658,
+            47.9165316
+          ],
+          [
+            6.8676671,
+            47.9170043
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.868625,
+            47.9137849
+          ],
+          [
+            6.8684366,
+            47.9139007
+          ],
+          [
+            6.8682626,
+            47.9139876
+          ],
+          [
+            6.8680902,
+            47.9140423
+          ],
+          [
+            6.8678735,
+            47.914162
+          ],
+          [
+            6.8677466,
+            47.9142687
+          ],
+          [
+            6.8676464,
+            47.914362
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8676464,
+            47.914362
+          ],
+          [
+            6.8679738,
+            47.9144496
+          ],
+          [
+            6.8680904,
+            47.9145264
+          ],
+          [
+            6.8682587,
+            47.9146697
+          ],
+          [
+            6.868394,
+            47.9148451
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8680686,
+            47.916586
+          ],
+          [
+            6.8683181,
+            47.9163261
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8675456,
+            47.9126314
+          ],
+          [
+            6.8676539,
+            47.912703
+          ],
+          [
+            6.867737,
+            47.9129535
+          ],
+          [
+            6.8678374,
+            47.9132482
+          ],
+          [
+            6.8679586,
+            47.9134454
+          ],
+          [
+            6.8680901,
+            47.9135475
+          ],
+          [
+            6.8683913,
+            47.9136705
+          ],
+          [
+            6.868625,
+            47.9137849
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8650774,
+            47.9182496
+          ],
+          [
+            6.865721,
+            47.9177999
+          ],
+          [
+            6.866123,
+            47.917585
+          ],
+          [
+            6.8668689,
+            47.9167896
+          ],
+          [
+            6.8674733,
+            47.9163018
+          ],
+          [
+            6.8678351,
+            47.9160024
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8616457,
+            47.9143627
+          ],
+          [
+            6.8614329,
+            47.9143799
+          ],
+          [
+            6.8613187,
+            47.9143256
+          ],
+          [
+            6.8612406,
+            47.9141685
+          ],
+          [
+            6.8612195,
+            47.9140053
+          ],
+          [
+            6.8613007,
+            47.9139066
+          ],
+          [
+            6.8614359,
+            47.9138099
+          ],
+          [
+            6.8615411,
+            47.9137213
+          ],
+          [
+            6.8615832,
+            47.9135864
+          ],
+          [
+            6.8616162,
+            47.9134655
+          ],
+          [
+            6.8617364,
+            47.9133285
+          ],
+          [
+            6.8618206,
+            47.9131976
+          ],
+          [
+            6.8619017,
+            47.9130788
+          ],
+          [
+            6.8618957,
+            47.9129559
+          ],
+          [
+            6.8617905,
+            47.9128048
+          ],
+          [
+            6.8616222,
+            47.9127525
+          ],
+          [
+            6.8612346,
+            47.9127404
+          ],
+          [
+            6.860913,
+            47.9127565
+          ],
+          [
+            6.8606606,
+            47.912821
+          ],
+          [
+            6.8604713,
+            47.9128633
+          ],
+          [
+            6.860348,
+            47.9128471
+          ],
+          [
+            6.8602308,
+            47.9127646
+          ],
+          [
+            6.8601918,
+            47.9126457
+          ],
+          [
+            6.8601948,
+            47.9124302
+          ],
+          [
+            6.8601377,
+            47.9122368
+          ],
+          [
+            6.8599964,
+            47.912118
+          ],
+          [
+            6.8598222,
+            47.9120576
+          ],
+          [
+            6.8595547,
+            47.9120455
+          ],
+          [
+            6.8592181,
+            47.9120475
+          ],
+          [
+            6.8588936,
+            47.9120958
+          ],
+          [
+            6.8586742,
+            47.9121804
+          ],
+          [
+            6.8584729,
+            47.9123275
+          ],
+          [
+            6.8583346,
+            47.9123637
+          ],
+          [
+            6.8581723,
+            47.9123496
+          ],
+          [
+            6.8580341,
+            47.9122711
+          ],
+          [
+            6.857956,
+            47.9121422
+          ],
+          [
+            6.8579019,
+            47.9120112
+          ],
+          [
+            6.8576615,
+            47.9117071
+          ],
+          [
+            6.8575112,
+            47.9114533
+          ],
+          [
+            6.857409,
+            47.9113022
+          ],
+          [
+            6.8573279,
+            47.9111451
+          ],
+          [
+            6.8571716,
+            47.9110424
+          ],
+          [
+            6.8569703,
+            47.9109256
+          ],
+          [
+            6.8566758,
+            47.9107141
+          ],
+          [
+            6.8565826,
+            47.9106456
+          ],
+          [
+            6.8564833,
+            47.9105481
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8617544,
+            47.9117547
+          ],
+          [
+            6.8617154,
+            47.9117422
+          ],
+          [
+            6.8612216,
+            47.911592
+          ],
+          [
+            6.8610826,
+            47.911569
+          ],
+          [
+            6.861004,
+            47.9115607
+          ],
+          [
+            6.8609208,
+            47.911563
+          ],
+          [
+            6.8605703,
+            47.9116283
+          ],
+          [
+            6.8604578,
+            47.9116413
+          ],
+          [
+            6.8602431,
+            47.911641
+          ],
+          [
+            6.859955,
+            47.9115685
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.867352,
+            47.9172609
+          ],
+          [
+            6.8671146,
+            47.9174064
+          ],
+          [
+            6.8670712,
+            47.9174275
+          ],
+          [
+            6.8669504,
+            47.9174862
+          ],
+          [
+            6.8666257,
+            47.9177693
+          ],
+          [
+            6.8664352,
+            47.9178426
+          ],
+          [
+            6.8661723,
+            47.9179931
+          ],
+          [
+            6.8659401,
+            47.9181353
+          ],
+          [
+            6.8658102,
+            47.9181801
+          ],
+          [
+            6.8657357,
+            47.9183178
+          ],
+          [
+            6.865574,
+            47.9184713
+          ],
+          [
+            6.8654454,
+            47.9186477
+          ],
+          [
+            6.8652526,
+            47.9186645
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.867447,
+            47.91827
+          ],
+          [
+            6.867367,
+            47.9184345
+          ],
+          [
+            6.8672115,
+            47.91851
+          ],
+          [
+            6.8670613,
+            47.9186178
+          ],
+          [
+            6.8670184,
+            47.9188407
+          ],
+          [
+            6.8669647,
+            47.9192829
+          ],
+          [
+            6.8668413,
+            47.9194016
+          ],
+          [
+            6.8667535,
+            47.9196375
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8650774,
+            47.9182496
+          ],
+          [
+            6.8650931,
+            47.9183945
+          ],
+          [
+            6.8651365,
+            47.9185119
+          ],
+          [
+            6.8652526,
+            47.9186645
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8676671,
+            47.9170043
+          ],
+          [
+            6.867352,
+            47.9172609
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8431159,
+            47.928077
+          ],
+          [
+            6.8434173,
+            47.9279887
+          ],
+          [
+            6.844576,
+            47.927622
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.844576,
+            47.927622
+          ],
+          [
+            6.8458137,
+            47.9272675
+          ],
+          [
+            6.8466144,
+            47.9272169
+          ],
+          [
+            6.8470934,
+            47.9270211
+          ],
+          [
+            6.8478912,
+            47.9266192
+          ],
+          [
+            6.8482625,
+            47.9264886
+          ],
+          [
+            6.8484795,
+            47.9265081
+          ],
+          [
+            6.8488436,
+            47.9266151
+          ],
+          [
+            6.8495718,
+            47.9266043
+          ],
+          [
+            6.8496706,
+            47.9265536
+          ],
+          [
+            6.8498438,
+            47.9264646
+          ],
+          [
+            6.8499821,
+            47.9260984
+          ],
+          [
+            6.8502689,
+            47.9258006
+          ],
+          [
+            6.8512759,
+            47.9247517
+          ],
+          [
+            6.8516654,
+            47.9243693
+          ],
+          [
+            6.8522057,
+            47.9236806
+          ],
+          [
+            6.8525619,
+            47.9234914
+          ],
+          [
+            6.8531161,
+            47.9233803
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8515719,
+            47.9283108
+          ],
+          [
+            6.8515406,
+            47.9282956
+          ],
+          [
+            6.8505758,
+            47.9283861
+          ],
+          [
+            6.8495819,
+            47.9285238
+          ],
+          [
+            6.8487498,
+            47.9285381
+          ],
+          [
+            6.8483995,
+            47.9284985
+          ],
+          [
+            6.8479495,
+            47.9283962
+          ],
+          [
+            6.8477302,
+            47.928412
+          ],
+          [
+            6.8466293,
+            47.9286572
+          ],
+          [
+            6.8460307,
+            47.9287483
+          ],
+          [
+            6.8452229,
+            47.9288116
+          ],
+          [
+            6.8447476,
+            47.9287948
+          ],
+          [
+            6.844163,
+            47.9288977
+          ],
+          [
+            6.8435446,
+            47.929112
+          ],
+          [
+            6.8428007,
+            47.9297899
+          ],
+          [
+            6.8422085,
+            47.9301304
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8564904,
+            47.9285123
+          ],
+          [
+            6.8564116,
+            47.9284382
+          ],
+          [
+            6.8563717,
+            47.9282805
+          ],
+          [
+            6.85628,
+            47.9281576
+          ],
+          [
+            6.8560806,
+            47.9281229
+          ],
+          [
+            6.8557856,
+            47.9281443
+          ],
+          [
+            6.8555383,
+            47.9281683
+          ],
+          [
+            6.855327,
+            47.9281656
+          ],
+          [
+            6.8549084,
+            47.9282859
+          ],
+          [
+            6.8538756,
+            47.9286359
+          ],
+          [
+            6.8533932,
+            47.9287534
+          ],
+          [
+            6.853142,
+            47.9287935
+          ],
+          [
+            6.8527791,
+            47.9287133
+          ],
+          [
+            6.852197,
+            47.928505
+          ],
+          [
+            6.8518501,
+            47.9284221
+          ],
+          [
+            6.8515406,
+            47.9282956
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8591117,
+            47.9263935
+          ],
+          [
+            6.8590173,
+            47.9261312
+          ],
+          [
+            6.8590118,
+            47.9256886
+          ],
+          [
+            6.8590602,
+            47.9251875
+          ],
+          [
+            6.8592056,
+            47.9249045
+          ],
+          [
+            6.8594687,
+            47.924436
+          ],
+          [
+            6.8596382,
+            47.9242641
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8607688,
+            47.9268286
+          ],
+          [
+            6.8606005,
+            47.926847
+          ],
+          [
+            6.8603384,
+            47.9268424
+          ],
+          [
+            6.8600915,
+            47.9268127
+          ],
+          [
+            6.8599123,
+            47.9267864
+          ],
+          [
+            6.8597285,
+            47.9267341
+          ],
+          [
+            6.8595336,
+            47.9266689
+          ],
+          [
+            6.8593525,
+            47.9265867
+          ],
+          [
+            6.8591117,
+            47.9263935
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8614222,
+            47.9267461
+          ],
+          [
+            6.8611108,
+            47.9267911
+          ],
+          [
+            6.8607688,
+            47.9268286
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8653194,
+            47.9243801
+          ],
+          [
+            6.865186,
+            47.9245548
+          ],
+          [
+            6.8651421,
+            47.9247661
+          ],
+          [
+            6.8651341,
+            47.9248048
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8651341,
+            47.9248048
+          ],
+          [
+            6.865099,
+            47.9248535
+          ],
+          [
+            6.8650419,
+            47.9248454
+          ],
+          [
+            6.8649007,
+            47.9247749
+          ],
+          [
+            6.8647955,
+            47.9246843
+          ],
+          [
+            6.8647294,
+            47.9245514
+          ],
+          [
+            6.8646753,
+            47.9244326
+          ],
+          [
+            6.8645371,
+            47.9243863
+          ],
+          [
+            6.8643147,
+            47.9243561
+          ],
+          [
+            6.8641284,
+            47.9243118
+          ],
+          [
+            6.8638068,
+            47.9243057
+          ],
+          [
+            6.8632238,
+            47.9243742
+          ],
+          [
+            6.8626559,
+            47.9245091
+          ],
+          [
+            6.8624038,
+            47.9245665
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8584897,
+            47.9306361
+          ],
+          [
+            6.8588277,
+            47.9303843
+          ],
+          [
+            6.8589337,
+            47.9302755
+          ],
+          [
+            6.8590216,
+            47.9301365
+          ],
+          [
+            6.8590875,
+            47.9299607
+          ],
+          [
+            6.8591772,
+            47.9297932
+          ],
+          [
+            6.8592699,
+            47.929666
+          ],
+          [
+            6.8594665,
+            47.929435
+          ],
+          [
+            6.8596305,
+            47.9292805
+          ],
+          [
+            6.859717,
+            47.9291942
+          ],
+          [
+            6.8598147,
+            47.929112
+          ],
+          [
+            6.8601773,
+            47.9288647
+          ],
+          [
+            6.8607638,
+            47.9284944
+          ],
+          [
+            6.8608402,
+            47.9284424
+          ],
+          [
+            6.8609287,
+            47.928393
+          ],
+          [
+            6.8610849,
+            47.9283124
+          ],
+          [
+            6.8612762,
+            47.9281827
+          ],
+          [
+            6.8614518,
+            47.9280261
+          ],
+          [
+            6.8616187,
+            47.927865
+          ],
+          [
+            6.8617636,
+            47.9277619
+          ],
+          [
+            6.8618508,
+            47.9276534
+          ],
+          [
+            6.8619028,
+            47.9274954
+          ],
+          [
+            6.8618587,
+            47.9273724
+          ],
+          [
+            6.8617857,
+            47.9272598
+          ],
+          [
+            6.8617204,
+            47.9271871
+          ],
+          [
+            6.8616412,
+            47.9271215
+          ],
+          [
+            6.8614841,
+            47.927012
+          ],
+          [
+            6.8614291,
+            47.926967
+          ],
+          [
+            6.8614082,
+            47.9269174
+          ],
+          [
+            6.8614157,
+            47.9268486
+          ],
+          [
+            6.8614222,
+            47.9267461
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8579264,
+            47.9307738
+          ],
+          [
+            6.8577649,
+            47.9306571
+          ],
+          [
+            6.8576494,
+            47.9305569
+          ],
+          [
+            6.8575338,
+            47.9304306
+          ],
+          [
+            6.857452,
+            47.9303728
+          ],
+          [
+            6.8573489,
+            47.9303329
+          ],
+          [
+            6.8570368,
+            47.9302488
+          ],
+          [
+            6.8569372,
+            47.9301903
+          ],
+          [
+            6.8568525,
+            47.930096
+          ],
+          [
+            6.8567875,
+            47.9299833
+          ],
+          [
+            6.8567152,
+            47.9298433
+          ],
+          [
+            6.8566984,
+            47.9297621
+          ],
+          [
+            6.8566991,
+            47.9295684
+          ],
+          [
+            6.8566692,
+            47.9292453
+          ],
+          [
+            6.8566342,
+            47.9290528
+          ],
+          [
+            6.856533,
+            47.9287993
+          ],
+          [
+            6.8564981,
+            47.9286407
+          ],
+          [
+            6.8564904,
+            47.9285123
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8596382,
+            47.9242641
+          ],
+          [
+            6.8597249,
+            47.9241762
+          ],
+          [
+            6.8599172,
+            47.9241064
+          ],
+          [
+            6.8600918,
+            47.9240648
+          ],
+          [
+            6.8603462,
+            47.9240567
+          ],
+          [
+            6.8608485,
+            47.9240731
+          ],
+          [
+            6.8611418,
+            47.9241142
+          ],
+          [
+            6.8615889,
+            47.9242241
+          ],
+          [
+            6.8616619,
+            47.924242
+          ],
+          [
+            6.8619403,
+            47.9243154
+          ],
+          [
+            6.8620911,
+            47.9243787
+          ],
+          [
+            6.8624038,
+            47.9245665
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8624038,
+            47.9245665
+          ],
+          [
+            6.8620214,
+            47.9246798
+          ],
+          [
+            6.8619428,
+            47.9247756
+          ],
+          [
+            6.8617888,
+            47.9250697
+          ],
+          [
+            6.8616418,
+            47.9254483
+          ],
+          [
+            6.8615775,
+            47.9255776
+          ],
+          [
+            6.8612101,
+            47.9256545
+          ],
+          [
+            6.8609161,
+            47.9257561
+          ],
+          [
+            6.8605257,
+            47.9259746
+          ],
+          [
+            6.8601996,
+            47.92619
+          ],
+          [
+            6.8601904,
+            47.9263501
+          ],
+          [
+            6.8602731,
+            47.9265901
+          ],
+          [
+            6.8607688,
+            47.9268286
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.857944,
+            47.9313211
+          ],
+          [
+            6.8579446,
+            47.9313647
+          ],
+          [
+            6.8578943,
+            47.9314496
+          ],
+          [
+            6.8576387,
+            47.9317133
+          ],
+          [
+            6.8574009,
+            47.9318396
+          ],
+          [
+            6.8572015,
+            47.9319416
+          ],
+          [
+            6.8571424,
+            47.9320871
+          ],
+          [
+            6.8571335,
+            47.9321445
+          ],
+          [
+            6.857057,
+            47.932248
+          ],
+          [
+            6.8568756,
+            47.9323793
+          ],
+          [
+            6.8562117,
+            47.9328527
+          ],
+          [
+            6.8560508,
+            47.933045
+          ],
+          [
+            6.8560106,
+            47.9331406
+          ],
+          [
+            6.8560382,
+            47.9332857
+          ],
+          [
+            6.8561472,
+            47.9334357
+          ],
+          [
+            6.8562608,
+            47.9335716
+          ],
+          [
+            6.8564353,
+            47.9337229
+          ],
+          [
+            6.8566678,
+            47.9338692
+          ],
+          [
+            6.8569126,
+            47.9339866
+          ],
+          [
+            6.8573671,
+            47.9340969
+          ],
+          [
+            6.8577015,
+            47.9341393
+          ],
+          [
+            6.8579781,
+            47.9341402
+          ],
+          [
+            6.8583646,
+            47.9341253
+          ],
+          [
+            6.8589845,
+            47.9341137
+          ],
+          [
+            6.8593483,
+            47.9340758
+          ],
+          [
+            6.8596089,
+            47.9339803
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8601338,
+            47.9334656
+          ],
+          [
+            6.8601352,
+            47.9337272
+          ],
+          [
+            6.860025,
+            47.9338304
+          ],
+          [
+            6.8596089,
+            47.9339803
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8584897,
+            47.9306361
+          ],
+          [
+            6.8583,
+            47.9307715
+          ],
+          [
+            6.8582254,
+            47.9308084
+          ],
+          [
+            6.8581329,
+            47.9308307
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8581329,
+            47.9308307
+          ],
+          [
+            6.8580612,
+            47.9308151
+          ],
+          [
+            6.8580084,
+            47.9307991
+          ],
+          [
+            6.8579264,
+            47.9307738
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8581329,
+            47.9308307
+          ],
+          [
+            6.8579895,
+            47.93093
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8579895,
+            47.93093
+          ],
+          [
+            6.8579266,
+            47.9311254
+          ],
+          [
+            6.8579434,
+            47.9312761
+          ],
+          [
+            6.857944,
+            47.9313211
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8601338,
+            47.9334656
+          ],
+          [
+            6.8597398,
+            47.9330904
+          ],
+          [
+            6.8586025,
+            47.9316239
+          ],
+          [
+            6.8582344,
+            47.9311274
+          ],
+          [
+            6.8581478,
+            47.9309518
+          ],
+          [
+            6.8581329,
+            47.9308307
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8697988,
+            47.9153589
+          ],
+          [
+            6.869676,
+            47.9151306
+          ],
+          [
+            6.8695339,
+            47.914816
+          ],
+          [
+            6.8690884,
+            47.9144893
+          ],
+          [
+            6.8687448,
+            47.9141528
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8696397,
+            47.915937
+          ],
+          [
+            6.8696366,
+            47.915973
+          ],
+          [
+            6.8696149,
+            47.9160028
+          ],
+          [
+            6.8695372,
+            47.9160495
+          ],
+          [
+            6.8693032,
+            47.916202
+          ],
+          [
+            6.8688837,
+            47.9165872
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8690309,
+            47.9158901
+          ],
+          [
+            6.8691608,
+            47.9157802
+          ],
+          [
+            6.8697988,
+            47.9153589
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8692039,
+            47.9159133
+          ],
+          [
+            6.8695117,
+            47.9158802
+          ],
+          [
+            6.8695681,
+            47.9158799
+          ],
+          [
+            6.8696041,
+            47.9158932
+          ],
+          [
+            6.8696397,
+            47.915937
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8683181,
+            47.9163261
+          ],
+          [
+            6.8689682,
+            47.915934
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8689682,
+            47.915934
+          ],
+          [
+            6.8690309,
+            47.9158901
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.868625,
+            47.9137849
+          ],
+          [
+            6.8687448,
+            47.9141528
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8692039,
+            47.9159133
+          ],
+          [
+            6.8690309,
+            47.9158901
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8694378,
+            47.9106611
+          ],
+          [
+            6.8697761,
+            47.9109837
+          ],
+          [
+            6.8700117,
+            47.9113084
+          ],
+          [
+            6.870222,
+            47.9115343
+          ],
+          [
+            6.870395,
+            47.9116851
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "ventron",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    }
+  ]
+}
