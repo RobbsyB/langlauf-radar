@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "19.12.2026, 13:45 Uhr",
-  "changesSummary": "Berichte aktualisiert: Langlaufgebiet Langtaufers, Nordisches Skizentrum Schlinig, Biathlonzentrum Martelltal, Langlaufgebiet Tauferer Ahrntal, Biathlonzentrum Ridnauntal, Langlaufgebiet Ratschings Jaufental, Langlaufgebiet Gsiesertal, Langlaufgebiet Passo Rolle San Martino; ohne verifiziertes Saison-Update: Stübenwasenspur, Albrechtsplatzloipe.",
+  "lastUpdated": "19.12.2026, 13:49 Uhr",
+  "changesSummary": "Berichte aktualisiert: Langlaufgebiet Seiser Alm, Langlaufgebiet Gröden Wolkenstein, Centro La Fonte Santa Caterina Valfurva, Prati di Sant'Orso Cogne; ohne verifiziertes Saison-Update: Centro del Fondo Val di Fiemme, Langlaufzentrum Alta Badia Armentarola, Stadio del Fondo Sappada, Hesseberg-Loipe, Hohe-Pöhn-Loipe, Langlaufgebiet Waller.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -1749,7 +1749,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "6 Seiser-Alm-Loipen geöffnet; 6 aktuelle Seiser-Alm-Loipen geschlossen; die alte Joch-Zeile 2025/26 ausgeschlossen",
+      "details": "Ritsch (1,4 km), Übungsloipe Ritsch (2,106 km), Verbindungsloipe Sonne (2,4 km), Compatsch–Ritsch–Compatsch (5,4 km), Möser (5,5 km) und Panorama (11,3 km) geöffnet; Kastelruth, Saltria-Verbindungen, Saltria, Wolfsbühl und Hartl geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1759,8 +1759,8 @@
       "sourceName": "Val Gardena",
       "sourceUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
       "webcamUrl": "",
-      "checkedAt": "2026-12-18T11:27:23.924Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 12:27 Uhr"
+      "checkedAt": "2026-12-19T12:48:23Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 13:48 Uhr"
     },
     {
       "id": "biathlonzentrum-martelltal",
@@ -1903,7 +1903,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Übungsloipe Wolkenstein 1 km geöffnet; vier weitere Wolkensteiner Loipen (1,1–10 km) geschlossen",
+      "details": "Übungsloipe Wolkenstein (1 km) geöffnet; Rundloipe grün (1,1 km), blau (3 km), rot (5 km) und Pra da Rì schwarz (10 km) geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1913,8 +1913,8 @@
       "sourceName": "Val Gardena",
       "sourceUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
       "webcamUrl": "",
-      "checkedAt": "2026-12-18T11:30:17.556Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 12:30 Uhr"
+      "checkedAt": "2026-12-19T12:48:23Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 13:48 Uhr"
     },
     {
       "id": "passo-rolle-san-martino",
@@ -1969,7 +1969,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "S. Caterina Valfurva als Aperto gemeldet; 6 km touristische Loipe und 4 km Wettkampfloipe",
+      "details": "Der offizielle Status lautet „Aperto“; 6 km touristische Loipe und 4 km Wettkampfloipe werden als verfügbar ausgewiesen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1979,8 +1979,8 @@
       "sourceName": "Bormio",
       "sourceUrl": "https://www.bormio.eu/it/cosa-fare/ski/sci-fondo",
       "webcamUrl": "",
-      "checkedAt": "2026-12-18T11:30:17.556Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 12:30 Uhr"
+      "checkedAt": "2026-12-19T12:48:23Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 13:48 Uhr"
     },
     {
       "id": "cogne",
@@ -1991,18 +1991,18 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Cogne und Lillaz je 1,5 km geöffnet; weitere Cogne-/Lillaz-Routen, Epinel, Valnontey und Pista Marcia Gran Paradiso geschlossen",
+      "details": "Cogne-Runde (1,5 km) und Lillaz-Runde (1,5 km) geöffnet; die übrigen zwölf gelisteten Routen sind mit geschlossen markiert.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "Cogne",
+      "sourceName": "Visit Cogne",
       "sourceUrl": "https://www.visitcogne.it/outdoor/sci-nordico-nella-valle-di-cogne/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-18T11:30:17.556Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 12:30 Uhr"
+      "checkedAt": "2026-12-19T12:48:23Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 13:48 Uhr"
     },
     {
       "id": "arena-paruzzi-tarvisio",
