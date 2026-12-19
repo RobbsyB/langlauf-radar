@@ -344,8 +344,8 @@
       .desktop-filter-toolbar { display: none; }
       .mobile-filter-toolbar { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; padding: 8px 12px 4px; background: #fff; }
       .mobile-search-wrap { position: relative; display: flex; flex: 1 1 auto; align-items: center; min-width: 0; min-height: 42px; padding: 0 10px; border: 1px solid #cbd5e1; border-radius: 10px; background: #f8fafc; color: #64748b; }
-      .mobile-search-wrap > span { flex: 0 0 auto; margin-right: 7px; font-size: 1rem; }
-      .mobile-search-input { height: 40px; padding: 7px 30px 7px 0; border: 0; outline: 0; background: transparent; font-size: 0.82rem; }
+      .mobile-search-wrap > span { display: grid; flex: 0 0 18px; place-items: center; width: 18px; height: 40px; margin-right: 7px; font-size: 1rem; line-height: 1; }
+      .mobile-search-input { flex: 1 1 0; width: auto; height: 40px; min-width: 0; margin: 0; padding: 0 30px 0 0; border: 0; border-radius: 0; outline: 0; background: transparent; font-size: 0.82rem; line-height: 1.2; appearance: none; -webkit-appearance: none; }
       .mobile-search-wrap .search-clear { right: 4px; }
       .mobile-search-wrap:focus-within { border-color: #60a5fa; box-shadow: 0 0 0 3px #bfdbfe; }
       .mobile-filter-trigger { flex: 0 0 auto; min-height: 42px; padding: 7px 12px; }
@@ -572,7 +572,8 @@
       .filter-panel-body legend, .filter-section-label { color: #cbd5e1; }
       .filter-panel-close { color: #cbd5e1; }
       .filter-panel-close:hover, .filter-reset:hover { background: #263449; }
-      .filter-desktop-search, .mobile-search-input, .filter-region-select, .filter-choice { border-color: #475569; background: #1e293b; color: #f1f5f9; }
+      .filter-desktop-search, .filter-region-select, .filter-choice { border-color: #475569; background: #1e293b; color: #f1f5f9; }
+      .mobile-search-input { background: transparent; color: #f1f5f9; }
       .filter-region-select option { background: #111c2d; color: #f1f5f9; }
       .filter-choice:hover { border-color: #64748b; background: #334155; }
       .filter-choice[aria-pressed="true"] { border-color: #2dd4bf; background: #123a38; color: #99f6e4; }
