@@ -147,6 +147,18 @@
             "tier": 1,
             "label": "Nordic Zentrum"
           }
+        ],
+        "webcams": [
+          {
+            "id": "scheibenhaus",
+            "name": "Oberstdorf – Scheibenhaus, Blick nach Süden",
+            "lat": 47.393347,
+            "lng": 10.281679,
+            "altitudeM": 815,
+            "pageUrl": "https://www.foto-webcam.eu/webcam/scheibenhaus/",
+            "imageUrl": "https://www.foto-webcam.eu/webcam/scheibenhaus/current/720.jpg",
+            "imageClickThroughUrl": "https://www.foto-webcam.eu/webcam/scheibenhaus/"
+          }
         ]
       }
     },
@@ -646,6 +658,25 @@
             ]
           }
         ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.989387,
+          47.45824
+        ]
+      },
+      "properties": {
+        "id": "eibsee-hotel",
+        "featureType": "webcam",
+        "name": "Eibsee-Hotel – Grainau – Blick nach Südwesten zur Zugspitze",
+        "altitudeM": 985,
+        "pageUrl": "https://www.foto-webcam.eu/webcam/eibsee-hotel/",
+        "imageUrl": "https://www.foto-webcam.eu/webcam/eibsee-hotel/current/720.jpg",
+        "imageClickThroughUrl": "https://www.foto-webcam.eu/webcam/eibsee-hotel/"
       }
     }
   ]
