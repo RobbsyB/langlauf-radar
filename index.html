@@ -2584,7 +2584,10 @@
       webcamMarker.on('click', () => {
         const pageUrl = webcamPageUrl(webcam);
         const imageClickThroughUrl = safeHttpUrl(webcam.imageClickThroughUrl || (isFotoWebcamUrl(pageUrl) ? pageUrl : ''));
-        if (window.innerWidth <= 768 && !imageClickThroughUrl) openWebcamLightbox(item, webcam, webcamMarker.getElement() || webcamToggleButton);
+        if (window.innerWidth <= 768 && !imageClickThroughUrl) {
+          if (webcamImageUrl(webcam)) openWebcamLightbox(item, webcam, webcamMarker.getElement() || webcamToggleButton);
+          else if (pageUrl) window.open(pageUrl, '_blank', 'noopener,noreferrer');
+        }
       });
       webcamMarkers.push({ item, marker: webcamMarker });
     }
