@@ -469,6 +469,18 @@
             "tier": 2,
             "label": "Loipenberichte"
           }
+        ],
+        "webcams": [
+          {
+            "id": "max-wild-arena",
+            "name": "Max-Wild-Arena – Felderhalde / Isny im Allgäu",
+            "lat": 47.683198,
+            "lng": 10.032582,
+            "pageUrl": "https://www.foto-webcam.eu/webcam/max-wild-arena/",
+            "altitudeM": 730,
+            "imageUrl": "https://www.foto-webcam.eu/webcam/max-wild-arena/current/720.jpg",
+            "imageClickThroughUrl": "https://www.foto-webcam.eu/webcam/max-wild-arena/"
+          }
         ]
       }
     },
@@ -544,6 +556,18 @@
             "resortIds": [
               "oberammergau-unterammergau-saulgrub"
             ]
+          }
+        ],
+        "webcams": [
+          {
+            "id": "unterammergau",
+            "name": "Unterammergau – Blick nach Südwesten",
+            "lat": 47.618658298,
+            "lng": 11.041950416,
+            "pageUrl": "https://www.foto-webcam.eu/webcam/unterammergau/",
+            "altitudeM": 885,
+            "imageUrl": "https://www.foto-webcam.eu/webcam/unterammergau/current/720.jpg",
+            "imageClickThroughUrl": "https://www.foto-webcam.eu/webcam/unterammergau/"
           }
         ]
       }
