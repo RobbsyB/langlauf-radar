@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "19.12.2026, 09:48 Uhr",
-  "changesSummary": "10 Gebiete geprüft: Silberhütte teilweise offen, Bretterschachten-Loipen gespurt; acht ohne verifizierten Saisonstatus.",
+  "lastUpdated": "19.12.2026, 11:47 Uhr",
+  "changesSummary": "Berichte aktualisiert: Langlaufzentrum Rotbühl, Nordic Zentrum Oberstdorf, Ruhpolding - Reit im Winkl - Inzell, Langlaufzentrum Aschauerweiher, Langlaufzentrum Balderschwang, Klingenthal & Mühlleithen; ohne verifiziertes Saison-Update: Tremmelhauser Höhe, Langlaufloipe Hemau, Langlaufloipe Riedenburg, Langlaufgebiet Nesselwang-Pfronten.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -11,18 +11,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet / gespurt",
-      "details": "1.000-m-Runde klassisch und skating gespurt; 30 cm Schneehöhe.",
-      "updated": "19.12.2026, 09:14 Uhr",
-      "updatedDisplay": "19.12.2026, 09:14 Uhr",
-      "updatedCompact": "19.12., 09:14",
-      "freshnessLabel": "Tier 1 · heute 09:14 Uhr",
+      "details": "1.000-m-Runde klassisch und skating gespurt; 30 cm Schneehöhe; Messzeitpunkt 19.12.2026, 10:59 Uhr.",
+      "updated": "19.12.2026, 10:59 Uhr",
+      "updatedDisplay": "19.12.2026, 10:59 Uhr",
+      "updatedCompact": "19.12., 10:59",
+      "freshnessLabel": "Tier 1 · heute 10:59 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "SC Monte Kaolino",
       "sourceUrl": "https://sc-montekaolino.com/loipeninformation/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T08:18:20Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 09:18 Uhr"
+      "checkedAt": "2026-12-19T10:37:00Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 11:37 Uhr"
     },
     {
       "id": "rusel",
@@ -165,7 +165,7 @@
       "ampel": "orange",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Loipenzustand gut; durchgehend mit Einschränkungen befahrbar.",
+      "details": "Loipenzustand gut; Kammloipe mit Einschränkungen durchgehend befahrbar; 15 cm nasser Schnee.",
       "updated": "17.12.2026, 08:49 Uhr",
       "updatedDisplay": "17.12.2026, 08:49 Uhr",
       "updatedCompact": "17.12., 08:49",
@@ -175,8 +175,8 @@
       "sourceName": "Kammloipe",
       "sourceUrl": "https://kammloipe.com/die-kammloipe/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T08:25:03Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 09:25 Uhr"
+      "checkedAt": "2026-12-19T10:42:00Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 11:42 Uhr"
     },
     {
       "id": "bozidar",
@@ -231,7 +231,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Drei Seen Loipe zwischen Förchensee und Dürrfeldkreuz präpariert, gute Bedingungen; Sonnen Loipe bedingt benutzbar; Fritz Fischer Loipe geschlossen.",
+      "details": "Drei Seen Loipe bedingt benutzbar und zwischen Förchensee–Dürrfeldkreuz präpariert, gute Bedingungen; Sonnen Loipe bedingt benutzbar; Fritz Fischer Loipe geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -241,8 +241,8 @@
       "sourceName": "Chiemsee-Chiemgau",
       "sourceUrl": "https://www.chiemsee-chiemgau.info/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-18T12:07:17Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 13:07 Uhr"
+      "checkedAt": "2026-12-19T10:38:00Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 11:38 Uhr"
     },
     {
       "id": "bayrischzell",
@@ -275,18 +275,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Nordic Zentrum: 3,3 km Loipe im Ried für FT/KT präpariert; Status der Loipe teilweise geöffnet; Nordic-Zentrum-Nachtloipe und weitere angezeigte Routen geschlossen.",
+      "details": "Nordic Zentrum: 3,3 km Ried (FT/KT) präpariert und teilweise geöffnet; übrige detaillierte lokale Routen einschließlich Otterrohr, Spielmannsau, Rohrmoos und Nachtloipe geschlossen.",
       "updated": "18.12.2026, 08:30 Uhr",
       "updatedDisplay": "18.12.2026, 08:30 Uhr",
       "updatedCompact": "18.12., 08:30",
-      "freshnessLabel": "Tier 1 · heute 08:30 Uhr",
+      "freshnessLabel": "Tier 1 · gestern 08:30 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Oberstdorf Karte",
       "sourceUrl": "https://www.oberstdorf.de/karte/?d=303",
       "webcamUrl": "",
-      "checkedAt": "2026-12-18T12:07:17Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 13:07 Uhr"
+      "checkedAt": "2026-12-19T10:38:00Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 11:38 Uhr"
     },
     {
       "id": "balderschwang",
@@ -297,18 +297,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Dorfloipe, Wäldle, Vorder-/Hintere Scheuen und Riedbergpassloipe geöffnet; kommunale Zeile meldet 5 von 7 Loipen offen.",
-      "updated": "18.12.2026, 12:52 Uhr",
-      "updatedDisplay": "18.12.2026, 12:52 Uhr",
-      "updatedCompact": "18.12., 12:52",
-      "freshnessLabel": "Tier 1 · heute 12:52 Uhr",
+      "details": "5 von 7 Loipen laut Bericht; fünf benannte offene Loipen Dorfloipe, Wäldle, Vordere/Hintere Scheuen und Riedbergpassloipe; zwei weitere Loipen sind in der Tabelle enthalten, aber nicht mit offenem Status aufgeführt.",
+      "updated": "19.12.2026, 11:21 Uhr",
+      "updatedDisplay": "19.12.2026, 11:21 Uhr",
+      "updatedCompact": "19.12., 11:21",
+      "freshnessLabel": "Tier 1 · heute 11:21 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Balderschwang",
       "sourceUrl": "https://www.balderschwang.de/langlauf",
       "webcamUrl": "",
-      "checkedAt": "2026-12-18T12:07:17Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 13:07 Uhr"
+      "checkedAt": "2026-12-19T10:43:00Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 11:43 Uhr"
     },
     {
       "id": "aschauerweiher",
@@ -319,18 +319,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Stadionrunde klein: 0,7/0,7 km offen; sieben weitere gelistete Loipen geschlossen; Detailbericht zuletzt aktualisiert am 18.12.2026 um 09:40 Uhr.",
-      "updated": "18.12.2026, 09:40 Uhr",
-      "updatedDisplay": "18.12.2026, 09:40 Uhr",
-      "updatedCompact": "18.12., 09:40",
-      "freshnessLabel": "Tier 1 · heute 09:40 Uhr",
+      "details": "Stadionrunde klein: 0,7/0,7 km gespurt; Zustand laut Bericht ausgezeichnet; weitere 7 Strecken gelistet mit 0,0 km präparierter Distanz.",
+      "updated": "19.12.2026, 09:18 Uhr",
+      "updatedDisplay": "19.12.2026, 09:18 Uhr",
+      "updatedCompact": "19.12., 09:18",
+      "freshnessLabel": "Tier 1 · heute 09:18 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Berchtesgaden",
       "sourceUrl": "https://www.berchtesgaden.de/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-18T14:11:47.809Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 15:11 Uhr"
+      "checkedAt": "2026-12-19T10:39:00Z",
+      "checkedAtDisplay": "Geprüft 19.12.2026, 11:39 Uhr"
     },
     {
       "id": "isnyer-skistadion",
