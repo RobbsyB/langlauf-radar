@@ -1,0 +1,6753 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5420268,
+            45.7212445
+          ],
+          [
+            6.5420828,
+            45.7212125
+          ],
+          [
+            6.5421318,
+            45.7211882
+          ],
+          [
+            6.5421693,
+            45.7211728
+          ],
+          [
+            6.5422115,
+            45.7211639
+          ],
+          [
+            6.5422551,
+            45.7211592
+          ],
+          [
+            6.5423027,
+            45.7211639
+          ],
+          [
+            6.5423618,
+            45.7211742
+          ],
+          [
+            6.5424979,
+            45.7212037
+          ],
+          [
+            6.5427641,
+            45.721264
+          ],
+          [
+            6.5428539,
+            45.7212907
+          ],
+          [
+            6.5429203,
+            45.7213104
+          ],
+          [
+            6.5429927,
+            45.7213301
+          ],
+          [
+            6.5430725,
+            45.7213404
+          ],
+          [
+            6.5431543,
+            45.7213385
+          ],
+          [
+            6.5432388,
+            45.7213258
+          ],
+          [
+            6.5433314,
+            45.7213048
+          ],
+          [
+            6.5433884,
+            45.7212959
+          ],
+          [
+            6.5434521,
+            45.7212907
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5579906,
+            45.7187563
+          ],
+          [
+            6.5587978,
+            45.718365
+          ],
+          [
+            6.5601337,
+            45.7183804
+          ],
+          [
+            6.5605198,
+            45.7182632
+          ],
+          [
+            6.5608145,
+            45.7182447
+          ],
+          [
+            6.5609432,
+            45.7182372
+          ],
+          [
+            6.5611149,
+            45.7181997
+          ],
+          [
+            6.5613617,
+            45.7181623
+          ],
+          [
+            6.5616513,
+            45.7181398
+          ],
+          [
+            6.5620483,
+            45.7180574
+          ],
+          [
+            6.5623273,
+            45.7180049
+          ],
+          [
+            6.5625633,
+            45.7178926
+          ],
+          [
+            6.562861,
+            45.7177312
+          ],
+          [
+            6.5632285,
+            45.7176828
+          ],
+          [
+            6.5637971,
+            45.7176828
+          ],
+          [
+            6.5642263,
+            45.7176754
+          ],
+          [
+            6.564355,
+            45.7176004
+          ],
+          [
+            6.5646769,
+            45.7175855
+          ],
+          [
+            6.56487,
+            45.7174881
+          ],
+          [
+            6.5651919,
+            45.7174356
+          ],
+          [
+            6.5655888,
+            45.7174356
+          ],
+          [
+            6.5659751,
+            45.717548
+          ],
+          [
+            6.5662218,
+            45.717548
+          ],
+          [
+            6.5665867,
+            45.7174469
+          ],
+          [
+            6.5670372,
+            45.7174169
+          ],
+          [
+            6.567284,
+            45.7175405
+          ],
+          [
+            6.5674512,
+            45.7176704
+          ],
+          [
+            6.5674625,
+            45.7177706
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Transbeaufortaine",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.549996,
+            45.7197043
+          ],
+          [
+            6.5500485,
+            45.7197886
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.550151,
+            45.7199651
+          ],
+          [
+            6.550197,
+            45.7200528
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5500485,
+            45.7197886
+          ],
+          [
+            6.550151,
+            45.7199651
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5518381,
+            45.719072
+          ],
+          [
+            6.5522724,
+            45.7189955
+          ],
+          [
+            6.5530012,
+            45.7190046
+          ],
+          [
+            6.5535699,
+            45.7190121
+          ],
+          [
+            6.5544094,
+            45.7190462
+          ],
+          [
+            6.5550075,
+            45.7190271
+          ],
+          [
+            6.555531,
+            45.7190491
+          ],
+          [
+            6.5558149,
+            45.7190611
+          ],
+          [
+            6.5558614,
+            45.7190607
+          ],
+          [
+            6.5560885,
+            45.7190585
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5597284,
+            45.7196508
+          ],
+          [
+            6.5598518,
+            45.7197669
+          ],
+          [
+            6.5601227,
+            45.7198081
+          ],
+          [
+            6.5602595,
+            45.719692
+          ],
+          [
+            6.5603024,
+            45.7195328
+          ],
+          [
+            6.5603963,
+            45.7192594
+          ],
+          [
+            6.5608227,
+            45.719074
+          ],
+          [
+            6.5632689,
+            45.7190066
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5641216,
+            45.71846
+          ],
+          [
+            6.5632689,
+            45.7190066
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5678984,
+            45.718589
+          ],
+          [
+            6.5679869,
+            45.7185572
+          ],
+          [
+            6.568003,
+            45.7184897
+          ],
+          [
+            6.5678877,
+            45.7183961
+          ],
+          [
+            6.5677026,
+            45.7182554
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5505484,
+            45.7208315
+          ],
+          [
+            6.5505928,
+            45.7209298
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5505484,
+            45.7208315
+          ],
+          [
+            6.5504158,
+            45.720941
+          ],
+          [
+            6.5501904,
+            45.7209729
+          ],
+          [
+            6.5497586,
+            45.7208586
+          ],
+          [
+            6.5491712,
+            45.7207687
+          ],
+          [
+            6.5488118,
+            45.7207594
+          ],
+          [
+            6.5485918,
+            45.7206414
+          ],
+          [
+            6.5483531,
+            45.7206339
+          ],
+          [
+            6.5482056,
+            45.7206995
+          ],
+          [
+            6.5480518,
+            45.7209091
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5420828,
+            45.7212125
+          ],
+          [
+            6.5419494,
+            45.7211976
+          ],
+          [
+            6.5418716,
+            45.7211536
+          ],
+          [
+            6.541838,
+            45.7210702
+          ],
+          [
+            6.5419393,
+            45.7209696
+          ],
+          [
+            6.5424804,
+            45.7205665
+          ],
+          [
+            6.5427634,
+            45.7204429
+          ],
+          [
+            6.5431014,
+            45.7204776
+          ],
+          [
+            6.5433495,
+            45.7204129
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.544703,
+            45.7206232
+          ],
+          [
+            6.5446544,
+            45.7206639
+          ],
+          [
+            6.5446074,
+            45.7207332
+          ],
+          [
+            6.5445806,
+            45.7208549
+          ],
+          [
+            6.5443633,
+            45.7210768
+          ],
+          [
+            6.544358,
+            45.7210819
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5477255,
+            45.7211938
+          ],
+          [
+            6.5479481,
+            45.7210197
+          ],
+          [
+            6.5480518,
+            45.7209091
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5488863,
+            45.7220676
+          ],
+          [
+            6.5489003,
+            45.7218324
+          ],
+          [
+            6.5486911,
+            45.7215028
+          ],
+          [
+            6.5485221,
+            45.721338
+          ],
+          [
+            6.5482378,
+            45.7212406
+          ],
+          [
+            6.5480677,
+            45.7212268
+          ],
+          [
+            6.5477255,
+            45.7211938
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5505928,
+            45.7209298
+          ],
+          [
+            6.5505311,
+            45.7211433
+          ],
+          [
+            6.5503809,
+            45.7212818
+          ],
+          [
+            6.5500912,
+            45.7213717
+          ],
+          [
+            6.5499437,
+            45.7214803
+          ],
+          [
+            6.5498659,
+            45.7215927
+          ],
+          [
+            6.5497988,
+            45.7218062
+          ],
+          [
+            6.5496862,
+            45.7219279
+          ],
+          [
+            6.5494341,
+            45.7219915
+          ],
+          [
+            6.5489942,
+            45.7220252
+          ],
+          [
+            6.5488863,
+            45.7220676
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.550441,
+            45.7205935
+          ],
+          [
+            6.5505484,
+            45.7208315
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5592815,
+            45.7191038
+          ],
+          [
+            6.5593663,
+            45.7191545
+          ],
+          [
+            6.5595353,
+            45.7194317
+          ],
+          [
+            6.5597284,
+            45.7196508
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5559036,
+            45.7200309
+          ],
+          [
+            6.5558794,
+            45.7198905
+          ],
+          [
+            6.5560779,
+            45.7196508
+          ],
+          [
+            6.5561879,
+            45.7196321
+          ],
+          [
+            6.55633,
+            45.719647
+          ],
+          [
+            6.5565366,
+            45.7197444
+          ],
+          [
+            6.5568343,
+            45.7197519
+          ],
+          [
+            6.5571213,
+            45.7196995
+          ],
+          [
+            6.5576524,
+            45.7194523
+          ],
+          [
+            6.5580493,
+            45.7193306
+          ],
+          [
+            6.5583658,
+            45.7192145
+          ],
+          [
+            6.5587413,
+            45.7190178
+          ],
+          [
+            6.5589988,
+            45.7189916
+          ],
+          [
+            6.5591598,
+            45.7190309
+          ],
+          [
+            6.5592815,
+            45.7191038
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5496724,
+            45.7198133
+          ],
+          [
+            6.549796,
+            45.7197727
+          ],
+          [
+            6.549996,
+            45.7197043
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5478326,
+            45.7198402
+          ],
+          [
+            6.5486722,
+            45.7199019
+          ],
+          [
+            6.5491066,
+            45.7199207
+          ],
+          [
+            6.5495278,
+            45.7198608
+          ],
+          [
+            6.5496724,
+            45.7198133
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5478326,
+            45.7198402
+          ],
+          [
+            6.5476021,
+            45.7197744
+          ],
+          [
+            6.5474734,
+            45.7196583
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5465534,
+            45.7201115
+          ],
+          [
+            6.5463683,
+            45.7201864
+          ],
+          [
+            6.5462244,
+            45.720234
+          ],
+          [
+            6.5460625,
+            45.7203118
+          ],
+          [
+            6.5460142,
+            45.7204036
+          ],
+          [
+            6.5461028,
+            45.7206264
+          ],
+          [
+            6.5460518,
+            45.7207893
+          ],
+          [
+            6.545919,
+            45.7209803
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5641216,
+            45.71846
+          ],
+          [
+            6.5642318,
+            45.7183474
+          ],
+          [
+            6.56431,
+            45.7182991
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.56431,
+            45.7182991
+          ],
+          [
+            6.5645134,
+            45.7182163
+          ],
+          [
+            6.5653369,
+            45.7180047
+          ],
+          [
+            6.5656158,
+            45.7180047
+          ],
+          [
+            6.5657553,
+            45.7180927
+          ],
+          [
+            6.5659296,
+            45.7182894
+          ],
+          [
+            6.5660423,
+            45.7184748
+          ],
+          [
+            6.566112,
+            45.7185235
+          ],
+          [
+            6.5662596,
+            45.7185141
+          ],
+          [
+            6.5663695,
+            45.7184485
+          ],
+          [
+            6.5663776,
+            45.7184073
+          ],
+          [
+            6.5663588,
+            45.7182894
+          ],
+          [
+            6.5662354,
+            45.7180684
+          ],
+          [
+            6.5662569,
+            45.7179673
+          ],
+          [
+            6.5663642,
+            45.7179204
+          ],
+          [
+            6.5665063,
+            45.7179298
+          ],
+          [
+            6.5666082,
+            45.7180085
+          ],
+          [
+            6.5666297,
+            45.7180984
+          ],
+          [
+            6.5666243,
+            45.7183062
+          ],
+          [
+            6.5666673,
+            45.7184617
+          ],
+          [
+            6.566788,
+            45.7185459
+          ],
+          [
+            6.5669569,
+            45.7185515
+          ],
+          [
+            6.5670374,
+            45.718501
+          ],
+          [
+            6.5670589,
+            45.7184279
+          ],
+          [
+            6.5670454,
+            45.7182837
+          ],
+          [
+            6.5668926,
+            45.7181564
+          ],
+          [
+            6.5668309,
+            45.7179972
+          ],
+          [
+            6.5669033,
+            45.717868
+          ],
+          [
+            6.5669945,
+            45.7178568
+          ],
+          [
+            6.5671661,
+            45.717913
+          ],
+          [
+            6.5672278,
+            45.7179804
+          ],
+          [
+            6.5673915,
+            45.7183736
+          ],
+          [
+            6.5676784,
+            45.7185441
+          ],
+          [
+            6.5678984,
+            45.718589
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.544703,
+            45.7206232
+          ],
+          [
+            6.5442829,
+            45.7207603
+          ],
+          [
+            6.5439972,
+            45.7207603
+          ],
+          [
+            6.5436687,
+            45.7206452
+          ],
+          [
+            6.543375,
+            45.7205281
+          ],
+          [
+            6.5433495,
+            45.7204129
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5460412,
+            45.7201907
+          ],
+          [
+            6.5463267,
+            45.7201161
+          ],
+          [
+            6.5465534,
+            45.7201115
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5460412,
+            45.7201907
+          ],
+          [
+            6.5458955,
+            45.720228
+          ],
+          [
+            6.5457606,
+            45.7202915
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5433495,
+            45.7204129
+          ],
+          [
+            6.5438282,
+            45.7201929
+          ],
+          [
+            6.544016,
+            45.7201246
+          ],
+          [
+            6.5442359,
+            45.7201199
+          ],
+          [
+            6.5446208,
+            45.7201695
+          ],
+          [
+            6.5449561,
+            45.720162
+          ],
+          [
+            6.5451075,
+            45.7201586
+          ],
+          [
+            6.545168,
+            45.7201573
+          ],
+          [
+            6.5453374,
+            45.7202351
+          ],
+          [
+            6.5454268,
+            45.7203062
+          ],
+          [
+            6.5455556,
+            45.7203802
+          ],
+          [
+            6.5456481,
+            45.7203483
+          ],
+          [
+            6.5457606,
+            45.7202915
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5455046,
+            45.7208062
+          ],
+          [
+            6.5454912,
+            45.7207996
+          ],
+          [
+            6.5454148,
+            45.7207154
+          ],
+          [
+            6.545227,
+            45.7206068
+          ],
+          [
+            6.5449655,
+            45.7205244
+          ],
+          [
+            6.5447818,
+            45.7205571
+          ],
+          [
+            6.544703,
+            45.7206232
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5455046,
+            45.7208062
+          ],
+          [
+            6.5455542,
+            45.7209391
+          ],
+          [
+            6.5456146,
+            45.7210122
+          ],
+          [
+            6.5456951,
+            45.7210309
+          ],
+          [
+            6.545919,
+            45.7209803
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5496724,
+            45.7198133
+          ],
+          [
+            6.5490639,
+            45.7196639
+          ],
+          [
+            6.5482485,
+            45.7195721
+          ],
+          [
+            6.5478489,
+            45.719604
+          ],
+          [
+            6.5474734,
+            45.7196583
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5474734,
+            45.7196583
+          ],
+          [
+            6.5472883,
+            45.7196002
+          ],
+          [
+            6.5469986,
+            45.719677
+          ],
+          [
+            6.5467519,
+            45.7198381
+          ],
+          [
+            6.5466673,
+            45.7199593
+          ],
+          [
+            6.5465534,
+            45.7201115
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5560885,
+            45.7190585
+          ],
+          [
+            6.5565981,
+            45.7190536
+          ],
+          [
+            6.5572544,
+            45.7189436
+          ],
+          [
+            6.557641,
+            45.7189011
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Route de la Côte",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5592815,
+            45.7191038
+          ],
+          [
+            6.5593073,
+            45.7189766
+          ],
+          [
+            6.5594628,
+            45.7188568
+          ],
+          [
+            6.5596345,
+            45.718765
+          ],
+          [
+            6.5596157,
+            45.7186695
+          ],
+          [
+            6.559428,
+            45.7186152
+          ],
+          [
+            6.559149,
+            45.7186489
+          ],
+          [
+            6.5589371,
+            45.7187594
+          ],
+          [
+            6.5584141,
+            45.7189766
+          ],
+          [
+            6.5577596,
+            45.7190141
+          ],
+          [
+            6.5574136,
+            45.7190815
+          ],
+          [
+            6.5570649,
+            45.7191583
+          ],
+          [
+            6.5566653,
+            45.7191452
+          ],
+          [
+            6.5560885,
+            45.7190585
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5641216,
+            45.71846
+          ],
+          [
+            6.5640347,
+            45.7184298
+          ],
+          [
+            6.5638751,
+            45.7183999
+          ],
+          [
+            6.5637624,
+            45.7182706
+          ],
+          [
+            6.5635747,
+            45.7181096
+          ],
+          [
+            6.5634687,
+            45.7180955
+          ],
+          [
+            6.5633574,
+            45.7181227
+          ],
+          [
+            6.5629417,
+            45.718368
+          ],
+          [
+            6.5627298,
+            45.7184429
+          ],
+          [
+            6.5625474,
+            45.7184972
+          ],
+          [
+            6.5623945,
+            45.7185066
+          ],
+          [
+            6.5621424,
+            45.7184523
+          ],
+          [
+            6.5618446,
+            45.7183774
+          ],
+          [
+            6.5614369,
+            45.7184073
+          ],
+          [
+            6.5607235,
+            45.718559
+          ],
+          [
+            6.5603292,
+            45.7187557
+          ],
+          [
+            6.5601951,
+            45.7189205
+          ],
+          [
+            6.56023,
+            45.7191751
+          ],
+          [
+            6.5602487,
+            45.7193044
+          ],
+          [
+            6.5602058,
+            45.7194504
+          ],
+          [
+            6.5599751,
+            45.7196489
+          ],
+          [
+            6.5598303,
+            45.7196658
+          ],
+          [
+            6.5597284,
+            45.7196508
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5674625,
+            45.7177706
+          ],
+          [
+            6.5672815,
+            45.7176723
+          ],
+          [
+            6.5667866,
+            45.7177013
+          ],
+          [
+            6.5662193,
+            45.7178268
+          ],
+          [
+            6.5654495,
+            45.7178006
+          ],
+          [
+            6.564205,
+            45.7177725
+          ],
+          [
+            6.5641299,
+            45.7177847
+          ],
+          [
+            6.5640038,
+            45.7178249
+          ],
+          [
+            6.563973,
+            45.7178877
+          ],
+          [
+            6.5639877,
+            45.7179504
+          ],
+          [
+            6.5640199,
+            45.7179982
+          ],
+          [
+            6.5642573,
+            45.7181508
+          ],
+          [
+            6.5642935,
+            45.7182107
+          ],
+          [
+            6.56431,
+            45.7182991
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5674625,
+            45.7177706
+          ],
+          [
+            6.5674854,
+            45.7180195
+          ],
+          [
+            6.5675196,
+            45.7181031
+          ],
+          [
+            6.5677026,
+            45.7182554
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Transbeaufortaine",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5632689,
+            45.7190066
+          ],
+          [
+            6.5638992,
+            45.7191808
+          ],
+          [
+            6.5646556,
+            45.7191845
+          ],
+          [
+            6.565133,
+            45.7190403
+          ],
+          [
+            6.56553,
+            45.7188399
+          ],
+          [
+            6.5657323,
+            45.718784
+          ],
+          [
+            6.5660128,
+            45.7188474
+          ],
+          [
+            6.5662113,
+            45.7188587
+          ],
+          [
+            6.5663213,
+            45.7188512
+          ],
+          [
+            6.5663937,
+            45.7187894
+          ],
+          [
+            6.5663883,
+            45.7187276
+          ],
+          [
+            6.5663454,
+            45.7186864
+          ],
+          [
+            6.566104,
+            45.718647
+          ],
+          [
+            6.5658438,
+            45.718662
+          ],
+          [
+            6.5656541,
+            45.7186788
+          ],
+          [
+            6.5650526,
+            45.7187463
+          ],
+          [
+            6.5643364,
+            45.7187032
+          ],
+          [
+            6.5641688,
+            45.7186218
+          ],
+          [
+            6.5641299,
+            45.7185
+          ],
+          [
+            6.5641216,
+            45.71846
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5559036,
+            45.7200309
+          ],
+          [
+            6.5557855,
+            45.7200216
+          ],
+          [
+            6.5554637,
+            45.7200553
+          ],
+          [
+            6.5548682,
+            45.7200122
+          ],
+          [
+            6.5542513,
+            45.7199036
+          ],
+          [
+            6.5539643,
+            45.7198446
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5521018,
+            45.7194013
+          ],
+          [
+            6.552532,
+            45.7194055
+          ],
+          [
+            6.5530899,
+            45.7193324
+          ],
+          [
+            6.5532649,
+            45.7193371
+          ],
+          [
+            6.5533715,
+            45.7193573
+          ],
+          [
+            6.553617,
+            45.7195581
+          ],
+          [
+            6.5539643,
+            45.7198446
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5539643,
+            45.7198446
+          ],
+          [
+            6.5539831,
+            45.7201208
+          ],
+          [
+            6.5542352,
+            45.7206639
+          ],
+          [
+            6.5543398,
+            45.7208923
+          ],
+          [
+            6.5543286,
+            45.7209704
+          ],
+          [
+            6.5542996,
+            45.7210777
+          ],
+          [
+            6.5533742,
+            45.7213286
+          ],
+          [
+            6.5529424,
+            45.7214017
+          ],
+          [
+            6.5528619,
+            45.7215103
+          ],
+          [
+            6.5529558,
+            45.7216601
+          ],
+          [
+            6.553157,
+            45.7217537
+          ],
+          [
+            6.5533018,
+            45.7218829
+          ],
+          [
+            6.553224,
+            45.7220309
+          ],
+          [
+            6.5528727,
+            45.7222275
+          ],
+          [
+            6.5528163,
+            45.7223398
+          ],
+          [
+            6.5528887,
+            45.7224709
+          ],
+          [
+            6.5530604,
+            45.7224971
+          ],
+          [
+            6.5533125,
+            45.7225421
+          ],
+          [
+            6.5534922,
+            45.7227181
+          ],
+          [
+            6.5535298,
+            45.7230439
+          ],
+          [
+            6.553672,
+            45.7231469
+          ],
+          [
+            6.5539294,
+            45.7231619
+          ],
+          [
+            6.5541816,
+            45.7230533
+          ],
+          [
+            6.5543237,
+            45.7227574
+          ],
+          [
+            6.5546349,
+            45.7224278
+          ],
+          [
+            6.5548012,
+            45.7221601
+          ],
+          [
+            6.5548575,
+            45.7217181
+          ],
+          [
+            6.5551499,
+            45.7214354
+          ],
+          [
+            6.555579,
+            45.7212781
+          ],
+          [
+            6.5560189,
+            45.7211751
+          ],
+          [
+            6.556448,
+            45.7211657
+          ],
+          [
+            6.5568048,
+            45.7210197
+          ],
+          [
+            6.5573063,
+            45.7209935
+          ],
+          [
+            6.5589398,
+            45.7206564
+          ],
+          [
+            6.559377,
+            45.7205777
+          ],
+          [
+            6.5595084,
+            45.7204373
+          ],
+          [
+            6.559436,
+            45.7202613
+          ],
+          [
+            6.5592751,
+            45.720162
+          ],
+          [
+            6.5588352,
+            45.7201339
+          ],
+          [
+            6.5583202,
+            45.7202388
+          ],
+          [
+            6.5578186,
+            45.7203343
+          ],
+          [
+            6.5575182,
+            45.7204935
+          ],
+          [
+            6.5573063,
+            45.7206676
+          ],
+          [
+            6.5570971,
+            45.7206433
+          ],
+          [
+            6.5559036,
+            45.7200309
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.550441,
+            45.7205935
+          ],
+          [
+            6.5505767,
+            45.7203231
+          ],
+          [
+            6.5506731,
+            45.7201642
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5438604,
+            45.7233547
+          ],
+          [
+            6.5433905,
+            45.7242761
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5438604,
+            45.7233547
+          ],
+          [
+            6.5440938,
+            45.7230963
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5477255,
+            45.7211938
+          ],
+          [
+            6.5476289,
+            45.7212463
+          ],
+          [
+            6.5467143,
+            45.7221919
+          ],
+          [
+            6.5462556,
+            45.7224541
+          ],
+          [
+            6.5459982,
+            45.7225346
+          ],
+          [
+            6.5458265,
+            45.7224859
+          ],
+          [
+            6.5456575,
+            45.7224316
+          ],
+          [
+            6.5450004,
+            45.7224278
+          ],
+          [
+            6.5447268,
+            45.7224878
+          ],
+          [
+            6.5442252,
+            45.7226975
+          ],
+          [
+            6.5440428,
+            45.7227967
+          ],
+          [
+            6.5439892,
+            45.7229259
+          ],
+          [
+            6.5440938,
+            45.7230963
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5440938,
+            45.7230963
+          ],
+          [
+            6.5443298,
+            45.7231076
+          ],
+          [
+            6.545054,
+            45.7231151
+          ],
+          [
+            6.5452632,
+            45.7232031
+          ],
+          [
+            6.546025,
+            45.7235177
+          ],
+          [
+            6.5462851,
+            45.7235588
+          ],
+          [
+            6.5470013,
+            45.723527
+          ],
+          [
+            6.5472749,
+            45.7236225
+          ],
+          [
+            6.5474734,
+            45.7237611
+          ],
+          [
+            6.5476397,
+            45.7238978
+          ],
+          [
+            6.5481225,
+            45.7246205
+          ],
+          [
+            6.5481278,
+            45.7247853
+          ],
+          [
+            6.5480018,
+            45.724922
+          ],
+          [
+            6.5479186,
+            45.7249988
+          ],
+          [
+            6.5476745,
+            45.7250475
+          ],
+          [
+            6.5474439,
+            45.7250138
+          ],
+          [
+            6.5473661,
+            45.7249707
+          ],
+          [
+            6.5472749,
+            45.7248228
+          ],
+          [
+            6.5472373,
+            45.7246898
+          ],
+          [
+            6.5471435,
+            45.7245794
+          ],
+          [
+            6.5468082,
+            45.7244352
+          ],
+          [
+            6.5463334,
+            45.7241768
+          ],
+          [
+            6.546025,
+            45.7239184
+          ],
+          [
+            6.5457487,
+            45.7236881
+          ],
+          [
+            6.5455583,
+            45.7236469
+          ],
+          [
+            6.5453517,
+            45.7236881
+          ],
+          [
+            6.545333,
+            45.7237555
+          ],
+          [
+            6.5452847,
+            45.7239689
+          ],
+          [
+            6.5452981,
+            45.7241487
+          ],
+          [
+            6.5453759,
+            45.7242798
+          ],
+          [
+            6.5454912,
+            45.724497
+          ],
+          [
+            6.5457326,
+            45.7251561
+          ],
+          [
+            6.5457675,
+            45.7253152
+          ],
+          [
+            6.5457246,
+            45.7254482
+          ],
+          [
+            6.545628,
+            45.7254912
+          ],
+          [
+            6.5454751,
+            45.7254557
+          ],
+          [
+            6.5454429,
+            45.7253639
+          ],
+          [
+            6.5453571,
+            45.7250943
+          ],
+          [
+            6.5452525,
+            45.7248977
+          ],
+          [
+            6.5451264,
+            45.7248434
+          ],
+          [
+            6.5450057,
+            45.7248378
+          ],
+          [
+            6.5448904,
+            45.7248864
+          ],
+          [
+            6.5447268,
+            45.7249763
+          ],
+          [
+            6.5444532,
+            45.7252403
+          ],
+          [
+            6.544472,
+            45.7253826
+          ],
+          [
+            6.544539,
+            45.7255249
+          ],
+          [
+            6.5449145,
+            45.7259013
+          ],
+          [
+            6.5451747,
+            45.7262046
+          ],
+          [
+            6.545172,
+            45.7262908
+          ],
+          [
+            6.5450916,
+            45.7263675
+          ],
+          [
+            6.5449575,
+            45.7263825
+          ],
+          [
+            6.5447992,
+            45.7263376
+          ],
+          [
+            6.5441474,
+            45.7259088
+          ],
+          [
+            6.5440643,
+            45.7258021
+          ],
+          [
+            6.5439704,
+            45.7256167
+          ],
+          [
+            6.54367,
+            45.7246767
+          ],
+          [
+            6.5435868,
+            45.7243827
+          ],
+          [
+            6.5434822,
+            45.7242891
+          ],
+          [
+            6.5433905,
+            45.7242761
+          ],
+          [
+            6.543324,
+            45.7242667
+          ],
+          [
+            6.542581,
+            45.724291
+          ],
+          [
+            6.542412,
+            45.7243753
+          ],
+          [
+            6.5423477,
+            45.7245063
+          ],
+          [
+            6.5424094,
+            45.7248228
+          ],
+          [
+            6.5424925,
+            45.7251467
+          ],
+          [
+            6.5424228,
+            45.7252853
+          ],
+          [
+            6.5422565,
+            45.7253883
+          ],
+          [
+            6.5419587,
+            45.7253789
+          ],
+          [
+            6.5417683,
+            45.7251823
+          ],
+          [
+            6.541653,
+            45.7249501
+          ],
+          [
+            6.5415323,
+            45.7247479
+          ],
+          [
+            6.5413713,
+            45.7247198
+          ],
+          [
+            6.5411139,
+            45.724834
+          ],
+          [
+            6.5408161,
+            45.7249876
+          ],
+          [
+            6.540167,
+            45.7249014
+          ],
+          [
+            6.5399337,
+            45.7248115
+          ],
+          [
+            6.5399229,
+            45.7246037
+          ],
+          [
+            6.539939,
+            45.7243753
+          ],
+          [
+            6.5398532,
+            45.7242798
+          ],
+          [
+            6.5395609,
+            45.7242479
+          ],
+          [
+            6.5393811,
+            45.7243453
+          ],
+          [
+            6.5393651,
+            45.7244857
+          ],
+          [
+            6.5394133,
+            45.7248246
+          ],
+          [
+            6.5392658,
+            45.7249183
+          ],
+          [
+            6.5391478,
+            45.7248677
+          ],
+          [
+            6.5391129,
+            45.7247348
+          ],
+          [
+            6.5390861,
+            45.7245344
+          ],
+          [
+            6.5389198,
+            45.724452
+          ],
+          [
+            6.5388045,
+            45.7244689
+          ],
+          [
+            6.5387508,
+            45.7245662
+          ],
+          [
+            6.5388527,
+            45.7247928
+          ],
+          [
+            6.5387884,
+            45.7248883
+          ],
+          [
+            6.5386677,
+            45.7249445
+          ],
+          [
+            6.5384343,
+            45.7249033
+          ],
+          [
+            6.53837,
+            45.7248003
+          ],
+          [
+            6.5384182,
+            45.7246355
+          ],
+          [
+            6.5384853,
+            45.7244689
+          ],
+          [
+            6.538386,
+            45.7242535
+          ],
+          [
+            6.5382144,
+            45.7241674
+          ],
+          [
+            6.5380025,
+            45.7242535
+          ],
+          [
+            6.5379301,
+            45.7243827
+          ],
+          [
+            6.5380695,
+            45.7246056
+          ],
+          [
+            6.5381715,
+            45.7248752
+          ],
+          [
+            6.5380374,
+            45.7250475
+          ],
+          [
+            6.5376538,
+            45.7250587
+          ],
+          [
+            6.5374365,
+            45.7249576
+          ],
+          [
+            6.5373293,
+            45.7250007
+          ],
+          [
+            6.5369725,
+            45.7251168
+          ],
+          [
+            6.5367821,
+            45.7252984
+          ],
+          [
+            6.5365702,
+            45.7254182
+          ],
+          [
+            6.5363851,
+            45.725334
+          ],
+          [
+            6.5363878,
+            45.7251729
+          ],
+          [
+            6.5366319,
+            45.7248902
+          ],
+          [
+            6.5373346,
+            45.7240794
+          ],
+          [
+            6.5378791,
+            45.7237873
+          ],
+          [
+            6.538201,
+            45.7237761
+          ],
+          [
+            6.5391934,
+            45.7239053
+          ],
+          [
+            6.5401885,
+            45.7241075
+          ],
+          [
+            6.541197,
+            45.7244296
+          ],
+          [
+            6.5416476,
+            45.7243921
+          ],
+          [
+            6.5420929,
+            45.724291
+          ],
+          [
+            6.542168,
+            45.7241861
+          ],
+          [
+            6.5421116,
+            45.7240719
+          ],
+          [
+            6.5420338,
+            45.7240307
+          ],
+          [
+            6.5418676,
+            45.7240251
+          ],
+          [
+            6.5415966,
+            45.7239951
+          ],
+          [
+            6.5414545,
+            45.7239371
+          ],
+          [
+            6.5414438,
+            45.7237967
+          ],
+          [
+            6.5415296,
+            45.7236618
+          ],
+          [
+            6.5415296,
+            45.7235532
+          ],
+          [
+            6.5413955,
+            45.7233997
+          ],
+          [
+            6.5414062,
+            45.7232798
+          ],
+          [
+            6.5414679,
+            45.7231975
+          ],
+          [
+            6.5417898,
+            45.7229952
+          ],
+          [
+            6.542007,
+            45.7229297
+          ],
+          [
+            6.54264,
+            45.7228548
+          ],
+          [
+            6.5428761,
+            45.7229297
+          ],
+          [
+            6.542978,
+            45.7230177
+          ],
+          [
+            6.5429592,
+            45.7231937
+          ],
+          [
+            6.5428197,
+            45.7234802
+          ],
+          [
+            6.5428358,
+            45.7238978
+          ],
+          [
+            6.5430182,
+            45.7239839
+          ],
+          [
+            6.5432811,
+            45.7239053
+          ],
+          [
+            6.5438604,
+            45.7233547
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5488863,
+            45.7220676
+          ],
+          [
+            6.5488225,
+            45.7220927
+          ],
+          [
+            6.5485128,
+            45.7222394
+          ],
+          [
+            6.5486402,
+            45.7224339
+          ],
+          [
+            6.5484943,
+            45.7225704
+          ],
+          [
+            6.54827,
+            45.7227818
+          ],
+          [
+            6.548726,
+            45.7232986
+          ],
+          [
+            6.5487689,
+            45.7234634
+          ],
+          [
+            6.548726,
+            45.7235514
+          ],
+          [
+            6.5484309,
+            45.723806
+          ],
+          [
+            6.548396,
+            45.7239483
+          ],
+          [
+            6.5484738,
+            45.7240682
+          ],
+          [
+            6.549198,
+            45.7249913
+          ],
+          [
+            6.5493965,
+            45.7250756
+          ],
+          [
+            6.5495923,
+            45.7250793
+          ],
+          [
+            6.5498283,
+            45.7249707
+          ],
+          [
+            6.5504184,
+            45.7245756
+          ],
+          [
+            6.5517086,
+            45.7242067
+          ],
+          [
+            6.5520734,
+            45.7241918
+          ],
+          [
+            6.5526313,
+            45.7242049
+          ],
+          [
+            6.5530068,
+            45.7240607
+          ],
+          [
+            6.5531355,
+            45.723939
+          ],
+          [
+            6.5531811,
+            45.7237405
+          ],
+          [
+            6.5531221,
+            45.7234765
+          ],
+          [
+            6.5528512,
+            45.7229728
+          ],
+          [
+            6.5526929,
+            45.7229035
+          ],
+          [
+            6.552473,
+            45.7228941
+          ],
+          [
+            6.5513197,
+            45.7232012
+          ],
+          [
+            6.551097,
+            45.7232181
+          ],
+          [
+            6.5509281,
+            45.723145
+          ],
+          [
+            6.5506893,
+            45.7229653
+          ],
+          [
+            6.5504453,
+            45.7225477
+          ],
+          [
+            6.5504023,
+            45.722411
+          ],
+          [
+            6.5504184,
+            45.7221882
+          ],
+          [
+            6.5505472,
+            45.7220402
+          ],
+          [
+            6.5507778,
+            45.7219185
+          ],
+          [
+            6.5510219,
+            45.7218736
+          ],
+          [
+            6.5511366,
+            45.7218568
+          ],
+          [
+            6.5514216,
+            45.7218848
+          ],
+          [
+            6.5517247,
+            45.7219447
+          ],
+          [
+            6.5519178,
+            45.721896
+          ],
+          [
+            6.5521726,
+            45.721662
+          ],
+          [
+            6.5522665,
+            45.7212968
+          ],
+          [
+            6.552186,
+            45.7210852
+          ],
+          [
+            6.5520331,
+            45.7210253
+          ],
+          [
+            6.5517595,
+            45.7209878
+          ],
+          [
+            6.5512043,
+            45.7211021
+          ],
+          [
+            6.550912,
+            45.7211358
+          ],
+          [
+            6.5507805,
+            45.7211208
+          ],
+          [
+            6.5505928,
+            45.7209298
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.550197,
+            45.7200528
+          ],
+          [
+            6.550441,
+            45.7205935
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.549996,
+            45.7197043
+          ],
+          [
+            6.5503432,
+            45.7195855
+          ],
+          [
+            6.5508152,
+            45.7194432
+          ],
+          [
+            6.5513409,
+            45.7192559
+          ],
+          [
+            6.5518381,
+            45.719072
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.557641,
+            45.7189011
+          ],
+          [
+            6.5579906,
+            45.7187563
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Transbeaufortaine",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5442346,
+            45.7211152
+          ],
+          [
+            6.544358,
+            45.7210819
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5434521,
+            45.7212907
+          ],
+          [
+            6.5435433,
+            45.7212846
+          ],
+          [
+            6.5436841,
+            45.7212767
+          ],
+          [
+            6.5438303,
+            45.7212706
+          ],
+          [
+            6.5439114,
+            45.7212645
+          ],
+          [
+            6.5439845,
+            45.7212533
+          ],
+          [
+            6.5440381,
+            45.7212416
+          ],
+          [
+            6.544077,
+            45.7212275
+          ],
+          [
+            6.5441313,
+            45.7211962
+          ],
+          [
+            6.5441937,
+            45.7211531
+          ],
+          [
+            6.5442178,
+            45.7211353
+          ],
+          [
+            6.5442346,
+            45.7211152
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5420268,
+            45.7212445
+          ],
+          [
+            6.5420828,
+            45.7212125
+          ],
+          [
+            6.5421318,
+            45.7211882
+          ],
+          [
+            6.5421693,
+            45.7211728
+          ],
+          [
+            6.5422115,
+            45.7211639
+          ],
+          [
+            6.5422551,
+            45.7211592
+          ],
+          [
+            6.5423027,
+            45.7211639
+          ],
+          [
+            6.5423618,
+            45.7211742
+          ],
+          [
+            6.5424979,
+            45.7212037
+          ],
+          [
+            6.5427641,
+            45.721264
+          ],
+          [
+            6.5428539,
+            45.7212907
+          ],
+          [
+            6.5429203,
+            45.7213104
+          ],
+          [
+            6.5429927,
+            45.7213301
+          ],
+          [
+            6.5430725,
+            45.7213404
+          ],
+          [
+            6.5431543,
+            45.7213385
+          ],
+          [
+            6.5432388,
+            45.7213258
+          ],
+          [
+            6.5433314,
+            45.7213048
+          ],
+          [
+            6.5433884,
+            45.7212959
+          ],
+          [
+            6.5434521,
+            45.7212907
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5518381,
+            45.719072
+          ],
+          [
+            6.5522724,
+            45.7189955
+          ],
+          [
+            6.5530012,
+            45.7190046
+          ],
+          [
+            6.5535699,
+            45.7190121
+          ],
+          [
+            6.5544094,
+            45.7190462
+          ],
+          [
+            6.5550075,
+            45.7190271
+          ],
+          [
+            6.555531,
+            45.7190491
+          ],
+          [
+            6.5558149,
+            45.7190611
+          ],
+          [
+            6.5558614,
+            45.7190607
+          ],
+          [
+            6.5560885,
+            45.7190585
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5420828,
+            45.7212125
+          ],
+          [
+            6.5419494,
+            45.7211976
+          ],
+          [
+            6.5418716,
+            45.7211536
+          ],
+          [
+            6.541838,
+            45.7210702
+          ],
+          [
+            6.5419393,
+            45.7209696
+          ],
+          [
+            6.5424804,
+            45.7205665
+          ],
+          [
+            6.5427634,
+            45.7204429
+          ],
+          [
+            6.5431014,
+            45.7204776
+          ],
+          [
+            6.5433495,
+            45.7204129
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5488863,
+            45.7220676
+          ],
+          [
+            6.5489003,
+            45.7218324
+          ],
+          [
+            6.5486911,
+            45.7215028
+          ],
+          [
+            6.5485221,
+            45.721338
+          ],
+          [
+            6.5482378,
+            45.7212406
+          ],
+          [
+            6.5480677,
+            45.7212268
+          ],
+          [
+            6.5477255,
+            45.7211938
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5474734,
+            45.7196583
+          ],
+          [
+            6.5472883,
+            45.7196002
+          ],
+          [
+            6.5469986,
+            45.719677
+          ],
+          [
+            6.5467519,
+            45.7198381
+          ],
+          [
+            6.5466673,
+            45.7199593
+          ],
+          [
+            6.5465534,
+            45.7201115
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5521018,
+            45.7194013
+          ],
+          [
+            6.552532,
+            45.7194055
+          ],
+          [
+            6.5530899,
+            45.7193324
+          ],
+          [
+            6.5532649,
+            45.7193371
+          ],
+          [
+            6.5533715,
+            45.7193573
+          ],
+          [
+            6.553617,
+            45.7195581
+          ],
+          [
+            6.5539643,
+            45.7198446
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5539643,
+            45.7198446
+          ],
+          [
+            6.5539831,
+            45.7201208
+          ],
+          [
+            6.5542352,
+            45.7206639
+          ],
+          [
+            6.5543398,
+            45.7208923
+          ],
+          [
+            6.5543286,
+            45.7209704
+          ],
+          [
+            6.5542996,
+            45.7210777
+          ],
+          [
+            6.5533742,
+            45.7213286
+          ],
+          [
+            6.5529424,
+            45.7214017
+          ],
+          [
+            6.5528619,
+            45.7215103
+          ],
+          [
+            6.5529558,
+            45.7216601
+          ],
+          [
+            6.553157,
+            45.7217537
+          ],
+          [
+            6.5533018,
+            45.7218829
+          ],
+          [
+            6.553224,
+            45.7220309
+          ],
+          [
+            6.5528727,
+            45.7222275
+          ],
+          [
+            6.5528163,
+            45.7223398
+          ],
+          [
+            6.5528887,
+            45.7224709
+          ],
+          [
+            6.5530604,
+            45.7224971
+          ],
+          [
+            6.5533125,
+            45.7225421
+          ],
+          [
+            6.5534922,
+            45.7227181
+          ],
+          [
+            6.5535298,
+            45.7230439
+          ],
+          [
+            6.553672,
+            45.7231469
+          ],
+          [
+            6.5539294,
+            45.7231619
+          ],
+          [
+            6.5541816,
+            45.7230533
+          ],
+          [
+            6.5543237,
+            45.7227574
+          ],
+          [
+            6.5546349,
+            45.7224278
+          ],
+          [
+            6.5548012,
+            45.7221601
+          ],
+          [
+            6.5548575,
+            45.7217181
+          ],
+          [
+            6.5551499,
+            45.7214354
+          ],
+          [
+            6.555579,
+            45.7212781
+          ],
+          [
+            6.5560189,
+            45.7211751
+          ],
+          [
+            6.556448,
+            45.7211657
+          ],
+          [
+            6.5568048,
+            45.7210197
+          ],
+          [
+            6.5573063,
+            45.7209935
+          ],
+          [
+            6.5589398,
+            45.7206564
+          ],
+          [
+            6.559377,
+            45.7205777
+          ],
+          [
+            6.5595084,
+            45.7204373
+          ],
+          [
+            6.559436,
+            45.7202613
+          ],
+          [
+            6.5592751,
+            45.720162
+          ],
+          [
+            6.5588352,
+            45.7201339
+          ],
+          [
+            6.5583202,
+            45.7202388
+          ],
+          [
+            6.5578186,
+            45.7203343
+          ],
+          [
+            6.5575182,
+            45.7204935
+          ],
+          [
+            6.5573063,
+            45.7206676
+          ],
+          [
+            6.5570971,
+            45.7206433
+          ],
+          [
+            6.5559036,
+            45.7200309
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5477255,
+            45.7211938
+          ],
+          [
+            6.5476289,
+            45.7212463
+          ],
+          [
+            6.5467143,
+            45.7221919
+          ],
+          [
+            6.5462556,
+            45.7224541
+          ],
+          [
+            6.5459982,
+            45.7225346
+          ],
+          [
+            6.5458265,
+            45.7224859
+          ],
+          [
+            6.5456575,
+            45.7224316
+          ],
+          [
+            6.5450004,
+            45.7224278
+          ],
+          [
+            6.5447268,
+            45.7224878
+          ],
+          [
+            6.5442252,
+            45.7226975
+          ],
+          [
+            6.5440428,
+            45.7227967
+          ],
+          [
+            6.5439892,
+            45.7229259
+          ],
+          [
+            6.5440938,
+            45.7230963
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5488863,
+            45.7220676
+          ],
+          [
+            6.5488225,
+            45.7220927
+          ],
+          [
+            6.5485128,
+            45.7222394
+          ],
+          [
+            6.5486402,
+            45.7224339
+          ],
+          [
+            6.5484943,
+            45.7225704
+          ],
+          [
+            6.54827,
+            45.7227818
+          ],
+          [
+            6.548726,
+            45.7232986
+          ],
+          [
+            6.5487689,
+            45.7234634
+          ],
+          [
+            6.548726,
+            45.7235514
+          ],
+          [
+            6.5484309,
+            45.723806
+          ],
+          [
+            6.548396,
+            45.7239483
+          ],
+          [
+            6.5484738,
+            45.7240682
+          ],
+          [
+            6.549198,
+            45.7249913
+          ],
+          [
+            6.5493965,
+            45.7250756
+          ],
+          [
+            6.5495923,
+            45.7250793
+          ],
+          [
+            6.5498283,
+            45.7249707
+          ],
+          [
+            6.5504184,
+            45.7245756
+          ],
+          [
+            6.5517086,
+            45.7242067
+          ],
+          [
+            6.5520734,
+            45.7241918
+          ],
+          [
+            6.5526313,
+            45.7242049
+          ],
+          [
+            6.5530068,
+            45.7240607
+          ],
+          [
+            6.5531355,
+            45.723939
+          ],
+          [
+            6.5531811,
+            45.7237405
+          ],
+          [
+            6.5531221,
+            45.7234765
+          ],
+          [
+            6.5528512,
+            45.7229728
+          ],
+          [
+            6.5526929,
+            45.7229035
+          ],
+          [
+            6.552473,
+            45.7228941
+          ],
+          [
+            6.5513197,
+            45.7232012
+          ],
+          [
+            6.551097,
+            45.7232181
+          ],
+          [
+            6.5509281,
+            45.723145
+          ],
+          [
+            6.5506893,
+            45.7229653
+          ],
+          [
+            6.5504453,
+            45.7225477
+          ],
+          [
+            6.5504023,
+            45.722411
+          ],
+          [
+            6.5504184,
+            45.7221882
+          ],
+          [
+            6.5505472,
+            45.7220402
+          ],
+          [
+            6.5507778,
+            45.7219185
+          ],
+          [
+            6.5510219,
+            45.7218736
+          ],
+          [
+            6.5511366,
+            45.7218568
+          ],
+          [
+            6.5514216,
+            45.7218848
+          ],
+          [
+            6.5517247,
+            45.7219447
+          ],
+          [
+            6.5519178,
+            45.721896
+          ],
+          [
+            6.5521726,
+            45.721662
+          ],
+          [
+            6.5522665,
+            45.7212968
+          ],
+          [
+            6.552186,
+            45.7210852
+          ],
+          [
+            6.5520331,
+            45.7210253
+          ],
+          [
+            6.5517595,
+            45.7209878
+          ],
+          [
+            6.5512043,
+            45.7211021
+          ],
+          [
+            6.550912,
+            45.7211358
+          ],
+          [
+            6.5507805,
+            45.7211208
+          ],
+          [
+            6.5505928,
+            45.7209298
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5434521,
+            45.7212907
+          ],
+          [
+            6.5435433,
+            45.7212846
+          ],
+          [
+            6.5436841,
+            45.7212767
+          ],
+          [
+            6.5438303,
+            45.7212706
+          ],
+          [
+            6.5439114,
+            45.7212645
+          ],
+          [
+            6.5439845,
+            45.7212533
+          ],
+          [
+            6.5440381,
+            45.7212416
+          ],
+          [
+            6.544077,
+            45.7212275
+          ],
+          [
+            6.5441313,
+            45.7211962
+          ],
+          [
+            6.5441937,
+            45.7211531
+          ],
+          [
+            6.5442178,
+            45.7211353
+          ],
+          [
+            6.5442346,
+            45.7211152
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.544703,
+            45.7206232
+          ],
+          [
+            6.5446544,
+            45.7206639
+          ],
+          [
+            6.5446074,
+            45.7207332
+          ],
+          [
+            6.5445806,
+            45.7208549
+          ],
+          [
+            6.5443633,
+            45.7210768
+          ],
+          [
+            6.544358,
+            45.7210819
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5465534,
+            45.7201115
+          ],
+          [
+            6.5463683,
+            45.7201864
+          ],
+          [
+            6.5462244,
+            45.720234
+          ],
+          [
+            6.5460625,
+            45.7203118
+          ],
+          [
+            6.5460142,
+            45.7204036
+          ],
+          [
+            6.5461028,
+            45.7206264
+          ],
+          [
+            6.5460518,
+            45.7207893
+          ],
+          [
+            6.545919,
+            45.7209803
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.544703,
+            45.7206232
+          ],
+          [
+            6.5442829,
+            45.7207603
+          ],
+          [
+            6.5439972,
+            45.7207603
+          ],
+          [
+            6.5436687,
+            45.7206452
+          ],
+          [
+            6.543375,
+            45.7205281
+          ],
+          [
+            6.5433495,
+            45.7204129
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5460412,
+            45.7201907
+          ],
+          [
+            6.5463267,
+            45.7201161
+          ],
+          [
+            6.5465534,
+            45.7201115
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5460412,
+            45.7201907
+          ],
+          [
+            6.5458955,
+            45.720228
+          ],
+          [
+            6.5457606,
+            45.7202915
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5433495,
+            45.7204129
+          ],
+          [
+            6.5438282,
+            45.7201929
+          ],
+          [
+            6.544016,
+            45.7201246
+          ],
+          [
+            6.5442359,
+            45.7201199
+          ],
+          [
+            6.5446208,
+            45.7201695
+          ],
+          [
+            6.5449561,
+            45.720162
+          ],
+          [
+            6.5451075,
+            45.7201586
+          ],
+          [
+            6.545168,
+            45.7201573
+          ],
+          [
+            6.5453374,
+            45.7202351
+          ],
+          [
+            6.5454268,
+            45.7203062
+          ],
+          [
+            6.5455556,
+            45.7203802
+          ],
+          [
+            6.5456481,
+            45.7203483
+          ],
+          [
+            6.5457606,
+            45.7202915
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5455046,
+            45.7208062
+          ],
+          [
+            6.5454912,
+            45.7207996
+          ],
+          [
+            6.5454148,
+            45.7207154
+          ],
+          [
+            6.545227,
+            45.7206068
+          ],
+          [
+            6.5449655,
+            45.7205244
+          ],
+          [
+            6.5447818,
+            45.7205571
+          ],
+          [
+            6.544703,
+            45.7206232
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5455046,
+            45.7208062
+          ],
+          [
+            6.5455542,
+            45.7209391
+          ],
+          [
+            6.5456146,
+            45.7210122
+          ],
+          [
+            6.5456951,
+            45.7210309
+          ],
+          [
+            6.545919,
+            45.7209803
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5442346,
+            45.7211152
+          ],
+          [
+            6.544358,
+            45.7210819
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5480178,
+            45.7208788
+          ],
+          [
+            6.5477931,
+            45.7207114
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.549996,
+            45.7197043
+          ],
+          [
+            6.5500485,
+            45.7197886
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.550151,
+            45.7199651
+          ],
+          [
+            6.550197,
+            45.7200528
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5521018,
+            45.7194013
+          ],
+          [
+            6.5519179,
+            45.7194235
+          ],
+          [
+            6.5517305,
+            45.71951
+          ],
+          [
+            6.5516102,
+            45.7195692
+          ],
+          [
+            6.5514263,
+            45.7196186
+          ],
+          [
+            6.5511116,
+            45.7197099
+          ],
+          [
+            6.5509454,
+            45.719784
+          ],
+          [
+            6.5508464,
+            45.7198852
+          ],
+          [
+            6.550758,
+            45.7200704
+          ],
+          [
+            6.5506731,
+            45.7201642
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5500485,
+            45.7197886
+          ],
+          [
+            6.550151,
+            45.7199651
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5477931,
+            45.7207114
+          ],
+          [
+            6.547725,
+            45.7206712
+          ],
+          [
+            6.5476309,
+            45.7205027
+          ],
+          [
+            6.547584,
+            45.7203998
+          ],
+          [
+            6.5475196,
+            45.7202584
+          ],
+          [
+            6.5474293,
+            45.7200749
+          ],
+          [
+            6.5474066,
+            45.7199665
+          ],
+          [
+            6.5474048,
+            45.7198842
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5505484,
+            45.7208315
+          ],
+          [
+            6.5505928,
+            45.7209298
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5505484,
+            45.7208315
+          ],
+          [
+            6.5504158,
+            45.720941
+          ],
+          [
+            6.5501904,
+            45.7209729
+          ],
+          [
+            6.5497586,
+            45.7208586
+          ],
+          [
+            6.5491712,
+            45.7207687
+          ],
+          [
+            6.5488118,
+            45.7207594
+          ],
+          [
+            6.5485918,
+            45.7206414
+          ],
+          [
+            6.5483531,
+            45.7206339
+          ],
+          [
+            6.5482056,
+            45.7206995
+          ],
+          [
+            6.5480518,
+            45.7209091
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5480518,
+            45.7209091
+          ],
+          [
+            6.5480178,
+            45.7208788
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5477255,
+            45.7211938
+          ],
+          [
+            6.5479481,
+            45.7210197
+          ],
+          [
+            6.5480518,
+            45.7209091
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.550441,
+            45.7205935
+          ],
+          [
+            6.5505484,
+            45.7208315
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5496724,
+            45.7198133
+          ],
+          [
+            6.549796,
+            45.7197727
+          ],
+          [
+            6.549996,
+            45.7197043
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5478326,
+            45.7198402
+          ],
+          [
+            6.5486722,
+            45.7199019
+          ],
+          [
+            6.5491066,
+            45.7199207
+          ],
+          [
+            6.5495278,
+            45.7198608
+          ],
+          [
+            6.5496724,
+            45.7198133
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5478326,
+            45.7198402
+          ],
+          [
+            6.5476021,
+            45.7197744
+          ],
+          [
+            6.5474734,
+            45.7196583
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5496724,
+            45.7198133
+          ],
+          [
+            6.5490639,
+            45.7196639
+          ],
+          [
+            6.5482485,
+            45.7195721
+          ],
+          [
+            6.5478489,
+            45.719604
+          ],
+          [
+            6.5474734,
+            45.7196583
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5474048,
+            45.7198842
+          ],
+          [
+            6.5478326,
+            45.7198402
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.550441,
+            45.7205935
+          ],
+          [
+            6.5505767,
+            45.7203231
+          ],
+          [
+            6.5506731,
+            45.7201642
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.550197,
+            45.7200528
+          ],
+          [
+            6.550441,
+            45.7205935
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.549996,
+            45.7197043
+          ],
+          [
+            6.5503432,
+            45.7195855
+          ],
+          [
+            6.5508152,
+            45.7194432
+          ],
+          [
+            6.5513409,
+            45.7192559
+          ],
+          [
+            6.5518381,
+            45.719072
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5440938,
+            45.7230963
+          ],
+          [
+            6.5443298,
+            45.7231076
+          ],
+          [
+            6.545054,
+            45.7231151
+          ],
+          [
+            6.5452632,
+            45.7232031
+          ],
+          [
+            6.546025,
+            45.7235177
+          ],
+          [
+            6.5462851,
+            45.7235588
+          ],
+          [
+            6.5470013,
+            45.723527
+          ],
+          [
+            6.5472749,
+            45.7236225
+          ],
+          [
+            6.5474734,
+            45.7237611
+          ],
+          [
+            6.5476397,
+            45.7238978
+          ],
+          [
+            6.5481225,
+            45.7246205
+          ],
+          [
+            6.5481278,
+            45.7247853
+          ],
+          [
+            6.5480018,
+            45.724922
+          ],
+          [
+            6.5479186,
+            45.7249988
+          ],
+          [
+            6.5476745,
+            45.7250475
+          ],
+          [
+            6.5474439,
+            45.7250138
+          ],
+          [
+            6.5473661,
+            45.7249707
+          ],
+          [
+            6.5472749,
+            45.7248228
+          ],
+          [
+            6.5472373,
+            45.7246898
+          ],
+          [
+            6.5471435,
+            45.7245794
+          ],
+          [
+            6.5468082,
+            45.7244352
+          ],
+          [
+            6.5463334,
+            45.7241768
+          ],
+          [
+            6.546025,
+            45.7239184
+          ],
+          [
+            6.5457487,
+            45.7236881
+          ],
+          [
+            6.5455583,
+            45.7236469
+          ],
+          [
+            6.5453517,
+            45.7236881
+          ],
+          [
+            6.545333,
+            45.7237555
+          ],
+          [
+            6.5452847,
+            45.7239689
+          ],
+          [
+            6.5452981,
+            45.7241487
+          ],
+          [
+            6.5453759,
+            45.7242798
+          ],
+          [
+            6.5454912,
+            45.724497
+          ],
+          [
+            6.5457326,
+            45.7251561
+          ],
+          [
+            6.5457675,
+            45.7253152
+          ],
+          [
+            6.5457246,
+            45.7254482
+          ],
+          [
+            6.545628,
+            45.7254912
+          ],
+          [
+            6.5454751,
+            45.7254557
+          ],
+          [
+            6.5454429,
+            45.7253639
+          ],
+          [
+            6.5453571,
+            45.7250943
+          ],
+          [
+            6.5452525,
+            45.7248977
+          ],
+          [
+            6.5451264,
+            45.7248434
+          ],
+          [
+            6.5450057,
+            45.7248378
+          ],
+          [
+            6.5448904,
+            45.7248864
+          ],
+          [
+            6.5447268,
+            45.7249763
+          ],
+          [
+            6.5444532,
+            45.7252403
+          ],
+          [
+            6.544472,
+            45.7253826
+          ],
+          [
+            6.544539,
+            45.7255249
+          ],
+          [
+            6.5449145,
+            45.7259013
+          ],
+          [
+            6.5451747,
+            45.7262046
+          ],
+          [
+            6.545172,
+            45.7262908
+          ],
+          [
+            6.5450916,
+            45.7263675
+          ],
+          [
+            6.5449575,
+            45.7263825
+          ],
+          [
+            6.5447992,
+            45.7263376
+          ],
+          [
+            6.5441474,
+            45.7259088
+          ],
+          [
+            6.5440643,
+            45.7258021
+          ],
+          [
+            6.5439704,
+            45.7256167
+          ],
+          [
+            6.54367,
+            45.7246767
+          ],
+          [
+            6.5435868,
+            45.7243827
+          ],
+          [
+            6.5434822,
+            45.7242891
+          ],
+          [
+            6.5433905,
+            45.7242761
+          ],
+          [
+            6.543324,
+            45.7242667
+          ],
+          [
+            6.542581,
+            45.724291
+          ],
+          [
+            6.542412,
+            45.7243753
+          ],
+          [
+            6.5423477,
+            45.7245063
+          ],
+          [
+            6.5424094,
+            45.7248228
+          ],
+          [
+            6.5424925,
+            45.7251467
+          ],
+          [
+            6.5424228,
+            45.7252853
+          ],
+          [
+            6.5422565,
+            45.7253883
+          ],
+          [
+            6.5419587,
+            45.7253789
+          ],
+          [
+            6.5417683,
+            45.7251823
+          ],
+          [
+            6.541653,
+            45.7249501
+          ],
+          [
+            6.5415323,
+            45.7247479
+          ],
+          [
+            6.5413713,
+            45.7247198
+          ],
+          [
+            6.5411139,
+            45.724834
+          ],
+          [
+            6.5408161,
+            45.7249876
+          ],
+          [
+            6.540167,
+            45.7249014
+          ],
+          [
+            6.5399337,
+            45.7248115
+          ],
+          [
+            6.5399229,
+            45.7246037
+          ],
+          [
+            6.539939,
+            45.7243753
+          ],
+          [
+            6.5398532,
+            45.7242798
+          ],
+          [
+            6.5395609,
+            45.7242479
+          ],
+          [
+            6.5393811,
+            45.7243453
+          ],
+          [
+            6.5393651,
+            45.7244857
+          ],
+          [
+            6.5394133,
+            45.7248246
+          ],
+          [
+            6.5392658,
+            45.7249183
+          ],
+          [
+            6.5391478,
+            45.7248677
+          ],
+          [
+            6.5391129,
+            45.7247348
+          ],
+          [
+            6.5390861,
+            45.7245344
+          ],
+          [
+            6.5389198,
+            45.724452
+          ],
+          [
+            6.5388045,
+            45.7244689
+          ],
+          [
+            6.5387508,
+            45.7245662
+          ],
+          [
+            6.5388527,
+            45.7247928
+          ],
+          [
+            6.5387884,
+            45.7248883
+          ],
+          [
+            6.5386677,
+            45.7249445
+          ],
+          [
+            6.5384343,
+            45.7249033
+          ],
+          [
+            6.53837,
+            45.7248003
+          ],
+          [
+            6.5384182,
+            45.7246355
+          ],
+          [
+            6.5384853,
+            45.7244689
+          ],
+          [
+            6.538386,
+            45.7242535
+          ],
+          [
+            6.5382144,
+            45.7241674
+          ],
+          [
+            6.5380025,
+            45.7242535
+          ],
+          [
+            6.5379301,
+            45.7243827
+          ],
+          [
+            6.5380695,
+            45.7246056
+          ],
+          [
+            6.5381715,
+            45.7248752
+          ],
+          [
+            6.5380374,
+            45.7250475
+          ],
+          [
+            6.5376538,
+            45.7250587
+          ],
+          [
+            6.5374365,
+            45.7249576
+          ],
+          [
+            6.5373293,
+            45.7250007
+          ],
+          [
+            6.5369725,
+            45.7251168
+          ],
+          [
+            6.5367821,
+            45.7252984
+          ],
+          [
+            6.5365702,
+            45.7254182
+          ],
+          [
+            6.5363851,
+            45.725334
+          ],
+          [
+            6.5363878,
+            45.7251729
+          ],
+          [
+            6.5366319,
+            45.7248902
+          ],
+          [
+            6.5373346,
+            45.7240794
+          ],
+          [
+            6.5378791,
+            45.7237873
+          ],
+          [
+            6.538201,
+            45.7237761
+          ],
+          [
+            6.5391934,
+            45.7239053
+          ],
+          [
+            6.5401885,
+            45.7241075
+          ],
+          [
+            6.541197,
+            45.7244296
+          ],
+          [
+            6.5416476,
+            45.7243921
+          ],
+          [
+            6.5420929,
+            45.724291
+          ],
+          [
+            6.542168,
+            45.7241861
+          ],
+          [
+            6.5421116,
+            45.7240719
+          ],
+          [
+            6.5420338,
+            45.7240307
+          ],
+          [
+            6.5418676,
+            45.7240251
+          ],
+          [
+            6.5415966,
+            45.7239951
+          ],
+          [
+            6.5414545,
+            45.7239371
+          ],
+          [
+            6.5414438,
+            45.7237967
+          ],
+          [
+            6.5415296,
+            45.7236618
+          ],
+          [
+            6.5415296,
+            45.7235532
+          ],
+          [
+            6.5413955,
+            45.7233997
+          ],
+          [
+            6.5414062,
+            45.7232798
+          ],
+          [
+            6.5414679,
+            45.7231975
+          ],
+          [
+            6.5417898,
+            45.7229952
+          ],
+          [
+            6.542007,
+            45.7229297
+          ],
+          [
+            6.54264,
+            45.7228548
+          ],
+          [
+            6.5428761,
+            45.7229297
+          ],
+          [
+            6.542978,
+            45.7230177
+          ],
+          [
+            6.5429592,
+            45.7231937
+          ],
+          [
+            6.5428197,
+            45.7234802
+          ],
+          [
+            6.5428358,
+            45.7238978
+          ],
+          [
+            6.5430182,
+            45.7239839
+          ],
+          [
+            6.5432811,
+            45.7239053
+          ],
+          [
+            6.5438604,
+            45.7233547
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5438604,
+            45.7233547
+          ],
+          [
+            6.5440938,
+            45.7230963
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5579906,
+            45.7187563
+          ],
+          [
+            6.5587978,
+            45.718365
+          ],
+          [
+            6.5601337,
+            45.7183804
+          ],
+          [
+            6.5605198,
+            45.7182632
+          ],
+          [
+            6.5608145,
+            45.7182447
+          ],
+          [
+            6.5609432,
+            45.7182372
+          ],
+          [
+            6.5611149,
+            45.7181997
+          ],
+          [
+            6.5613617,
+            45.7181623
+          ],
+          [
+            6.5616513,
+            45.7181398
+          ],
+          [
+            6.5620483,
+            45.7180574
+          ],
+          [
+            6.5623273,
+            45.7180049
+          ],
+          [
+            6.5625633,
+            45.7178926
+          ],
+          [
+            6.562861,
+            45.7177312
+          ],
+          [
+            6.5632285,
+            45.7176828
+          ],
+          [
+            6.5637971,
+            45.7176828
+          ],
+          [
+            6.5642263,
+            45.7176754
+          ],
+          [
+            6.564355,
+            45.7176004
+          ],
+          [
+            6.5646769,
+            45.7175855
+          ],
+          [
+            6.56487,
+            45.7174881
+          ],
+          [
+            6.5651919,
+            45.7174356
+          ],
+          [
+            6.5655888,
+            45.7174356
+          ],
+          [
+            6.5659751,
+            45.717548
+          ],
+          [
+            6.5662218,
+            45.717548
+          ],
+          [
+            6.5665867,
+            45.7174469
+          ],
+          [
+            6.5670372,
+            45.7174169
+          ],
+          [
+            6.567284,
+            45.7175405
+          ],
+          [
+            6.5674512,
+            45.7176704
+          ],
+          [
+            6.5674625,
+            45.7177706
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5597284,
+            45.7196508
+          ],
+          [
+            6.5598518,
+            45.7197669
+          ],
+          [
+            6.5601227,
+            45.7198081
+          ],
+          [
+            6.5602595,
+            45.719692
+          ],
+          [
+            6.5603024,
+            45.7195328
+          ],
+          [
+            6.5603963,
+            45.7192594
+          ],
+          [
+            6.5608227,
+            45.719074
+          ],
+          [
+            6.5632689,
+            45.7190066
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.56431,
+            45.7182991
+          ],
+          [
+            6.5645134,
+            45.7182163
+          ],
+          [
+            6.5653369,
+            45.7180047
+          ],
+          [
+            6.5656158,
+            45.7180047
+          ],
+          [
+            6.5657553,
+            45.7180927
+          ],
+          [
+            6.5659296,
+            45.7182894
+          ],
+          [
+            6.5660423,
+            45.7184748
+          ],
+          [
+            6.566112,
+            45.7185235
+          ],
+          [
+            6.5662596,
+            45.7185141
+          ],
+          [
+            6.5663695,
+            45.7184485
+          ],
+          [
+            6.5663776,
+            45.7184073
+          ],
+          [
+            6.5663588,
+            45.7182894
+          ],
+          [
+            6.5662354,
+            45.7180684
+          ],
+          [
+            6.5662569,
+            45.7179673
+          ],
+          [
+            6.5663642,
+            45.7179204
+          ],
+          [
+            6.5665063,
+            45.7179298
+          ],
+          [
+            6.5666082,
+            45.7180085
+          ],
+          [
+            6.5666297,
+            45.7180984
+          ],
+          [
+            6.5666243,
+            45.7183062
+          ],
+          [
+            6.5666673,
+            45.7184617
+          ],
+          [
+            6.566788,
+            45.7185459
+          ],
+          [
+            6.5669569,
+            45.7185515
+          ],
+          [
+            6.5670374,
+            45.718501
+          ],
+          [
+            6.5670589,
+            45.7184279
+          ],
+          [
+            6.5670454,
+            45.7182837
+          ],
+          [
+            6.5668926,
+            45.7181564
+          ],
+          [
+            6.5668309,
+            45.7179972
+          ],
+          [
+            6.5669033,
+            45.717868
+          ],
+          [
+            6.5669945,
+            45.7178568
+          ],
+          [
+            6.5671661,
+            45.717913
+          ],
+          [
+            6.5672278,
+            45.7179804
+          ],
+          [
+            6.5673915,
+            45.7183736
+          ],
+          [
+            6.5676784,
+            45.7185441
+          ],
+          [
+            6.5678984,
+            45.718589
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5641216,
+            45.71846
+          ],
+          [
+            6.5640347,
+            45.7184298
+          ],
+          [
+            6.5638751,
+            45.7183999
+          ],
+          [
+            6.5637624,
+            45.7182706
+          ],
+          [
+            6.5635747,
+            45.7181096
+          ],
+          [
+            6.5634687,
+            45.7180955
+          ],
+          [
+            6.5633574,
+            45.7181227
+          ],
+          [
+            6.5629417,
+            45.718368
+          ],
+          [
+            6.5627298,
+            45.7184429
+          ],
+          [
+            6.5625474,
+            45.7184972
+          ],
+          [
+            6.5623945,
+            45.7185066
+          ],
+          [
+            6.5621424,
+            45.7184523
+          ],
+          [
+            6.5618446,
+            45.7183774
+          ],
+          [
+            6.5614369,
+            45.7184073
+          ],
+          [
+            6.5607235,
+            45.718559
+          ],
+          [
+            6.5603292,
+            45.7187557
+          ],
+          [
+            6.5601951,
+            45.7189205
+          ],
+          [
+            6.56023,
+            45.7191751
+          ],
+          [
+            6.5602487,
+            45.7193044
+          ],
+          [
+            6.5602058,
+            45.7194504
+          ],
+          [
+            6.5599751,
+            45.7196489
+          ],
+          [
+            6.5598303,
+            45.7196658
+          ],
+          [
+            6.5597284,
+            45.7196508
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5674625,
+            45.7177706
+          ],
+          [
+            6.5672815,
+            45.7176723
+          ],
+          [
+            6.5667866,
+            45.7177013
+          ],
+          [
+            6.5662193,
+            45.7178268
+          ],
+          [
+            6.5654495,
+            45.7178006
+          ],
+          [
+            6.564205,
+            45.7177725
+          ],
+          [
+            6.5641299,
+            45.7177847
+          ],
+          [
+            6.5640038,
+            45.7178249
+          ],
+          [
+            6.563973,
+            45.7178877
+          ],
+          [
+            6.5639877,
+            45.7179504
+          ],
+          [
+            6.5640199,
+            45.7179982
+          ],
+          [
+            6.5642573,
+            45.7181508
+          ],
+          [
+            6.5642935,
+            45.7182107
+          ],
+          [
+            6.56431,
+            45.7182991
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5592815,
+            45.7191038
+          ],
+          [
+            6.5593663,
+            45.7191545
+          ],
+          [
+            6.5595353,
+            45.7194317
+          ],
+          [
+            6.5597284,
+            45.7196508
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5559036,
+            45.7200309
+          ],
+          [
+            6.5558794,
+            45.7198905
+          ],
+          [
+            6.5560779,
+            45.7196508
+          ],
+          [
+            6.5561879,
+            45.7196321
+          ],
+          [
+            6.55633,
+            45.719647
+          ],
+          [
+            6.5565366,
+            45.7197444
+          ],
+          [
+            6.5568343,
+            45.7197519
+          ],
+          [
+            6.5571213,
+            45.7196995
+          ],
+          [
+            6.5576524,
+            45.7194523
+          ],
+          [
+            6.5580493,
+            45.7193306
+          ],
+          [
+            6.5583658,
+            45.7192145
+          ],
+          [
+            6.5587413,
+            45.7190178
+          ],
+          [
+            6.5589988,
+            45.7189916
+          ],
+          [
+            6.5591598,
+            45.7190309
+          ],
+          [
+            6.5592815,
+            45.7191038
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5560885,
+            45.7190585
+          ],
+          [
+            6.5565981,
+            45.7190536
+          ],
+          [
+            6.5572544,
+            45.7189436
+          ],
+          [
+            6.557641,
+            45.7189011
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5592815,
+            45.7191038
+          ],
+          [
+            6.5593073,
+            45.7189766
+          ],
+          [
+            6.5594628,
+            45.7188568
+          ],
+          [
+            6.5596345,
+            45.718765
+          ],
+          [
+            6.5596157,
+            45.7186695
+          ],
+          [
+            6.559428,
+            45.7186152
+          ],
+          [
+            6.559149,
+            45.7186489
+          ],
+          [
+            6.5589371,
+            45.7187594
+          ],
+          [
+            6.5584141,
+            45.7189766
+          ],
+          [
+            6.5577596,
+            45.7190141
+          ],
+          [
+            6.5574136,
+            45.7190815
+          ],
+          [
+            6.5570649,
+            45.7191583
+          ],
+          [
+            6.5566653,
+            45.7191452
+          ],
+          [
+            6.5560885,
+            45.7190585
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.557641,
+            45.7189011
+          ],
+          [
+            6.5579906,
+            45.7187563
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5641216,
+            45.71846
+          ],
+          [
+            6.5632689,
+            45.7190066
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5641216,
+            45.71846
+          ],
+          [
+            6.5642318,
+            45.7183474
+          ],
+          [
+            6.56431,
+            45.7182991
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5632689,
+            45.7190066
+          ],
+          [
+            6.5638992,
+            45.7191808
+          ],
+          [
+            6.5646556,
+            45.7191845
+          ],
+          [
+            6.565133,
+            45.7190403
+          ],
+          [
+            6.56553,
+            45.7188399
+          ],
+          [
+            6.5657323,
+            45.718784
+          ],
+          [
+            6.5660128,
+            45.7188474
+          ],
+          [
+            6.5662113,
+            45.7188587
+          ],
+          [
+            6.5663213,
+            45.7188512
+          ],
+          [
+            6.5663937,
+            45.7187894
+          ],
+          [
+            6.5663883,
+            45.7187276
+          ],
+          [
+            6.5663454,
+            45.7186864
+          ],
+          [
+            6.566104,
+            45.718647
+          ],
+          [
+            6.5658438,
+            45.718662
+          ],
+          [
+            6.5656541,
+            45.7186788
+          ],
+          [
+            6.5650526,
+            45.7187463
+          ],
+          [
+            6.5643364,
+            45.7187032
+          ],
+          [
+            6.5641688,
+            45.7186218
+          ],
+          [
+            6.5641299,
+            45.7185
+          ],
+          [
+            6.5641216,
+            45.71846
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5678984,
+            45.718589
+          ],
+          [
+            6.5679869,
+            45.7185572
+          ],
+          [
+            6.568003,
+            45.7184897
+          ],
+          [
+            6.5678877,
+            45.7183961
+          ],
+          [
+            6.5677026,
+            45.7182554
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.5674625,
+            45.7177706
+          ],
+          [
+            6.5674854,
+            45.7180195
+          ],
+          [
+            6.5675196,
+            45.7181031
+          ],
+          [
+            6.5677026,
+            45.7182554
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "areches-beaufort",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false
+      }
+    }
+  ]
+}
