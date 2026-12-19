@@ -1,0 +1,54 @@
+name: Weekly social draft
+
+on:
+  workflow_dispatch:
+    inputs:
+      region:
+        description: Region ID (auto rotates by ISO week)
+        required: true
+        type: choice
+        default: auto
+        options: [auto, ostbayern, mittelgebirge, alpen, oesterreich, schweiz, italien]
+  schedule:
+    # GitHub cron is UTC. Run at both possible UTC hours and proceed only at 18:00 Berlin.
+    - cron: '0 16,17 * * 4'
+
+permissions:
+  contents: read
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Select local 18:00 run and rotating region
+        id: schedule
+        shell: bash
+        run: |
+          if [[ "${{ github.event_name }}" == "schedule" ]] && [[ "$(TZ=Europe/Berlin date +%H)" != "18" ]]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          region="${{ inputs.region || 'auto' }}"
+          if [[ "$region" == "auto" ]]; then
+            regions=(ostbayern mittelgebirge alpen oesterreich schweiz italien)
+            week=$(TZ=Europe/Berlin date +%V)
+            index=$(( (10#$week - 1) % ${#regions[@]} ))
+            region="${regions[$index]}"
+          fi
+          echo "run=true" >> "$GITHUB_OUTPUT"
+          echo "region=$region" >> "$GITHUB_OUTPUT"
+      - name: Generate review draft
+        if: steps.schedule.outputs.run == 'true'
+        run: node scripts/generate-social-draft.js --region "${{ steps.schedule.outputs.region }}" --out social-drafts/current
+      - uses: actions/upload-artifact@v4
+        if: steps.schedule.outputs.run == 'true'
+        with:
+          name: langlauf-radar-social-draft-${{ github.run_id }}
+          path: social-drafts/current/
+          if-no-files-found: error
+          retention-days: 30
+
