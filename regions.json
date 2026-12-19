@@ -28,5 +28,10 @@
     "id": "italien",
     "name": "Italien (Südtirol & Dolomiten)",
     "file": "regions/italien.geojson"
+  },
+  {
+    "id": "tschechien",
+    "name": "Tschechien",
+    "file": "regions/tschechien.geojson"
   }
 ]

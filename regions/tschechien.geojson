@@ -1,0 +1,205 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.2670917,
+          49.4891725
+        ]
+      },
+      "properties": {
+        "id": "beskydy",
+        "featureType": "resort",
+        "name": "Beskydská magistrála",
+        "sortOrder": 1,
+        "defaultUrl": "https://www.visitczechia.com/en-us/things-to-do/places/winter-sports/cross-country-skiing/s-beskydy-cross-country-route",
+        "sources": [
+          {
+            "url": "https://www.bilestopy.com/?lang=cs",
+            "tier": 1,
+            "label": "Bílé Stopy",
+            "requiresBrowser": true,
+            "resortIds": [
+              "beskydy"
+            ]
+          },
+          {
+            "url": "https://www.visitczechia.com/en-us/things-to-do/places/winter-sports/cross-country-skiing/s-beskydy-cross-country-route",
+            "tier": 2,
+            "label": "VisitCzechia"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0603,
+          49.5744
+        ]
+      },
+      "properties": {
+        "id": "nove-mesto-na-morave",
+        "featureType": "resort",
+        "name": "Nové Město na Moravě",
+        "sortOrder": 2,
+        "defaultUrl": "https://www.visitczechia.com/en-us/things-to-do/places/winter-sports/cross-country-skiing/s-nove-mesto-na-morave-cross-country",
+        "sources": [
+          {
+            "url": "http://lyzovani.nmnm.cz/",
+            "tier": 1,
+            "label": "Loipen NMNM",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.visitczechia.com/en-us/things-to-do/places/winter-sports/cross-country-skiing/s-nove-mesto-na-morave-cross-country",
+            "tier": 2,
+            "label": "VisitCzechia"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.57957,
+          49.01925
+        ]
+      },
+      "properties": {
+        "id": "kvilda",
+        "featureType": "resort",
+        "name": "Kvilda",
+        "sortOrder": 3,
+        "defaultUrl": "https://www.visitczechia.com/en-us/things-to-do/places/winter-sports/cross-country-skiing/s-sumava-kvilda-cross-country",
+        "sources": [
+          {
+            "url": "https://www.bilestopy.com/?lang=cs",
+            "tier": 1,
+            "label": "Bílé Stopy",
+            "requiresBrowser": true,
+            "resortIds": [
+              "kvilda"
+            ]
+          },
+          {
+            "url": "https://www.visitczechia.com/en-us/things-to-do/places/winter-sports/cross-country-skiing/s-sumava-kvilda-cross-country",
+            "tier": 2,
+            "label": "VisitCzechia"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1434042,
+          50.7960564
+        ]
+      },
+      "properties": {
+        "id": "jizerska-magistrala",
+        "featureType": "resort",
+        "name": "Jizerská magistrála",
+        "sortOrder": 4,
+        "defaultUrl": "https://www.visitczechia.com/en-us/things-to-do/places/winter-sports/cross-country-skiing/s-jizerske-hory-cross-country-route",
+        "sources": [
+          {
+            "url": "https://www.bilestopy.com/?lang=cs",
+            "tier": 1,
+            "label": "Bílé Stopy",
+            "requiresBrowser": true,
+            "resortIds": [
+              "jizerska-magistrala"
+            ]
+          },
+          {
+            "url": "https://www.jizerskaops.cz/zimni-info/aktualni-uprava-stop/",
+            "tier": 1,
+            "label": "Jizerská o.p.s."
+          },
+          {
+            "url": "https://www.visitczechia.com/en-us/things-to-do/places/winter-sports/cross-country-skiing/s-jizerske-hory-cross-country-route",
+            "tier": 2,
+            "label": "VisitCzechia"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.15451,
+          50.1244828
+        ]
+      },
+      "properties": {
+        "id": "jesenicka-magistrala",
+        "featureType": "resort",
+        "name": "Jesenická magistrála",
+        "sortOrder": 5,
+        "defaultUrl": "https://www.visitczechia.com/en-us/things-to-do/places/winter-sports/cross-country-skiing/s-jeseniky-cross-country-route",
+        "sources": [
+          {
+            "url": "https://www.bilestopy.com/?lang=cs",
+            "tier": 1,
+            "label": "Bílé Stopy",
+            "requiresBrowser": true,
+            "resortIds": [
+              "jesenicka-magistrala"
+            ]
+          },
+          {
+            "url": "https://www.visitczechia.com/en-us/things-to-do/places/winter-sports/cross-country-skiing/s-jeseniky-cross-country-route",
+            "tier": 2,
+            "label": "VisitCzechia"
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.610637,
+          50.627325
+        ]
+      },
+      "properties": {
+        "id": "krkonosska-magistrala",
+        "featureType": "resort",
+        "name": "Krkonošská magistrála",
+        "sortOrder": 6,
+        "defaultUrl": "https://www.visitczechia.com/en-us/things-to-do/places/winter-sports/cross-country-skiing/s-krkonose-cross-country-route",
+        "sources": [
+          {
+            "url": "https://www.bilestopy.com/?lang=cs",
+            "tier": 1,
+            "label": "Bílé Stopy",
+            "requiresBrowser": true,
+            "resortIds": [
+              "krkonosska-magistrala"
+            ]
+          },
+          {
+            "url": "https://www.visitczechia.com/en-us/things-to-do/places/winter-sports/cross-country-skiing/s-krkonose-cross-country-route",
+            "tier": 2,
+            "label": "VisitCzechia"
+          }
+        ]
+      }
+    }
+  ]
+}
