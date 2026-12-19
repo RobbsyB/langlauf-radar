@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="theme-color" content="#10233b">
+  <meta name="theme-color" content="#10233b" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1b2d" media="(prefers-color-scheme: dark)">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/branding/favicon.png?v=2">
   <title>Langlauf-Radar</title>
   <script>
@@ -480,6 +481,112 @@
       .desktop-splitter:focus-visible { outline: 3px solid #93c5fd; outline-offset: -2px; }
       .map-pane { flex: 1 1 0; width: auto; min-width: 0; }
       .container.is-split-dragging { cursor: col-resize; user-select: none; }
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --brand-navy: #10233b;
+        --brand-action: #5eead4;
+        --brand-tint: #123a38;
+      }
+      body { background: #0b1220; color: #e2e8f0; }
+      header { background: #0f1b2d; }
+      .site-footer { border-color: #29374a; background: #111c2d; color: #cbd5e1; }
+      .site-footer a, a { color: #7dd3fc; }
+      .about-panel { border-color: #2b4651; background: #122c37; color: #dbeafe; }
+      #changes-panel { border-color: #29374a; background: #111c2d; color: #cbd5e1; }
+      .table-pane, .desktop-filter-toolbar, .mobile-filter-toolbar, .active-filter-chips { background: #0f172a; }
+      .table-pane { border-color: #29374a; }
+      .desktop-splitter { background: #26364a; }
+      .desktop-splitter:hover, .desktop-splitter:focus-visible { background: #475569; }
+      th { border-color: #475569; background: #1e293b; color: #f1f5f9; }
+      td, .accordion-detail-row td { border-color: #29374a; }
+      tr.loipe-row:hover, tr.loipe-row.active-highlight { background: #3a321b !important; color: #f8fafc; }
+      tr.loipe-row.selected-row { background: #0f172a !important; color: #e2e8f0; }
+      .favorite-toggle { color: #94a3b8; }
+      .favorite-toggle:hover { background: rgba(202,138,4,0.18); color: #facc15; }
+      .accordion-content { border-color: #334155; background: #111c2d; color: #e2e8f0; }
+      .accordion-section h3, .accordion-webcams h3 { color: #cbd5e1; }
+      .accordion-weather .weather-day { border-color: #334155; background: #1e293b; }
+      .accordion-data, .card-footer-cell { color: #cbd5e1; }
+      .freshness-current { background: #123c2b; color: #86efac; }
+      .freshness-older { background: #422f17; color: #fdba74; }
+      .freshness-none { background: #263449; color: #cbd5e1; }
+      .webcam-card { border-color: #334155; background: #111c2d; }
+      .webcam-preview { background: #111c2d; }
+      .webcam-preview-placeholder { background: #263449; }
+      .webcam-preview-placeholder .webcam-image-caption { color: #e2e8f0; }
+      .webcam-carousel-button { border-color: #475569; background: rgba(15,23,42,0.92); color: #e2e8f0; }
+      .webcam-carousel-button:hover:not(:disabled) { background: #0f766e; color: #fff; }
+      .webcam-popup span, .webcam-lightbox-caption small { color: #94a3b8; }
+      .webcam-lightbox-dialog { background: #111c2d; }
+      .webcam-lightbox img { background: #1e293b; }
+      .webcam-lightbox-caption { color: #e2e8f0; }
+      .webcam-lightbox-link:hover, .nav-link:hover { background: #164e4a; }
+      .webcam-page-link:hover { color: #a5f3fc; }
+      .weather-day-label, .weather-precip, .snowfall-note { color: #94a3b8; }
+      .card-footer-cell { border-color: #29374a !important; }
+      .nav-link { color: #5eead4; }
+      .legend, .event-legend { border-color: #334155; background: rgba(15,23,42,0.96); color: #e2e8f0; }
+      .map-legend-shell { border-color: #334155; background: rgba(15,23,42,0.97); color: #e2e8f0; }
+      .event-legend-title, .event-legend-item, .legend-title, .legend-item strong { color: #e2e8f0; }
+      .events-empty-state, .event-popup-meta, .event-popup-race { color: #cbd5e1; }
+      .event-month-control, .event-popup-days { border-color: #334155; }
+      .event-month-mobile-label, .event-popup-days-title, .event-popup-day-date, .event-popup-race-time { color: #f1f5f9; }
+      .event-month-stepper button, .event-month-label { border-color: #475569; background: #1e293b; color: #f1f5f9; }
+      .event-month-stepper button:hover:not(:disabled) { background: #334155; }
+      .event-popup-series { background: #263449; color: #e2e8f0; }
+      .event-popup { color: #e2e8f0; }
+      .event-popup-day { border-color: #475569; }
+      .event-popup-source { color: #7dd3fc; }
+      .locate-status { border-color: #475569; background: #111c2d; color: #e2e8f0; }
+      #locate-btn, #webcam-toggle, #events-toggle { border-color: #475569; background: #1e293b; color: #e2e8f0; }
+      #locate-btn:hover, #webcam-toggle:hover, #events-toggle:hover { background: #334155; }
+      #locate-btn[aria-pressed="true"] { border-color: #38bdf8; background: #0c4a6e; color: #e0f2fe; }
+      #webcam-toggle[aria-pressed="true"], #events-toggle[aria-pressed="true"] { border-color: #0f766e; background: #0f766e; color: #f0fdfa; }
+      .mobile-info-panel { border-top: 1px solid #334155; background: #111c2d; color: #e2e8f0; }
+      .mobile-info-favorite { border-color: #334155; background: #1e293b; }
+      .mobile-tabs { border-color: #29374a; background: #111c2d; }
+      .mobile-tab { color: #cbd5e1; }
+      .mobile-tab[aria-pressed="true"] { background: #263449; color: #f8fafc; }
+      .mobile-search-wrap { border-color: #475569; background: #111c2d; color: #94a3b8; }
+      .mobile-search-wrap:focus-within { border-color: #38bdf8; box-shadow: 0 0 0 3px rgba(56,189,248,0.22); }
+      .mobile-search-input::placeholder, .filter-desktop-search::placeholder { color: #94a3b8; opacity: 1; }
+      .search-clear { color: #94a3b8; }
+      .search-clear:hover { background: #334155; color: #f8fafc; }
+      .desktop-search-label { color: #cbd5e1; }
+      .filter-empty-state-content { color: #94a3b8; }
+      .filter-empty-state-content strong { color: #e2e8f0; }
+      .filter-empty-state.viewport-empty .filter-empty-state-content button { background: #263449; color: #e2e8f0; }
+      .filter-trigger, .share-view-button { border-color: #475569; background: #1e293b; color: #f1f5f9; }
+      .filter-trigger:hover, .filter-trigger[aria-expanded="true"], .share-view-button:hover { border-color: #64748b; background: #334155; }
+      .filter-count { background: #164e63; color: #a5f3fc; }
+      .map-viewport-filter, .active-filter-chip { border-color: #155e63; background: #123a38; color: #a5f3fc; }
+      .map-viewport-filter:hover, .active-filter-chip:hover { background: #164e4a; }
+      .filter-backdrop { background: rgba(2,6,23,0.72); }
+      .filter-panel { border-color: #334155; background: #111c2d; color: #e2e8f0; }
+      .filter-panel-header, .filter-panel-footer { border-color: #334155; background: #111c2d; color: #e2e8f0; }
+      .filter-panel-body legend, .filter-section-label { color: #cbd5e1; }
+      .filter-panel-close { color: #cbd5e1; }
+      .filter-panel-close:hover, .filter-reset:hover { background: #263449; }
+      .filter-desktop-search, .mobile-search-input, .filter-region-select, .filter-choice { border-color: #475569; background: #1e293b; color: #f1f5f9; }
+      .filter-region-select option { background: #111c2d; color: #f1f5f9; }
+      .filter-choice:hover { border-color: #64748b; background: #334155; }
+      .filter-choice[aria-pressed="true"] { border-color: #2dd4bf; background: #123a38; color: #99f6e4; }
+      .filter-switch { border-color: #334155; background: #1e293b; color: #e2e8f0; }
+      .filter-panel-body fieldset.filter-feature-group { border-color: #475569; }
+      .filter-reset { color: #cbd5e1; }
+      .share-view-feedback { background: #020617; color: #f8fafc; }
+      .leaflet-bar a, .leaflet-bar a:hover { border-color: #475569 !important; background: #1e293b !important; color: #f1f5f9 !important; }
+      .leaflet-control-attribution { background: rgba(15,23,42,0.82) !important; color: #cbd5e1 !important; }
+      .leaflet-control-attribution a { color: #7dd3fc !important; }
+      .leaflet-container { background: #0b1220; }
+      .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.86) saturate(0.75) contrast(0.9); }
+      .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: #111c2d; color: #e2e8f0; }
+      .leaflet-popup-content { color: #e2e8f0; }
+      .leaflet-popup-close-button { color: #cbd5e1 !important; }
+      * { scrollbar-color: #475569 #111c2d; }
+      ::selection { background: #155e75; color: #ecfeff; }
     }
   </style>
   <script data-goatcounter="https://robbsyb.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -2477,7 +2584,10 @@
       webcamMarker.on('click', () => {
         const pageUrl = webcamPageUrl(webcam);
         const imageClickThroughUrl = safeHttpUrl(webcam.imageClickThroughUrl || (isFotoWebcamUrl(pageUrl) ? pageUrl : ''));
-        if (window.innerWidth <= 768 && !imageClickThroughUrl) openWebcamLightbox(item, webcam, webcamMarker.getElement() || webcamToggleButton);
+        if (window.innerWidth <= 768 && !imageClickThroughUrl) {
+          if (webcamImageUrl(webcam)) openWebcamLightbox(item, webcam, webcamMarker.getElement() || webcamToggleButton);
+          else if (pageUrl) window.open(pageUrl, '_blank', 'noopener,noreferrer');
+        }
       });
       webcamMarkers.push({ item, marker: webcamMarker });
     }
