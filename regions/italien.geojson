@@ -33,6 +33,38 @@
             "tier": 2,
             "label": "OpenStreetMap"
           }
+        ],
+        "webcams": [
+          {
+            "id": "dreizinnenblick",
+            "name": "Toblach / Drei-Zinnen-Blick",
+            "lat": 46.641364,
+            "lng": 12.23141,
+            "pageUrl": "https://www.foto-webcam.eu/webcam/dreizinnenblick/",
+            "altitudeM": 1405,
+            "imageUrl": "https://www.foto-webcam.eu/webcam/dreizinnenblick/current/720.jpg",
+            "imageClickThroughUrl": "https://www.foto-webcam.eu/webcam/dreizinnenblick/"
+          },
+          {
+            "id": "sexten-sued",
+            "name": "Sexten – Berghotel, Blick zur Sextner Sonnenuhr",
+            "lat": 46.691585,
+            "lng": 12.367589,
+            "pageUrl": "https://www.foto-webcam.eu/webcam/sexten-sued/",
+            "altitudeM": 1352,
+            "imageUrl": "https://www.foto-webcam.eu/webcam/sexten-sued/current/720.jpg",
+            "imageClickThroughUrl": "https://www.foto-webcam.eu/webcam/sexten-sued/"
+          },
+          {
+            "id": "neu-toblach",
+            "name": "Neu-Toblach – Apparthotel Germania",
+            "lat": 46.724241,
+            "lng": 12.222665,
+            "pageUrl": "https://www.foto-webcam.eu/webcam/neu-toblach/",
+            "altitudeM": 1240,
+            "imageUrl": "https://www.foto-webcam.eu/webcam/neu-toblach/current/720.jpg",
+            "imageClickThroughUrl": "https://www.foto-webcam.eu/webcam/neu-toblach/"
+          }
         ]
       }
     },
@@ -137,6 +169,16 @@
             "pageUrl": "https://seiseralm.panomax.com/",
             "imageUrl": "https://live-image.panomax.com/cams/1389/recent_reduced.jpg",
             "altitudeM": 1800
+          },
+          {
+            "id": "zallinger",
+            "name": "Seiser Alm – Zallinger",
+            "lat": 46.511938,
+            "lng": 11.68872,
+            "pageUrl": "https://www.foto-webcam.eu/webcam/zallinger/",
+            "altitudeM": 2055,
+            "imageUrl": "https://www.foto-webcam.eu/webcam/zallinger/current/720.jpg",
+            "imageClickThroughUrl": "https://www.foto-webcam.eu/webcam/zallinger/"
           }
         ]
       }
@@ -419,6 +461,18 @@
             "tier": 2,
             "label": "OpenStreetMap"
           }
+        ],
+        "webcams": [
+          {
+            "id": "st-christina",
+            "name": "St. Christina Gröden – Dorfhotel Beludei",
+            "lat": 46.559822,
+            "lng": 11.716049,
+            "pageUrl": "https://www.foto-webcam.eu/webcam/st-christina/",
+            "altitudeM": 1480,
+            "imageUrl": "https://www.foto-webcam.eu/webcam/st-christina/current/720.jpg",
+            "imageClickThroughUrl": "https://www.foto-webcam.eu/webcam/st-christina/"
+          }
         ]
       }
     },
@@ -640,6 +694,25 @@
             "label": "OpenStreetMap"
           }
         ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.941309,
+          46.796379
+        ]
+      },
+      "properties": {
+        "id": "bruneck",
+        "featureType": "webcam",
+        "name": "Bruneck – Blick nach Südwesten",
+        "altitudeM": 839,
+        "pageUrl": "https://www.foto-webcam.eu/webcam/bruneck/",
+        "imageUrl": "https://www.foto-webcam.eu/webcam/bruneck/current/720.jpg",
+        "imageClickThroughUrl": "https://www.foto-webcam.eu/webcam/bruneck/"
       }
     }
   ]
