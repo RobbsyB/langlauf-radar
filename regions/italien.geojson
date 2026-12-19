@@ -695,6 +695,25 @@
           }
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.941309,
+          46.796379
+        ]
+      },
+      "properties": {
+        "id": "bruneck",
+        "featureType": "webcam",
+        "name": "Bruneck – Blick nach Südwesten",
+        "altitudeM": 839,
+        "pageUrl": "https://www.foto-webcam.eu/webcam/bruneck/",
+        "imageUrl": "https://www.foto-webcam.eu/webcam/bruneck/current/720.jpg",
+        "imageClickThroughUrl": "https://www.foto-webcam.eu/webcam/bruneck/"
+      }
     }
   ]
 }
