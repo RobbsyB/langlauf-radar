@@ -16,6 +16,14 @@ Die Website nutzt unter anderem Leaflet, OpenStreetMap und Open-Meteo. Zuordnung
 
 Da die Seite JSON-Dateien lädt, sollte sie über einen lokalen Webserver geöffnet werden. Im Repository-Ordner kannst du zum Beispiel `python -m http.server 8000` starten und anschließend `http://localhost:8000` im Browser aufrufen.
 
+## Tests
+
+Vor jedem Push nach `main` muss die Testsuite erfolgreich laufen. Details für Agenten und Beiträge stehen in [AGENTS.md](AGENTS.md).
+
+```sh
+node --test .tests/*.test.js
+```
+
 ## Lizenz
 
 Der originale Projektcode ist proprietär und steht nicht unter einer Open-Source-Lizenz. Es gelten die Hinweise in [LICENSE](LICENSE); Drittsoftware und externe Daten bleiben ihren jeweiligen Lizenzen unterworfen.

@@ -829,6 +829,7 @@
   </div>
 </div>
 
+<script src="scripts/site-logic.js"></script>
 <script>
   const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
   const mobileMenu = document.getElementById('mobile-menu');
@@ -1221,10 +1222,7 @@
     const knownResortIds = new Set(merged.map(item => item.id));
     function loadFavoriteIds() {
       try {
-        const stored = JSON.parse(window.localStorage.getItem(FAVORITES_STORAGE_KEY) || '[]');
-        return new Set(Array.isArray(stored)
-          ? stored.filter(id => typeof id === 'string' && knownResortIds.has(id))
-          : []);
+        return LanglaufSiteLogic.parseFavoriteIds(window.localStorage.getItem(FAVORITES_STORAGE_KEY), knownResortIds);
       } catch (error) {
         console.warn('Favoriten konnten nicht aus diesem Browser geladen werden:', error);
         return new Set();
@@ -1253,8 +1251,7 @@
     function toggleFavorite(resortId) {
       const item = resortById[resortId];
       if (!item) return;
-      if (favoriteIds.has(resortId)) favoriteIds.delete(resortId);
-      else favoriteIds.add(resortId);
+      LanglaufSiteLogic.toggleFavorite(favoriteIds, resortId);
       try {
         window.localStorage.setItem(FAVORITES_STORAGE_KEY, JSON.stringify(Array.from(favoriteIds)));
       } catch (error) {
@@ -1383,11 +1380,7 @@
       return L.latLngBounds([south, west], [north, east]);
     }
     function parseSharedView(value) {
-      if (!value) return null;
-      const [latitude, longitude, zoom, ...extra] = value.split(',').map(Number);
-      if (extra.length || ![latitude, longitude, zoom].every(Number.isFinite) ||
-          latitude < -90 || latitude > 90 || longitude < -180 || longitude > 180 || zoom < 0 || zoom > 20) return null;
-      return { latitude, longitude, zoom };
+      return LanglaufSiteLogic.parseSharedView(value);
     }
     function updateSharedUrl({ activate = false } = {}) {
       if (activate) {
@@ -1766,20 +1759,10 @@
       olympics: { label: 'Olympische Winterspiele', code: 'OW', glyph: '✦', color: '#334155' }
     };
     function berlinDateKey(value) {
-      const parts = new Intl.DateTimeFormat('en-CA', {
-        timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit', day: '2-digit'
-      }).formatToParts(new Date(value));
-      const fields = Object.fromEntries(parts.map(part => [part.type, part.value]));
-      return `${fields.year}-${fields.month}-${fields.day}`;
+      return LanglaufSiteLogic.berlinDateKey(value);
     }
     function eventDateKey(event, endpoint) {
-      const field = endpoint === 'endDate' ? 'endDate' : 'startDate';
-      const fallback = endpoint === 'endDate' ? (event.endsAt || event.startsAt) : event.startsAt;
-      const value = event[field] || fallback || '';
-      const key = String(value).slice(0, 10);
-      if (!/^\d{4}-\d{2}-\d{2}$/.test(key)) return '';
-      const parsed = new Date(`${key}T00:00:00Z`);
-      return Number.isNaN(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== key ? '' : key;
+      return LanglaufSiteLogic.eventDateKey(event, endpoint);
     }
     function eventDayLabel(dateKey, options = {}) {
       const date = new Date(`${dateKey}T12:00:00Z`);
@@ -2332,16 +2315,7 @@
     }
 
     function matchesFilters(item) {
-      const query = filterState.query.toLocaleLowerCase('de-DE');
-      const searchableName = `${item.name || ''} ${item.regionName || ''}`.toLocaleLowerCase('de-DE');
-      if (query && !searchableName.includes(query)) return false;
-      if (filterState.regionId && item.regionId !== filterState.regionId) return false;
-      if (filterState.availability.size && !filterState.availability.has(item.availability)) return false;
-      if (filterState.freshness.size && !filterState.freshness.has(item.freshnessClass)) return false;
-      if (filterState.favoritesOnly && !favoriteIds.has(item.id)) return false;
-      if (filterState.trailsOnly && !availableTrailIds.has(item.id)) return false;
-      if (filterState.webcamsOnly && !item.webcams?.length) return false;
-      return true;
+      return LanglaufSiteLogic.matchesResortFilters(item, filterState, favoriteIds, availableTrailIds);
     }
 
     function updateFilterCounts(filteredItems) {
