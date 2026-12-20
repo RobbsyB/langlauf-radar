@@ -475,7 +475,7 @@
       .mobile-info-status { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: 2px; font-size: 0.78rem; }
       .mobile-info-status .badge { padding: 2px 6px; font-size: 0.7rem; }
       .mobile-info-details { flex: 0 0 auto; margin: 2px 0; font-size: 0.74rem; line-height: 1.12; }
-      .mobile-info-detail-content { max-height: 3.5em; overflow: hidden; line-height: 1.12; }
+      .mobile-info-detail-content { max-height: none; overflow: visible; line-height: 1.12; }
       .mobile-info-name, .mobile-info-details, .mobile-info-status { color: #e2e8f0; }
       .mobile-info-favorite { border-color: #334155; background: #1e293b; color: #b6c4d6; }
       .mobile-info-weather .weather-day-label, .mobile-info-weather .weather-precip { color: #b7c4d5; }
@@ -493,16 +493,15 @@
       .leaflet-control-attribution a { color: #7dd3fc !important; }
       .site-footer { display: none; }
       .mobile-info-details .details-list { margin: 0; padding-left: 16px; line-height: inherit; }
-      .mobile-info-details .details-list li { margin: 0; }
+      .mobile-info-details .details-list li { margin: 0 0 3px; }
+      .mobile-info-details .details-list li:last-child { margin-bottom: 0; }
       .mobile-info-weather { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; margin-top: 2px; }
       .mobile-info-forecast { flex: 1 1 auto; min-width: 0; }
       .mobile-info-weather .weather-days { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
-      .mobile-info-weather .weather-day { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); grid-template-rows: auto auto auto; grid-template-areas: "label label" "icon temp" "precip precip"; align-content: center; justify-items: center; column-gap: 2px; row-gap: 0; padding: 3px 2px; border: 1px solid #334155; border-radius: 7px; background: #1e293b; }
-      .mobile-info-weather .weather-day-label { grid-area: label; min-width: 0; text-align: center; font-size: 0.68rem; line-height: 1; }
-      .mobile-info-weather .weather-icon { grid-area: icon; align-self: center; font-size: 0.88rem; line-height: 1; }
-      .mobile-info-weather .weather-temp { grid-area: temp; align-self: end; line-height: 1; }
-      .mobile-info-weather .weather-precip { grid-area: precip; align-self: start; line-height: 1; white-space: nowrap; }
-      .mobile-info-weather .weather-temp, .mobile-info-weather .weather-precip { font-size: 0.68rem; }
+      .mobile-info-weather .weather-day { display: flex; min-height: 66px; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 3px 2px; border: 1px solid #334155; border-radius: 7px; background: #1e293b; }
+      .mobile-info-weather .weather-day-label { min-width: 0; text-align: center; font-size: 0.68rem; line-height: 1.1; }
+      .mobile-info-weather .weather-icon { font-size: 0.92rem; line-height: 1.1; }
+      .mobile-info-weather .weather-temp, .mobile-info-weather .weather-precip { font-size: 0.68rem; line-height: 1.1; white-space: nowrap; }
       .mobile-info-weather .mobile-day-label { display: none; }
       .mobile-info-weather .panel-day-label { display: inline; }
       .mobile-info-all-details { flex: 0 0 auto; align-self: center; min-height: 30px; padding: 5px 8px; border: 0; border-radius: 8px; background: var(--brand-navy); color: #fff; font-size: 0.72rem; font-weight: 700; white-space: nowrap; cursor: pointer; }
