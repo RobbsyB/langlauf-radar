@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "20.12.2026, 14:27 Uhr",
-  "changesSummary": "Zehn Gebiete geprüft: Chamrousse teilweise geöffnet, Lac Blanc geschlossen; bei acht Gebieten liegt kein verifizierter aktueller Loipenstatus vor.",
+  "lastUpdated": "20.12.2026, 14:43 Uhr",
+  "changesSummary": "Acht Ergebnisse verarbeitet: Villard-de-Lans–Corrençon teilweise geöffnet; zwei Ammergauer Gebiete geschlossen; fünf Gebiete ohne bestätigten Saisonstatus.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -2137,18 +2137,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Hauts Plateaux in Corrençon: 1,2 km geöffnet; 1 von 23 nordischen Strecken offen; Bulletin vom 19.12.2026.",
-      "updated": "19.12.2026",
-      "updatedDisplay": "19.12.2026",
-      "updatedCompact": "19.12.",
+      "details": "Am 20.12.2026 waren 1,2 km ab Corrençon geöffnet (1 von 23 nordischen Pisten).",
+      "updated": "20.12.2026",
+      "updatedDisplay": "20.12.2026",
+      "updatedCompact": "20.12.",
       "freshnessLabel": "Tier 1 · heute",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Villard-Corrençon",
       "sourceUrl": "https://www.villarddelans-correnconenvercors.com/live/info-pistes/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T16:25:39Z",
-      "checkedAtDisplay": "Geprüft: 19.12.2026, 17:25 Uhr"
+      "checkedAt": "2026-12-20T13:27:18Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 14:27 Uhr"
     },
     {
       "id": "orcieres-merlette",
@@ -2377,7 +2377,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle 10 lokalen Loipen von Bad Bayersoien, Bad Kohlgrub, Saulgrub und Altenau geschlossen; vollständige TourInfra-Liste geprüft.",
+      "details": "Alle 10 Loipen des Gebiets sind geschlossen: Kirmesauer Runde Bad Bayersoien, Seerunde Bad Bayersoien, Große Rochusrunde Bad Kohlgrub, Kleine Rochusrunde Bad Kohlgrub, Saulgruber Runde, Buchwaldrunde Altenau, Kochelfilzrunde Altenau, Verbindungsloipe Bad Kohlgrub–Altenau, Verbindungsloipe Kochelfilz–Saulgruber Runde, Verbindungsloipe Saulgruber Runde–Bad Kohlgrub; alle gemeldeten Spurwerte 0 km.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2387,8 +2387,8 @@
       "sourceName": "TourInfra Ammergau",
       "sourceUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-18T12:39:00Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 13:39 Uhr"
+      "checkedAt": "2026-12-20T13:27:18Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 14:27 Uhr"
     },
     {
       "id": "oberammergau-unterammergau-saulgrub",
@@ -2399,7 +2399,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle 11 lokalen Loipen von Oberammergau, Unterammergau, Altenau und Saulgrub geschlossen; vollständige TourInfra-Liste geprüft.",
+      "details": "Alle 11 Loipen des Gebiets sind geschlossen: Saulgruber Runde, Buchwaldrunde Altenau, Kochelfilzrunde Altenau, Scherenauer Runde Unterammergau, Steckenberg-Runde, Verbindungsloipe Unterammergau–Oberammergau, Verbindungsloipe Oberammergau–Unterammergau, Sonnenrunde Oberammergau Abschnitt Ugau, Sonnenrunde Oberammergau Abschnitt Oberammergau, Verbindungsloipe Oberammergau Hans Reicherl Runde, Hans Reicherl Runde Oberammergau; alle gemeldeten Klassik-/Skating-Spurwerte 0 km.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2409,8 +2409,8 @@
       "sourceName": "TourInfra Ammergau",
       "sourceUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-18T12:39:00Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 13:39 Uhr"
+      "checkedAt": "2026-12-20T13:27:18Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 14:27 Uhr"
     },
     {
       "id": "kaiserwinkl",
