@@ -348,17 +348,17 @@
       .mobile-tab[aria-pressed="true"] { background: #29384d; color: #f8fafc; box-shadow: none; }
       .mobile-tab-icon { display: block; width: 18px; height: 18px; flex: 0 0 18px; }
       .desktop-filter-toolbar { display: none; }
-      .mobile-filter-toolbar { display: flex; flex: 0 0 35px; align-items: center; gap: 8px; padding: 2px 12px 3px; background: #0f1b2b; }
-      .mobile-search-wrap { position: relative; display: flex; flex: 1 1 auto; align-items: center; min-width: 0; min-height: 30px; padding: 0 9px; border: 1px solid #475569; border-radius: 9px; background: #111d2e; color: #aebccd; }
-      .mobile-search-wrap > span { display: grid; flex: 0 0 18px; place-items: center; width: 18px; height: 40px; margin-right: 7px; font-size: 1rem; line-height: 1; }
-      .mobile-search-input { flex: 1 1 0; width: auto; height: 28px; min-width: 0; margin: 0; padding: 4px 28px 4px 0; border: 0; border-radius: 0; outline: 0; background: transparent; color: #f8fafc; font-size: 0.78rem; line-height: 1.2; appearance: none; -webkit-appearance: none; }
+      .mobile-filter-toolbar { display: flex; flex: 0 0 39px; align-items: center; gap: 8px; padding: 2px 12px 3px; background: #0f1b2b; }
+      .mobile-search-wrap { position: relative; display: flex; flex: 1 1 auto; align-items: center; width: auto; min-width: 0; height: 34px; min-height: 34px; padding: 0 9px; border: 1px solid #475569; border-radius: 9px; background: #111d2e; color: #aebccd; }
+      .mobile-search-wrap > span { display: grid; flex: 0 0 18px; place-items: center; width: 18px; height: 32px; margin-right: 7px; font-size: 1rem; line-height: 1; }
+      .mobile-search-input { flex: 1 1 0; width: auto; height: 32px; min-width: 0; margin: 0; padding: 4px 28px 4px 0; border: 0; border-radius: 0; outline: 0; background: transparent; color: #f8fafc; font-size: 0.78rem; line-height: 1.2; appearance: none; -webkit-appearance: none; }
       .mobile-search-input::placeholder { color: #aebccd; opacity: 1; }
       .mobile-search-wrap .search-clear { right: 4px; }
       .mobile-search-wrap:focus-within { border-color: #60a5fa; box-shadow: 0 0 0 3px #bfdbfe; }
-      .mobile-filter-trigger { flex: 0 0 auto; min-height: 30px; padding: 4px 11px; border-color: #475569; border-radius: 9px; background: #1e293b; color: #f8fafc; }
+      .mobile-filter-trigger { flex: 0 0 auto; height: 34px; min-height: 34px; padding: 4px 11px; border-color: #475569; border-radius: 9px; background: #1e293b; color: #f8fafc; }
       .mobile-filter-trigger:hover, .mobile-filter-trigger[aria-expanded="true"] { border-color: #64748b; background: #334155; color: #f8fafc; }
       .mobile-filter-trigger[aria-expanded="true"] .filter-count { background: #0f766e; color: #f8fafc; }
-      .mobile-filter-toolbar .share-view-button { flex: 0 0 42px; width: 42px; min-height: 30px; padding: 0; border-color: #475569; border-radius: 9px; background: #1e293b; color: #f8fafc; }
+      .mobile-filter-toolbar .share-view-button { flex: 0 0 42px; width: 42px; height: 34px; min-height: 34px; padding: 0; border-color: #475569; border-radius: 9px; background: #1e293b; color: #f8fafc; }
       .mobile-filter-toolbar .share-view-label { display: none; }
       .active-filter-chips:not(:empty) { display: flex; flex: 0 0 auto; gap: 6px; overflow-x: auto; padding: 2px 12px 8px; background: #0f1b2b; scrollbar-width: none; }
       .active-filter-chips:not(:empty)::-webkit-scrollbar { display: none; }
@@ -437,7 +437,7 @@
       .card-footer-break { display: none; }
       .card-footer .source-link { max-width: 150px; }
       .map-legend-shell { position: absolute; z-index: 1001; bottom: 28px; left: 8px; display: block; width: fit-content; max-width: min(290px, calc(100% - 16px)); max-height: min(40vh, 320px); overflow-y: auto; overscroll-behavior: contain; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 12px; background: rgba(255,255,255,0.98); box-shadow: 0 4px 14px rgba(15,23,42,0.22); }
-      .map-pane.mobile-info-open .map-legend-shell { bottom: 166px; max-height: min(34vh, 280px); }
+      .map-pane.mobile-info-open .map-legend-shell { bottom: 186px; max-height: min(34vh, 280px); }
       .map-pane.mobile-event-info-open .map-legend-shell { bottom: var(--mobile-event-panel-offset, 126px); max-height: min(40vh, 320px); }
       .map-legend-shell .legend, .map-legend-shell .event-legend { position: static; display: block; width: auto; max-width: none; max-height: none; overflow: visible; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; font-size: 0.82rem; }
       .map-legend-shell .legend { margin: 0; }
@@ -455,7 +455,7 @@
       .event-marker-badge { width: 36px; height: 36px; font-size: 0.61rem; }
       .event-popup { min-width: 175px; }
       .event-popup-days { display: none; }
-      .mobile-info-panel { position: absolute; z-index: 1100; right: 0; bottom: 0; left: 0; display: none; height: min(164px, 27dvh); min-height: 140px; overflow: hidden; padding: 6px 10px; background: #111d2e; color: #e2e8f0; box-shadow: 0 -2px 10px #0005; }
+      .mobile-info-panel { position: absolute; z-index: 1100; right: 0; bottom: 0; left: 0; display: none; height: min(184px, 27dvh); min-height: 160px; overflow: hidden; padding: 6px 10px; background: #111d2e; color: #e2e8f0; box-shadow: 0 -2px 10px #0005; }
       .container[data-mobile-view="list"] tr.loipe-row { border-color: #263449; background: #111d2e; color: #e2e8f0; box-shadow: none; }
       .container[data-mobile-view="list"] tr.loipe-row:hover { background: #172338 !important; color: #f8fafc; }
       .container[data-mobile-view="list"] tr.loipe-row.selected-row { border-color: #0ea5e9; background: #111d2e !important; color: #f1f5f9; }
@@ -471,7 +471,7 @@
       .mobile-info-status { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: 2px; font-size: 0.78rem; }
       .mobile-info-status .badge { padding: 2px 6px; font-size: 0.7rem; }
       .mobile-info-details { flex: 0 0 auto; margin: 2px 0; font-size: 0.68rem; line-height: 1.1; }
-      .mobile-info-detail-content { max-height: 2.4em; overflow: hidden; line-height: 1.1; }
+      .mobile-info-detail-content { max-height: 3.3em; overflow: hidden; line-height: 1.1; }
       .mobile-info-name, .mobile-info-details, .mobile-info-status { color: #e2e8f0; }
       .mobile-info-favorite { border-color: #334155; background: #1e293b; color: #b6c4d6; }
       .mobile-info-weather .weather-day-label, .mobile-info-weather .weather-precip { color: #b7c4d5; }
@@ -484,7 +484,7 @@
       #locate-btn, #webcam-toggle, #events-toggle { border-color: #475569; background: #1e293b; color: #e2e8f0; }
       #locate-btn:hover, #webcam-toggle:hover, #events-toggle:hover { background: #334155; }
       #webcam-toggle[aria-pressed="true"], #events-toggle[aria-pressed="true"] { border-color: #0f766e; background: #0f766e; color: #f0fdfa; }
-      .leaflet-tile { filter: brightness(.64) saturate(.88); }
+      .leaflet-tile-pane { filter: brightness(.76) contrast(1.08) saturate(.95); }
       .leaflet-control-attribution { background: rgba(15,23,42,.82) !important; color: #cbd5e1 !important; }
       .leaflet-control-attribution a { color: #7dd3fc !important; }
       .site-footer { display: none; }
@@ -493,10 +493,12 @@
       .mobile-info-weather { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; margin-top: 2px; }
       .mobile-info-forecast { flex: 1 1 auto; min-width: 0; }
       .mobile-info-weather .weather-days { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
-      .mobile-info-weather .weather-day { flex-direction: column; justify-content: center; gap: 1px; }
-      .mobile-info-weather .weather-day-label { min-width: 0; text-align: center; font-size: 0.64rem; }
-      .mobile-info-weather .weather-icon { font-size: 0.92rem; }
-      .mobile-info-weather .weather-temp, .mobile-info-weather .weather-precip { font-size: 0.64rem; }
+      .mobile-info-weather .weather-day { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); grid-template-rows: auto auto auto; grid-template-areas: "label label" "icon temp" "icon precip"; align-content: center; justify-items: center; column-gap: 2px; row-gap: 0; }
+      .mobile-info-weather .weather-day-label { grid-area: label; min-width: 0; text-align: center; font-size: 0.64rem; line-height: 1; }
+      .mobile-info-weather .weather-icon { grid-area: icon; align-self: center; font-size: 0.82rem; line-height: 1; }
+      .mobile-info-weather .weather-temp { grid-area: temp; align-self: end; line-height: 1; }
+      .mobile-info-weather .weather-precip { grid-area: precip; align-self: start; line-height: 1; }
+      .mobile-info-weather .weather-temp, .mobile-info-weather .weather-precip { font-size: 0.62rem; }
       .mobile-info-weather .mobile-day-label { display: none; }
       .mobile-info-weather .panel-day-label { display: inline; }
       .mobile-info-all-details { flex: 0 0 auto; align-self: center; min-height: 30px; padding: 5px 8px; border: 0; border-radius: 8px; background: var(--brand-navy); color: #fff; font-size: 0.72rem; font-weight: 700; white-space: nowrap; cursor: pointer; }
@@ -611,10 +613,13 @@
       .filter-reset { color: #cbd5e1; }
       .share-view-feedback { background: #020617; color: #f8fafc; }
       .leaflet-bar a, .leaflet-bar a:hover { border-color: #475569 !important; background: #1e293b !important; color: #f1f5f9 !important; }
+      .leaflet-control-zoom.leaflet-bar { display: flex; flex-direction: column; gap: 5px; border: 0 !important; background: transparent !important; box-shadow: none !important; }
+      .leaflet-control-zoom a, .leaflet-control-zoom a:hover { display: grid; width: 36px; height: 36px; place-items: center; border: 1px solid #475569 !important; border-radius: 10px !important; background: #1e293b !important; color: #f1f5f9 !important; line-height: 34px; }
+      .leaflet-control-zoom a:hover { background: #334155 !important; }
       .leaflet-control-attribution { background: rgba(15,23,42,0.82) !important; color: #cbd5e1 !important; }
       .leaflet-control-attribution a { color: #7dd3fc !important; }
       .leaflet-container { background: #0b1220; }
-      .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.86) saturate(0.75) contrast(0.9); }
+      .leaflet-tile-pane { filter: brightness(.76) contrast(1.08) saturate(.95); }
       .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: #111c2d; color: #e2e8f0; }
       .leaflet-popup-content { color: #e2e8f0; }
       .leaflet-popup-close-button { color: #cbd5e1 !important; }
