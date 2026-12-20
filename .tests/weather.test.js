@@ -86,6 +86,44 @@ test('stale cache remains visible when refresh fails', async () => {
   assert.match(runtime.elements.get('weather-today-stale').title, /Zwischengespeicherte Wetterdaten/);
 });
 
+test('cached forecasts with old coordinates or age are ignored', () => {
+  const runtime = createWeatherRuntime();
+  const item = { id: 'moved', lat: 48, lng: 11 };
+  const staleRecord = { latitude: 47, longitude: 11, savedAt: Date.now() - 25 * 60 * 60 * 1000, data: dailyWeather() };
+  runtime.values.set(`${runtime.weather.WEATHER_CACHE_PREFIX}moved`, JSON.stringify(staleRecord));
+
+  assert.equal(runtime.weather.getCachedWeather(item), null);
+});
+
+test('malformed forecasts become unavailable instead of rendering partial cards', async () => {
+  const runtime = createWeatherRuntime(async () => ({ ok: true, json: async () => ({ daily: { time: ['2026-12-20'] } }) }));
+  const item = { id: 'short', lat: 48, lng: 11 };
+  let refreshes = 0;
+
+  await runtime.weather.loadLiveWeather([item], {}, { refresh() { refreshes += 1; } });
+
+  assert.match(item.liveWeatherHtml, /nicht verfügbar/);
+  assert.equal(runtime.elements.get('weather-today-short').textContent, '–');
+  assert.equal(runtime.elements.get('weather-full-short').textContent, 'Live-Wetter nicht verfügbar');
+  assert.equal(refreshes, 1);
+});
+
+test('429 cooldown keeps stale forecast visible for cached resorts', async () => {
+  const runtime = createWeatherRuntime(async () => ({ ok: false, status: 429 }));
+  const item = { id: 'cached-429', lat: 48, lng: 11 };
+  runtime.values.set(`${runtime.weather.WEATHER_CACHE_PREFIX}cached-429`, JSON.stringify({
+    latitude: item.lat,
+    longitude: item.lng,
+    savedAt: Date.now() - 2 * 60 * 60 * 1000,
+    data: dailyWeather(6)
+  }));
+
+  await runtime.weather.loadLiveWeather([item], {}, { refresh() {} });
+
+  assert.match(item.liveWeatherHtml, /weather-cache-note/);
+  assert.match(runtime.elements.get('weather-today-cached-429').innerHTML, /6°\/10°/);
+});
+
 test('more than 100 resorts are requested in sequential batches', async () => {
   const sizes = [];
   let active = 0;
