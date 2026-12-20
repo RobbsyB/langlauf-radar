@@ -436,14 +436,14 @@
       .card-footer .snowfall-note { display: inline; margin-top: 0; }
       .card-footer-break { display: none; }
       .card-footer .source-link { max-width: 150px; }
-      .map-legend-shell { position: absolute; z-index: 1001; bottom: 28px; left: 8px; display: block; width: fit-content; max-width: min(290px, calc(100% - 16px)); max-height: min(40vh, 320px); overflow-y: auto; overscroll-behavior: contain; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 12px; background: rgba(255,255,255,0.98); box-shadow: 0 4px 14px rgba(15,23,42,0.22); }
+      .map-legend-shell { position: absolute; z-index: 1001; bottom: 28px; left: 8px; display: block; width: fit-content; max-width: min(290px, calc(100% - 16px)); max-height: min(40vh, 320px); overflow-y: auto; overscroll-behavior: contain; padding: 7px 9px; border: 1px solid #cbd5e1; border-radius: 12px; background: rgba(255,255,255,0.98); box-shadow: 0 4px 14px rgba(15,23,42,0.22); }
       .map-pane.mobile-info-open .map-legend-shell { bottom: var(--mobile-info-panel-offset, 146px); max-height: min(34vh, 280px); }
       .map-pane.mobile-event-info-open .map-legend-shell { bottom: var(--mobile-event-panel-offset, 126px); max-height: min(40vh, 320px); }
       .map-legend-shell .legend, .map-legend-shell .event-legend { position: static; display: block; width: auto; max-width: none; max-height: none; overflow: visible; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; font-size: 0.82rem; }
       .map-legend-shell .legend { margin: 0; }
-      .map-legend-shell .legend-title, .map-legend-shell .event-legend-title { margin: 0 0 6px; font-size: 0.86rem; }
-      .map-legend-shell .legend-item { gap: 7px; margin: 4px 0; }
-      .map-legend-shell .legend .dot { width: 17px; height: 17px; margin-right: 0; }
+      .map-legend-shell .legend-title, .map-legend-shell .event-legend-title { margin: 0 0 4px; font-size: 0.86rem; }
+      .map-legend-shell .legend-item { gap: 6px; margin: 2px 0; }
+      .map-legend-shell .legend .dot { width: 16px; height: 16px; border-width: 1px; margin-right: 0; }
       .map-legend-shell .event-legend { margin: 0 0 8px; padding: 0 0 8px; border-top: 0; border-bottom: 1px solid #e2e8f0; }
       .map-legend-shell .event-legend:not(.is-visible) { display: none; }
       .map-legend-shell .event-month-control { display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 4px; margin: 8px 0 0; padding-top: 0; border-top: 0; font-size: 0.78rem; white-space: nowrap; }
@@ -464,9 +464,9 @@
       .mobile-info-panel.is-event { height: auto; max-height: min(42vh, 300px); overflow-y: auto; padding: 10px 12px; }
       .mobile-info-panel.is-event .event-popup { width: 100%; min-width: 0; max-width: none; max-height: none; overflow: visible; }
       .leaflet-popup { display: none !important; }
-      .mobile-info-header { display: flex; flex: 0 0 auto; align-items: flex-start; justify-content: space-between; gap: 8px; }
-      .mobile-info-title { flex: 1 1 auto; min-width: 0; }
-      .mobile-info-favorite { width: 36px; height: 36px; margin: -2px -3px 0 0; border-color: #e2e8f0; background: #fff; }
+      .mobile-info-header { display: flex; flex: 0 0 auto; align-items: center; justify-content: flex-start; gap: 7px; }
+      .mobile-info-title { order: 1; flex: 1 1 auto; min-width: 0; }
+      .mobile-info-favorite { order: 0; flex: 0 0 34px; width: 34px; height: 34px; margin: 0; border-color: #e2e8f0; background: #fff; }
       .mobile-info-name { font-size: 0.92rem; }
       .mobile-info-status { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: 2px; font-size: 0.78rem; }
       .mobile-info-status .badge { padding: 2px 6px; font-size: 0.7rem; }
@@ -493,7 +493,7 @@
       .mobile-info-weather { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; margin-top: 2px; }
       .mobile-info-forecast { flex: 1 1 auto; min-width: 0; }
       .mobile-info-weather .weather-days { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
-      .mobile-info-weather .weather-day { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); grid-template-rows: auto auto auto; grid-template-areas: "label label" "icon temp" "icon precip"; align-content: center; justify-items: center; column-gap: 2px; row-gap: 0; }
+      .mobile-info-weather .weather-day { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); grid-template-rows: auto auto auto; grid-template-areas: "label label" "icon temp" "icon precip"; align-content: center; justify-items: center; column-gap: 2px; row-gap: 0; padding: 3px 2px; border: 1px solid #334155; border-radius: 7px; background: #1e293b; }
       .mobile-info-weather .weather-day-label { grid-area: label; min-width: 0; text-align: center; font-size: 0.68rem; line-height: 1; }
       .mobile-info-weather .weather-icon { grid-area: icon; align-self: center; font-size: 0.88rem; line-height: 1; }
       .mobile-info-weather .weather-temp { grid-area: temp; align-self: end; line-height: 1; }
