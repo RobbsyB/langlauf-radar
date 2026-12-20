@@ -33,6 +33,9 @@
     .changes-button { border: 1px solid #475569; border-radius: 999px; padding: 6px 12px; background: #1e293b; color: #f8fafc; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
     .changes-button:hover, .changes-button[aria-expanded="true"] { background: #334155; }
     .about-button { display: inline-flex; align-items: center; justify-content: center; border: 1px solid #475569; border-radius: 999px; padding: 6px 12px; background: #1e293b; color: #f8fafc; font-family: inherit; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
+    .header-page-link { display: inline-flex; align-items: center; min-height: 34px; padding: 6px 10px; border: 1px solid #475569; border-radius: 999px; background: #1e293b; color: #f8fafc; font-size: .82rem; font-weight: 600; text-decoration: none; }
+    .header-page-link:hover { background: #334155; text-decoration: none; }
+    .mobile-menu-toggle, .mobile-menu { display: none; }
     .about-button:hover { background: #334155; }
     .support-button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 6px 12px; border: 1px solid #475569; border-radius: 999px; background: #1e293b; color: #f8fafc; font-family: inherit; font-size: 0.82rem; font-weight: 600; white-space: nowrap; text-decoration: none; }
     .support-button:hover { background: #334155; }
@@ -318,7 +321,7 @@
     .share-view-button:hover { border-color: #94a3b8; background: #f8fafc; }
     .share-view-button:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
     .share-view-icon { display: block; width: 17px; height: 17px; flex: 0 0 17px; }
-    .share-view-feedback { position: fixed; z-index: 3000; right: 16px; bottom: 16px; max-width: min(360px, calc(100vw - 32px)); padding: 10px 14px; border-radius: 10px; background: #0f172a; color: #fff; box-shadow: 0 4px 16px rgba(15,23,42,0.27); font-size: 0.84rem; }
+    .share-view-feedback { position: fixed; z-index: 3000; bottom: calc(env(safe-area-inset-bottom, 0px) + 16px); left: 50%; max-width: min(360px, calc(100vw - 32px)); padding: 10px 14px; transform: translateX(-50%); border-radius: 10px; background: #0f172a; color: #fff; box-shadow: 0 4px 16px rgba(15,23,42,0.27); font-size: 0.84rem; text-align: center; }
     .share-view-feedback[hidden] { display: none; }
     .active-filter-chip { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 6px; min-height: 32px; padding: 5px 9px; border: 1px solid #bfdbfe; border-radius: 999px; background: var(--brand-tint); color: #1e40af; font-size: 0.72rem; font-weight: 600; white-space: nowrap; cursor: pointer; }
     .active-filter-chip:hover { background: #dbeafe; }
@@ -327,30 +330,37 @@
     .source-links { display: inline; }
     @media (max-width: 768px) {
       body { height: 100vh; height: 100dvh; min-height: 0; overflow: hidden; }
-      header { display: grid; flex: 0 0 auto; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "title support" "actions actions"; align-items: start; column-gap: 8px; row-gap: 5px; padding: 7px 12px 8px; }
-      header h1 { grid-area: title; min-width: 0; font-size: 0.92rem; line-height: 1.2; }
-      .site-logo { width: 36px; height: 36px; }
-      .support-button { grid-area: support; align-self: center; min-height: 36px; padding: 6px 9px; font-size: 0.78rem; }
+      body { background: var(--brand-navy); color-scheme: dark; }
+      header { position: relative; z-index: 1200; display: grid; flex: 0 0 42px; grid-template-columns: minmax(0,1fr) 34px 34px; grid-template-areas: "title support menu"; align-items: center; column-gap: 7px; padding: 4px 11px; }
+      header h1 { grid-area: title; min-width: 0; gap: 8px; font-size: 0.92rem; line-height: 1.2; }
+      .site-logo { width: 34px; height: 34px; }
+      .header-actions { display: none; }
+      .support-button { grid-area: support; align-self: center; display: grid; width: 32px; min-height: 32px; place-items: center; padding: 0; }
+      .support-button > :not(.support-heart) { display: none; }
       .support-heart { width: 14px; height: 14px; flex-basis: 14px; }
-      .header-actions { display: flex; grid-area: actions; width: 100%; min-width: 0; align-items: center; gap: 6px; margin-left: 0; }
-      #last-run { flex: 1 1 auto; min-width: 0; overflow: hidden; font-size: 0.72rem; line-height: 1.15; text-overflow: ellipsis; white-space: nowrap; }
-      .changes-button, .about-button { flex: 0 0 auto; min-height: 36px; padding: 6px 9px; font-size: 0.78rem; }
-      .about-panel { padding: 8px 12px; font-size: 0.82rem; }
-      .mobile-tabs { display: flex; flex: 0 0 auto; gap: 4px; padding: 4px 8px; background: #f1f5f9; border-bottom: 1px solid #e2e8f0; }
-      .mobile-tab { display: flex; flex: 1 1 0; align-items: center; justify-content: center; gap: 7px; min-height: 40px; padding: 6px 8px; border: 0; border-radius: 8px; background: transparent; color: #475569; font-size: 0.86rem; font-weight: 650; cursor: pointer; }
-      .mobile-tab[aria-pressed="true"] { background: #fff; color: #0f172a; box-shadow: 0 1px 4px rgba(15,23,42,0.12); }
+      .mobile-menu-toggle { grid-area: menu; display: grid; width: 32px; height: 32px; place-items: center; padding: 0; border: 1px solid #475569; border-radius: 9px; background: #1e293b; color: #f8fafc; cursor: pointer; }
+      .mobile-menu:not([hidden]) { position: fixed; z-index: 1300; top: calc(env(safe-area-inset-top, 0px) + 46px); right: 8px; display: grid; width: min(270px, calc(100vw - 16px)); gap: 2px; padding: 7px; border: 1px solid #475569; border-radius: 12px; background: #111d2e; color: #f8fafc; box-shadow: 0 12px 28px #0006; }
+      .mobile-menu a { display: flex; min-height: 40px; align-items: center; padding: 8px 10px; border-radius: 8px; color: inherit; font-size: .84rem; text-decoration: none; }
+      .mobile-menu a:hover { background: #26364a; }
+      .mobile-menu .menu-divider { height: 1px; margin: 3px 4px; background: #334155; }
+      .mobile-tabs { display: flex; flex: 0 0 34px; gap: 4px; padding: 2px 8px; background: #0f1b2b; border-bottom: 1px solid #273449; }
+      .mobile-tab { display: flex; flex: 1 1 0; align-items: center; justify-content: center; gap: 7px; min-height: 30px; padding: 4px 8px; border: 0; border-radius: 8px; background: transparent; color: #cbd5e1; font-size: 0.82rem; font-weight: 650; cursor: pointer; }
+      .mobile-tab[aria-pressed="true"] { background: #29384d; color: #f8fafc; box-shadow: none; }
       .mobile-tab-icon { display: block; width: 18px; height: 18px; flex: 0 0 18px; }
       .desktop-filter-toolbar { display: none; }
-      .mobile-filter-toolbar { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; padding: 8px 12px 4px; background: #fff; }
-      .mobile-search-wrap { position: relative; display: flex; flex: 1 1 auto; align-items: center; min-width: 0; min-height: 42px; padding: 0 10px; border: 1px solid #cbd5e1; border-radius: 10px; background: #f8fafc; color: #64748b; }
+      .mobile-filter-toolbar { display: flex; flex: 0 0 35px; align-items: center; gap: 8px; padding: 2px 12px 3px; background: #0f1b2b; }
+      .mobile-search-wrap { position: relative; display: flex; flex: 1 1 auto; align-items: center; min-width: 0; min-height: 30px; padding: 0 9px; border: 1px solid #475569; border-radius: 9px; background: #111d2e; color: #aebccd; }
       .mobile-search-wrap > span { display: grid; flex: 0 0 18px; place-items: center; width: 18px; height: 40px; margin-right: 7px; font-size: 1rem; line-height: 1; }
-      .mobile-search-input { flex: 1 1 0; width: auto; height: 40px; min-width: 0; margin: 0; padding: 0 30px 0 0; border: 0; border-radius: 0; outline: 0; background: transparent; font-size: 0.82rem; line-height: 1.2; appearance: none; -webkit-appearance: none; }
+      .mobile-search-input { flex: 1 1 0; width: auto; height: 28px; min-width: 0; margin: 0; padding: 4px 28px 4px 0; border: 0; border-radius: 0; outline: 0; background: transparent; color: #f8fafc; font-size: 0.78rem; line-height: 1.2; appearance: none; -webkit-appearance: none; }
+      .mobile-search-input::placeholder { color: #aebccd; opacity: 1; }
       .mobile-search-wrap .search-clear { right: 4px; }
       .mobile-search-wrap:focus-within { border-color: #60a5fa; box-shadow: 0 0 0 3px #bfdbfe; }
-      .mobile-filter-trigger { flex: 0 0 auto; min-height: 42px; padding: 7px 12px; }
-      .mobile-filter-toolbar .share-view-button { flex: 0 0 42px; width: 42px; min-height: 42px; padding: 0; }
+      .mobile-filter-trigger { flex: 0 0 auto; min-height: 30px; padding: 4px 11px; border-color: #475569; border-radius: 9px; background: #1e293b; color: #f8fafc; }
+      .mobile-filter-trigger:hover, .mobile-filter-trigger[aria-expanded="true"] { border-color: #64748b; background: #334155; color: #f8fafc; }
+      .mobile-filter-trigger[aria-expanded="true"] .filter-count { background: #0f766e; color: #f8fafc; }
+      .mobile-filter-toolbar .share-view-button { flex: 0 0 42px; width: 42px; min-height: 30px; padding: 0; border-color: #475569; border-radius: 9px; background: #1e293b; color: #f8fafc; }
       .mobile-filter-toolbar .share-view-label { display: none; }
-      .active-filter-chips:not(:empty) { display: flex; flex: 0 0 auto; gap: 6px; overflow-x: auto; padding: 2px 12px 8px; background: #fff; scrollbar-width: none; }
+      .active-filter-chips:not(:empty) { display: flex; flex: 0 0 auto; gap: 6px; overflow-x: auto; padding: 2px 12px 8px; background: #0f1b2b; scrollbar-width: none; }
       .active-filter-chips:not(:empty)::-webkit-scrollbar { display: none; }
       .filter-backdrop:not([hidden]) { display: block; }
       .filter-panel:not([hidden]) { inset: auto 0 0; width: 100%; max-width: none; max-height: min(86vh, 86dvh); border-right: 0; border-bottom: 0; border-left: 0; border-radius: 18px 18px 0 0; padding-bottom: env(safe-area-inset-bottom); }
@@ -445,7 +455,11 @@
       .event-marker-badge { width: 36px; height: 36px; font-size: 0.61rem; }
       .event-popup { min-width: 175px; }
       .event-popup-days { display: none; }
-      .mobile-info-panel { position: absolute; z-index: 1100; right: 0; bottom: 0; left: 0; display: none; height: 176px; overflow: hidden; padding: 6px 10px; background: #fff; box-shadow: 0 -2px 10px rgba(0,0,0,0.15); }
+      .mobile-info-panel { position: absolute; z-index: 1100; right: 0; bottom: 0; left: 0; display: none; height: min(184px, 27dvh); min-height: 160px; overflow: hidden; padding: 6px 10px; background: #111d2e; color: #e2e8f0; box-shadow: 0 -2px 10px #0005; }
+      .container[data-mobile-view="list"] tr.loipe-row { border-color: #263449; background: #111d2e; color: #e2e8f0; box-shadow: none; }
+      .container[data-mobile-view="list"] tr.loipe-row:hover { background: #172338 !important; color: #f8fafc; }
+      .container[data-mobile-view="list"] tr.loipe-row.selected-row { border-color: #0ea5e9; background: #111d2e !important; color: #f1f5f9; }
+      .container[data-mobile-view="list"] tr.loipe-row.active-highlight { border-color: #ca8a04; background: #3a321b !important; color: #fef3c7; }
       .mobile-info-panel.is-open { display: flex; flex-direction: column; }
       .mobile-info-panel.is-event { height: auto; max-height: min(42vh, 300px); overflow-y: auto; padding: 10px 12px; }
       .mobile-info-panel.is-event .event-popup { width: 100%; min-width: 0; max-width: none; max-height: none; overflow: visible; }
@@ -457,7 +471,23 @@
       .mobile-info-status { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: 2px; font-size: 0.78rem; }
       .mobile-info-status .badge { padding: 2px 6px; font-size: 0.7rem; }
       .mobile-info-details { flex: 0 0 auto; margin: 2px 0; font-size: 0.68rem; line-height: 1.1; }
-      .mobile-info-detail-content { max-height: 3.3em; overflow: hidden; line-height: 1.1; }
+      .mobile-info-detail-content { max-height: 2.4em; overflow: hidden; line-height: 1.1; }
+      .mobile-info-name, .mobile-info-details, .mobile-info-status { color: #e2e8f0; }
+      .mobile-info-favorite { border-color: #334155; background: #1e293b; color: #b6c4d6; }
+      .mobile-info-weather .weather-day-label, .mobile-info-weather .weather-precip { color: #b7c4d5; }
+      .mobile-info-weather .weather-temp { color: #e2e8f0; }
+      .mobile-info-all-details { background: #1e293b; color: #f8fafc; }
+      .map-legend-shell { border-color: #334155; background: rgba(15,23,42,.97); color: #e2e8f0; }
+      .map-legend-shell .legend-title, .map-legend-shell .legend-item strong, .event-legend-title, .event-legend-item { color: #e2e8f0; }
+      .map-legend-shell .event-legend { border-color: #334155; }
+      .map-legend-shell .event-month-mobile-label { color: #e2e8f0; }
+      #locate-btn, #webcam-toggle, #events-toggle { border-color: #475569; background: #1e293b; color: #e2e8f0; }
+      #locate-btn:hover, #webcam-toggle:hover, #events-toggle:hover { background: #334155; }
+      #webcam-toggle[aria-pressed="true"], #events-toggle[aria-pressed="true"] { border-color: #0f766e; background: #0f766e; color: #f0fdfa; }
+      .leaflet-tile { filter: brightness(.64) saturate(.88); }
+      .leaflet-control-attribution { background: rgba(15,23,42,.82) !important; color: #cbd5e1 !important; }
+      .leaflet-control-attribution a { color: #7dd3fc !important; }
+      .site-footer { display: none; }
       .mobile-info-details .details-list { margin: 0; padding-left: 16px; line-height: inherit; }
       .mobile-info-details .details-list li { margin: 0; }
       .mobile-info-weather { display: flex; flex: 0 0 auto; align-items: center; gap: 8px; margin-top: 2px; }
@@ -609,24 +639,26 @@
   <h1><img class="site-logo" src="assets/branding/logo-header.png" width="48" height="48" alt=""> Langlauf-Radar</h1>
   <div class="header-actions">
     <span id="last-run">Lade Daten...</span>
-    <button id="changes-toggle" class="changes-button" type="button" aria-expanded="false" aria-controls="changes-panel">Änderungen</button>
-    <button id="about-toggle" class="about-button" type="button" aria-expanded="false" aria-controls="about-panel">About</button>
+    <a class="header-page-link" href="aenderungen.html" data-preserve-view>Änderungen</a>
+    <a class="header-page-link" href="about.html" data-preserve-view>About</a>
   </div>
-  <a class="support-button" href="https://ko-fi.com/langlauf_radar" target="_blank" rel="noopener noreferrer" aria-label="Langlauf-Radar auf Ko-fi unterstützen (öffnet in neuem Tab)"><svg class="support-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z" fill="currentColor"/></svg>Unterstützen</a>
+  <a class="support-button" href="https://ko-fi.com/langlauf_radar" target="_blank" rel="noopener noreferrer" aria-label="Langlauf-Radar auf Ko-fi unterstützen (öffnet in neuem Tab)"><svg class="support-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z" fill="currentColor"/></svg></a>
+  <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu">☰</button>
 </header>
-
-<section id="about-panel" class="about-panel" aria-label="Über das Langlauf-Radar" hidden>
-  <p>Das Langlauf-Radar bündelt Statusmeldungen, Streckenverläufe und Wetterdaten für Langlaufgebiete. Datenstand und Quelle findest du jeweils beim Gebiet. Fehlt etwas oder ist dir ein Fehler aufgefallen? Du erreichst mich unter <a href="mailto:kontakt@langlauf-radar.de">kontakt@langlauf-radar.de</a>.</p>
-</section>
+<nav id="mobile-menu" class="mobile-menu" aria-label="Menü" hidden>
+  <a href="aenderungen.html" data-preserve-view>Änderungen</a>
+  <a href="about.html" data-preserve-view>About</a>
+  <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">Kartendaten · OpenStreetMap</a>
+  <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Wetterdaten · Open-Meteo (CC BY 4.0)</a>
+  <span class="menu-divider" aria-hidden="true"></span>
+  <a href="impressum.html" data-preserve-view>Impressum</a>
+  <a href="datenschutz.html" data-preserve-view>Datenschutz</a>
+</nav>
 
 <nav class="mobile-tabs" aria-label="Ansicht wählen">
   <button class="mobile-tab" type="button" data-mobile-view="list" aria-pressed="true"><svg class="mobile-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1" fill="currentColor" stroke="none"/></svg><span>Liste</span></button>
   <button class="mobile-tab" type="button" data-mobile-view="map" aria-pressed="false"><svg class="mobile-tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 6-2 6 2 6-2v14l-6 2-6-2-6 2V6Z"/><path d="M9 4v14m6-12v14"/></svg><span>Karte</span></button>
 </nav>
-
-<section id="changes-panel" aria-label="Änderungen zum letzten Check" hidden>
-  <strong>Änderungen zum letzten Check:</strong> <span id="changes-text">Lade...</span>
-</section>
 
 <div class="mobile-filter-toolbar" role="search">
   <div class="mobile-search-wrap">
@@ -761,7 +793,7 @@
         </div>
       </aside>
       <div class="legend">
-        <p class="legend-title">Datenstatus</p>
+        <p class="legend-title">Status</p>
         <div class="legend-item"><span class="dot" style="background:#16a34a;"></span><strong>Langlaufbetrieb möglich</strong></div>
         <div class="legend-item"><span class="dot" style="background:#dc2626;"></span><strong>Geschlossen</strong></div>
         <div class="legend-item"><span class="dot" style="background:#94a3b8;"></span><strong>Kein Saison-Update</strong></div>
@@ -773,8 +805,8 @@
 <footer class="site-footer" aria-label="Quellen und rechtliche Angaben">
   <span>Kartendaten: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a></span>
   <span>Wetterdaten: <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a> (<a href="https://open-meteo.com/en/licence" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>)</span>
-  <a href="rechtliches.html#impressum">Impressum</a>
-  <a href="rechtliches.html#datenschutz">Datenschutz</a>
+  <a href="impressum.html" data-preserve-view>Impressum</a>
+  <a href="datenschutz.html" data-preserve-view>Datenschutz</a>
 </footer>
 
 <div id="webcam-lightbox" class="webcam-lightbox" role="dialog" aria-modal="true" aria-label="Webcam-Bild" hidden>
@@ -786,18 +818,16 @@
 </div>
 
 <script>
-  const aboutToggle = document.getElementById('about-toggle');
-  const aboutPanel = document.getElementById('about-panel');
-  aboutToggle.addEventListener('click', () => {
-    const isExpanded = aboutToggle.getAttribute('aria-expanded') === 'true';
-    aboutToggle.setAttribute('aria-expanded', String(!isExpanded));
-    aboutPanel.hidden = isExpanded;
+  const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  mobileMenuToggle.addEventListener('click', () => {
+    mobileMenu.hidden = !mobileMenu.hidden;
+    mobileMenuToggle.setAttribute('aria-expanded', String(!mobileMenu.hidden));
   });
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && !aboutPanel.hidden) {
-      aboutPanel.hidden = true;
-      aboutToggle.setAttribute('aria-expanded', 'false');
-      aboutToggle.focus();
+  document.addEventListener('click', event => {
+    if (!mobileMenu.hidden && !mobileMenu.contains(event.target) && event.target !== mobileMenuToggle) {
+      mobileMenu.hidden = true;
+      mobileMenuToggle.setAttribute('aria-expanded', 'false');
     }
   });
 
@@ -807,6 +837,11 @@
   document.body.appendChild(leafletScript);
 
   async function initApp() {
+    const restoreViewRequested = new URLSearchParams(window.location.search).get('restoreView') === '1';
+    let restoredAppView = null;
+    if (restoreViewRequested) {
+      try { restoredAppView = JSON.parse(sessionStorage.getItem('langlauf-radar:return-view:v1') || 'null'); } catch { restoredAppView = null; }
+    }
     const cacheBuster = '?t=' + Date.now();
     const fetchJson = async file => {
       const response = await fetch(file + cacheBuster);
@@ -848,9 +883,7 @@
       })));
     } catch (error) {
       const lastRun = document.getElementById('last-run');
-      const changesText = document.getElementById('changes-text');
       if (lastRun) lastRun.textContent = 'Daten konnten nicht geladen werden';
-      if (changesText) changesText.textContent = 'Fehler beim Laden der Regions-, GeoJSON- oder Statusdaten. Bitte später erneut versuchen.';
       console.error('Dashboard-Daten konnten nicht geladen werden:', error);
       return;
     }
@@ -899,13 +932,8 @@
 
     const tbody = document.getElementById('table-body');
     document.getElementById('last-run').textContent = 'Stand: ' + liveData.lastUpdated;
-    document.getElementById('changes-text').textContent = liveData.changesSummary;
-
-    const changesToggle = document.getElementById('changes-toggle');
-    const changesPanel = document.getElementById('changes-panel');
     const locationState = { hasFix: false };
     const map = L.map('map').setView([49.25, 12.35], 7);
-    aboutToggle.addEventListener('click', () => requestAnimationFrame(() => map.invalidateSize()));
     const mapPane = document.querySelector('.map-pane');
     const container = document.querySelector('.container');
     const tablePane = document.querySelector('.table-pane');
@@ -1604,6 +1632,19 @@
       }
     }
     mobileTabs.forEach(tab => tab.addEventListener('click', () => setMobileView(tab.dataset.mobileView)));
+    document.addEventListener('click', event => {
+      const link = event.target.closest('a[data-preserve-view]');
+      if (!link) return;
+      const center = map.getCenter();
+      try {
+        sessionStorage.setItem('langlauf-radar:return-view:v1', JSON.stringify({
+          mobileView: container.dataset.mobileView,
+          center: [center.lat, center.lng],
+          zoom: map.getZoom(),
+          selectedAreaId: mobileInfo.selectedItem?.id || selectedAreaId || null
+        }));
+      } catch {}
+    }, true);
     function refreshMapViewportFilter({ activate = false, immediate = false } = {}) {
       if (activate && window.innerWidth > 768) mapViewportFilterActive = true;
       if (!mapViewportFilterActive) return;
@@ -1647,20 +1688,6 @@
     }, { passive: true });
     map.getContainer().addEventListener('keydown', () => { sharedMapInteracted = true; });
     map.getContainer().addEventListener('wheel', () => { sharedMapInteracted = true; }, { passive: true });
-
-    changesToggle.addEventListener('click', () => {
-      const isExpanded = changesToggle.getAttribute('aria-expanded') === 'true';
-      changesToggle.setAttribute('aria-expanded', String(!isExpanded));
-      changesPanel.hidden = isExpanded;
-      requestAnimationFrame(() => map.invalidateSize());
-    });
-    document.addEventListener('keydown', event => {
-      if (event.key === 'Escape' && !changesPanel.hidden) {
-        changesPanel.hidden = true;
-        changesToggle.setAttribute('aria-expanded', 'false');
-        changesToggle.focus();
-      }
-    });
 
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>'
@@ -2835,6 +2862,25 @@
       } else if (sharedView || sharedBounds || sharedResortId || sharedEventId || mapViewportFilterActive) {
         showSharedResort();
       }
+    } else if (restoredAppView?.center && Number.isFinite(restoredAppView.zoom)) {
+      const restoreMapState = () => {
+        map.setView(restoredAppView.center, restoredAppView.zoom, { animate: false });
+        savedCenter = map.getCenter();
+        savedZoom = map.getZoom();
+        const selected = resortById[restoredAppView.selectedAreaId];
+        if (selected && (window.innerWidth > 768 || restoredAppView.mobileView === 'map')) {
+          loadResortTrails(selected.id);
+          if (window.innerWidth <= 768) mobileInfo.show(selected);
+          else openAccordion(selected, { focusMap: false });
+        }
+      };
+      if (window.innerWidth <= 768 && restoredAppView.mobileView === 'map') {
+        setMobileView('map', { restoreView: false, afterMapShown: restoreMapState });
+      } else {
+        if (window.innerWidth <= 768) setMobileView('list');
+        restoreMapState();
+      }
+      sessionStorage.removeItem('langlauf-radar:return-view:v1');
     }
     sharedUrlInitialized = true;
     map.on('zoomend', () => {
