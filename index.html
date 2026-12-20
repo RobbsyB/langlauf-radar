@@ -437,7 +437,7 @@
       .card-footer-break { display: none; }
       .card-footer .source-link { max-width: 150px; }
       .map-legend-shell { position: absolute; z-index: 1001; bottom: 28px; left: 8px; display: block; width: fit-content; max-width: min(290px, calc(100% - 16px)); max-height: min(40vh, 320px); overflow-y: auto; overscroll-behavior: contain; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 12px; background: rgba(255,255,255,0.98); box-shadow: 0 4px 14px rgba(15,23,42,0.22); }
-      .map-pane.mobile-info-open .map-legend-shell { bottom: 186px; max-height: min(34vh, 280px); }
+      .map-pane.mobile-info-open .map-legend-shell { bottom: var(--mobile-info-panel-offset, 146px); max-height: min(34vh, 280px); }
       .map-pane.mobile-event-info-open .map-legend-shell { bottom: var(--mobile-event-panel-offset, 126px); max-height: min(40vh, 320px); }
       .map-legend-shell .legend, .map-legend-shell .event-legend { position: static; display: block; width: auto; max-width: none; max-height: none; overflow: visible; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; font-size: 0.82rem; }
       .map-legend-shell .legend { margin: 0; }
@@ -455,7 +455,7 @@
       .event-marker-badge { width: 36px; height: 36px; font-size: 0.61rem; }
       .event-popup { min-width: 175px; }
       .event-popup-days { display: none; }
-      .mobile-info-panel { position: absolute; z-index: 1100; right: 0; bottom: 0; left: 0; display: none; height: min(184px, 27dvh); min-height: 160px; overflow: hidden; padding: 6px 10px; background: #111d2e; color: #e2e8f0; box-shadow: 0 -2px 10px #0005; }
+      .mobile-info-panel { position: absolute; z-index: 1100; right: 0; bottom: 0; left: 0; display: none; height: auto; max-height: min(220px, 32dvh); overflow: auto; padding: 6px 10px; background: #111d2e; color: #e2e8f0; box-shadow: 0 -2px 10px #0005; }
       .container[data-mobile-view="list"] tr.loipe-row { border-color: #263449; background: #111d2e; color: #e2e8f0; box-shadow: none; }
       .container[data-mobile-view="list"] tr.loipe-row:hover { background: #172338 !important; color: #f8fafc; }
       .container[data-mobile-view="list"] tr.loipe-row.selected-row { border-color: #0ea5e9; background: #111d2e !important; color: #f1f5f9; }
@@ -470,8 +470,8 @@
       .mobile-info-name { font-size: 0.92rem; }
       .mobile-info-status { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: 2px; font-size: 0.78rem; }
       .mobile-info-status .badge { padding: 2px 6px; font-size: 0.7rem; }
-      .mobile-info-details { flex: 0 0 auto; margin: 2px 0; font-size: 0.68rem; line-height: 1.1; }
-      .mobile-info-detail-content { max-height: 3.3em; overflow: hidden; line-height: 1.1; }
+      .mobile-info-details { flex: 0 0 auto; margin: 2px 0; font-size: 0.74rem; line-height: 1.12; }
+      .mobile-info-detail-content { max-height: 3.5em; overflow: hidden; line-height: 1.12; }
       .mobile-info-name, .mobile-info-details, .mobile-info-status { color: #e2e8f0; }
       .mobile-info-favorite { border-color: #334155; background: #1e293b; color: #b6c4d6; }
       .mobile-info-weather .weather-day-label, .mobile-info-weather .weather-precip { color: #b7c4d5; }
@@ -494,11 +494,11 @@
       .mobile-info-forecast { flex: 1 1 auto; min-width: 0; }
       .mobile-info-weather .weather-days { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
       .mobile-info-weather .weather-day { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); grid-template-rows: auto auto auto; grid-template-areas: "label label" "icon temp" "icon precip"; align-content: center; justify-items: center; column-gap: 2px; row-gap: 0; }
-      .mobile-info-weather .weather-day-label { grid-area: label; min-width: 0; text-align: center; font-size: 0.64rem; line-height: 1; }
-      .mobile-info-weather .weather-icon { grid-area: icon; align-self: center; font-size: 0.82rem; line-height: 1; }
+      .mobile-info-weather .weather-day-label { grid-area: label; min-width: 0; text-align: center; font-size: 0.68rem; line-height: 1; }
+      .mobile-info-weather .weather-icon { grid-area: icon; align-self: center; font-size: 0.88rem; line-height: 1; }
       .mobile-info-weather .weather-temp { grid-area: temp; align-self: end; line-height: 1; }
       .mobile-info-weather .weather-precip { grid-area: precip; align-self: start; line-height: 1; }
-      .mobile-info-weather .weather-temp, .mobile-info-weather .weather-precip { font-size: 0.62rem; }
+      .mobile-info-weather .weather-temp, .mobile-info-weather .weather-precip { font-size: 0.68rem; }
       .mobile-info-weather .mobile-day-label { display: none; }
       .mobile-info-weather .panel-day-label { display: inline; }
       .mobile-info-all-details { flex: 0 0 auto; align-self: center; min-height: 30px; padding: 5px 8px; border: 0; border-radius: 8px; background: var(--brand-navy); color: #fff; font-size: 0.72rem; font-weight: 700; white-space: nowrap; cursor: pointer; }
@@ -615,6 +615,7 @@
       .leaflet-bar a, .leaflet-bar a:hover { border-color: #475569 !important; background: #1e293b !important; color: #f1f5f9 !important; }
       .leaflet-control-zoom.leaflet-bar { display: flex; flex-direction: column; gap: 5px; border: 0 !important; background: transparent !important; box-shadow: none !important; }
       .leaflet-control-zoom a, .leaflet-control-zoom a:hover { display: grid; width: 36px; height: 36px; place-items: center; border: 1px solid #475569 !important; border-radius: 10px !important; background: #1e293b !important; color: #f1f5f9 !important; line-height: 34px; }
+      .leaflet-control-zoom a svg { display: block; width: 18px; height: 18px; pointer-events: none; }
       .leaflet-control-zoom a:hover { background: #334155 !important; }
       .leaflet-control-attribution { background: rgba(15,23,42,0.82) !important; color: #cbd5e1 !important; }
       .leaflet-control-attribution a { color: #7dd3fc !important; }
@@ -939,6 +940,10 @@
     document.getElementById('last-run').textContent = 'Stand: ' + liveData.lastUpdated;
     const locationState = { hasFix: false };
     const map = L.map('map').setView([49.25, 12.35], 7);
+    const zoomInButton = map.getContainer().querySelector('.leaflet-control-zoom-in');
+    const zoomOutButton = map.getContainer().querySelector('.leaflet-control-zoom-out');
+    if (zoomInButton) zoomInButton.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
+    if (zoomOutButton) zoomOutButton.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>';
     const mapPane = document.querySelector('.map-pane');
     const container = document.querySelector('.container');
     const tablePane = document.querySelector('.table-pane');
@@ -1540,6 +1545,7 @@
         mobileInfoPanel.innerHTML = buildMobileInfoPanel(item, favoriteToggleMarkup(item, 'mobile-info-favorite'));
         mobileInfoPanel.classList.add('is-open');
         mapPane.classList.add('mobile-info-open');
+        requestAnimationFrame(positionLegendAboveInfoPanel);
         mobileInfoPanel.querySelector('[data-favorite-toggle]')?.addEventListener('click', event => {
           event.stopPropagation();
           toggleFavorite(item.id);
@@ -1593,6 +1599,7 @@
         mobileInfoPanel.classList.remove('is-open');
         mapPane.classList.remove('mobile-info-open');
         mapPane.classList.remove('mobile-event-info-open');
+        mapPane.style.removeProperty('--mobile-info-panel-offset');
         mapPane.style.removeProperty('--mobile-event-panel-offset');
       }
     };
@@ -1601,7 +1608,13 @@
       const panelHeight = mobileInfoPanel.getBoundingClientRect().height;
       mapPane.style.setProperty('--mobile-event-panel-offset', `${Math.ceil(panelHeight + 10)}px`);
     }
+    function positionLegendAboveInfoPanel() {
+      if (!mapPane.classList.contains('mobile-info-open') || mapPane.classList.contains('mobile-event-info-open')) return;
+      const panelHeight = mobileInfoPanel.getBoundingClientRect().height;
+      mapPane.style.setProperty('--mobile-info-panel-offset', `${Math.ceil(panelHeight + 10)}px`);
+    }
     window.addEventListener('resize', positionLegendAboveEventPanel);
+    window.addEventListener('resize', positionLegendAboveInfoPanel);
     function setMobileView(view, options = {}) {
       container.dataset.mobileView = view;
       mobileTabs.forEach(tab => tab.setAttribute('aria-pressed', String(tab.dataset.mobileView === view)));
