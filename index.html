@@ -236,6 +236,7 @@
     .weather-days { display: flex; gap: 4px; width: 100%; }
     .weather-day { display: flex; flex: 1 1 0; min-width: 0; flex-direction: column; align-items: center; gap: 2px; text-align: center; }
     .weather-day-label, .weather-precip { color: #64748b; font-size: 0.72rem; }
+    .weather-cache-note { display: block; margin-top: 3px; color: #64748b; font-size: 0.66rem; }
     .mobile-day-label { display: none; }
     .panel-day-label { display: none; }
     .weather-icon { font-size: 1.05rem; line-height: 1.2; }
@@ -562,6 +563,7 @@
       .webcam-lightbox-link:hover, .nav-link:hover { background: #164e4a; }
       .webcam-page-link:hover { color: #a5f3fc; }
       .weather-day-label, .weather-precip, .snowfall-note { color: #94a3b8; }
+      .weather-cache-note { color: #94a3b8; }
       .card-footer-cell { border-color: #29374a !important; }
       .nav-link { color: #5eead4; }
       .legend, .event-legend { border-color: #334155; background: rgba(15,23,42,0.96); color: #e2e8f0; }
@@ -2959,80 +2961,158 @@
     return null;
   }
 
-  function loadLiveWeather(items, markers, mobileInfo) {
-    if (!items.length) return;
-    if (items.length > 100) {
-      for (let start = 0; start < items.length; start += 100) {
-        loadLiveWeather(items.slice(start, start + 100), markers, mobileInfo);
+  const WEATHER_CACHE_PREFIX = 'langlauf-radar:weather:v1:';
+  const WEATHER_CACHE_FRESH_MS = 60 * 60 * 1000;
+  const WEATHER_CACHE_STALE_MS = 24 * 60 * 60 * 1000;
+  const WEATHER_RETRY_KEY = 'langlauf-radar:weather:retry-after:v1';
+
+  function getCachedWeather(item) {
+    try {
+      const entry = JSON.parse(localStorage.getItem(WEATHER_CACHE_PREFIX + item.id) || 'null');
+      const ageMs = Date.now() - Number(entry?.savedAt);
+      if (!entry || entry.latitude !== item.lat || entry.longitude !== item.lng ||
+          !Number.isFinite(ageMs) || ageMs < 0 || ageMs > WEATHER_CACHE_STALE_MS || !entry.data) return null;
+      return { data: entry.data, savedAt: entry.savedAt, ageMs };
+    } catch {
+      return null;
+    }
+  }
+
+  function cacheWeather(item, data) {
+    try {
+      localStorage.setItem(WEATHER_CACHE_PREFIX + item.id, JSON.stringify({
+        latitude: item.lat,
+        longitude: item.lng,
+        savedAt: Date.now(),
+        data
+      }));
+    } catch {}
+  }
+
+  function getWeatherRetryUntil() {
+    try {
+      return Number(localStorage.getItem(WEATHER_RETRY_KEY)) || 0;
+    } catch {
+      return 0;
+    }
+  }
+
+  function setWeatherRetryUntil(timestamp) {
+    try { localStorage.setItem(WEATHER_RETRY_KEY, String(timestamp)); } catch {}
+  }
+
+  function renderLiveWeather(items, data, mobileInfo, cachedAt = null) {
+    const results = Array.isArray(data) ? data : [data];
+    items.forEach((item, index) => {
+      const weather = results[index];
+      const todayCell = document.getElementById('weather-today-' + item.id);
+      const fullCell = document.getElementById('weather-full-' + item.id);
+      if (!weather || weather.error || !weather.daily || !Array.isArray(weather.daily.time) || weather.daily.time.length < 4) {
+        item.liveWeatherHtml = 'Live-Wetter nicht verfügbar';
+        if (todayCell) {
+          todayCell.textContent = '–';
+          todayCell.removeAttribute('title');
+        }
+        if (fullCell) fullCell.textContent = 'Live-Wetter nicht verfügbar';
+        mobileInfo.refresh(item);
+        return;
       }
-      return;
+
+      const daily = weather.daily;
+      const daysMarkup = daily.time.slice(0, 4).map((date, dayIndex) => {
+        const min = formatTemperature(daily.temperature_2m_min?.[dayIndex]);
+        const max = formatTemperature(daily.temperature_2m_max?.[dayIndex]);
+        const precipitation = formatMillimeters(daily.precipitation_sum?.[dayIndex]);
+        const label = dayLabel(date, dayIndex);
+        const mobileLabel = dayIndex === 2 ? 'Übermorgen' : label;
+        return `<div class="weather-day"><strong class="weather-day-label"><span class="desktop-day-label">${label}</span><span class="mobile-day-label">${mobileLabel}</span><span class="panel-day-label">${label}</span></strong><span class="weather-icon" aria-hidden="true">${weatherIcon(daily.weather_code?.[dayIndex])}</span><span class="weather-temp">${min} / ${max}</span><small class="weather-precip">${precipitation} mm</small></div>`;
+      });
+      const cacheTime = cachedAt ? new Date(cachedAt).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' }) : '';
+      const cacheNote = cachedAt ? `<small class="weather-cache-note">Zwischengespeichert · ${cacheTime} Uhr</small>` : '';
+      const markup = `<div class="weather-days">${daysMarkup.join('')}</div>${cacheNote}`;
+      const todayMin = formatTemperature(daily.temperature_2m_min?.[0]);
+      const todayMax = formatTemperature(daily.temperature_2m_max?.[0]);
+      const todayMarkup = `<span class="today-weather-content" aria-label="Heute ${todayMin} bis ${todayMax}"><span class="today-weather-icon" aria-hidden="true">${weatherIcon(daily.weather_code?.[0])}</span> <span class="today-weather-range">${todayMin}/${todayMax}</span></span>`;
+
+      item.liveWeatherHtml = markup;
+      if (todayCell) {
+        todayCell.innerHTML = todayMarkup;
+        if (cachedAt) todayCell.title = `Zwischengespeicherte Wetterdaten vom ${cacheTime} Uhr`;
+        else todayCell.removeAttribute('title');
+      }
+      if (fullCell) fullCell.innerHTML = markup;
+      mobileInfo.refresh(item);
+    });
+  }
+
+  function setWeatherUnavailable(item, mobileInfo) {
+    item.liveWeatherHtml = 'Live-Wetter nicht verfügbar';
+    const todayCell = document.getElementById('weather-today-' + item.id);
+    const fullCell = document.getElementById('weather-full-' + item.id);
+    if (todayCell) {
+      todayCell.textContent = '–';
+      todayCell.removeAttribute('title');
+    }
+    if (fullCell) fullCell.textContent = 'Live-Wetter nicht verfügbar';
+    mobileInfo.refresh(item);
+  }
+
+  function loadLiveWeather(items, markers, mobileInfo) {
+    if (!items.length) return Promise.resolve();
+    if (items.length > 100) {
+      const chunks = [];
+      for (let start = 0; start < items.length; start += 100) chunks.push(items.slice(start, start + 100));
+      return chunks.reduce((pending, chunk) => pending.then(() => loadLiveWeather(chunk, markers, mobileInfo)), Promise.resolve());
+    }
+
+    const itemsToFetch = [];
+    items.forEach(item => {
+      const cached = getCachedWeather(item);
+      if (cached && cached.ageMs <= WEATHER_CACHE_FRESH_MS) {
+        renderLiveWeather([item], [cached.data], mobileInfo);
+      } else {
+        itemsToFetch.push(item);
+        if (cached) renderLiveWeather([item], [cached.data], mobileInfo, cached.savedAt);
+      }
+    });
+    if (!itemsToFetch.length) return Promise.resolve();
+    if (getWeatherRetryUntil() > Date.now()) {
+      itemsToFetch.forEach(item => { if (!getCachedWeather(item)) setWeatherUnavailable(item, mobileInfo); });
+      return Promise.resolve();
     }
 
     const params = new URLSearchParams({
-      latitude: items.map(item => item.lat).join(','),
-      longitude: items.map(item => item.lng).join(','),
+      latitude: itemsToFetch.map(item => item.lat).join(','),
+      longitude: itemsToFetch.map(item => item.lng).join(','),
       daily: 'weather_code,temperature_2m_min,temperature_2m_max,precipitation_sum',
       timezone: 'Europe/Berlin',
       forecast_days: '4'
     });
     const url = `https://api.open-meteo.com/v1/forecast?${params.toString()}`;
 
-    fetch(url, { cache: 'no-store' })
+    return fetch(url)
       .then(response => {
-        if (!response.ok) throw new Error(`Open-Meteo HTTP ${response.status}`);
+        if (!response.ok) {
+          if (response.status === 429) setWeatherRetryUntil(Date.now() + 10 * 60 * 1000);
+          throw new Error(`Open-Meteo HTTP ${response.status}`);
+        }
         return response.json();
       })
       .then(data => {
         const results = Array.isArray(data) ? data : [data];
-        items.forEach((item, index) => {
+        itemsToFetch.forEach((item, index) => {
           const weather = results[index];
-          const todayCell = document.getElementById('weather-today-' + item.id);
-          const fullCell = document.getElementById('weather-full-' + item.id);
-          if (!weather || weather.error || !weather.daily) {
-            item.liveWeatherHtml = 'Live-Wetter nicht verfügbar';
-            if (todayCell) todayCell.textContent = '–';
-            if (fullCell) fullCell.textContent = 'Live-Wetter nicht verfügbar';
-            mobileInfo.refresh(item);
-            return;
-          }
-
-          const daily = weather.daily;
-          if (!Array.isArray(daily.time) || daily.time.length < 4) {
-            item.liveWeatherHtml = 'Live-Wetter nicht verfügbar';
-            if (todayCell) todayCell.textContent = '–';
-            if (fullCell) fullCell.textContent = 'Live-Wetter nicht verfügbar';
-            mobileInfo.refresh(item);
-            return;
-          }
-
-          const daysMarkup = daily.time.slice(0, 4).map((date, dayIndex) => {
-            const min = formatTemperature(daily.temperature_2m_min?.[dayIndex]);
-            const max = formatTemperature(daily.temperature_2m_max?.[dayIndex]);
-            const precipitation = formatMillimeters(daily.precipitation_sum?.[dayIndex]);
-            const label = dayLabel(date, dayIndex);
-            const mobileLabel = dayIndex === 2 ? 'Übermorgen' : label;
-            return `<div class="weather-day"><strong class="weather-day-label"><span class="desktop-day-label">${label}</span><span class="mobile-day-label">${mobileLabel}</span><span class="panel-day-label">${label}</span></strong><span class="weather-icon" aria-hidden="true">${weatherIcon(daily.weather_code?.[dayIndex])}</span><span class="weather-temp">${min} / ${max}</span><small class="weather-precip">${precipitation} mm</small></div>`;
-          });
-          const markup = `<div class="weather-days">${daysMarkup.join('')}</div>`;
-          const todayMin = formatTemperature(daily.temperature_2m_min?.[0]);
-          const todayMax = formatTemperature(daily.temperature_2m_max?.[0]);
-          const todayMarkup = `<span class="today-weather-content" aria-label="Heute ${todayMin} bis ${todayMax}"><span class="today-weather-icon" aria-hidden="true">${weatherIcon(daily.weather_code?.[0])}</span> <span class="today-weather-range">${todayMin}/${todayMax}</span></span>`;
-
-          item.liveWeatherHtml = markup;
-          if (todayCell) todayCell.innerHTML = todayMarkup;
-          if (fullCell) fullCell.innerHTML = markup;
-          mobileInfo.refresh(item);
+          if (weather && !weather.error && Array.isArray(weather.daily?.time) && weather.daily.time.length >= 4) cacheWeather(item, weather);
         });
+        try { localStorage.removeItem(WEATHER_RETRY_KEY); } catch {}
+        renderLiveWeather(itemsToFetch, data, mobileInfo);
       })
       .catch(error => {
         console.error('Open-Meteo Wetter-API Fehler:', error);
-        items.forEach(item => {
-          item.liveWeatherHtml = 'Live-Wetter nicht verfügbar';
-          const todayCell = document.getElementById('weather-today-' + item.id);
-          const fullCell = document.getElementById('weather-full-' + item.id);
-          if (todayCell) todayCell.textContent = '–';
-          if (fullCell) fullCell.textContent = 'Live-Wetter nicht verfügbar';
-          mobileInfo.refresh(item);
+        itemsToFetch.forEach(item => {
+          const cached = getCachedWeather(item);
+          if (cached) renderLiveWeather([item], [cached.data], mobileInfo, cached.savedAt);
+          else setWeatherUnavailable(item, mobileInfo);
         });
       });
   }
