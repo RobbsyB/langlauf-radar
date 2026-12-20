@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "19.12.2026, 19:08 Uhr",
-  "changesSummary": "Andorra: alle vier lokalen Langlaufloipen bei Naturland geschlossen. Spanien: Lles und Aransa mit geöffneter Einstiegszone; Llanos del Hospital mit 0 offenen Pisten gemeldet.",
+  "lastUpdated": "20.12.2026, 11:00 Uhr",
+  "changesSummary": "Status für 10 Loipengebiete in der Schweiz und Österreich aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -451,7 +451,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "18 von 25 Ramsauer Loipen geöffnet.",
+      "details": "19 von 25 Loipen geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -461,8 +461,8 @@
       "sourceName": "Ramsau Loipenbericht",
       "sourceUrl": "https://www.schladming-dachstein.at/de/aktivitaeten/langlaufen/geoeffnete-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:33:01Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:33 Uhr"
+      "checkedAt": "2026-12-20T09:41:52Z",
+      "checkedAtDisplay": "Geprüft: 20.12.2026, 10:41 Uhr"
     },
     {
       "id": "achensee",
@@ -517,7 +517,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "St. Johann: fünf Loipen geöffnet und zwei teilweise geöffnet; Oberndorf: fünf geschlossen; Kirchdorf: drei geöffnet, eine geschlossen; Erpfendorf: eine geöffnet, eine geschlossen.",
+      "details": "St. Johann mit geöffneten und teilweise geöffneten Loipen; Oberndorf fünf Loipen gesperrt; Kirchdorf und Erpfendorf jeweils mit offenen und gesperrten Loipen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -527,8 +527,8 @@
       "sourceName": "St. Johann Loipen",
       "sourceUrl": "https://www.kitzbueheler-alpen.com/de/stjo/aktuelles/loipen-status.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T10:59:26Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 11:59 Uhr"
+      "checkedAt": "2026-12-20T09:41:52Z",
+      "checkedAtDisplay": "Geprüft: 20.12.2026, 10:41 Uhr"
     },
     {
       "id": "pillerseetal",
@@ -539,7 +539,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Hochfilzen (5), St. Ulrich (6) und St. Jakob (2) mit geöffneten Routen; Fieberbrunn mit fünf geöffneten, einer teilweise geöffneten und einer gesperrten Route; Waidrings fünf gelistete Routen gesperrt.",
+      "details": "Hochfilzen, St. Ulrich und St. Jakob mit geöffneten Loipen; Fieberbrunn teilweise geöffnet und teilweise gesperrt; Waidring fünf Loipen gesperrt.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -549,8 +549,8 @@
       "sourceName": "Pillerseetal Loipen",
       "sourceUrl": "https://www.kitzbueheler-alpen.com/de/pital/aktuelles/loipen-status.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:00:38Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:00 Uhr"
+      "checkedAt": "2026-12-20T09:41:52Z",
+      "checkedAtDisplay": "Geprüft: 20.12.2026, 10:41 Uhr"
     },
     {
       "id": "niederthai",
@@ -979,7 +979,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "St. Moritz/Celerina/Pontresina/Samedan/Bever: 26,2/97,9 km klassisch, 28,4/96 km skating; 23/47 bzw. 25/48 Strecken offen.",
+      "details": "St. Moritz/Celerina/Pontresina/Samedan/Bever: 37,3/97,9 km klassisch und 44,3/96 km skating; 28/47 bzw. 30/48 Strecken offen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -989,8 +989,8 @@
       "sourceName": "Engadin",
       "sourceUrl": "https://www.engadin.ch/de/berichte/schneesportberichte?tab=trails",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T13:28:00Z",
-      "checkedAtDisplay": "Geprüft: 19.12.2026, 14:28 Uhr"
+      "checkedAt": "2026-12-20T09:48:39Z",
+      "checkedAtDisplay": "Geprüft: 20.12.2026, 10:48 Uhr"
     },
     {
       "id": "davos-klosters",
@@ -1001,7 +1001,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Davos: klassisch 79,4/79,4 km, skating 56,6/56,6 km offen. Klosters: klassisch und skating je 23,6/28,5 km offen.",
+      "details": "Davos: klassisch 79,4/79,4 km und skating 56,6/56,6 km offen. Klosters: klassisch und skating je 23,6/28,5 km offen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1011,8 +1011,8 @@
       "sourceName": "Davos Livebericht",
       "sourceUrl": "https://www.davos.ch/entdecken/berge-in-davos-klosters/wintersportbericht/anlagen-und-pistenbericht?tab=crossCountry",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T13:28:00Z",
-      "checkedAtDisplay": "Geprüft: 19.12.2026, 14:28 Uhr"
+      "checkedAt": "2026-12-20T09:48:39Z",
+      "checkedAtDisplay": "Geprüft: 20.12.2026, 10:48 Uhr"
     },
     {
       "id": "nordisches-zentrum-goms",
@@ -1023,18 +1023,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "89,4/103,2 km präpariert, Berichtstand 19.12.2026 09:00. Offene Verbindungen umfassen H03 Ulrichen–Nordisches Zentrum und H05 Geschinen–Münster; Trainingsloipen sind teilweise geschlossen.",
-      "updated": "19.12.2026, 09:00 Uhr",
-      "updatedDisplay": "19.12.2026, 09:00 Uhr",
-      "updatedCompact": "19.12., 09:00",
-      "freshnessLabel": "Tier 1 · heute 09:00 Uhr",
+      "details": "Loipe Goms: 37/40 Routen offen; einzelne Trainingsloipen sind nicht geöffnet.",
+      "updated": "20.12.2026, 10:32 Uhr",
+      "updatedDisplay": "20.12.2026, 10:32 Uhr",
+      "updatedCompact": "20.12..2026, 10:32",
+      "freshnessLabel": "Tier 1 · heute 10:32 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Goms",
       "sourceUrl": "https://www.goms.ch/wintersportbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T13:28:00Z",
-      "checkedAtDisplay": "Geprüft: 19.12.2026, 14:28 Uhr"
+      "checkedAt": "2026-12-20T09:48:39Z",
+      "checkedAtDisplay": "Geprüft: 20.12.2026, 10:48 Uhr"
     },
     {
       "id": "biathlon-arena-lenzerheide",
@@ -1067,18 +1067,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "4/20 Stil-Loipen offen; klassisch und skating je 2/10; Lötschbergloipe und Nachtloipe Lötschberg jeweils 1,5/1,8 km offen; Zustand gut.",
-      "updated": "19.12.2026, 09:55 Uhr",
-      "updatedDisplay": "19.12.2026, 09:55 Uhr",
-      "updatedCompact": "19.12., 09:55",
-      "freshnessLabel": "Tier 1 · heute 09:55 Uhr",
+      "details": "4/20 Stil-Loipen offen; klassisch und skating je 2/10. Sunnbüel-Höhenloipe und Lötschbergloipe offen; Zustand gut.",
+      "updated": "20.12.2026, 09:00 Uhr",
+      "updatedDisplay": "20.12.2026, 09:00 Uhr",
+      "updatedCompact": "20.12..2026, 09:00",
+      "freshnessLabel": "Tier 1 · heute 09:00 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "11.12.2026",
       "sourceName": "Kandersteg",
       "sourceUrl": "https://www.infosnow.ch/~apgmontagne/?id=394&tab=web-wi&cat=1",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T14:03:00Z",
-      "checkedAtDisplay": "Geprüft: 19.12.2026, 15:03 Uhr"
+      "checkedAt": "2026-12-20T09:48:39Z",
+      "checkedAtDisplay": "Geprüft: 20.12.2026, 10:48 Uhr"
     },
     {
       "id": "gstaad-saanenland",
@@ -1089,7 +1089,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Turbach-Mittelloipe 3,5/3,5 km und Reusch-Loipe 1,2/3,1 km offen; Sparenmoos 3-, 10- und 16-km-Runden sowie Fuchsland offen; weitere lokal gelistete Routen geschlossen.",
+      "details": "Turbach-Mittelloipe 3,5/3,5 km und Reusch-Loipe 1,2/3,1 km offen; weitere lokal gelistete Routen geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1099,8 +1099,8 @@
       "sourceName": "Gstaad",
       "sourceUrl": "https://www.gstaad.ch/winter/erleben-geniessen/langlauf/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T14:11:00Z",
-      "checkedAtDisplay": "Geprüft: 19.12.2026, 15:11 Uhr"
+      "checkedAt": "2026-12-20T09:48:39Z",
+      "checkedAtDisplay": "Geprüft: 20.12.2026, 10:48 Uhr"
     },
     {
       "id": "lenk-im-simmental",
@@ -1111,18 +1111,18 @@
       "ampel": "orange",
       "sourceTier": 2,
       "status": "Teilweise geöffnet",
-      "details": "6,3/35,9 km skating offen. Höhenloipen Hasler kurz/lang (1,8 und 4,1 km) offen; Talboden Lenk–Simmenfälle nur 0,4/18 km, Talboden Richtung Zweisimmen geschlossen.",
-      "updated": "19.12.2026, 13:44 Uhr",
-      "updatedDisplay": "19.12.2026, 13:44 Uhr",
-      "updatedCompact": "19.12., 13:44",
-      "freshnessLabel": "Tier 2 · Update 13:44 Uhr",
+      "details": "6,3/35,9 km klassisch und skating offen. Höhenloipen Hasler kurz/lang (1,8 und 4,1 km) offen; Talboden Lenk–Simmenfälle 0,4/18 km, Talboden Richtung Zweisimmen geschlossen.",
+      "updated": "20.12.2026, 10:33 Uhr",
+      "updatedDisplay": "20.12.2026, 10:33 Uhr",
+      "updatedCompact": "20.12..2026, 10:33",
+      "freshnessLabel": "Tier 2 · Bericht 10:33 Uhr",
       "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "MySwitzerland",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/lenk-im-simmental-94/#langlauf",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T13:28:00Z",
-      "checkedAtDisplay": "Geprüft: 19.12.2026, 14:28 Uhr"
+      "checkedAt": "2026-12-20T09:48:39Z",
+      "checkedAtDisplay": "Geprüft: 20.12.2026, 10:48 Uhr"
     },
     {
       "id": "realp-andermatt",
@@ -2497,18 +2497,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle 23 im aktuellen Bericht gelisteten Loipen ausdrücklich geschlossen; darunter Walchsee, Kössen, Schwendt, Ewigkeitswies, Griesenau und Kaiserwinklloipe.",
-      "updated": "19.12.2026, 12:00 Uhr",
-      "updatedDisplay": "19.12.2026, 12:00 Uhr",
-      "updatedCompact": "19.12., 12:00",
-      "freshnessLabel": "Tier 1 · heute 12:00 Uhr",
+      "details": "Alle 23 im aktuellen Bericht gelisteten Loipen ausdrücklich geschlossen; darunter Walchsee, Kössen, Schwendt und Kaiserwinklloipe.",
+      "updated": "20.12.2026, 10:35 Uhr",
+      "updatedDisplay": "20.12.2026, 10:35 Uhr",
+      "updatedCompact": "20.12..2026, 10:35",
+      "freshnessLabel": "Tier 1 · heute 10:35 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Kaiserwinkl",
       "sourceUrl": "https://www.kaiserwinkl.com/de/langlaufen-tirol/geoeffnete-loipen.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:01:14Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:01 Uhr"
+      "checkedAt": "2026-12-20T09:41:52Z",
+      "checkedAtDisplay": "Geprüft: 20.12.2026, 10:41 Uhr"
     },
     {
       "id": "altenmarkt-zauchensee",
