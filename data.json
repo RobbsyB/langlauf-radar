@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "20.12.2026, 13:13 Uhr",
-  "changesSummary": "Italienische und ostbayerische Statusmeldungen aktualisiert; Plätzwiese geschlossen, Železná Ruda gespurt.",
+  "lastUpdated": "20.12.2026, 13:24 Uhr",
+  "changesSummary": "Tschechische, Alpen- und Seefelder Loipen aktualisiert; mehrere Teilgebiete geöffnet, weitere Einträge ohne aktuelle Meldung.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -341,18 +341,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Stadionrunde klein: 0,7/0,7 km gespurt; Zustand laut Bericht ausgezeichnet; weitere 7 Strecken gelistet mit 0,0 km präparierter Distanz.",
-      "updated": "19.12.2026, 09:18 Uhr",
-      "updatedDisplay": "19.12.2026, 09:18 Uhr",
-      "updatedCompact": "19.12., 09:18",
-      "freshnessLabel": "Tier 1 · heute 09:18 Uhr",
+      "details": "Stadionrunde klein 0,7/0,7 km geöffnet; die übrigen sieben gelisteten Routen mit 0 offenen Kilometern.",
+      "updated": "20.12.2026, 09:21 Uhr",
+      "updatedDisplay": "Update: 20.12.2026, 09:21 Uhr",
+      "updatedCompact": "20.12.2026, 09:21",
+      "freshnessLabel": "Aktuell",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Berchtesgaden",
       "sourceUrl": "https://www.berchtesgaden.de/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T10:39:00Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 11:39 Uhr"
+      "checkedAt": "2026-12-20T12:19:09Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:19 Uhr"
     },
     {
       "id": "isnyer-skistadion",
@@ -363,18 +363,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Langlaufstadion: Waldloipe (2,0 km) gespurt, klassisch und skating, Zustand gut; zuletzt gespurt 19.12.2026 um 06:00 Uhr.",
-      "updated": "19.12.2026, 06:00 Uhr",
-      "updatedDisplay": "19.12.2026, 06:00 Uhr",
-      "updatedCompact": "19.12., 06:00",
-      "freshnessLabel": "Tier 1 · heute 06:00 Uhr",
+      "details": "Waldloipe 2 km klassisch und skating gespurt, Zustand gut; zuletzt gespurt am 19.12.2026 um 06:00 Uhr.",
+      "updated": "20.12.2026",
+      "updatedDisplay": "Update: 20.12.2026",
+      "updatedCompact": "20.12.",
+      "freshnessLabel": "Aktuell",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Isny Loipenbericht",
       "sourceUrl": "https://www.isny.de/freizeit-urlaub/wintersport/schneehoehen-loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T17:35:26Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 18:35 Uhr"
+      "checkedAt": "2026-12-20T12:19:09Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:19 Uhr"
     },
     {
       "id": "graswangtal-ettal-oberammergau",
@@ -385,18 +385,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Kunstschneeloipe an der Ettaler Mühle (0,6 km) klassisch und skating geöffnet; TourInfra meldet 1 von 11 Loipen offen; letzte Änderung 17.12.2026 um 23:08 Uhr.",
-      "updated": "17.12.2026, 23:08 Uhr",
-      "updatedDisplay": "17.12.2026, 23:08 Uhr",
-      "updatedCompact": "17.12., 23:08",
-      "freshnessLabel": "Tier 1 · gestern 23:08 Uhr",
+      "details": "Kunstschneeloipe an der Ettaler Mühle 0,6/0,6 km klassisch und skating geöffnet; im Gebietseintrag sind 1 von 11 Loipen offen.",
+      "updated": "19.12.2026, 07:59 Uhr",
+      "updatedDisplay": "Update: 19.12.2026, 07:59 Uhr",
+      "updatedCompact": "19.12., 07:59",
+      "freshnessLabel": "Aktuell",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "TourInfra Ammergau",
       "sourceUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-18T12:39:00Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 13:39 Uhr"
+      "checkedAt": "2026-12-20T12:19:09Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:19 Uhr"
     },
     {
       "id": "bad-hindelang",
@@ -429,18 +429,18 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "7 Loipen vollständig geöffnet; B1 Mösern teilgeöffnet (1,91/5,80 km); B9 Triendlsäge und C5 Kaserwald geschlossen.",
+      "details": "8 von 10 Anlagen geöffnet; Seekirchl, Nachtloipe, Torfstich, Wildmoos See, Seewald, Wildmoos und Kirchwald vollständig offen; B1 Mösern teilweise (1,91/5,80 km).",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
-      "lastSnowfall": "14.12.2026",
+      "lastSnowfall": "",
       "sourceName": "Loipenbericht Seefeld",
       "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T10:55:50Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 11:55 Uhr"
+      "checkedAt": "2026-12-20T12:22:40Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:22 Uhr"
     },
     {
       "id": "leutasch",
@@ -1939,7 +1939,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise gespurt",
-      "details": "Moravskoslezské Beskydy: 69,9 von 209,2 km in den letzten 7 Tagen gespurt; zuletzt vor 21 h präpariert.",
+      "details": "60,3/209,2 km innerhalb der letzten 7 Tage präpariert; letzte Bearbeitung vor 1 Tag; örtlich nasse oder sulzige Spur gemeldet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1949,8 +1949,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://www.bilestopy.com/?lang=cs",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:46:16Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:46 Uhr"
+      "checkedAt": "2026-12-20T12:15:27Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:15 Uhr"
     },
     {
       "id": "kvilda",
@@ -1961,7 +1961,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise gespurt",
-      "details": "Kvilda: 21,8 von 31,6 km in den letzten 7 Tagen gespurt; zuletzt vor 20 h präpariert. Spurbedingung laut Wetterabschätzung sulzig.",
+      "details": "23 km für Kvilda gemeldet; letzte Bearbeitung vor 21 Stunden; Spur bei 4 °C sulzig.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1971,8 +1971,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://www.bilestopy.com/?lang=cs",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:46:16Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:46 Uhr"
+      "checkedAt": "2026-12-20T12:15:27Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:15 Uhr"
     },
     {
       "id": "jizerska-magistrala",
@@ -1983,7 +1983,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise gespurt",
-      "details": "Jizerské hory: 165,7 von 322,7 km in den letzten 7 Tagen gespurt; zuletzt vor 28 min bearbeitet.",
+      "details": "158,2/322,7 km gemeldet; letzte Bearbeitung vor 13 Minuten.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1993,8 +1993,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://www.bilestopy.com/?lang=cs",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:46:16Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:46 Uhr"
+      "checkedAt": "2026-12-20T12:15:27Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:15 Uhr"
     },
     {
       "id": "jesenicka-magistrala",
@@ -2005,7 +2005,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise gespurt",
-      "details": "Hrubý Jeseník: 61,1 von 247,9 km in den letzten 7 Tagen gespurt; zuletzt vor 6 h präpariert.",
+      "details": "53,2/247,9 km gemeldet; letzte Bearbeitung vor 3 Stunden.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2015,8 +2015,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://www.bilestopy.com/?lang=cs",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:46:16Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:46 Uhr"
+      "checkedAt": "2026-12-20T12:15:27Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:15 Uhr"
     },
     {
       "id": "krkonosska-magistrala",
@@ -2027,7 +2027,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise gespurt",
-      "details": "Krkonoše: 386,2 von 671,7 km in den letzten 7 Tagen gespurt; zuletzt vor 15 min präpariert.",
+      "details": "369,1/671,7 km gemeldet; letzte Bearbeitung vor 17 Minuten.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2037,8 +2037,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://www.bilestopy.com/?lang=cs",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:46:16Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:46 Uhr"
+      "checkedAt": "2026-12-20T12:15:27Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:15 Uhr"
     },
     {
       "id": "valberg",
