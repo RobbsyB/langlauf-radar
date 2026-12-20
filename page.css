@@ -1,0 +1,44 @@
+:root {
+  color-scheme: dark;
+  --page-bg: #0c1625;
+  --page-surface: #111d2e;
+  --page-border: #334155;
+  --page-text: #e2e8f0;
+  --page-muted: #aebccd;
+  --page-link: #67d4e8;
+}
+* { box-sizing: border-box; }
+body {
+  max-width: 860px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 32px 22px 56px;
+  background: var(--page-bg);
+  color: var(--page-text);
+  font: 16px/1.65 system-ui, sans-serif;
+}
+a { color: var(--page-link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 3px solid #93c5fd; outline-offset: 3px; border-radius: 4px; }
+h1 { margin: 0 0 12px; font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.2; }
+h2 { margin: 1.7rem 0 .45rem; font-size: 1.15rem; }
+h3 { margin: 1.25rem 0 .35rem; font-size: 1rem; }
+p { margin: .55rem 0; }
+code { color: #b7dcf3; }
+.page-brand { margin: 0 0 7px; color: var(--page-muted); font-size: .78rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.page-content { padding: clamp(20px, 5vw, 38px); border: 1px solid var(--page-border); border-radius: 16px; background: var(--page-surface); box-shadow: 0 12px 32px #0003; }
+.page-intro { margin: 0 0 22px; color: var(--page-muted); }
+.page-close { position: fixed; top: max(14px, env(safe-area-inset-top)); right: max(14px, env(safe-area-inset-right)); z-index: 10; display: grid; width: 42px; height: 42px; place-items: center; border: 1px solid #475569; border-radius: 50%; background: #1e293b; color: #f8fafc; }
+.page-close svg { width: 18px; height: 18px; }
+.page-close:hover { background: #334155; text-decoration: none; }
+.page-nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+.page-nav a { padding: 6px 10px; border: 1px solid var(--page-border); border-radius: 8px; background: #18253a; }
+.page-meta { color: var(--page-muted); font-size: .84rem; }
+.page-status { min-height: 1.5em; color: var(--page-muted); }
+section { scroll-margin-top: 20px; }
+hr { margin: 28px 0; border: 0; border-top: 1px solid var(--page-border); }
+@media (max-width: 520px) {
+  body { padding: 16px 12px 36px; }
+  .page-content { margin-top: 48px; padding: 20px 16px; border-radius: 13px; }
+  .page-close { top: max(10px, env(safe-area-inset-top)); right: 12px; }
+}
