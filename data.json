@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "20.12.2026, 11:34 Uhr",
-  "changesSummary": "10 Gebiete geprüft: acht Status aktualisiert, zwei Schweizer Gebiete ohne aktuellen Saisonbericht als unbekannt geführt.",
+  "lastUpdated": "20.12.2026, 11:39 Uhr",
+  "changesSummary": "10 Gebiete geprüft: acht deutsche und zwei weitere Status in Österreich und Italien aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -576,25 +576,25 @@
     },
     {
       "id": "galtuer-paznaun",
-      "availability": "open",
+      "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 27,
       "ampel": "green",
       "sourceTier": 1,
-      "status": "Geöffnet",
-      "details": "Die angezeigte Loipenliste führt die Strecken als geöffnet; zuletzt aktualisiert 19.12.2026, 17:05 Uhr.",
-      "updated": "19.12.2026, 17:05 Uhr",
-      "updatedDisplay": "19.12.2026, 17:05 Uhr",
-      "updatedCompact": "19.12., 17:05",
-      "freshnessLabel": "Tier 1 · heute 17:05 Uhr",
+      "status": "Teilweise geöffnet",
+      "details": "Loipen in Galtür, Ischgl, Mathon, Tschafein und Wirl geöffnet; Loipen am Silvretta-Stausee und Madlenerhaus geschlossen.",
+      "updated": "20.12.2026, 10:35 Uhr",
+      "updatedDisplay": "Update: 20.12.2026, 10:35 Uhr",
+      "updatedCompact": "20.12.2026, 10:35",
+      "freshnessLabel": "Tier 1 · heute 10:35 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Galtür Loipenstatus",
       "sourceUrl": "https://www.galtuer.com/de/winter/skigebiet-silvapark/geoeffnete-anlagen?type=cross-country",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T16:06:54Z",
-      "checkedAtDisplay": "Geprüft: 19.12.2026, 17:06 Uhr"
+      "checkedAt": "2026-12-20T09:41:52Z",
+      "checkedAtDisplay": "Geprüft: 20.12.2026, 10:41 Uhr"
     },
     {
       "id": "obertilliach",
@@ -1521,7 +1521,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "13 Innichen Sessellift Haunold–Toblach (Wald) (3,2/3,2 km) und Fisloipe Nathalie (5,2/5,2 km) geöffnet; Toblacher Stadionrunde (1,4 km) geschlossen.",
+      "details": "4,4 km von 17,3 km geöffnet; Loipe 11A Gemärk – Nordic Arena ist im Kartendetail Toblach zugeordnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1531,8 +1531,8 @@
       "sourceName": "Dolomiti NordicSki",
       "sourceUrl": "https://www.dolomitinordicski.com/de/loipen?region=6",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:37:00Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:37 Uhr"
+      "checkedAt": "2026-12-20T10:28:00Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 11:28 Uhr"
     },
     {
       "id": "gsiesertal",
@@ -2269,18 +2269,16 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle 12 gelisteten Loipen geschlossen; Schneehöhe 0 cm; technische Beschneiung reicht noch nicht zum Präparieren.",
+      "details": "0 cm Schneehöhe; laut Loipenverein reicht die Schneemenge nicht zum Präparieren einer Loipe.",
       "updated": "06.12.2026, 10:22 Uhr",
-      "updatedDisplay": "06.12.2026, 10:22 Uhr",
-      "updatedCompact": "06.12., 10:22",
-      "freshnessLabel": "Tier 1 · älter als 48 h",
+      "updatedDisplay": "Update: 06.12.2026, 10:22 Uhr",
+      "updatedCompact": "06.12.2026, 10:22",
+      "freshnessLabel": "Älter als 48 Stunden",
       "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "Loipenverein FDS",
       "sourceUrl": "https://www.freudenstadt-loipen.de/",
-      "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:17:13Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:17 Uhr"
+      "webcamUrl": ""
     },
     {
       "id": "hochhaedrich",
