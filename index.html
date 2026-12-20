@@ -259,7 +259,6 @@
     .map-viewport-filter:hover { background: #dbeafe; }
     .map-viewport-filter:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
     .map-viewport-filter:not([hidden]) { display: inline-flex; }
-    .map-viewport-filter-clear { font-size: 1rem; line-height: 1; }
     .desktop-search-control { display: flex; align-items: center; gap: 8px; min-width: 0; }
     .search-input-wrap { position: relative; flex: 0 1 auto; min-width: 0; }
     .search-clear { position: absolute; top: 50%; right: 6px; z-index: 1; display: grid; place-items: center; width: 26px; height: 26px; padding: 0; transform: translateY(-50%); border: 0; border-radius: 50%; background: transparent; color: #64748b; font: inherit; font-size: 1.15rem; line-height: 1; cursor: pointer; }
@@ -706,7 +705,7 @@
           Filter <span id="desktop-filter-count" class="filter-count" hidden>0</span>
         </button>
         <button id="map-viewport-filter" class="map-viewport-filter" type="button" hidden aria-label="Kartenausschnittsfilter aufheben">
-          Im Kartenausschnitt <span id="map-viewport-filter-count">0</span><span class="map-viewport-filter-clear" aria-hidden="true">×</span>
+          Im Kartenausschnitt <span id="map-viewport-filter-count">0</span>
         </button>
         <button class="share-view-button" type="button" data-share-view aria-label="Ansicht teilen" title="Ansicht teilen" style="margin-left:8px"><svg class="share-view-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg><span class="share-view-label">Ansicht teilen</span></button>
       </div>
