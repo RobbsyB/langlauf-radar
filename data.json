@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "20.12.2026, 14:05 Uhr",
-  "changesSummary": "Zehn Gebiete geprüft: Naturland La Rabassa geschlossen; neun Gebiete ohne bestätigten aktuellen Loipenstatus.",
+  "lastUpdated": "20.12.2026, 14:15 Uhr",
+  "changesSummary": "Zehn Gebiete geprüft: Les Saisies geöffnet; für neun Gebiete liegt kein belastbarer datierter Saisonstatus vor.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -2092,19 +2092,19 @@
       "displayOrder": 96,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Offen",
-      "details": "Offizielle Seite bestätigt den Betrieb des Loipengebiets 2026/27: geöffnet seit 11.11.; Erweiterung 28.11.; Einstieg Lachat seit 19.12. offen.",
+      "status": "Geöffnet",
+      "details": "Domaine nordique geöffnet seit 11.11.2026 dank Snowfarming; Eingang Les Saisies seit 28.11.2026 geöffnet; Eingang Lachat seit 19.12.2026 geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "Officiel Les Saisies",
+      "sourceName": "Les Saisies",
       "sourceUrl": "https://www.lessaisies.com/une-fois-sur-place/les-saisies-sous-la-neige/ski-de-fond/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T14:25:41Z",
-      "checkedAtDisplay": "Geprüft: 19.12.2026, 15:25 Uhr"
+      "checkedAt": "2026-12-20T13:15:32Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 14:15 Uhr"
     },
     {
       "id": "les-contamines-montjoie",
