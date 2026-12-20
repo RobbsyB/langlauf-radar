@@ -252,6 +252,7 @@
     .legend-item { display: flex; align-items: center; gap: 5px; margin: 5px 0; white-space: nowrap; }
     .legend-item strong { font-weight: 600; }
     .leaflet-tooltip.resort-name-label { max-width: 190px; padding: 3px 7px; border: 1px solid rgba(148,163,184,0.7); border-radius: 6px; background: rgba(255,255,255,0.96); color: #1e293b; box-shadow: 0 1px 5px rgba(15,23,42,0.22); font-size: 11px; font-weight: 500; line-height: 1.25; text-align: center; white-space: normal; pointer-events: none; }
+    .leaflet-tooltip-top.resort-name-label { margin-top: 0; }
     .leaflet-tooltip.resort-name-label::before { display: none; }
     .leaflet-container.show-resort-labels .leaflet-tooltip.resort-marker-tooltip { display: none !important; }
     .dot { height: 16px; width: 16px; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 0 1px #cbd5e1; display: inline-block; margin-right: 0; }
@@ -1500,6 +1501,11 @@
     }
     function setResortMarkerRadius(item, radius) {
       markers[item.id]?.setRadius(radius);
+      const label = resortNameLabels[item.id];
+      if (label) {
+        label.options.offset = L.point(0, -(radius + 3));
+        if (map.hasLayer(label)) label.update();
+      }
     }
     function pinSelectedArea(item, flyTo = false) {
       if (selectedEventId) {
@@ -2695,7 +2701,7 @@
       resortNameLabels[item.id] = L.tooltip({
         permanent: true,
         direction: 'top',
-        offset: [0, 0],
+        offset: L.point(0, -(item.markerRadius + 3)),
         opacity: 0.98,
         className: 'resort-name-label',
         interactive: false
