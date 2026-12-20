@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "20.12.2026, 13:24 Uhr",
-  "changesSummary": "Tschechische, Alpen- und Seefelder Loipen aktualisiert; mehrere Teilgebiete geöffnet, weitere Einträge ohne aktuelle Meldung.",
+  "lastUpdated": "20.12.2026, 13:32 Uhr",
+  "changesSummary": "Zehn weitere österreichische Gebiete geprüft: acht teilweise geöffnet, Mösern und Altenmarkt-Zauchensee geschlossen.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -451,18 +451,18 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "7 von 20 Anlagen geöffnet; A6 Alpenbad teilgeöffnet (3,17/5,00 km); mehrere weitere lokale Strecken geschlossen.",
+      "details": "7 von 20 Anlagen geöffnet; Snowfarmingloipe, Obern, Alpenbad, Gasse, Unterleutasch und Waldloipe Alpenbad vollständig offen; Weidach 2,48/2,50 km.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
-      "lastSnowfall": "14.12.2026",
+      "lastSnowfall": "",
       "sourceName": "Loipenbericht Seefeld",
-      "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html#leutasch",
+      "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T10:55:50Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 11:55 Uhr"
+      "checkedAt": "2026-12-20T12:22:40Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:22 Uhr"
     },
     {
       "id": "ramsau-am-dachstein",
@@ -495,18 +495,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "4 von 24 Loipen geöffnet; Achenkirch: Unterautal 2/2 km; Pertisau: Übungsloipe 1,5/1,5 km, Falzthurn-Gramai 14/14 km und Pletzach-Gern 10/10 km; die übrigen 20 Loipen sind geschlossen.",
-      "updated": "19.12.2026, 11:46 Uhr",
-      "updatedDisplay": "19.12.2026, 11:46 Uhr",
-      "updatedCompact": "19.12., 11:46",
-      "freshnessLabel": "Tier 1 · heute 11:46 Uhr",
+      "details": "3 von 24 Loipen offen: A2 Unterautal 2/2 km; P3 Falzthurn-Gramai 4,5/14 km und P4 Pletzach-Gern 3,5/10 km (teils eisig).",
+      "updated": "20.12.2026, 13:16 Uhr",
+      "updatedDisplay": "Update: 20.12.2026, 13:16 Uhr",
+      "updatedCompact": "20.12., 13:16",
+      "freshnessLabel": "Tier 1 · heute 13:16 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Achensee",
       "sourceUrl": "https://www.achensee.com/de/live/schneebericht/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T10:57:06Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 11:57 Uhr"
+      "checkedAt": "2026-12-20T12:31:00Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:31 Uhr"
     },
     {
       "id": "tannheimer-tal",
@@ -517,7 +517,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "4 von 29 Loipen offen; Skating 3/21 Loipen und 4,0/105,1 km, Klassisch 3/20 und 4,0/100,1 km; jeweils 3 Loipen Top, weitere als geschlossen ausgewiesen.",
+      "details": "3 von 20 klassischen bzw. 3 von 24 Skating-Loipen mit 4,0 km als offen markiert; restliche Strecken geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -527,8 +527,8 @@
       "sourceName": "Tannheimer Loipen",
       "sourceUrl": "https://www.tannheimertal.com/de/erleben/winter/langlaufen/geoeffnete-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T10:57:06Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 11:57 Uhr"
+      "checkedAt": "2026-12-20T12:31:00Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:31 Uhr"
     },
     {
       "id": "koasalauf-st-johann-tirol",
@@ -583,7 +583,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "6,6 von 14,3 km geöffnet; Biathlonloipe (1,1 km), Lehenloipe (0,7 km), Sonnenplateauloipe (3,0 km) und Tellerboden Nachtloipe (1,8 km) offen; Horlachtal-, Tauferberg- und Matauloipe geschlossen.",
+      "details": "Umhausen–Niederthai: 6,6 von 14,3 km geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -593,8 +593,8 @@
       "sourceName": "Ötztal",
       "sourceUrl": "https://www.oetztal.com/de/live-infos/loipenstatus",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:33:01Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:33 Uhr"
+      "checkedAt": "2026-12-20T12:31:00Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:31 Uhr"
     },
     {
       "id": "galtuer-paznaun",
@@ -627,18 +627,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "4 von 10 Obertilliacher Loipen geöffnet; Aufwärmrunde und Schwalenrunde geöffnet, sechs weitere Loipen geschlossen.",
-      "updated": "19.12.2026, 10:01 Uhr",
-      "updatedDisplay": "19.12.2026, 10:01 Uhr",
-      "updatedCompact": "19.12., :01 U",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "details": "4 von 10 örtlichen Loipen offen (Aufwärmrunde, Biathlonzentrum/Wettkampfloipe, Langlauf- und Biathlonzentrum Osttirol, Schwalenrunde); 6 geschlossen.",
+      "updated": "20.12.2026, 12:38 Uhr",
+      "updatedDisplay": "Update: 20.12.2026, 12:38 Uhr",
+      "updatedCompact": "20.12., 12:38",
+      "freshnessLabel": "Tier 1 · heute 12:38 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Osttirol Loipen",
       "sourceUrl": "https://www.osttirol.com/aktiv-outdoor/langlaufen-und-biathlon/alle-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:33:01Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:33 Uhr"
+      "checkedAt": "2026-12-20T12:31:00Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:31 Uhr"
     },
     {
       "id": "virgental",
@@ -649,18 +649,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "2 von 11 Virgental-Loipen geöffnet; neun Loipen geschlossen.",
-      "updated": "19.12.2026, 10:01 Uhr",
-      "updatedDisplay": "19.12.2026, 10:01 Uhr",
-      "updatedCompact": "19.12., :01 U",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "details": "2 von 11 Loipen in Prägraten/Virgen offen: Unterfeldloipe und Blusenrunde in Prägraten; die übrigen 9 gelisteten Loipen geschlossen.",
+      "updated": "20.12.2026, 12:38 Uhr",
+      "updatedDisplay": "Update: 20.12.2026, 12:38 Uhr",
+      "updatedCompact": "20.12., 12:38",
+      "freshnessLabel": "Tier 1 · heute 12:38 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Osttirol Loipen",
       "sourceUrl": "https://www.osttirol.com/aktiv-outdoor/langlaufen-und-biathlon/alle-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:33:01Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:33 Uhr"
+      "checkedAt": "2026-12-20T12:31:00Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:31 Uhr"
     },
     {
       "id": "saalfelden-leogang",
@@ -670,19 +670,19 @@
       "displayOrder": 31,
       "ampel": "orange",
       "sourceTier": 2,
-      "status": "Teilweise geöffnet",
-      "details": "Grießen Loipe (7,6/7,6 km) und Ritzensee Runde (1,4/1,4 km) geöffnet; Nachtloipe teilweise gespurt (0,5/1,7 km); übrige Loipen ohne Statusangabe.",
+      "status": "Teilweise geöffnet / gespurt",
+      "details": "Bergfex-Bericht 18.12.2026, 08:00: Grießen Loipe 7,6/7,6 km und Ritzensee Runde 1,4/1,4 km klassisch und skating gespurt/gut; Nachtloipe 0,5/1,7 km.",
       "updated": "18.12.2026, 08:00 Uhr",
-      "updatedDisplay": "18.12.2026, 08:00 Uhr",
+      "updatedDisplay": "Update: 18.12.2026, 08:00 Uhr",
       "updatedCompact": "18.12., 08:00",
-      "freshnessLabel": "Tier 2 · 18.12.2026, 08:00 Uhr",
+      "freshnessLabel": "Tier 2 · Bericht 18.12.2026",
       "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "Bergfex",
       "sourceUrl": "https://www.bergfex.at/salzburg/langlaufen/saalfelden/loipen/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:09:14Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:09 Uhr"
+      "checkedAt": "2026-12-20T12:31:00Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:31 Uhr"
     },
     {
       "id": "sportgastein",
@@ -979,7 +979,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Gschnitztalloipe teilweise geöffnet: 9,1 von 30,9 km. Übungsloipe Trins (5 km), Rundloipe Schmirn Toldern (6 km) und Skatingloipe Schmirn Toldern (3,3 km) geschlossen.",
+      "details": "Gschnitztalloipe teilweise geöffnet: 9,1 von 30,9 km. Übungsloipe Trins geschlossen; kein Berichtszeitpunkt sichtbar.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -989,8 +989,8 @@
       "sourceName": "Wipptal Loipenkarte",
       "sourceUrl": "https://maps.wipptal.at/v2/de/gdi_winter/2d/-1/category/10/47.10434473059122/11.44814935173332/18367/-1/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:33:01Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:33 Uhr"
+      "checkedAt": "2026-12-20T12:31:00Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:31 Uhr"
     },
     {
       "id": "engadin-st-moritz",
@@ -2509,7 +2509,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle 5 lokalen Loipen in Altenmarkt-Zauchensee geschlossen.",
+      "details": "Alle 5 Loipen: Ortsloipe Altenmarkt, Tauernloipe Altenmarkt, Zauchenseeloipe, Übungsloipe Altenmarkt und Thermenloipe als geschlossen ausgewiesen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2519,8 +2519,8 @@
       "sourceName": "Altenmarkt-Zauchensee",
       "sourceUrl": "https://www.altenmarkt-zauchensee.at/de/aktivitaeten/langlaufloipen.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T11:33:01Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 12:33 Uhr"
+      "checkedAt": "2026-12-20T12:31:00Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:31 Uhr"
     },
     {
       "id": "moesern-buchen-scharnitz-reith",
@@ -2531,18 +2531,18 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle 10 Loipen im Abschnitt geschlossen: A11 Bodenalm, A12 Scharnitz, A13 Scharnitz Klassik, B6 Interalpen Zubringer Ost, B8 Interalpen Zubringer West, B10 Möserer See, B12 Mösern Ortszentrum, B13 Lottensee–Möserer See, C6 Buchen und C11 Lottensee.",
+      "details": "0 offene Loipen im eigenen Gebietseintrag; alle 10 Loipen sind geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
-      "lastSnowfall": "14.12.2026",
+      "lastSnowfall": "",
       "sourceName": "Loipenbericht Seefeld",
       "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T10:55:50Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 11:55 Uhr"
+      "checkedAt": "2026-12-20T12:22:40Z",
+      "checkedAtDisplay": "Geprüft 20.12.2026, 13:22 Uhr"
     },
     {
       "id": "murtalloipe-zederhaus",
