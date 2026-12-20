@@ -25,3 +25,11 @@ Die Karte soll verfügbare Präparierungsangaben visuell darstellen, zum Beispie
 ## Mehrsprachige Oberfläche
 
 Die Website soll neben Deutsch auch Englisch, Italienisch und Französisch anbieten. Die gewählte Sprache soll für Navigation, Filter, Meldungen und Hinweise einheitlich gelten.
+
+## Strava-Verbindung
+
+Eine optionale Strava-Verbindung könnte eigene Langlaufaktivitäten oder ausgewählte Strecken auf der Karte sichtbar machen. Vor einer Umsetzung sind Umfang, benötigte Kontoberechtigungen und Datenschutzverhalten festzulegen.
+
+## Karten-Overlays
+
+Umschaltbare Kartenebenen könnten Wetterinformationen, Niederschlag und Heatmaps ergänzen. Für jede Ebene sollen Datenquelle und Aktualisierungsstand sichtbar sein; die Bedienung soll auch auf Smartphones übersichtlich bleiben.
