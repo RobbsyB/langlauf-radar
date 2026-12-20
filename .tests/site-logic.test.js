@@ -1,0 +1,55 @@
+'use strict';
+
+const assert = require('node:assert/strict');
+const { test } = require('node:test');
+const { berlinDateKey, eventDateKey, matchesResortFilters, parseFavoriteIds, parseSharedView, toggleFavorite } = require('../scripts/site-logic.js');
+
+test('resort filters combine search, region, status and feature choices', () => {
+  const item = {
+    id: 'bretterschachten', name: 'Bretterschachten', regionName: 'Bayerischer Wald',
+    regionId: 'bayerischer-wald', availability: 'open', freshnessClass: 'freshness-current', webcams: [{ id: 'cam' }]
+  };
+  const filters = {
+    query: 'BAYERISCHER', regionId: 'bayerischer-wald', availability: new Set(['open']),
+    freshness: new Set(['freshness-current']), favoritesOnly: true, trailsOnly: true, webcamsOnly: true
+  };
+
+  assert.equal(matchesResortFilters(item, filters, new Set([item.id]), new Set([item.id])), true);
+  assert.equal(matchesResortFilters(item, { ...filters, regionId: 'erzgebirge' }, new Set([item.id]), new Set([item.id])), false);
+  assert.equal(matchesResortFilters(item, filters, new Set(), new Set([item.id])), false);
+  assert.equal(matchesResortFilters(item, filters, new Set([item.id]), new Set()), false);
+  assert.equal(matchesResortFilters({ ...item, webcams: [] }, filters, new Set([item.id]), new Set([item.id])), false);
+});
+
+test('favorite storage keeps only known string IDs and rejects malformed JSON', () => {
+  const knownIds = new Set(['bretterschachten', 'bodenmais']);
+  assert.deepEqual(parseFavoriteIds('["bretterschachten", "unknown", 3]', knownIds), new Set(['bretterschachten']));
+  assert.deepEqual(parseFavoriteIds('null', knownIds), new Set());
+  assert.throws(() => parseFavoriteIds('{bad json', knownIds), SyntaxError);
+});
+
+test('toggling a favorite adds it once and removes it on the next toggle', () => {
+  const ids = new Set();
+  assert.equal(toggleFavorite(ids, 'bretterschachten'), true);
+  assert.equal(toggleFavorite(ids, 'bretterschachten'), false);
+  assert.deepEqual(ids, new Set());
+});
+
+test('shared map view accepts valid coordinates and rejects out-of-range values', () => {
+  assert.deepEqual(parseSharedView('48.123,11.456,10'), { latitude: 48.123, longitude: 11.456, zoom: 10 });
+  for (const invalid of ['91,11,10', '48,181,10', '48,11,21', '48,11,10,extra', '48,11']) {
+    assert.equal(parseSharedView(invalid), null, invalid);
+  }
+});
+
+test('event dates use explicit date fields and reject impossible dates', () => {
+  assert.equal(eventDateKey({ startDate: '2027-01-03T10:00:00+01:00' }, 'startDate'), '2027-01-03');
+  assert.equal(eventDateKey({ startsAt: '2027-01-04T10:00:00+01:00' }, 'endDate'), '2027-01-04');
+  assert.equal(eventDateKey({ startDate: '2027-02-30' }, 'startDate'), '');
+  assert.equal(eventDateKey({ startDate: 'unknown' }, 'startDate'), '');
+});
+
+test('event day keys use the Europe/Berlin calendar date across UTC midnight', () => {
+  assert.equal(berlinDateKey('2026-03-29T22:30:00Z'), '2026-03-30');
+  assert.equal(berlinDateKey('2026-10-25T22:30:00Z'), '2026-10-25');
+});
