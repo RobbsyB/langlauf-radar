@@ -251,6 +251,9 @@
     .legend-title { margin: 0 0 8px; font-size: 0.88rem; font-weight: 700; }
     .legend-item { display: flex; align-items: center; gap: 5px; margin: 5px 0; white-space: nowrap; }
     .legend-item strong { font-weight: 600; }
+    .leaflet-tooltip.resort-name-label { max-width: 190px; padding: 3px 7px; border: 1px solid rgba(148,163,184,0.7); border-radius: 6px; background: rgba(255,255,255,0.96); color: #1e293b; box-shadow: 0 1px 5px rgba(15,23,42,0.22); font-size: 11px; font-weight: 650; line-height: 1.25; text-align: center; white-space: normal; pointer-events: none; }
+    .leaflet-tooltip.resort-name-label::before { display: none; }
+    .leaflet-container.show-resort-labels .leaflet-tooltip.resort-marker-tooltip { display: none !important; }
     .dot { height: 16px; width: 16px; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 0 1px #cbd5e1; display: inline-block; margin-right: 0; }
     .loipe-row[hidden] { display: none !important; }
     .floodlit-trail { filter: drop-shadow(0 0 4px #fde047); }
@@ -621,6 +624,7 @@
       .leaflet-control-attribution a { color: #7dd3fc !important; }
       .leaflet-container { background: #0b1220; }
       .leaflet-tile-pane { filter: brightness(.76) contrast(1.08) saturate(.95); }
+      .leaflet-tooltip.resort-name-label { border-color: #475569; background: rgba(15,23,42,0.96); color: #f1f5f9; box-shadow: 0 1px 6px rgba(0,0,0,0.45); }
       .leaflet-popup-content-wrapper, .leaflet-popup-tip { background: #111c2d; color: #e2e8f0; }
       .leaflet-popup-content { color: #e2e8f0; }
       .leaflet-popup-close-button { color: #cbd5e1 !important; }
@@ -1022,6 +1026,7 @@
       event.preventDefault();
     });
     const markers = {};
+    const resortNameLabels = {};
     const rows = {};
     const detailRows = {};
     const webcamMarkers = [];
@@ -1470,6 +1475,18 @@
       resortTrailLayers.forEach(layer => layer.setStyle({ weight: map.getZoom() >= 13 ? 3.5 : 2 }));
       if (visible && !map.hasLayer(trailLayerGroup)) trailLayerGroup.addTo(map);
       else if (!visible && map.hasLayer(trailLayerGroup)) map.removeLayer(trailLayerGroup);
+    }
+    function updateResortNameLabelVisibility() {
+      const zoomedIn = map.getZoom() >= 11;
+      map.getContainer().classList.toggle('show-resort-labels', zoomedIn);
+      const bounds = map.getBounds();
+      merged.forEach(item => {
+        const label = resortNameLabels[item.id];
+        if (!label) return;
+        const visible = zoomedIn && visibleResortIds.has(item.id) && bounds.contains([item.lat, item.lng]);
+        if (visible && !map.hasLayer(label)) label.addTo(map);
+        else if (!visible && map.hasLayer(label)) map.removeLayer(label);
+      });
     }
     function clearSelectedArea() {
       const previousId = selectedAreaId;
@@ -2382,6 +2399,7 @@
         else if (!regionVisible && map.hasLayer(layer)) map.removeLayer(layer);
       });
       updateTrailLayerVisibility();
+      updateResortNameLabelVisibility();
       updateWebcamLayerVisibility();
       updateFilterCounts(listVisibleItems);
       filterEmptyState.hidden = listVisibleItems.length > 0;
@@ -2674,6 +2692,14 @@
         opacity: 0.95,
         className: 'resort-marker-tooltip'
       });
+      resortNameLabels[item.id] = L.tooltip({
+        permanent: true,
+        direction: 'top',
+        offset: [0, -13],
+        opacity: 0.98,
+        className: 'resort-name-label',
+        interactive: false
+      }).setLatLng([item.lat, item.lng]).setContent(escapeHtml(item.name));
 
       markers[item.id] = marker;
       (Array.isArray(item.webcams) ? item.webcams : []).forEach((webcam, index) => addWebcamMarker(item, webcam, index));
@@ -2903,6 +2929,7 @@
     sharedUrlInitialized = true;
     map.on('zoomend', () => {
       updateTrailLayerVisibility();
+      updateResortNameLabelVisibility();
       updateWebcamLayerVisibility();
       if (map.getZoom() < 11) return;
       const bounds = map.getBounds();
@@ -2911,7 +2938,10 @@
         if (marker && map.hasLayer(marker) && bounds.contains(marker.getLatLng())) loadResortTrails(item.id);
       });
     });
-    map.on('moveend', updateWebcamLayerVisibility);
+    map.on('moveend', () => {
+      updateWebcamLayerVisibility();
+      updateResortNameLabelVisibility();
+    });
     if (map.getZoom() >= 11) map.fire('zoomend');
     updateWebcamLayerVisibility();
     loadLiveWeather(merged, markers, mobileInfo);
