@@ -642,6 +642,35 @@
       .container[data-mobile-view="list"] .favorite-toggle[aria-pressed="true"] { color: #facc15; }
       .container[data-mobile-view="list"] .weather-today { color: #f1f5f9; }
     }
+    .site-info-dialog { width: min(840px, calc(100vw - 32px)); height: min(86vh, 900px); max-width: none; max-height: calc(100vh - 32px); margin: auto; padding: 0; overflow: hidden; border: 1px solid #cbd5e1; border-radius: 16px; background: #fff; color: #1e293b; box-shadow: 0 18px 60px rgba(15,23,42,0.32); }
+    .site-info-dialog[open] { display: flex; flex-direction: column; }
+    .site-info-dialog::backdrop { background: rgba(15,23,42,0.68); backdrop-filter: blur(2px); }
+    .site-info-dialog-topbar { display: flex; flex: 0 0 auto; align-items: center; justify-content: space-between; gap: 16px; min-height: 58px; padding: 8px 14px 8px 20px; background: var(--brand-navy); color: #fff; font-size: 0.92rem; font-weight: 700; }
+    .site-info-dialog-close { display: grid; flex: 0 0 42px; width: 42px; height: 42px; place-items: center; padding: 0; border: 1px solid #64748b; border-radius: 50%; background: #1e293b; color: #f8fafc; cursor: pointer; }
+    .site-info-dialog-close:hover { background: #334155; }
+    .site-info-dialog-close:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
+    .site-info-dialog-close svg { display: block; width: 18px; height: 18px; }
+    .site-info-dialog-body { flex: 1 1 auto; min-height: 0; overflow: auto; overscroll-behavior: contain; padding: clamp(22px, 5vw, 42px); }
+    .site-info-dialog-body .page-content { max-width: 760px; margin: 0 auto; padding: 0; border: 0; border-radius: 0; background: transparent; color: inherit; box-shadow: none; }
+    .site-info-dialog-body .page-brand { margin: 0 0 7px; color: #64748b; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+    .site-info-dialog-body h1 { margin: 0 0 14px; font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.2; }
+    .site-info-dialog-body h2 { margin: 1.7rem 0 0.45rem; font-size: 1.15rem; }
+    .site-info-dialog-body h3 { margin: 1.25rem 0 0.35rem; font-size: 1rem; }
+    .site-info-dialog-body p { margin: 0.55rem 0; line-height: 1.65; }
+    .site-info-dialog-body .page-intro, .site-info-dialog-body .page-meta { color: #64748b; }
+    .site-info-dialog-body .page-status { min-height: 1.5em; color: #334155; }
+    .site-info-dialog-body a { color: var(--brand-action); }
+    .site-info-dialog-loading, .site-info-dialog-error { margin: 0; color: #475569; }
+    @media (max-width: 600px) {
+      .site-info-dialog { width: 100vw; height: 100vh; height: 100dvh; max-height: 100vh; max-height: 100dvh; margin: 0; border: 0; border-radius: 0; }
+      .site-info-dialog-topbar { min-height: calc(56px + env(safe-area-inset-top)); padding: max(8px, env(safe-area-inset-top)) 14px 8px 18px; }
+      .site-info-dialog-body { padding: 24px 18px max(28px, env(safe-area-inset-bottom)); }
+    }
+    @media (prefers-color-scheme: dark) {
+      .site-info-dialog { border-color: #334155; background: #111c2d; color: #e2e8f0; }
+      .site-info-dialog-body .page-brand, .site-info-dialog-body .page-intro, .site-info-dialog-body .page-meta { color: #94a3b8; }
+      .site-info-dialog-body .page-status, .site-info-dialog-loading, .site-info-dialog-error { color: #cbd5e1; }
+    }
   </style>
   <script data-goatcounter="https://robbsyb.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -821,6 +850,16 @@
   <a href="datenschutz.html" data-preserve-view>Datenschutz</a>
 </footer>
 
+<dialog id="site-info-dialog" class="site-info-dialog" aria-label="Seiteninformation">
+  <div class="site-info-dialog-topbar">
+    <span>Langlauf-Radar</span>
+    <button id="site-info-dialog-close" class="site-info-dialog-close" type="button" aria-label="Fenster schließen">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 4.5l11 11m0-11l-11 11" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div id="site-info-dialog-content" class="site-info-dialog-body" aria-live="polite"></div>
+</dialog>
+
 <div id="webcam-lightbox" class="webcam-lightbox" role="dialog" aria-modal="true" aria-label="Webcam-Bild" hidden>
   <div class="webcam-lightbox-dialog">
     <button class="webcam-lightbox-close" type="button" aria-label="Webcam-Bild schließen"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 4.5l11 11m0-11l-11 11" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"/></svg></button>
@@ -844,6 +883,126 @@
     }
   });
 
+  const siteInfoDialog = document.getElementById('site-info-dialog');
+  const siteInfoDialogContent = document.getElementById('site-info-dialog-content');
+  const siteInfoDialogClose = document.getElementById('site-info-dialog-close');
+  const siteInfoPageFiles = new Set(['aenderungen.html', 'about.html', 'impressum.html', 'datenschutz.html']);
+  let siteInfoLiveData = null;
+  let siteInfoRequestController = null;
+  let siteInfoReturnFocus = null;
+  let siteInfoHistoryEntry = false;
+  function closeSiteInfoDialog({ fromHistory = false } = {}) {
+    if (!siteInfoDialog.open) return;
+    siteInfoRequestController?.abort();
+    const shouldReturnInHistory = siteInfoHistoryEntry && !fromHistory;
+    siteInfoHistoryEntry = false;
+    siteInfoDialog.close();
+    if (siteInfoReturnFocus?.isConnected) requestAnimationFrame(() => siteInfoReturnFocus.focus());
+    if (shouldReturnInHistory) {
+      window.history.back();
+    }
+  }
+  async function openSiteInfoPage(fileName, trigger, { addHistory = true } = {}) {
+    if (!siteInfoPageFiles.has(fileName)) return;
+    if (typeof siteInfoDialog.showModal !== 'function') {
+      window.location.href = fileName;
+      return;
+    }
+    if (!siteInfoDialog.open) {
+      siteInfoReturnFocus = trigger;
+      siteInfoHistoryEntry = addHistory;
+      if (addHistory) {
+          window.history.pushState({ langlaufRadarInfoPage: fileName }, '', window.location.href);
+      }
+      siteInfoDialog.showModal();
+    } else if (trigger) {
+      siteInfoReturnFocus = trigger;
+    }
+    siteInfoRequestController?.abort();
+    siteInfoRequestController = new AbortController();
+    siteInfoDialogContent.replaceChildren();
+    siteInfoDialog.removeAttribute('aria-labelledby');
+    siteInfoDialog.setAttribute('aria-label', 'Seiteninformation wird geladen');
+    const loading = document.createElement('p');
+    loading.className = 'site-info-dialog-loading';
+    loading.textContent = 'Inhalt wird geladen …';
+    siteInfoDialogContent.append(loading);
+    siteInfoDialogClose.focus();
+    try {
+      const pageUrl = new URL(fileName, window.location.href);
+      const response = await fetch(pageUrl.href, { signal: siteInfoRequestController.signal });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const pageDocument = new DOMParser().parseFromString(await response.text(), 'text/html');
+      const pageContent = pageDocument.querySelector('main.page-content');
+      if (!pageContent) throw new Error('Der Seiteninhalt wurde nicht gefunden.');
+      if (fileName === 'aenderungen.html') {
+        let currentData = siteInfoLiveData;
+        if (!currentData) {
+          const dataResponse = await fetch(`data.json?t=${Date.now()}`, { signal: siteInfoRequestController.signal });
+          if (!dataResponse.ok) throw new Error(`data.json HTTP ${dataResponse.status}`);
+          currentData = await dataResponse.json();
+          siteInfoLiveData = currentData;
+        }
+        const changesStatus = pageContent.querySelector('#changes-status');
+        const changesUpdated = pageContent.querySelector('#changes-updated');
+        if (changesStatus) changesStatus.textContent = currentData.changesSummary || 'Für den letzten Check liegt keine Änderungszusammenfassung vor.';
+        if (changesUpdated) changesUpdated.textContent = currentData.lastUpdated ? `Datenstand: ${currentData.lastUpdated}` : '';
+      }
+      const heading = pageContent.querySelector('h1');
+      if (heading) {
+        heading.id = 'site-info-page-title';
+        siteInfoDialog.setAttribute('aria-labelledby', heading.id);
+      }
+      pageContent.querySelectorAll('a[href]').forEach(anchor => {
+        const destination = new URL(anchor.getAttribute('href'), pageUrl.href);
+        if ((destination.protocol === 'https:' || destination.protocol === 'http:') && destination.origin !== window.location.origin) {
+          anchor.target = '_blank';
+          anchor.rel = 'noopener noreferrer';
+        }
+      });
+      siteInfoDialogContent.replaceChildren(document.importNode(pageContent, true));
+    } catch (error) {
+      if (error.name === 'AbortError') return;
+      siteInfoDialog.removeAttribute('aria-labelledby');
+      siteInfoDialog.setAttribute('aria-label', 'Seiteninformation');
+      const message = document.createElement('p');
+      message.className = 'site-info-dialog-error';
+      message.textContent = 'Der Inhalt konnte gerade nicht geladen werden.';
+      const fallback = document.createElement('a');
+      fallback.href = fileName;
+      fallback.textContent = 'Seite separat öffnen';
+      fallback.target = '_blank';
+      fallback.rel = 'noopener noreferrer';
+      siteInfoDialogContent.replaceChildren(message, fallback);
+    }
+  }
+  siteInfoDialogClose.addEventListener('click', () => closeSiteInfoDialog());
+  siteInfoDialog.addEventListener('cancel', event => {
+    event.preventDefault();
+    closeSiteInfoDialog();
+  });
+  siteInfoDialog.addEventListener('click', event => {
+    if (event.target === siteInfoDialog) closeSiteInfoDialog();
+  });
+  window.addEventListener('popstate', () => {
+    if (siteInfoDialog.open) closeSiteInfoDialog({ fromHistory: true });
+  });
+  document.addEventListener('click', event => {
+    if (!(event.target instanceof Element)) return;
+    const link = event.target.closest('a[data-preserve-view]');
+    if (!link || event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || link.target === '_blank' || link.hasAttribute('download')) return;
+    const destination = new URL(link.href, window.location.href);
+    const fileName = destination.pathname.split('/').pop();
+    if (destination.origin !== window.location.origin || !siteInfoPageFiles.has(fileName)) return;
+    event.preventDefault();
+    if (mobileMenu.contains(link)) {
+      mobileMenu.hidden = true;
+      mobileMenuToggle.setAttribute('aria-expanded', 'false');
+      openSiteInfoPage(fileName, mobileMenuToggle);
+    } else {
+      openSiteInfoPage(fileName, link);
+    }
+  });
   const leafletScript = document.createElement("script");
   leafletScript.src = cdnBase + "/leaflet.min.js";
   leafletScript.onload = initApp;
@@ -900,6 +1059,7 @@
       console.error('Dashboard-Daten konnten nicht geladen werden:', error);
       return;
     }
+    siteInfoLiveData = liveData;
 
     const resortMetadataById = new Map(regionCollections.flatMap(({ region, collection }) => (collection.features || [])
       .filter(feature => feature.properties?.featureType === 'resort' && feature.geometry?.type === 'Point')
