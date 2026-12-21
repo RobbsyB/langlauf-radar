@@ -21,6 +21,19 @@ test('resort filters combine search, region, status and feature choices', () => 
   assert.equal(matchesResortFilters({ ...item, webcams: [] }, filters, new Set([item.id]), new Set([item.id])), false);
 });
 
+test('resort filters allow empty criteria and reject each missing feature', () => {
+  const item = { id: 'one', name: '', regionName: '', availability: 'unknown', freshnessClass: 'freshness-none' };
+  const emptyFilters = {
+    query: '', regionId: '', availability: new Set(), freshness: new Set(),
+    favoritesOnly: false, trailsOnly: false, webcamsOnly: false
+  };
+  assert.equal(matchesResortFilters(item, emptyFilters, new Set(), new Set()), true);
+  assert.equal(matchesResortFilters({ ...item, availability: 'open' }, { ...emptyFilters, availability: new Set(['closed']) }, new Set(), new Set()), false);
+  assert.equal(matchesResortFilters({ ...item, freshnessClass: 'freshness-current' }, { ...emptyFilters, freshness: new Set(['freshness-none']) }, new Set(), new Set()), false);
+  assert.equal(matchesResortFilters(item, { ...emptyFilters, query: 'nicht da' }, new Set(), new Set()), false);
+  assert.equal(matchesResortFilters(item, { ...emptyFilters, webcamsOnly: true }, new Set(), new Set()), false);
+});
+
 test('favorite storage keeps only known string IDs and rejects malformed JSON', () => {
   const knownIds = new Set(['bretterschachten', 'bodenmais']);
   assert.deepEqual(parseFavoriteIds('["bretterschachten", "unknown", 3]', knownIds), new Set(['bretterschachten']));
@@ -37,7 +50,7 @@ test('toggling a favorite adds it once and removes it on the next toggle', () =>
 
 test('shared map view accepts valid coordinates and rejects out-of-range values', () => {
   assert.deepEqual(parseSharedView('48.123,11.456,10'), { latitude: 48.123, longitude: 11.456, zoom: 10 });
-  for (const invalid of ['91,11,10', '48,181,10', '48,11,21', '48,11,10,extra', '48,11']) {
+  for (const invalid of ['', '91,11,10', '-91,11,10', '48,181,10', '48,-181,10', '48,11,21', '48,11,-1', '48,11,10,extra', '48,11', 'x,11,10']) {
     assert.equal(parseSharedView(invalid), null, invalid);
   }
 });
@@ -45,6 +58,9 @@ test('shared map view accepts valid coordinates and rejects out-of-range values'
 test('event dates use explicit date fields and reject impossible dates', () => {
   assert.equal(eventDateKey({ startDate: '2027-01-03T10:00:00+01:00' }, 'startDate'), '2027-01-03');
   assert.equal(eventDateKey({ startsAt: '2027-01-04T10:00:00+01:00' }, 'endDate'), '2027-01-04');
+  assert.equal(eventDateKey({ endDate: '2027-01-05', startsAt: '2027-01-04' }, 'endDate'), '2027-01-05');
+  assert.equal(eventDateKey({}, 'startDate'), '');
+  assert.equal(eventDateKey({ startDate: '2027-01-03', endsAt: '2027-01-04' }, 'other'), '2027-01-03');
   assert.equal(eventDateKey({ startDate: '2027-02-30' }, 'startDate'), '');
   assert.equal(eventDateKey({ startDate: 'unknown' }, 'startDate'), '');
 });

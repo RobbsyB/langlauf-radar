@@ -29,6 +29,17 @@ test('weather API request includes all required daily fields and renders every v
   assert.ok(runtime.values.has(`${runtime.weather.WEATHER_CACHE_PREFIX}one`));
 });
 
+test('default weather runtime reports an unavailable forecast when the API responds with an error', async () => {
+  const runtime = createWeatherRuntime();
+  const item = { id: 'default-fetch', lat: 48, lng: 11 };
+
+  await runtime.weather.loadLiveWeather([item], {}, { refresh() {} });
+
+  assert.match(item.liveWeatherHtml, /nicht verfügbar/);
+  assert.equal(runtime.errors.length, 1);
+  assert.match(runtime.errors[0], /Open-Meteo HTTP 500/);
+});
+
 test('single-location and multi-location API responses both render', async () => {
   const items = [{ id: 'one', lat: 48, lng: 11 }, { id: 'two', lat: 49, lng: 12 }];
   const runtime = createWeatherRuntime(async () => ({
