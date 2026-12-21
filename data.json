@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "21.12.2026, 14:00 Uhr",
-  "changesSummary": "Statusbatch Ostbayern: Rotbühl und Bretterschachten teilweise geöffnet, Finsterau geöffnet. Für sieben weitere Gebiete wurde nach Quellenprüfung kein übernahmefähiger aktueller Loipenstatus gefunden.",
+  "lastUpdated": "21.12.2026, 14:07 Uhr",
+  "changesSummary": "Statusbatch Mittelgebirge: Der offizielle Freudenstadt-Bericht meldet alle Loipen geschlossen (06.12.2026). Für neun weitere Gebiete wurde kein aktueller übernahmefähiger Status gefunden.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -2247,16 +2247,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "0 cm Schneehöhe; laut Loipenverein reicht die Schneemenge nicht zum Präparieren einer Loipe.",
+      "details": "Alle zwölf in der offiziellen Tabelle gelisteten Loipen sind als geschlossen markiert; der Bericht nennt 0 cm Schneehöhe.",
       "updated": "06.12.2026, 10:22 Uhr",
-      "updatedDisplay": "Update: 06.12.2026, 10:22 Uhr",
-      "updatedCompact": "06.12.2026, 10:22",
-      "freshnessLabel": "Älter als 48 Stunden",
+      "updatedDisplay": "06.12.2026, 10:22 Uhr",
+      "updatedCompact": "06.12., 10:22",
+      "freshnessLabel": "Tier 1 · 06.12.2026, 10:22 Uhr",
       "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "Loipenverein FDS",
       "sourceUrl": "https://www.freudenstadt-loipen.de/",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-21T13:05:34Z",
+      "checkedAtDisplay": "Geprüft: 21.12.2026, 14:05 Uhr"
     },
     {
       "id": "bayrischzell",
