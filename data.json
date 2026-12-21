@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "21.12.2026, 14:07 Uhr",
-  "changesSummary": "Statusbatch Mittelgebirge: Der offizielle Freudenstadt-Bericht meldet alle Loipen geschlossen (06.12.2026). Für neun weitere Gebiete wurde kein aktueller übernahmefähiger Status gefunden.",
+  "lastUpdated": "21.12.2026, 14:18 Uhr",
+  "changesSummary": "Statusbatch: Isny und Graswangtal/Ettal/Oberammergau teilweise geöffnet; zwei Ammergauer Gebiete geschlossen. Für sechs weitere Gebiete wurde kein aktueller verwertbarer Bericht gefunden.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -275,18 +275,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Waldloipe 2 km klassisch und skating gespurt, Zustand gut; zuletzt gespurt am 19.12.2026 um 06:00 Uhr.",
-      "updated": "20.12.2026",
-      "updatedDisplay": "Update: 20.12.2026",
-      "updatedCompact": "20.12.",
+      "details": "Die offizielle Statusseite führt den Langlaufbereich als teilweise geöffnet; 2 km im Langlaufstadion mit Zustand befriedigend; Waldloipe am 21.12. gespurt.",
+      "updated": "21.12.2026",
+      "updatedDisplay": "Update: 21.12.2026",
+      "updatedCompact": "21.12.",
       "freshnessLabel": "Aktuell",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Isny Loipenbericht",
       "sourceUrl": "https://www.isny.de/freizeit-urlaub/wintersport/schneehoehen-loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-20T12:19:09Z",
-      "checkedAtDisplay": "Geprüft 20.12.2026, 13:19 Uhr"
+      "checkedAt": "2026-12-21T13:13:01Z",
+      "checkedAtDisplay": "Geprüft: 21.12.2026, 14:13 Uhr"
     },
     {
       "id": "graswangtal-ettal-oberammergau",
@@ -298,17 +298,17 @@
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
       "details": "Kunstschneeloipe an der Ettaler Mühle 0,6/0,6 km klassisch und skating geöffnet; im Gebietseintrag sind 1 von 11 Loipen offen.",
-      "updated": "19.12.2026, 07:59 Uhr",
-      "updatedDisplay": "Update: 19.12.2026, 07:59 Uhr",
-      "updatedCompact": "19.12., 07:59",
+      "updated": "21.12.2026, 08:00 Uhr",
+      "updatedDisplay": "Update: 21.12.2026, 08:00 Uhr",
+      "updatedCompact": "21.12., 08:00",
       "freshnessLabel": "Aktuell",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "TourInfra Ammergau",
       "sourceUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-20T12:19:09Z",
-      "checkedAtDisplay": "Geprüft 20.12.2026, 13:19 Uhr"
+      "checkedAt": "2026-12-21T13:13:01Z",
+      "checkedAtDisplay": "Geprüft: 21.12.2026, 14:13 Uhr"
     },
     {
       "id": "bad-hindelang",
@@ -2367,8 +2367,8 @@
       "sourceName": "TourInfra Ammergau",
       "sourceUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-20T13:27:18Z",
-      "checkedAtDisplay": "Geprüft 20.12.2026, 14:27 Uhr"
+      "checkedAt": "2026-12-21T13:13:01Z",
+      "checkedAtDisplay": "Geprüft: 21.12.2026, 14:13 Uhr"
     },
     {
       "id": "oberammergau-unterammergau-saulgrub",
@@ -2389,8 +2389,8 @@
       "sourceName": "TourInfra Ammergau",
       "sourceUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-20T13:27:18Z",
-      "checkedAtDisplay": "Geprüft 20.12.2026, 14:27 Uhr"
+      "checkedAt": "2026-12-21T13:13:01Z",
+      "checkedAtDisplay": "Geprüft: 21.12.2026, 14:13 Uhr"
     },
     {
       "id": "kaiserwinkl",
