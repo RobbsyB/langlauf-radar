@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "21.12.2026, 12:00 Uhr",
-  "changesSummary": "Statusbatch 3: Lungau-Berichte um 11:46 Uhr und Obertauern-Berichte um 08:30 Uhr für Tamsweg, Göriach, Sankt Michael, Sankt Margarethen, Unternberg, Obertauern, Untertauern und Tweng aktualisiert; Mauterndorf und Thomatal bleiben ohne Status.",
+  "lastUpdated": "21.12.2026, 12:08 Uhr",
+  "changesSummary": "Statusbatch 4: Die aktuellen Schweiz-Tourismus-Berichte bestätigen Teilöffnung in Langis-Glaubenberg (3,0/24,0 km skating) und Savognin (10,8/52,5 km klassisch); acht weitere geprüfte Gebiete bleiben ohne verifizierten Status.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -1232,8 +1232,8 @@
       "displayOrder": 57,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Klassisch 0,0 von 26,0 km ohne Statusmeldung; Skating 3,0 von 24,0 km gut fahrbar.",
+      "status": "Teilweise geöffnet / gespurt",
+      "details": "3,0/24,0 km skating gut fahrbar.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1243,8 +1243,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-20T10:57:30Z",
-      "checkedAtDisplay": "Geprüft 20.12.2026, 11:57 Uhr"
+      "checkedAt": "2026-12-21T11:07:49.714Z",
+      "checkedAtDisplay": "Geprüft 21.12.2026, 12:07"
     },
     {
       "id": "melchsee-frutt",
@@ -1452,8 +1452,8 @@
       "displayOrder": 67,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Klassisch 10,8 von 52,5 km gut fahrbar; Skating 10,8 von 52,5 km ohne Statusmeldung.",
+      "status": "Teilweise geöffnet / gespurt",
+      "details": "10,8/52,5 km klassisch als gut fahrbar gemeldet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1463,8 +1463,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-20T10:57:30Z",
-      "checkedAtDisplay": "Geprüft 20.12.2026, 11:57 Uhr"
+      "checkedAt": "2026-12-21T11:07:49.714Z",
+      "checkedAtDisplay": "Geprüft 21.12.2026, 12:07"
     },
     {
       "id": "vue-des-alpes-tete-de-ran",
