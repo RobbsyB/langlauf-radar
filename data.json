@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "21.12.2026, 16:12 Uhr",
-  "changesSummary": "Statuslauf: 10 Liveberichte für Toblach, Plätzwiese, fünf tschechische Gebiete sowie Saalfelden-Leogang, Faistenau und Bregenzerwald aktualisiert.",
+  "lastUpdated": "21.12.2026, 16:31 Uhr",
+  "changesSummary": "Statuslauf: zehn aktuelle Berichte für Bad Mitterndorf/Tauplitzalm, drei Lungau-Gemeinden, zwei Sancy-Gebiete sowie Davos-Klosters, Laax, Sörenberg und Vue des Alpes/Tête-de-Ran geprüft.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -681,8 +681,8 @@
       "sourceName": "Ausseerland",
       "sourceUrl": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Region/Winterfrische/Langlaufen/Loipenbericht-Ausseerland",
       "webcamUrl": "",
-      "checkedAt": "2026-12-20T12:45:00Z",
-      "checkedAtDisplay": "Geprüft 20.12.2026, 13:45 Uhr"
+      "checkedAt": "2026-12-21T15:29:40Z",
+      "checkedAtDisplay": "Geprüft 21.12.2026, 16:29 Uhr"
     },
     {
       "id": "joglland-st-jakob-im-walde",
@@ -724,7 +724,9 @@
       "lastSnowfall": "",
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-21T09:33:16Z",
+      "checkedAtDisplay": "Geprüft 21.12.2026, 10:33 Uhr"
     },
     {
       "id": "obertauern",
@@ -823,7 +825,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Davos: klassisch 79,4/79,4 km und skating 56,6/56,6 km offen; Klosters: klassisch und skating je 23,6/28,5 km offen.",
+      "details": "Davos: klassisch 79,4/79,4 km und skating 56,6/56,6 km offen. Klosters: klassisch und skating je 23,6/28,5 km offen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -833,8 +835,8 @@
       "sourceName": "Davos Livebericht",
       "sourceUrl": "https://www.davos.ch/entdecken/berge-in-davos-klosters/wintersportbericht/anlagen-und-pistenbericht?tab=crossCountry",
       "webcamUrl": "",
-      "checkedAt": "2026-12-21T11:40:30Z",
-      "checkedAtDisplay": "Geprüft: 21.12.2026, 12:40 Uhr"
+      "checkedAt": "2026-12-21T15:24:28Z",
+      "checkedAtDisplay": "Geprüft 21.12.2026, 16:24 Uhr"
     },
     {
       "id": "nordisches-zentrum-goms",
@@ -1130,8 +1132,8 @@
       "displayOrder": 52,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet / gespurt",
-      "details": "18,0/63,5 km klassisch und skating mit Zustand gut gemeldet.",
+      "status": "Teilweise geöffnet",
+      "details": "Klassisch und Skating jeweils 18,0 von 63,5 km gut fahrbar.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1141,8 +1143,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-21T10:38:17Z",
-      "checkedAtDisplay": "Geprüft 21.12.2026, 11:38 Uhr"
+      "checkedAt": "2026-12-21T15:24:28Z",
+      "checkedAtDisplay": "Geprüft 21.12.2026, 16:24 Uhr"
     },
     {
       "id": "san-bernardino",
@@ -1240,8 +1242,8 @@
       "displayOrder": 57,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet / gespurt",
-      "details": "34,0/42,0 km klassisch und skating mit Zustand gut gemeldet.",
+      "status": "Teilweise geöffnet",
+      "details": "Klassisch und Skating jeweils 34,0 von 42,0 km gut fahrbar.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1251,8 +1253,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-21T10:38:17Z",
-      "checkedAtDisplay": "Geprüft 21.12.2026, 11:38 Uhr"
+      "checkedAt": "2026-12-21T15:24:28Z",
+      "checkedAtDisplay": "Geprüft 21.12.2026, 16:24 Uhr"
     },
     {
       "id": "disentis",
@@ -1306,8 +1308,8 @@
       "displayOrder": 60,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet / gespurt",
-      "details": "17,0/48,5 km klassisch und skating gut fahrbar gemeldet.",
+      "status": "Teilweise geöffnet",
+      "details": "Klassisch und Skating jeweils 17,0 von 48,5 km gut fahrbar.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1317,8 +1319,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-21T10:38:17Z",
-      "checkedAtDisplay": "Geprüft 21.12.2026, 11:38 Uhr"
+      "checkedAt": "2026-12-21T15:24:28Z",
+      "checkedAtDisplay": "Geprüft 21.12.2026, 16:24 Uhr"
     },
     {
       "id": "meiringen",
@@ -2504,7 +2506,9 @@
       "lastSnowfall": "",
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-21T09:33:16Z",
+      "checkedAtDisplay": "Geprüft 21.12.2026, 10:33 Uhr"
     },
     {
       "id": "mariapfarr",
@@ -2524,7 +2528,9 @@
       "lastSnowfall": "",
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-21T09:33:16Z",
+      "checkedAtDisplay": "Geprüft 21.12.2026, 10:33 Uhr"
     },
     {
       "id": "tamsweg",
@@ -2796,21 +2802,21 @@
       "markerColor": "#dc2626",
       "markerRadius": 6,
       "displayOrder": 128,
+      "ampel": "red",
+      "sourceTier": 1,
+      "status": "Geschlossen",
+      "details": "Der aktuelle Schneebericht vom 21.12.2026 weist die Langlaufsektoren Super-Besse/Madalet, Besse/Pertuyzat und Plaine des Moutons geschlossen aus; alle gelisteten Langlaufloipen sind mit ❌ markiert.",
       "updated": "21.12.2026",
       "updatedDisplay": "21.12.2026",
       "updatedCompact": "21.12",
       "freshnessLabel": "Tier 1 · 21.12.2026",
       "freshnessClass": "freshness-current",
-      "ampel": "red",
-      "sourceTier": 1,
-      "status": "Geschlossen",
-      "details": "Der aktuelle Schneebericht weist die Langlaufsektoren Super-Besse/Madalet, Besse/Pertuyzat und Plaine des Moutons geschlossen aus.",
-      "lastSnowfall": "",
-      "sourceName": "Besse neige",
-      "sourceUrl": "https://www.sancy.com/pratique/enneigement/",
+      "lastSnowfall": "21.12.2026",
+      "sourceName": "Sancy",
+      "sourceUrl": "https://www.sancy.com/pratique/enneigement/ski-de-fond-raquettes-superbesse-besse/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-21T12:16:19Z",
-      "checkedAtDisplay": "Geprüft 21.12.2026, 13:16 Uhr"
+      "checkedAt": "2026-12-21T15:24:28Z",
+      "checkedAtDisplay": "Geprüft 21.12.2026, 16:24 Uhr"
     },
     {
       "id": "areches-beaufort",
@@ -2865,7 +2871,7 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Sektor Le Mont-Dore–Le Capucin: alle sieben Langlaufloipen geschlossen; klassisch und skating jeweils 0 km offen.",
+      "details": "Der aktuelle Schneebericht vom 21.12.2026 weist die Sektoren La Tour d’Auvergne–La Stèle, Le Mont-Dore–Le Capucin und Chastreix-Sancy geschlossen aus; alle gelisteten Langlaufloipen sind mit ❌ markiert, klassisch und skating jeweils 0 km.",
       "updated": "21.12.2026",
       "updatedDisplay": "21.12.2026",
       "updatedCompact": "21.12",
@@ -2875,8 +2881,8 @@
       "sourceName": "Sancy",
       "sourceUrl": "https://www.sancy.com/pratique/enneigement/ski-de-fond-raquettes-mont-dore-chastreix-tour-d-auvergne/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-21T14:09:27Z",
-      "checkedAtDisplay": "Geprüft: 21.12.2026, 15:09 Uhr"
+      "checkedAt": "2026-12-21T15:24:28Z",
+      "checkedAtDisplay": "Geprüft 21.12.2026, 16:24 Uhr"
     },
     {
       "id": "lac-blanc",
