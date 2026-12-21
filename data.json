@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "21.12.2026, 14:33 Uhr",
-  "changesSummary": "Statusbatch Schweiz: Studen und Campra geschlossen; Vallée de Joux, Arosa, Nordic Surselva und Gadmen teilweise geöffnet. Für vier weitere Gebiete wurde kein hinreichend aktueller Status gefunden.",
+  "lastUpdated": "21.12.2026, 14:46 Uhr",
+  "changesSummary": "Schweiz: Hasliberg ist laut aktuellem Ortsbericht geöffnet; für neun geprüfte Gebiete liegt keine eindeutige aktuelle Loipenmeldung vor.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -1128,21 +1128,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 52,
-      "ampel": "unknown",
+      "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Klassisch und Skating jeweils 1,5 von 1,5 km gut fahrbar.",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
+      "details": "Klassisch und Skating jeweils 1,5 von 1,5 km offen; Status im Ortsbericht als gut gemeldet.",
+      "updated": "21.12.2026, 07:24 Uhr",
+      "updatedDisplay": "21.12.2026, 07:24 Uhr",
+      "updatedCompact": "21.12., 07:24",
+      "freshnessLabel": "Tier 1 · 21.12.2026, 07:24 Uhr",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-20T10:57:30Z",
-      "checkedAtDisplay": "Geprüft 20.12.2026, 11:57 Uhr"
+      "checkedAt": "2026-12-21T13:46:42Z",
+      "checkedAtDisplay": "Geprüft 21.12.2026, 14:46 Uhr"
     },
     {
       "checkedAtDisplay": "Geprüft 21.12.2026, 12:24 Uhr",
