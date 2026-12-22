@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "22.12.2026, 22:58 Uhr",
-  "changesSummary": "17 weitere Gebiete geprüft: aktuelle Loipenmeldungen übernommen; ohne gültigen Saisonbericht als unbekannt geführt.",
+  "lastUpdated": "22.12.2026, 23:18 Uhr",
+  "changesSummary": "Bretterschachten nach offiziellem Livebericht aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -48,25 +48,25 @@
     },
     {
       "id": "bretterschachten",
-      "availability": "partial",
+      "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 3,
-      "ampel": "green",
+      "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet / gespurt",
-      "details": "15 von 17 Loipen am Aktivzentrum Bretterschachten sind offen; 10/12 klassisch und 9/11 skating. Die Community meldet eine unterbrochene Teilstrecke, der aktuelle offizielle Gesamtbericht bleibt bei 15/17.",
-      "updated": "21.12.2026, 08:21 Uhr",
-      "updatedDisplay": "21.12.2026, 08:21 Uhr",
-      "updatedCompact": "21.12., 08:21",
-      "freshnessLabel": "Tier 1 · 21.12.2026, 08:21 Uhr",
-      "freshnessClass": "freshness-current",
+      "status": "Gespurt",
+      "details": "Der offizielle Schneebericht meldet, dass die Loipen am Langlaufzentrum Bretterschachten gespurt sind.",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Bodenmais",
       "sourceUrl": "https://www.bodenmais.de/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-21T12:55:43Z",
-      "checkedAtDisplay": "Geprüft: 21.12.2026, 13:55 Uhr"
+      "checkedAt": "2026-12-22T22:18:26Z",
+      "checkedAtDisplay": "Geprüft: 22.12.2026, 23:18 Uhr"
     },
     {
       "id": "zeleznaruda",
