@@ -54,6 +54,7 @@ function createWeatherRuntime(fetchImpl = async () => ({ ok: false, status: 500 
   vm.runInNewContext(`${weatherSource}\n${dayLabelSource}\nglobalThis.weather = { getCachedWeather, cacheWeather, getWeatherRetryUntil, setWeatherRetryUntil, renderLiveWeather, setWeatherUnavailable, loadLiveWeather, WEATHER_CACHE_PREFIX, WEATHER_RETRY_KEY };`, context);
   return {
     weather: context.weather, values, elements, errors,
+    TestDate: FakeDate,
     setNow(value) { currentTime = value instanceof Date ? value.getTime() : Number(value); }
   };
 }

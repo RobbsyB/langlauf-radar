@@ -4,6 +4,32 @@ const assert = require('node:assert/strict');
 const { test } = require('node:test');
 const { createWeatherRuntime, dailyWeather } = require('./helpers/weather-runtime.js');
 
+test('weather runtime fixes clock inputs and renders missing measurements safely', async () => {
+  const firstTime = Date.parse('2026-12-21T12:00:00Z');
+  const runtime = createWeatherRuntime(async () => ({
+    ok: true,
+    json: async () => ({ daily: {
+      time: ['2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24'],
+      weather_code: [null, null, null, null],
+      temperature_2m_min: [null, null, null, null],
+      temperature_2m_max: [null, null, null, null],
+      precipitation_sum: [null, null, null, null]
+    } })
+  }), new Date(firstTime));
+
+  runtime.setNow(new Date(firstTime + 1000));
+  assert.equal(runtime.TestDate.now(), firstTime + 1000);
+  assert.equal(new runtime.TestDate().getTime(), firstTime + 1000);
+  assert.equal(new runtime.TestDate(0).getTime(), 0);
+  runtime.setNow(firstTime);
+
+  const item = { id: 'missing-measurements', lat: 48, lng: 11 };
+  await runtime.weather.loadLiveWeather([item], {}, { refresh() {} });
+
+  assert.match(item.liveWeatherHtml, /– \/ –/);
+  assert.match(item.liveWeatherHtml, /– mm/);
+});
+
 test('weather API request includes all required daily fields and renders every view', async () => {
   let requestUrl;
   const runtime = createWeatherRuntime(async url => {

@@ -53,7 +53,11 @@
     return ids.has(id);
   }
 
-  const api = Object.freeze({ berlinDateKey, eventDateKey, matchesResortFilters, parseSharedView, parseFavoriteIds, toggleFavorite });
+  function normalizeCheckedAtDisplay(value) {
+    return String(value ?? '').replace(/^(?:\s*Geprüft\s*:?\s*)+/i, '').trim();
+  }
+
+  const api = Object.freeze({ berlinDateKey, eventDateKey, matchesResortFilters, parseSharedView, parseFavoriteIds, toggleFavorite, normalizeCheckedAtDisplay });
   root.LanglaufSiteLogic = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

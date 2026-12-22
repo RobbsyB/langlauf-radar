@@ -2,7 +2,7 @@
 
 const assert = require('node:assert/strict');
 const { test } = require('node:test');
-const { berlinDateKey, eventDateKey, matchesResortFilters, parseFavoriteIds, parseSharedView, toggleFavorite } = require('../scripts/site-logic.js');
+const { berlinDateKey, eventDateKey, matchesResortFilters, parseFavoriteIds, parseSharedView, toggleFavorite, normalizeCheckedAtDisplay } = require('../scripts/site-logic.js');
 
 test('resort filters combine search, region, status and feature choices', () => {
   const item = {
@@ -46,6 +46,13 @@ test('toggling a favorite adds it once and removes it on the next toggle', () =>
   assert.equal(toggleFavorite(ids, 'bretterschachten'), true);
   assert.equal(toggleFavorite(ids, 'bretterschachten'), false);
   assert.deepEqual(ids, new Set());
+});
+
+test('checked-at display removes repeated label prefixes and keeps the timestamp', () => {
+  assert.equal(normalizeCheckedAtDisplay('Geprüft: Geprüft: 21.12.2026, 13:55 Uhr'), '21.12.2026, 13:55 Uhr');
+  assert.equal(normalizeCheckedAtDisplay('Geprüft 21.12.2026, 13:55 Uhr'), '21.12.2026, 13:55 Uhr');
+  assert.equal(normalizeCheckedAtDisplay('21.12.2026, 13:55 Uhr'), '21.12.2026, 13:55 Uhr');
+  assert.equal(normalizeCheckedAtDisplay('  '), '');
 });
 
 test('shared map view accepts valid coordinates and rejects out-of-range values', () => {
