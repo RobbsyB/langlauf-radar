@@ -29,6 +29,22 @@ test('weather API request includes all required daily fields and renders every v
   assert.ok(runtime.values.has(`${runtime.weather.WEATHER_CACHE_PREFIX}one`));
 });
 
+test('Berlin midnight aligns desktop summary and mobile day labels by forecast date', async () => {
+  const runtime = createWeatherRuntime(async () => ({
+    ok: true,
+    json: async () => dailyWeather(1, ['2026-12-20', '2026-12-21', '2026-12-22', '2026-12-23'])
+  }), Date.parse('2026-12-20T23:05:00Z'));
+  const item = { id: 'berlin-midnight', lat: 52.5, lng: 13.4 };
+
+  await runtime.weather.loadLiveWeather([item], {}, { refresh() {} });
+
+  assert.match(runtime.elements.get('weather-today-berlin-midnight').innerHTML, /2°\/6°/);
+  assert.match(item.liveWeatherHtml, /desktop-day-label[^>]*>Heute<\/span>/);
+  assert.match(item.liveWeatherHtml, /mobile-day-label[^>]*>Heute<\/span>/);
+  assert.equal((item.liveWeatherHtml.match(/<div class="weather-day">/g) || []).length, 3);
+  assert.doesNotMatch(item.liveWeatherHtml, /1° \/ 5°/);
+});
+
 test('default weather runtime reports an unavailable forecast when the API responds with an error', async () => {
   const runtime = createWeatherRuntime();
   const item = { id: 'default-fetch', lat: 48, lng: 11 };
@@ -78,6 +94,37 @@ test('fresh cache is used without contacting Open-Meteo', async () => {
 
   assert.equal(calls, 0);
   assert.match(item.liveWeatherHtml, /weather-days/);
+});
+
+test('same-day cache is reused across UTC midnight while Berlin remains on the same day', async () => {
+  let calls = 0;
+  const runtime = createWeatherRuntime(async () => { calls += 1; throw new Error('network should not be used'); }, Date.parse('2026-12-20T23:05:00Z'));
+  const item = { id: 'same-berlin-day', lat: 48, lng: 11 };
+  runtime.weather.cacheWeather(item, dailyWeather(4, ['2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24']));
+
+  await runtime.weather.loadLiveWeather([item], {}, { refresh() {} });
+
+  assert.equal(calls, 0);
+  assert.match(runtime.elements.get('weather-today-same-berlin-day').innerHTML, /4°\/8°/);
+});
+
+test('a fresh cache starting yesterday is refreshed even when it contains today', async () => {
+  let calls = 0;
+  const now = Date.parse('2026-12-20T23:05:00Z');
+  const runtime = createWeatherRuntime(async () => {
+    calls += 1;
+    return { ok: true, json: async () => dailyWeather(20, ['2026-12-21', '2026-12-22', '2026-12-23', '2026-12-24']) };
+  }, now);
+  const item = { id: 'pre-midnight-cache', lat: 48, lng: 11 };
+  runtime.values.set(`${runtime.weather.WEATHER_CACHE_PREFIX}${item.id}`, JSON.stringify({
+    latitude: item.lat, longitude: item.lng, savedAt: now - 5 * 60 * 1000,
+    data: dailyWeather(3, ['2026-12-20', '2026-12-21', '2026-12-22', '2026-12-23'])
+  }));
+
+  await runtime.weather.loadLiveWeather([item], {}, { refresh() {} });
+
+  assert.equal(calls, 1);
+  assert.match(runtime.elements.get('weather-today-pre-midnight-cache').innerHTML, /20°\/24°/);
 });
 
 test('stale cache remains visible when refresh fails', async () => {
@@ -133,6 +180,49 @@ test('429 cooldown keeps stale forecast visible for cached resorts', async () =>
 
   assert.match(item.liveWeatherHtml, /weather-cache-note/);
   assert.match(runtime.elements.get('weather-today-cached-429').innerHTML, /6°\/10°/);
+});
+
+test('429 cooldown keeps only date-aligned cached days and preserves its cache note', async () => {
+  let calls = 0;
+  const now = Date.parse('2026-12-20T23:05:00Z');
+  const runtime = createWeatherRuntime(async () => { calls += 1; return { ok: false, status: 429 }; }, now);
+  const item = { id: 'midnight-429', lat: 48, lng: 11 };
+  runtime.values.set(`${runtime.weather.WEATHER_CACHE_PREFIX}${item.id}`, JSON.stringify({
+    latitude: item.lat, longitude: item.lng, savedAt: now - 5 * 60 * 1000,
+    data: dailyWeather(6, ['2026-12-20', '2026-12-21', '2026-12-22', '2026-12-23'])
+  }));
+
+  await runtime.weather.loadLiveWeather([item], {}, { refresh() {} });
+
+  assert.equal(calls, 1);
+  assert.ok(runtime.weather.getWeatherRetryUntil() > now);
+  assert.match(runtime.elements.get('weather-today-midnight-429').innerHTML, /7°\/11°/);
+  assert.match(item.liveWeatherHtml, /weather-cache-note/);
+  assert.match(item.liveWeatherHtml, /desktop-day-label[^>]*>Heute<\/span>/);
+  assert.equal((item.liveWeatherHtml.match(/<div class="weather-day">/g) || []).length, 3);
+  assert.doesNotMatch(item.liveWeatherHtml, /6° \/ 10°/);
+
+  await runtime.weather.loadLiveWeather([item], {}, { refresh() {} });
+  assert.equal(calls, 1, 'the stored 429 cooldown should suppress another request');
+});
+
+test('cached forecast without today never labels yesterday as Heute', async () => {
+  const now = Date.parse('2026-12-20T23:05:00Z');
+  const runtime = createWeatherRuntime(async () => ({ ok: false, status: 429 }), now);
+  const item = { id: 'missing-today', lat: 48, lng: 11 };
+  runtime.values.set(`${runtime.weather.WEATHER_CACHE_PREFIX}${item.id}`, JSON.stringify({
+    latitude: item.lat, longitude: item.lng, savedAt: now - 5 * 60 * 1000,
+    data: dailyWeather(6, ['2026-12-20', '2026-12-22', '2026-12-23', '2026-12-24'])
+  }));
+
+  await runtime.weather.loadLiveWeather([item], {}, { refresh() {} });
+
+  assert.equal(runtime.elements.get('weather-today-missing-today').textContent, '–');
+  assert.match(item.liveWeatherHtml, /weather-cache-note/);
+  assert.doesNotMatch(item.liveWeatherHtml, /desktop-day-label[^>]*>Heute<\/span>/);
+  assert.doesNotMatch(item.liveWeatherHtml, /mobile-day-label[^>]*>Heute<\/span>/);
+  assert.match(item.liveWeatherHtml, /desktop-day-label[^>]*>Morgen<\/span>/);
+  assert.doesNotMatch(item.liveWeatherHtml, /6° \/ 10°/);
 });
 
 test('more than 100 resorts are requested in sequential batches', async () => {

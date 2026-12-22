@@ -3135,6 +3135,14 @@
     try { localStorage.setItem(WEATHER_RETRY_KEY, String(timestamp)); } catch {}
   }
 
+    function berlinWeatherDateKey(timestamp = Date.now()) {
+      const parts = new Intl.DateTimeFormat('en-CA', {
+        timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit', day: '2-digit'
+      }).formatToParts(new Date(timestamp));
+      const fields = Object.fromEntries(parts.map(part => [part.type, part.value]));
+      return `${fields.year}-${fields.month}-${fields.day}`;
+    }
+
   function renderLiveWeather(items, data, mobileInfo, cachedAt = null) {
     const results = Array.isArray(data) ? data : [data];
     items.forEach((item, index) => {
@@ -3153,26 +3161,42 @@
       }
 
       const daily = weather.daily;
-      const daysMarkup = daily.time.slice(0, 4).map((date, dayIndex) => {
-        const min = formatTemperature(daily.temperature_2m_min?.[dayIndex]);
-        const max = formatTemperature(daily.temperature_2m_max?.[dayIndex]);
-        const precipitation = formatMillimeters(daily.precipitation_sum?.[dayIndex]);
-        const label = dayLabel(date, dayIndex);
-        const mobileLabel = dayIndex === 2 ? 'Übermorgen' : label;
-        return `<div class="weather-day"><strong class="weather-day-label"><span class="desktop-day-label">${label}</span><span class="mobile-day-label">${mobileLabel}</span><span class="panel-day-label">${label}</span></strong><span class="weather-icon" aria-hidden="true">${weatherIcon(daily.weather_code?.[dayIndex])}</span><span class="weather-temp">${min} / ${max}</span><small class="weather-precip">${precipitation} mm</small></div>`;
+      const todayDate = berlinWeatherDateKey();
+      const tomorrowDate = new Date(Date.parse(`${todayDate}T00:00:00Z`) + 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
+      const dayAfterTomorrowDate = new Date(Date.parse(`${todayDate}T00:00:00Z`) + 2 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
+      const forecastDays = daily.time
+        .map((date, dataIndex) => ({ date, dataIndex }))
+        .filter(({ date }) => /^\d{4}-\d{2}-\d{2}$/.test(date) && date >= todayDate)
+        .slice(0, 4);
+      const daysMarkup = forecastDays.map(({ date, dataIndex }) => {
+        const min = formatTemperature(daily.temperature_2m_min?.[dataIndex]);
+        const max = formatTemperature(daily.temperature_2m_max?.[dataIndex]);
+        const precipitation = formatMillimeters(daily.precipitation_sum?.[dataIndex]);
+        const label = dayLabel(date, todayDate, tomorrowDate);
+        const mobileLabel = date === dayAfterTomorrowDate ? 'Übermorgen' : label;
+        return `<div class="weather-day"><strong class="weather-day-label"><span class="desktop-day-label">${label}</span><span class="mobile-day-label">${mobileLabel}</span><span class="panel-day-label">${label}</span></strong><span class="weather-icon" aria-hidden="true">${weatherIcon(daily.weather_code?.[dataIndex])}</span><span class="weather-temp">${min} / ${max}</span><small class="weather-precip">${precipitation} mm</small></div>`;
       });
       const cacheTime = cachedAt ? new Date(cachedAt).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' }) : '';
       const cacheNote = cachedAt ? `<small class="weather-cache-note">Zwischengespeichert · ${cacheTime} Uhr</small>` : '';
-      const markup = `<div class="weather-days">${daysMarkup.join('')}</div>${cacheNote}`;
-      const todayMin = formatTemperature(daily.temperature_2m_min?.[0]);
-      const todayMax = formatTemperature(daily.temperature_2m_max?.[0]);
-      const todayMarkup = `<span class="today-weather-content" aria-label="Heute ${todayMin} bis ${todayMax}"><span class="today-weather-icon" aria-hidden="true">${weatherIcon(daily.weather_code?.[0])}</span> <span class="today-weather-range">${todayMin}/${todayMax}</span></span>`;
+      const forecastMarkup = daysMarkup.length
+        ? daysMarkup.join('')
+        : '<small class="weather-no-days">Live-Wetter für heute und kommende Tage nicht verfügbar</small>';
+      const markup = `<div class="weather-days">${forecastMarkup}</div>${cacheNote}`;
+      const todayIndex = daily.time.indexOf(todayDate);
+      const todayMin = todayIndex >= 0 ? formatTemperature(daily.temperature_2m_min?.[todayIndex]) : '–';
+      const todayMax = todayIndex >= 0 ? formatTemperature(daily.temperature_2m_max?.[todayIndex]) : '–';
+      const todayMarkup = `<span class="today-weather-content" aria-label="Heute ${todayMin} bis ${todayMax}"><span class="today-weather-icon" aria-hidden="true">${weatherIcon(daily.weather_code?.[todayIndex])}</span> <span class="today-weather-range">${todayMin}/${todayMax}</span></span>`;
 
       item.liveWeatherHtml = markup;
       if (todayCell) {
-        todayCell.innerHTML = todayMarkup;
-        if (cachedAt) todayCell.title = `Zwischengespeicherte Wetterdaten vom ${cacheTime} Uhr`;
-        else todayCell.removeAttribute('title');
+        if (todayIndex >= 0) {
+          todayCell.innerHTML = todayMarkup;
+          if (cachedAt) todayCell.title = `Zwischengespeicherte Wetterdaten vom ${cacheTime} Uhr`;
+          else todayCell.removeAttribute('title');
+        } else {
+          todayCell.textContent = '–';
+          todayCell.removeAttribute('title');
+        }
       }
       if (fullCell) fullCell.innerHTML = markup;
       mobileInfo.refresh(item);
@@ -3202,7 +3226,9 @@
     const itemsToFetch = [];
     items.forEach(item => {
       const cached = getCachedWeather(item);
-      if (cached && cached.ageMs <= WEATHER_CACHE_FRESH_MS) {
+      const cachedStartsToday = cached && Array.isArray(cached.data?.daily?.time)
+        && cached.data.daily.time[0] === berlinWeatherDateKey();
+      if (cached && cached.ageMs <= WEATHER_CACHE_FRESH_MS && cachedStartsToday) {
         renderLiveWeather([item], [cached.data], mobileInfo);
       } else {
         itemsToFetch.push(item);
@@ -3290,9 +3316,9 @@
       : '–';
   }
 
-  function dayLabel(date, index) {
-    if (index === 0) return 'Heute';
-    if (index === 1) return 'Morgen';
+  function dayLabel(date, todayDate, tomorrowDate) {
+    if (date === todayDate) return 'Heute';
+    if (date === tomorrowDate) return 'Morgen';
     const dateAtNoonUtc = new Date(`${date}T12:00:00Z`);
     return new Intl.DateTimeFormat('de-DE', { weekday: 'short', timeZone: 'Europe/Berlin' }).format(dateAtNoonUtc);
   }
