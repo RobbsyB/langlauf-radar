@@ -1,0 +1,1034 @@
+{
+  "lappersdorf": {
+    "lat": 49.051966,
+    "lng": 12.045075
+  },
+  "hemau": {
+    "lat": 49.0548253,
+    "lng": 11.7972273
+  },
+  "parsberg": {
+    "lat": 49.1544197,
+    "lng": 11.7076626
+  },
+  "riedenburg": {
+    "lat": 48.9926081,
+    "lng": 11.7058353
+  },
+  "neumarkt": {
+    "lat": 49.3016,
+    "lng": 11.595545
+  },
+  "rotbuehl": {
+    "lat": 49.508845,
+    "lng": 12.004782
+  },
+  "fahrenberg": {
+    "lat": 49.673851,
+    "lng": 12.377204
+  },
+  "englmar": {
+    "lat": 49.0055707,
+    "lng": 12.8355998
+  },
+  "schoensee": {
+    "lat": 49.507366,
+    "lng": 12.512277
+  },
+  "rusel": {
+    "lat": 48.875906,
+    "lng": 13.065266
+  },
+  "arrach": {
+    "lat": 49.163286,
+    "lng": 12.990472
+  },
+  "silberhuette": {
+    "lat": 49.75779,
+    "lng": 12.391461
+  },
+  "bretterschachten": {
+    "lat": 49.0740126,
+    "lng": 13.1558412
+  },
+  "hohenzollern": {
+    "lat": 49.101937,
+    "lng": 13.160117
+  },
+  "zeleznaruda": {
+    "lat": 49.173077,
+    "lng": 13.225456
+  },
+  "st-oswald-riedlhuette": {
+    "lat": 48.9077789,
+    "lng": 13.3815091
+  },
+  "finsterau": {
+    "lat": 48.9410565,
+    "lng": 13.5748674
+  },
+  "haidmuehle": {
+    "lat": 48.8200303,
+    "lng": 13.7709669
+  },
+  "lohberg-scheiben": {
+    "lat": 49.1593927,
+    "lng": 13.1546158
+  },
+  "steinwald": {
+    "lat": 49.879583,
+    "lng": 12.035818
+  },
+  "ochsenkopf": {
+    "lat": 50.010455,
+    "lng": 11.8409086
+  },
+  "klingenthal": {
+    "lat": 50.405704,
+    "lng": 12.48744
+  },
+  "bozidar": {
+    "lat": 50.409734,
+    "lng": 12.924454
+  },
+  "oberhof": {
+    "lat": 50.706131,
+    "lng": 10.693416
+  },
+  "notschrei": {
+    "lat": 47.8758702,
+    "lng": 7.9103313
+  },
+  "schonach_schoenwald": {
+    "lat": 48.1300334,
+    "lng": 8.2032201
+  },
+  "hinterzarten_titisee": {
+    "lat": 47.8990533,
+    "lng": 8.1111109
+  },
+  "bernau_schwarzwald": {
+    "lat": 47.7910261,
+    "lng": 8.0161545
+  },
+  "lenzkirch_schluchsee": {
+    "lat": 47.8299152,
+    "lng": 8.2113884
+  },
+  "torfhaus_oderbrueck": {
+    "lat": 51.8022395,
+    "lng": 10.5367496
+  },
+  "altenau_dammhaus": {
+    "lat": 51.7775059,
+    "lng": 10.422616
+  },
+  "westfeld": {
+    "lat": 51.1564375,
+    "lng": 8.4300366
+  },
+  "willingen": {
+    "lat": 51.2742396,
+    "lng": 8.6361449
+  },
+  "rotes_moor": {
+    "lat": 50.476614,
+    "lng": 9.9750573
+  },
+  "doebraberg": {
+    "lat": 50.2780483,
+    "lng": 11.6432467
+  },
+  "goesmes-walberngruen": {
+    "lat": 50.2293296,
+    "lng": 11.6431878
+  },
+  "freudenstadt": {
+    "lat": 48.4419477,
+    "lng": 8.3971058
+  },
+  "sonnenberg-harz": {
+    "lat": 51.760554,
+    "lng": 10.514079
+  },
+  "neuhaus-ahle-hochsolling": {
+    "lat": 51.755353,
+    "lng": 9.521305
+  },
+  "reisenbach": {
+    "lat": 49.504233,
+    "lng": 9.124648
+  },
+  "hoher-meissner": {
+    "lat": 51.209194,
+    "lng": 9.856249
+  },
+  "heubergloipen": {
+    "lat": 48.112953,
+    "lng": 8.89068
+  },
+  "golfplatz-loipe-sonnenbuehl": {
+    "lat": 48.384781,
+    "lng": 9.21608
+  },
+  "taufstein-loipen": {
+    "lat": 50.517206,
+    "lng": 9.238383
+  },
+  "aulemer-kreuz-loipe": {
+    "lat": 47.827075,
+    "lng": 8.087797
+  },
+  "stuebenwasenspur": {
+    "lat": 47.867402,
+    "lng": 7.971567
+  },
+  "albrechtsplatz": {
+    "lat": 51.139747,
+    "lng": 8.426126
+  },
+  "hesseberg-loipe": {
+    "lat": 51.208417,
+    "lng": 8.660639
+  },
+  "hohe-poehn-usseln": {
+    "lat": 51.281577,
+    "lng": 8.665754
+  },
+  "langlaufgebiet-waller": {
+    "lat": 49.424971,
+    "lng": 11.5024496
+  },
+  "ruhpolding": {
+    "lat": 47.7113224,
+    "lng": 12.6225419
+  },
+  "bayrischzell": {
+    "lat": 47.6731122,
+    "lng": 12.0205822
+  },
+  "oberstdorf_nordic_zentrum": {
+    "lat": 47.383668,
+    "lng": 10.2825545
+  },
+  "balderschwang": {
+    "lat": 47.4571391,
+    "lng": 10.1291463
+  },
+  "hochhaedrich": {
+    "lat": 47.481808,
+    "lng": 10.00322
+  },
+  "nesselwang_pfronten": {
+    "lat": 47.6153695,
+    "lng": 10.5135041
+  },
+  "fuessen_schwangau": {
+    "lat": 47.5685631,
+    "lng": 10.7566034
+  },
+  "kaltenbrunn": {
+    "lat": 47.487883,
+    "lng": 11.1778483
+  },
+  "alpenwelt_karwendel": {
+    "lat": 47.4888533,
+    "lng": 11.2572628
+  },
+  "lenggries_jachenau": {
+    "lat": 47.6625368,
+    "lng": 11.5669684
+  },
+  "tegernsee_kreuth": {
+    "lat": 47.6159944,
+    "lng": 11.6762936
+  },
+  "aschauerweiher": {
+    "lat": 47.6432339,
+    "lng": 12.984495
+  },
+  "isnyer-skistadion": {
+    "lat": 47.69201,
+    "lng": 10.039524
+  },
+  "saulgrub-bad-kohlgrub-bad-bayersoien": {
+    "lat": 47.6938859413,
+    "lng": 11.0021802938
+  },
+  "oberammergau-unterammergau-saulgrub": {
+    "lat": 47.665825,
+    "lng": 11.020792
+  },
+  "graswangtal-ettal-oberammergau": {
+    "lat": 47.570192,
+    "lng": 11.075034
+  },
+  "bad-hindelang": {
+    "lat": 47.5062921,
+    "lng": 10.3699251
+  },
+  "olympiaregion-seefeld": {
+    "lat": 47.3263849,
+    "lng": 11.1772333
+  },
+  "leutasch": {
+    "lat": 47.3729354,
+    "lng": 11.15086956
+  },
+  "ramsau-am-dachstein": {
+    "lat": 47.4215145,
+    "lng": 13.6548793
+  },
+  "achensee": {
+    "lat": 47.4395848,
+    "lng": 11.6881811
+  },
+  "tannheimer-tal": {
+    "lat": 47.499369,
+    "lng": 10.516194
+  },
+  "koasalauf-st-johann-tirol": {
+    "lat": 47.5264771,
+    "lng": 12.4216239
+  },
+  "pillerseetal": {
+    "lat": 47.4702484,
+    "lng": 12.6221827
+  },
+  "kaiserwinkl": {
+    "lat": 47.6703019,
+    "lng": 12.4055164
+  },
+  "niederthai": {
+    "lat": 47.1207392,
+    "lng": 10.9645888
+  },
+  "galtuer-paznaun": {
+    "lat": 46.9665299,
+    "lng": 10.1899473
+  },
+  "nauders-reschenpass": {
+    "lat": 46.8880049,
+    "lng": 10.5010535
+  },
+  "obertilliach": {
+    "lat": 46.7095624,
+    "lng": 12.5920112
+  },
+  "virgental": {
+    "lat": 47.01504,
+    "lng": 12.40769
+  },
+  "pinzga-loipe-zell-am-see-kaprun": {
+    "lat": 47.287859,
+    "lng": 12.7742678
+  },
+  "saalfelden-leogang": {
+    "lat": 47.4199574,
+    "lng": 12.8469426
+  },
+  "sportgastein": {
+    "lat": 47.0621707,
+    "lng": 13.0587159
+  },
+  "altenmarkt-zauchensee": {
+    "lat": 47.2937052,
+    "lng": 13.456578
+  },
+  "faistenau": {
+    "lat": 47.7688889,
+    "lng": 13.2319444
+  },
+  "bregenzerwald": {
+    "lat": 47.4579,
+    "lng": 9.959
+  },
+  "bad-mitterndorf-tauplitzalm": {
+    "lat": 47.5452136,
+    "lng": 13.9293052
+  },
+  "joglland-st-jakob-im-walde": {
+    "lat": 47.4795735,
+    "lng": 15.7505141
+  },
+  "moesern-buchen-scharnitz-reith": {
+    "lat": 47.3134167,
+    "lng": 11.1503611
+  },
+  "hoehenloipe-schoenfeld": {
+    "lat": 46.986551,
+    "lng": 13.770411
+  },
+  "prebersee-hohenloipe": {
+    "lat": 47.184982,
+    "lng": 13.857226
+  },
+  "hoehenloipe-lignitz": {
+    "lat": 47.187468,
+    "lng": 13.731037
+  },
+  "murtalloipe-zederhaus": {
+    "lat": 47.151952,
+    "lng": 13.507516
+  },
+  "lessach": {
+    "lat": 47.1890667,
+    "lng": 13.8078214
+  },
+  "sankt-andrae-im-lungau": {
+    "lat": 47.1491046,
+    "lng": 13.7930773
+  },
+  "mariapfarr": {
+    "lat": 47.1513091,
+    "lng": 13.7456747
+  },
+  "weisspriach": {
+    "lat": 47.1772527,
+    "lng": 13.7063433
+  },
+  "tamsweg": {
+    "lat": 47.1261065,
+    "lng": 13.8103817
+  },
+  "goeriach": {
+    "lat": 47.219061,
+    "lng": 13.7531258
+  },
+  "mauterndorf": {
+    "lat": 47.1338713,
+    "lng": 13.6797275
+  },
+  "sankt-michael-im-lungau": {
+    "lat": 47.0987931,
+    "lng": 13.6388174
+  },
+  "thomatal": {
+    "lat": 47.0710961,
+    "lng": 13.7489653
+  },
+  "sankt-margarethen-im-lungau": {
+    "lat": 47.0806102,
+    "lng": 13.6947849
+  },
+  "unternberg": {
+    "lat": 47.1124378,
+    "lng": 13.7412804
+  },
+  "obertauern": {
+    "lat": 47.250416666666666,
+    "lng": 13.541638888888889
+  },
+  "untertauern": {
+    "lat": 47.30005555555555,
+    "lng": 13.50536111111111
+  },
+  "tweng": {
+    "lat": 47.1899261,
+    "lng": 13.6013558
+  },
+  "wipptal": {
+    "lat": 47.10434473059122,
+    "lng": 11.44814935173332
+  },
+  "mettmach": {
+    "lat": 48.1726722,
+    "lng": 13.3443973
+  },
+  "wechsel-panoramaloipe": {
+    "lat": 47.5746261,
+    "lng": 15.9084872
+  },
+  "engadin-st-moritz": {
+    "lat": 46.489993,
+    "lng": 9.9042965
+  },
+  "davos-klosters": {
+    "lat": 46.7984694,
+    "lng": 9.8343971
+  },
+  "nordisches-zentrum-goms": {
+    "lat": 46.5065607,
+    "lng": 8.3049713
+  },
+  "biathlon-arena-lenzerheide": {
+    "lat": 46.6927512,
+    "lng": 9.5568325
+  },
+  "val-muestair": {
+    "lat": 46.6266097,
+    "lng": 10.3355555
+  },
+  "engstligenalp": {
+    "lat": 46.4494571,
+    "lng": 7.5651476
+  },
+  "kandersteg": {
+    "lat": 46.4898536,
+    "lng": 7.6714949
+  },
+  "gstaad-saanenland": {
+    "lat": 46.5043881,
+    "lng": 7.2908891
+  },
+  "lenk-im-simmental": {
+    "lat": 46.4268133,
+    "lng": 7.4761954
+  },
+  "realp-andermatt": {
+    "lat": 46.5988457,
+    "lng": 8.5020509
+  },
+  "schwedentritt-einsiedeln": {
+    "lat": 47.1290551,
+    "lng": 8.7544506
+  },
+  "studen-ybrig": {
+    "lat": 47.0742334,
+    "lng": 8.8362961
+  },
+  "centro-nordico-campra": {
+    "lat": 46.5184382,
+    "lng": 8.8831986
+  },
+  "espace-nordique-vallee-de-joux": {
+    "lat": 46.5839591,
+    "lng": 6.2123361
+  },
+  "espace-nordique-col-des-mosses": {
+    "lat": 46.3989758,
+    "lng": 7.1026303
+  },
+  "crans-montana": {
+    "lat": 46.304419,
+    "lng": 7.4670312
+  },
+  "flumserberg": {
+    "lat": 47.0887811,
+    "lng": 9.2854053
+  },
+  "arosa": {
+    "lat": 46.7797248,
+    "lng": 9.6781356
+  },
+  "nordic-surselva-sedrun": {
+    "lat": 46.6699431,
+    "lng": 8.7428271
+  },
+  "gais": {
+    "lat": 47.3625034,
+    "lng": 9.4542517
+  },
+  "loipe-gadmen": {
+    "lat": 46.7377081,
+    "lng": 8.3533553
+  },
+  "saas-fee": {
+    "lat": 46.108,
+    "lng": 7.928
+  },
+  "wildhaus": {
+    "lat": 47.205,
+    "lng": 9.353
+  },
+  "reigoldswil-wasserfallen": {
+    "lat": 47.398,
+    "lng": 7.694
+  },
+  "pilatus": {
+    "lat": 46.951,
+    "lng": 8.253
+  },
+  "les-paccots": {
+    "lat": 46.526,
+    "lng": 6.943
+  },
+  "schangnau-bumbach": {
+    "lat": 46.825,
+    "lng": 7.84
+  },
+  "saignelegier": {
+    "lat": 47.256,
+    "lng": 6.996
+  },
+  "leysin": {
+    "lat": 46.341,
+    "lng": 7.012
+  },
+  "st-cergue": {
+    "lat": 46.446,
+    "lng": 6.159
+  },
+  "champery": {
+    "lat": 46.176,
+    "lng": 6.87
+  },
+  "langis": {
+    "lat": 46.862,
+    "lng": 8.253
+  },
+  "melchsee-frutt": {
+    "lat": 46.773,
+    "lng": 8.268
+  },
+  "rigi": {
+    "lat": 47.055,
+    "lng": 8.485
+  },
+  "hasliberg": {
+    "lat": 46.735,
+    "lng": 8.205
+  },
+  "jaun-dorf": {
+    "lat": 46.611,
+    "lng": 7.276
+  },
+  "rothenthurm": {
+    "lat": 47.105,
+    "lng": 8.675
+  },
+  "villars-sur-ollon": {
+    "lat": 46.298,
+    "lng": 7.057
+  },
+  "stoos": {
+    "lat": 46.976,
+    "lng": 8.663
+  },
+  "ibergeregg": {
+    "lat": 47.006,
+    "lng": 8.789
+  },
+  "grindelwald": {
+    "lat": 46.624,
+    "lng": 8.041
+  },
+  "rosswald": {
+    "lat": 46.19,
+    "lng": 8.068
+  },
+  "laax": {
+    "lat": 46.81,
+    "lng": 9.26
+  },
+  "nendaz": {
+    "lat": 46.183,
+    "lng": 7.3
+  },
+  "kiental": {
+    "lat": 46.59,
+    "lng": 7.72
+  },
+  "charmey": {
+    "lat": 46.619,
+    "lng": 7.22
+  },
+  "les-diablerets": {
+    "lat": 46.35,
+    "lng": 7.16
+  },
+  "schwarzsee": {
+    "lat": 46.669,
+    "lng": 7.286
+  },
+  "san-bernardino": {
+    "lat": 46.461,
+    "lng": 9.19
+  },
+  "braunwald": {
+    "lat": 46.94,
+    "lng": 8.998
+  },
+  "cari": {
+    "lat": 46.51,
+    "lng": 8.79
+  },
+  "moleson-sur-gruyeres": {
+    "lat": 46.56,
+    "lng": 7
+  },
+  "les-pres-dorvin": {
+    "lat": 47.157,
+    "lng": 7.187
+  },
+  "scuol": {
+    "lat": 46.794,
+    "lng": 10.297
+  },
+  "heimenschwand": {
+    "lat": 46.833,
+    "lng": 7.743
+  },
+  "la-brevine": {
+    "lat": 46.981,
+    "lng": 6.603
+  },
+  "berguen-bravuogn": {
+    "lat": 46.63,
+    "lng": 9.75
+  },
+  "zermatt": {
+    "lat": 46.02,
+    "lng": 7.749
+  },
+  "amden": {
+    "lat": 47.149,
+    "lng": 9.142
+  },
+  "engelberg": {
+    "lat": 46.821,
+    "lng": 8.407
+  },
+  "goldingen-atmaennig": {
+    "lat": 47.266,
+    "lng": 8.998
+  },
+  "soerenberg": {
+    "lat": 46.82,
+    "lng": 8.03
+  },
+  "disentis": {
+    "lat": 46.704,
+    "lng": 8.85
+  },
+  "buttes-la-robella": {
+    "lat": 46.884,
+    "lng": 6.55
+  },
+  "savognin": {
+    "lat": 46.596,
+    "lng": 9.598
+  },
+  "degersheim": {
+    "lat": 47.376,
+    "lng": 9.2
+  },
+  "vue-des-alpes-tete-de-ran": {
+    "lat": 47.065,
+    "lng": 6.88
+  },
+  "elm": {
+    "lat": 46.92,
+    "lng": 9.17
+  },
+  "airolo": {
+    "lat": 46.529,
+    "lng": 8.61
+  },
+  "meiringen": {
+    "lat": 46.726,
+    "lng": 8.188
+  },
+  "bosco-gurin": {
+    "lat": 46.317,
+    "lng": 8.49
+  },
+  "jakobsbad": {
+    "lat": 47.32,
+    "lng": 9.33
+  },
+  "caux": {
+    "lat": 46.43,
+    "lng": 6.93
+  },
+  "samnaun": {
+    "lat": 46.945,
+    "lng": 10.36
+  },
+  "kuessnacht-am-rigi": {
+    "lat": 47.083,
+    "lng": 8.443
+  },
+  "adelboden": {
+    "lat": 46.49,
+    "lng": 7.56
+  },
+  "oberiberg": {
+    "lat": 47.039,
+    "lng": 8.804
+  },
+  "aeschi-be": {
+    "lat": 46.66,
+    "lng": 7.696
+  },
+  "sattel-hochstuckli": {
+    "lat": 47.085,
+    "lng": 8.64
+  },
+  "nordic-arena-toblach": {
+    "lat": 46.7187283,
+    "lng": 12.2233072
+  },
+  "gsiesertal": {
+    "lat": 46.8415824,
+    "lng": 12.2478481
+  },
+  "suedtirol-arena-antholzertal": {
+    "lat": 46.8850829,
+    "lng": 12.1535357
+  },
+  "seiser-alm": {
+    "lat": 46.5423625,
+    "lng": 11.6170037
+  },
+  "val-di-fiemme-lago-di-tesero": {
+    "lat": 46.2812136,
+    "lng": 11.5236371
+  },
+  "biathlonzentrum-martelltal": {
+    "lat": 46.5167411,
+    "lng": 10.7264435
+  },
+  "schlinig": {
+    "lat": 46.7063501,
+    "lng": 10.4679685
+  },
+  "langtaufers": {
+    "lat": 46.837148,
+    "lng": 10.6553485
+  },
+  "tauferer-ahrntal": {
+    "lat": 46.9490246,
+    "lng": 12.0646396
+  },
+  "ridnauntal": {
+    "lat": 46.9229216,
+    "lng": 11.2805885
+  },
+  "ratschings-jaufental": {
+    "lat": 46.8679103,
+    "lng": 11.2542012
+  },
+  "alta-badia-armentarola": {
+    "lat": 46.5611909,
+    "lng": 11.9541253
+  },
+  "groeden-wolkenstein": {
+    "lat": 46.5491143,
+    "lng": 11.7136712
+  },
+  "plaetzwiese-prags": {
+    "lat": 46.677536,
+    "lng": 12.1494203
+  },
+  "passo-rolle-san-martino": {
+    "lat": 46.2894425,
+    "lng": 11.7985547
+  },
+  "livigno": {
+    "lat": 46.5366839,
+    "lng": 10.1371027
+  },
+  "santa-caterina-valfurva": {
+    "lat": 46.4113062,
+    "lng": 10.4982172
+  },
+  "cogne": {
+    "lat": 45.6087425,
+    "lng": 7.3560226
+  },
+  "sappada": {
+    "lat": 46.5664853,
+    "lng": 12.685787
+  },
+  "arena-paruzzi-tarvisio": {
+    "lat": 46.5052624,
+    "lng": 13.5783734
+  },
+  "beskydy": {
+    "lat": 49.4891725,
+    "lng": 18.2670917
+  },
+  "nove-mesto-na-morave": {
+    "lat": 49.5744,
+    "lng": 16.0603
+  },
+  "kvilda": {
+    "lat": 49.01925,
+    "lng": 13.57957
+  },
+  "jizerska-magistrala": {
+    "lat": 50.7960564,
+    "lng": 15.1434042
+  },
+  "jesenicka-magistrala": {
+    "lat": 50.1244828,
+    "lng": 17.15451
+  },
+  "krkonosska-magistrala": {
+    "lat": 50.627325,
+    "lng": 15.610637
+  },
+  "valberg": {
+    "lat": 44.0956228,
+    "lng": 6.9301384
+  },
+  "besse-super-besse": {
+    "lat": 45.5114582,
+    "lng": 2.8561577
+  },
+  "areches-beaufort": {
+    "lat": 45.6629892,
+    "lng": 6.5663191
+  },
+  "champagny-en-vanoise": {
+    "lat": 45.4606578,
+    "lng": 6.7436826
+  },
+  "saint-maurice-sur-moselle": {
+    "lat": 47.8588336,
+    "lng": 6.8244935
+  },
+  "monts-jura": {
+    "lat": 46.3891622,
+    "lng": 6.0533451
+  },
+  "montgenevre": {
+    "lat": 44.9311709,
+    "lng": 6.7217996
+  },
+  "serre-chevalier-briancon": {
+    "lat": 44.9479556,
+    "lng": 6.5599533
+  },
+  "les-7-laux": {
+    "lat": 45.2567786,
+    "lng": 5.9954353
+  },
+  "chamrousse": {
+    "lat": 45.0994887,
+    "lng": 5.8767191
+  },
+  "isola-2000": {
+    "lat": 44.1869246,
+    "lng": 7.1454412
+  },
+  "les-saisies": {
+    "lat": 45.7573298,
+    "lng": 6.5394475
+  },
+  "ventron": {
+    "lat": 47.9414254,
+    "lng": 6.8720298
+  },
+  "aussois": {
+    "lat": 45.2275415,
+    "lng": 6.7413988
+  },
+  "la-bresse-hohneck": {
+    "lat": 48.0487551,
+    "lng": 6.9449555
+  },
+  "peisey-vallandry": {
+    "lat": 45.5466581,
+    "lng": 6.7552739
+  },
+  "champ-du-feu": {
+    "lat": 48.3943784,
+    "lng": 7.2690472
+  },
+  "les-contamines-montjoie": {
+    "lat": 45.7920517,
+    "lng": 6.7152436
+  },
+  "villard-de-lans-correncon": {
+    "lat": 45.031815,
+    "lng": 5.5272737
+  },
+  "font-romeu": {
+    "lat": 42.5298283,
+    "lng": 2.0202508
+  },
+  "le-devoluy": {
+    "lat": 44.665198,
+    "lng": 5.8552856
+  },
+  "puy-saint-vincent": {
+    "lat": 44.8279543,
+    "lng": 6.4926273
+  },
+  "orcieres-merlette": {
+    "lat": 44.6972064,
+    "lng": 6.3235516
+  },
+  "pralognan-la-vanoise": {
+    "lat": 45.381809,
+    "lng": 6.7212822
+  },
+  "greolieres-les-neiges": {
+    "lat": 43.8307735,
+    "lng": 6.9701607
+  },
+  "saint-francois-longchamp": {
+    "lat": 45.4172599,
+    "lng": 6.3620514
+  },
+  "le-col-de-marcieu-chartreuse": {
+    "lat": 45.3558184,
+    "lng": 5.918806
+  },
+  "lans-en-vercors": {
+    "lat": 45.1279159,
+    "lng": 5.5885485
+  },
+  "mont-dore": {
+    "lat": 45.5749966,
+    "lng": 2.8094117
+  },
+  "lac-blanc": {
+    "lat": 48.1459559,
+    "lng": 7.0765427
+  },
+  "gerardmer": {
+    "lat": 48.0403994,
+    "lng": 6.8777479
+  },
+  "alpe-du-grand-serre": {
+    "lat": 45.0274177,
+    "lng": 5.8581966
+  },
+  "naturland-la-rabassa": {
+    "lat": 42.4420394,
+    "lng": 1.4943716
+  },
+  "guils-fontanera": {
+    "lat": 42.4589072,
+    "lng": 1.8442944
+  },
+  "lles-de-cerdanya": {
+    "lat": 42.430943,
+    "lng": 1.666198
+  },
+  "aransa": {
+    "lat": 42.422735,
+    "lng": 1.6356306
+  },
+  "sant-joan-de-lerm": {
+    "lat": 42.4176728,
+    "lng": 1.2870894
+  },
+  "tuixent-la-vansa": {
+    "lat": 42.214425,
+    "lng": 1.527365
+  },
+  "viros-vallferrera": {
+    "lat": 42.5220572,
+    "lng": 1.307103
+  },
+  "tavascan": {
+    "lat": 42.6777277,
+    "lng": 1.2191673
+  },
+  "llanos-del-hospital": {
+    "lat": 42.6841028,
+    "lng": 0.6121966
+  },
+  "larra-belagua": {
+    "lat": 42.955985,
+    "lng": -0.8004447
+  },
+  "puerto-de-la-ragua": {
+    "lat": 37.1133625,
+    "lng": -3.0298565
+  }
+}
