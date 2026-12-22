@@ -57,22 +57,7 @@
       } else {
         reports.forEach(report => {
           const item = document.createElement('li');
-          const date = new Date(report.created_at);
-          const now = new Date();
-          const minutes = Math.max(0, Math.round((now.getTime() - date.getTime()) / 60000));
-          const hours = Math.round(minutes / 60);
-          const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
-          const reportDay = Date.UTC(date.getFullYear(), date.getMonth(), date.getDate());
-          const daysAgo = Math.round((today - reportDay) / 86400000);
-          const clock = new Intl.DateTimeFormat('de-DE', { hour: '2-digit', minute: '2-digit' }).format(date);
-          let time;
-          if (daysAgo === 1) time = `Gestern, ${clock}`;
-          else if (daysAgo === 2) time = `Vorgestern, ${clock}`;
-          else if (daysAgo > 2) time = new Intl.DateTimeFormat('de-DE', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }).format(date);
-          else time = minutes < 60
-            ? new Intl.RelativeTimeFormat('de', { numeric: 'auto' }).format(-minutes, 'minute')
-            : new Intl.RelativeTimeFormat('de', { numeric: 'auto' }).format(-hours, 'hour');
-
+          const time = window.communityReportLogic.formatReportTime(report.created_at);
           const heading = document.createElement('div');
           heading.className = 'community-report-heading';
           const timeLabel = document.createElement('span');
@@ -92,7 +77,7 @@
           }
           const badges = document.createElement('div');
           badges.className = 'community-report-badges';
-          if (report.is_gps_verified === true || Number(report.is_gps_verified) === 1) {
+          if (window.communityReportLogic.isGpsVerified(report)) {
             const trust = document.createElement('small');
             trust.className = 'community-report-trust community-report-trust-verified';
             trust.textContent = 'Vor Ort geprüft!';
