@@ -6,8 +6,158 @@ const os = require('node:os');
 const { spawnSync } = require('node:child_process');
 const path = require('node:path');
 const { test } = require('node:test');
+const { validateStatusData } = require('../scripts/validate-status-data');
+const { communityPortalFor, isUnsafeStatusUrl, parseGermanReportDate } = require('../scripts/status-data-validation-helpers');
 
 const root = path.resolve(__dirname, '..');
+
+function makeStatusFixture({ sourceUrl = 'https://portal.example/report', sourceTier = 2, sourceName = 'Portal', sources = [], overrides = {} } = {}) {
+  const temporaryDirectory = fs.mkdtempSync(path.join(os.tmpdir(), 'langlauf-status-validator-'));
+  fs.mkdirSync(path.join(temporaryDirectory, 'regions'), { recursive: true });
+  fs.mkdirSync(path.join(temporaryDirectory, 'agent'), { recursive: true });
+  fs.writeFileSync(path.join(temporaryDirectory, 'regions.json'), JSON.stringify([
+    { id: 'test-region', file: 'regions/test.geojson' }
+  ]));
+  fs.writeFileSync(path.join(temporaryDirectory, 'regions/test.geojson'), JSON.stringify({
+    type: 'FeatureCollection',
+    features: [{ type: 'Feature', properties: {
+      featureType: 'resort', id: 'test-resort', sortOrder: 1, sources
+    }, geometry: null }]
+  }));
+  fs.writeFileSync(path.join(temporaryDirectory, 'agent/community-sources.json'), JSON.stringify({
+    portals: [{ id: 'test-portal', origins: ['https://portal.example'], label: 'Portal', lookbackDays: 7 }]
+  }));
+  fs.writeFileSync(path.join(temporaryDirectory, 'data.json'), JSON.stringify({ loipen: [{
+    id: 'test-resort', displayOrder: 1, availability: 'open', markerColor: '#16a34a', markerRadius: 9,
+    ampel: sourceTier === 2 ? 'orange' : 'green', sourceTier, sourceName, sourceUrl,
+    status: 'Offen', details: 'Aktueller Bericht', freshnessLabel: 'Aktuell',
+    freshnessClass: sourceTier === 2 ? 'freshness-older' : 'freshness-current',
+    updated: '11.12.2026', updatedDisplay: '11.12.2026', updatedCompact: '11.12.',
+    ...overrides
+  }] }));
+  return temporaryDirectory;
+}
+
+function captureValidatorOutput() {
+  const lines = [];
+  return { lines, output: { log: message => lines.push(message), error: message => lines.push(message) } };
+}
+
+test('status data URL and German report date helpers cover safe, unsafe, and invalid inputs', () => {
+  assert.equal(isUnsafeStatusUrl(new URL('https://example.test/status/today')), false);
+  for (const pathname of ['/api/status', '/rest/status', '/graphql', '/query', '/wp-json/status', '/status.json', '/status.json/archive']) {
+    assert.equal(isUnsafeStatusUrl(new URL(`https://example.test${pathname}`)), true, pathname);
+  }
+  assert.equal(isUnsafeStatusUrl(new URL('https://example.test/status?FoRmAt=JSON')), true);
+  assert.equal(isUnsafeStatusUrl(new URL('https://example.test/status?output=html')), false);
+  assert.equal(isUnsafeStatusUrl(new URL('https://example.test/status/%')), true);
+
+  const portals = [{ origins: ['https://portal.example'], label: 'Portal' }];
+  const candidate = sourceUrl => ({ sourceTier: 2, sourceUrl });
+  assert.equal(communityPortalFor(portals, { sourceTier: 1, sourceUrl: 'https://portal.example/status' }), null);
+  assert.equal(communityPortalFor(portals, { sourceTier: 2, sourceUrl: '' }), null);
+  assert.equal(communityPortalFor(portals, candidate('not a URL')), null);
+  assert.equal(communityPortalFor(portals, candidate('ftp://portal.example/status')), null);
+  assert.equal(communityPortalFor(portals, candidate('https://user:pass@portal.example/status')), null);
+  assert.equal(communityPortalFor(portals, candidate('https://portal.example/status.json')), null);
+  assert.equal(communityPortalFor(portals, candidate('https://other.example/status')), null);
+  assert.equal(communityPortalFor(portals, candidate('https://portal.example/status')), portals[0]);
+
+  assert.equal(parseGermanReportDate('11.12.2026'), Date.UTC(2026, 11, 11));
+  assert.equal(parseGermanReportDate('11.12.2026, 9:05 Uhr'), Date.UTC(2026, 11, 11));
+  for (const value of ['', '11/12/2026', '31.02.2026', '01.11.2026, 24:00 Uhr', '01.11.2026, 12:60 Uhr', '31.10.2026']) {
+    assert.equal(parseGermanReportDate(value), null, value);
+  }
+});
+
+test('status data validator reports missing input files', () => {
+  const temporaryDirectory = fs.mkdtempSync(path.join(os.tmpdir(), 'langlauf-status-missing-'));
+  const captured = captureValidatorOutput();
+  try {
+    const result = validateStatusData(temporaryDirectory, captured.output);
+    assert.equal(result.status, 1);
+    assert.match(captured.lines.join('\n'), /Could not read regions\.json/);
+  } finally {
+    fs.rmSync(temporaryDirectory, { recursive: true, force: true });
+  }
+});
+
+test('status data validator reports a missing region file and formats a single issue', () => {
+  const temporaryDirectory = makeStatusFixture();
+  fs.rmSync(path.join(temporaryDirectory, 'regions/test.geojson'));
+  fs.writeFileSync(path.join(temporaryDirectory, 'data.json'), JSON.stringify({ loipen: [] }));
+  const captured = captureValidatorOutput();
+  try {
+    const result = validateStatusData(temporaryDirectory, captured.output);
+    assert.equal(result.status, 1);
+    assert.match(captured.lines.join('\n'), /Status data validation failed \(1 issue\):/);
+    assert.match(captured.lines.join('\n'), /regions\/test\.geojson/);
+  } finally {
+    fs.rmSync(temporaryDirectory, { recursive: true, force: true });
+  }
+});
+
+test('status data validator rejects a non-array loipen catalog', () => {
+  const temporaryDirectory = makeStatusFixture();
+  fs.writeFileSync(path.join(temporaryDirectory, 'data.json'), JSON.stringify({ loipen: {} }));
+  const captured = captureValidatorOutput();
+  try {
+    const result = validateStatusData(temporaryDirectory, captured.output);
+    assert.equal(result.status, 1);
+    assert.match(captured.lines.join('\n'), /data\.json loipen must be an array/);
+    assert.match(captured.lines.join('\n'), /Status data validation failed \(1 issue\):/);
+  } finally {
+    fs.rmSync(temporaryDirectory, { recursive: true, force: true });
+  }
+});
+
+test('status data validator reports malformed status and registered source URLs', () => {
+  const invalidStatusUrlRoot = makeStatusFixture({ sourceUrl: 'not an absolute URL' });
+  const invalidRegisteredUrlRoot = makeStatusFixture({
+    sourceTier: 1,
+    sourceUrl: 'https://source.example/status',
+    sources: [
+      { tier: 1, url: 'not an absolute URL' },
+      { tier: 1, url: 'https://source.example/status' }
+    ]
+  });
+  const invalidStatusOutput = captureValidatorOutput();
+  const invalidRegisteredOutput = captureValidatorOutput();
+  try {
+    const invalidStatus = validateStatusData(invalidStatusUrlRoot, invalidStatusOutput.output);
+    assert.equal(invalidStatus.status, 1);
+    assert.match(invalidStatusOutput.lines.join('\n'), /sourceUrl is not an absolute URL/);
+    assert.match(invalidStatusOutput.lines.join('\n'), /Status data validation failed \(\d+ issues\):/);
+
+    const invalidRegistered = validateStatusData(invalidRegisteredUrlRoot, invalidRegisteredOutput.output);
+    assert.equal(invalidRegistered.status, 0);
+    assert.match(invalidRegisteredOutput.lines.join('\n'), /Status data valid/);
+  } finally {
+    fs.rmSync(invalidStatusUrlRoot, { recursive: true, force: true });
+    fs.rmSync(invalidRegisteredUrlRoot, { recursive: true, force: true });
+  }
+});
+
+test('status data validator applies community source requirements and reports its errors', () => {
+  const temporaryDirectory = makeStatusFixture({
+    sourceName: 'incorrect',
+    sourceUrl: 'https://portal.example/report',
+    overrides: { availability: 'closed', ampel: 'green', freshnessClass: 'freshness-current', updated: 'kein Datum' }
+  });
+  const captured = captureValidatorOutput();
+  try {
+    const result = validateStatusData(temporaryDirectory, captured.output);
+    assert.equal(result.status, 1);
+    assert.match(captured.lines.join('\n'), /community sourceName must match/);
+    assert.match(captured.lines.join('\n'), /community portal data must be open or partial/);
+    assert.match(captured.lines.join('\n'), /community portal data must use orange ampel/);
+    assert.match(captured.lines.join('\n'), /community portal data must use freshness-older/);
+    assert.match(captured.lines.join('\n'), /community portal data needs a dated current-season report/);
+    assert.match(captured.lines.join('\n'), /Status data validation failed \(\d+ issues\):/);
+  } finally {
+    fs.rmSync(temporaryDirectory, { recursive: true, force: true });
+  }
+});
 
 function runScript(relativePath) {
   return spawnSync(process.execPath, [path.join(root, relativePath)], {

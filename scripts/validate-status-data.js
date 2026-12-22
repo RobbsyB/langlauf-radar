@@ -1,7 +1,8 @@
 const fs = require('node:fs');
 const path = require('node:path');
+const { communityPortalFor, parseGermanReportDate } = require('./status-data-validation-helpers');
 
-const root = path.resolve(__dirname, '..');
+function validateStatusData(root = path.resolve(__dirname, '..'), output = console) {
 const errors = [];
 
 function readJson(relativePath) {
@@ -10,39 +11,6 @@ function readJson(relativePath) {
 
 function report(condition, message) {
   if (!condition) errors.push(message);
-}
-
-function isUnsafeStatusUrl(url) {
-  let pathname = url.pathname;
-  try { pathname = decodeURIComponent(pathname); } catch { return true; }
-  return /(?:^|\/)(?:api|rest|graphql|query|wp-json)(?:\/|$)|\.json(?:$|\/)/i.test(pathname)
-    || [...url.searchParams].some(([key, value]) => ['f', 'format', 'output'].includes(key.toLowerCase()) && value.toLowerCase() === 'json');
-}
-
-function communityPortalFor(portals, item) {
-  if (item.sourceTier !== 2 || !item.sourceUrl) return null;
-  try {
-    const url = new URL(item.sourceUrl);
-    if (!['http:', 'https:'].includes(url.protocol) || url.username || url.password || isUnsafeStatusUrl(url)) return null;
-    return portals.find(portal => portal.origins.includes(url.origin)) || null;
-  } catch {
-    return null;
-  }
-}
-
-function parseGermanReportDate(value) {
-  const match = /^(\d{2})\.(\d{2})\.(\d{4})(?:,\s*(\d{1,2}):(\d{2})\s*Uhr)?$/.exec(value || '');
-  if (!match) return null;
-  const [, dayText, monthText, yearText, hourText, minuteText] = match;
-  const year = Number(yearText);
-  const month = Number(monthText);
-  const day = Number(dayText);
-  const hour = Number(hourText || 0);
-  const minute = Number(minuteText || 0);
-  const date = new Date(Date.UTC(year, month - 1, day));
-  if (date.getUTCFullYear() !== year || date.getUTCMonth() !== month - 1 || date.getUTCDate() !== day || hour > 23 || minute > 59) return null;
-  const dayNumber = Date.UTC(year, month - 1, day);
-  return dayNumber >= Date.UTC(2026, 10, 1) ? dayNumber : null;
 }
 
 let regions;
@@ -54,8 +22,8 @@ try {
   const communityRegistry = readJson('agent/community-sources.json');
   communityPortals = communityRegistry.portals || [];
 } catch (error) {
-  console.error(`Could not read regions.json, data.json, or community source registry: ${error.message}`);
-  process.exit(1);
+  output.error(`Could not read regions.json, data.json, or community source registry: ${error.message}`);
+  return { status: 1, errors: [error.message] };
 }
 
 const resorts = new Map();
@@ -79,7 +47,11 @@ for (const region of regions) {
 }
 
 report(Array.isArray(data.loipen), 'data.json loipen must be an array');
-if (!Array.isArray(data.loipen)) process.exit(1);
+if (!Array.isArray(data.loipen)) {
+  output.error(`Status data validation failed (${errors.length} issue${errors.length === 1 ? '' : 's'}):`);
+  for (const error of errors) output.error(`- ${error}`);
+  return { status: 1, errors };
+}
 
 // Every active resort must have an explicit report record or a no-update placeholder.
 const seen = new Set();
@@ -243,9 +215,19 @@ for (const item of data.loipen) report(resorts.has(item.id), `Unexpected data id
 for (const id of resorts.keys()) report(seen.has(id), `Missing data record for resort: ${id}`);
 
 if (errors.length) {
-  console.error(`Status data validation failed (${errors.length} issue${errors.length === 1 ? '' : 's'}):`);
-  for (const error of errors) console.error(`- ${error}`);
-  process.exit(1);
+  output.error(`Status data validation failed (${errors.length} issue${errors.length === 1 ? '' : 's'}):`);
+  for (const error of errors) output.error(`- ${error}`);
+  return { status: 1, errors };
 }
 
-console.log(`Status data valid: ${data.loipen.length} resort records for ${resorts.size} known resort features, ordered for display.`);
+const message = `Status data valid: ${data.loipen.length} resort records for ${resorts.size} known resort features, ordered for display.`;
+output.log(message);
+return { status: 0, errors, message };
+}
+
+module.exports = { validateStatusData };
+
+if (require.main === module) {
+  const result = validateStatusData();
+  process.exitCode = result.status;
+}

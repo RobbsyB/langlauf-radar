@@ -133,16 +133,30 @@ function assertCommunityOmitNotCounted() {
   assert.doesNotMatch(validation.stdout, /processable/);
 }
 
-function runCommunityDataValidation(sourceUrl, overrides = {}) {
+function runCommunityDataValidation(sourceUrl, overrides = {}, { malformedRegisteredSource = false } = {}) {
   const tempRoot = fs.mkdtempSync(path.join(root, '.community-data-validation-'));
   try {
     fs.mkdirSync(path.join(tempRoot, 'scripts'), { recursive: true });
     fs.mkdirSync(path.join(tempRoot, 'agent'), { recursive: true });
     fs.mkdirSync(path.join(tempRoot, 'regions'), { recursive: true });
     fs.copyFileSync(path.join(__dirname, 'validate-status-data.js'), path.join(tempRoot, 'scripts', 'validate-status-data.js'));
+    fs.copyFileSync(path.join(__dirname, 'status-data-validation-helpers.js'), path.join(tempRoot, 'scripts', 'status-data-validation-helpers.js'));
     fs.copyFileSync(path.join(root, 'regions.json'), path.join(tempRoot, 'regions.json'));
     fs.copyFileSync(path.join(root, 'agent', 'community-sources.json'), path.join(tempRoot, 'agent', 'community-sources.json'));
     fs.cpSync(path.join(root, 'regions'), path.join(tempRoot, 'regions'), { recursive: true });
+
+    if (malformedRegisteredSource) {
+      const regionList = JSON.parse(fs.readFileSync(path.join(tempRoot, 'regions.json'), 'utf8'));
+      for (const region of regionList) {
+        const geoPath = path.join(tempRoot, region.file);
+        const geo = JSON.parse(fs.readFileSync(geoPath, 'utf8'));
+        const feature = geo.features.find(item => item.properties?.id === 'ochsenkopf');
+        if (!feature) continue;
+        feature.properties.sources.push({ tier: 2, url: 'not an absolute URL' });
+        fs.writeFileSync(geoPath, JSON.stringify(geo));
+        break;
+      }
+    }
 
     const data = JSON.parse(fs.readFileSync(path.join(root, 'data.json'), 'utf8'));
     const regions = JSON.parse(fs.readFileSync(path.join(root, 'regions.json'), 'utf8'));
@@ -226,6 +240,16 @@ assert.equal(validCommunityRecord.status, 0, `registered community data record s
 const unsafeCommunityRecord = runCommunityDataValidation('https://loipenberichte.de/berichte/ochsenkopf.json');
 assert.notEqual(unsafeCommunityRecord.status, 0, 'community data record with a JSON path should be rejected');
 assert.match(`${unsafeCommunityRecord.stdout}\n${unsafeCommunityRecord.stderr}`, /do not match a registered source/i);
+const malformedCommunityUrl = runCommunityDataValidation('not a URL');
+assert.notEqual(malformedCommunityUrl.status, 0, 'community data record with a malformed URL should be rejected');
+const malformedEncodedCommunityUrl = runCommunityDataValidation('https://loipenberichte.de/berichte/%');
+assert.notEqual(malformedEncodedCommunityUrl.status, 0, 'community data record with malformed encoded path should be rejected');
+const malformedRegisteredSource = runCommunityDataValidation(
+  'https://loipenberichte.de/berichte/ochsenkopf-2026-12-11',
+  {},
+  { malformedRegisteredSource: true }
+);
+assert.equal(malformedRegisteredSource.status, 0, `malformed unrelated catalog source should be ignored safely:\n${malformedRegisteredSource.stdout}\n${malformedRegisteredSource.stderr}`);
 for (const [overrides, reason] of [
   [{ availability: 'closed', markerColor: '#dc2626', markerRadius: 6, status: 'Geschlossen' }, 'Tier 2 community closure'],
   [{ ampel: 'unknown' }, 'unknown community ampel'],
