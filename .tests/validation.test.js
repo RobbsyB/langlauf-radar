@@ -93,3 +93,223 @@ test('a ready envelope accepts a blocked resort result with a recognized reason'
     fs.rmSync(temporaryDirectory, { recursive: true, force: true });
   }
 });
+
+test('a current Tier 1 reportable finding matching the catalog passes validation', () => {
+  const data = JSON.parse(fs.readFileSync(path.join(root, 'data.json'), 'utf8'));
+  const record = data.loipen.find(item => item.sourceTier === 1 && item.freshnessClass === 'freshness-current');
+  const regions = JSON.parse(fs.readFileSync(path.join(root, 'regions.json'), 'utf8'));
+  const region = regions.find(item => {
+    const geo = JSON.parse(fs.readFileSync(path.join(root, item.file), 'utf8'));
+    return geo.features.some(feature => feature.properties?.id === record.id);
+  });
+  const geo = JSON.parse(fs.readFileSync(path.join(root, region.file), 'utf8'));
+  const feature = geo.features.find(item => item.properties?.id === record.id);
+  const source = feature.properties.sources.find(item => item.tier === record.sourceTier
+    && new URL(item.url).hostname === new URL(record.sourceUrl).hostname);
+  assert.ok(source, `No registered source matches ${record.id}`);
+
+  const temporaryDirectory = fs.mkdtempSync(path.join(os.tmpdir(), 'langlauf-findings-'));
+  const findingsPath = path.join(temporaryDirectory, 'valid-reportable.json');
+  const finding = {
+    id: record.id,
+    checkedAt: record.checkedAt,
+    reportTimestampKnown: true,
+    decision: 'reportable',
+    sourceTier: record.sourceTier,
+    sourceUrl: record.sourceUrl,
+    sourceName: record.sourceName,
+    updated: record.updated,
+    evidenceDate: record.updated,
+    evidenceQuote: 'Teilweise geöffnet und gespurt, aktuelle Loipeninformation.',
+    availability: record.availability,
+    accessMode: 'http-only',
+    record
+  };
+  fs.writeFileSync(findingsPath, JSON.stringify({
+    protocolVersion: 2,
+    regionId: region.id,
+    status: 'ready',
+    assignedResortIds: [record.id],
+    worker: {
+      webAccess: 'http-only',
+      preflight: {
+        status: 'passed', opened: true, relevantContentVisible: true,
+        resortId: record.id, sourceUrl: source.url, checkedAt: record.checkedAt
+      }
+    },
+    results: [finding]
+  }));
+
+  try {
+    const result = spawnSync(process.execPath, [path.join(root, 'scripts/validate-status-findings.js'), findingsPath], {
+      cwd: root,
+      encoding: 'utf8'
+    });
+    assert.equal(result.status, 0, `${result.stdout}\n${result.stderr}`);
+    assert.match(result.stdout, /1 valid results, 0 blocked\/pending out of 1 assigned resorts/);
+  } finally {
+    fs.rmSync(temporaryDirectory, { recursive: true, force: true });
+  }
+});
+
+test('findings CLI reports help, missing input, and malformed JSON distinctly', () => {
+  const validator = path.join(root, 'scripts/validate-status-findings.js');
+  const missing = spawnSync(process.execPath, [validator], { cwd: root, encoding: 'utf8' });
+  assert.equal(missing.status, 1);
+  assert.match(missing.stderr, /Usage: node scripts\/validate-status-findings\.js/);
+
+  const help = spawnSync(process.execPath, [validator, '--help'], { cwd: root, encoding: 'utf8' });
+  assert.equal(help.status, 0);
+  assert.match(help.stderr, /Usage: node scripts\/validate-status-findings\.js/);
+
+  const temporaryDirectory = fs.mkdtempSync(path.join(os.tmpdir(), 'langlauf-findings-'));
+  const findingsPath = path.join(temporaryDirectory, 'malformed.json');
+  fs.writeFileSync(findingsPath, '{invalid json');
+  try {
+    const malformed = spawnSync(process.execPath, [validator, findingsPath], { cwd: root, encoding: 'utf8' });
+    assert.equal(malformed.status, 1);
+    assert.match(malformed.stderr, /Cannot load findings or resort catalog/);
+  } finally {
+    fs.rmSync(temporaryDirectory, { recursive: true, force: true });
+  }
+});
+
+test('community report validation rejects missing and malformed visible report dates', () => {
+  const portals = JSON.parse(fs.readFileSync(path.join(root, 'agent/community-sources.json'), 'utf8')).portals;
+  const portal = portals.find(item => item.id === 'loipenberichte');
+  const regions = JSON.parse(fs.readFileSync(path.join(root, 'regions.json'), 'utf8'));
+  const region = regions.find(item => {
+    const geo = JSON.parse(fs.readFileSync(path.join(root, item.file), 'utf8'));
+    return geo.features.some(feature => feature.properties?.id === 'balderschwang');
+  });
+  const geo = JSON.parse(fs.readFileSync(path.join(root, region.file), 'utf8'));
+  const resortIds = geo.features.filter(feature => feature.properties?.featureType === 'resort')
+    .slice(0, 2).map(feature => feature.properties.id);
+  const sourceUrl = portal.origins[0];
+  const checkedAt = '2026-12-21T12:00:00Z';
+  const result = (id, reportTimestampKnown, evidenceDate, sourceName = portal.label) => ({
+    id, checkedAt, reportTimestampKnown, decision: 'reportable', sourceTier: 2,
+    sourceUrl, sourceName, updated: evidenceDate, evidenceDate,
+    evidenceQuote: 'Teilweise geöffnet und gespurt.', availability: 'partial',
+    accessMode: 'visual-browser', record: null
+  });
+  const temporaryDirectory = fs.mkdtempSync(path.join(os.tmpdir(), 'langlauf-findings-'));
+  const findingsPath = path.join(temporaryDirectory, 'invalid-community-dates.json');
+  fs.writeFileSync(findingsPath, JSON.stringify({
+    protocolVersion: 2,
+    regionId: region.id,
+    status: 'ready',
+    assignedResortIds: resortIds,
+    worker: {
+      webAccess: 'visual-browser',
+      preflight: {
+        status: 'passed', opened: true, relevantContentVisible: true,
+        resortId: resortIds[0], sourceUrl, checkedAt
+      }
+    },
+    results: [
+      result(resortIds[0], false, '', 'Unregistriertes Portal'),
+      result(resortIds[1], true, 'kein gültiges Datum')
+    ]
+  }));
+
+  try {
+    const validation = spawnSync(process.execPath, [path.join(root, 'scripts/validate-status-findings.js'), findingsPath], {
+      cwd: root,
+      encoding: 'utf8'
+    });
+    assert.equal(validation.status, 1);
+    assert.match(validation.stderr, /community candidates require a visible source report date/);
+    assert.match(validation.stderr, /community evidenceDate must be a valid German report date/);
+    assert.match(validation.stderr, /community sourceName must match its registered portal label/);
+  } finally {
+    fs.rmSync(temporaryDirectory, { recursive: true, force: true });
+  }
+});
+
+test('browser-only community sources validate blocked access and evidence claims', () => {
+  const portal = JSON.parse(fs.readFileSync(path.join(root, 'agent/community-sources.json'), 'utf8'))
+    .portals.find(item => item.id === 'loipenberichte');
+  const regions = JSON.parse(fs.readFileSync(path.join(root, 'regions.json'), 'utf8'));
+  const region = regions.find(item => {
+    const geo = JSON.parse(fs.readFileSync(path.join(root, item.file), 'utf8'));
+    return geo.features.some(feature => feature.properties?.id === 'balderschwang');
+  });
+  const geo = JSON.parse(fs.readFileSync(path.join(root, region.file), 'utf8'));
+  const resortIds = geo.features.filter(feature => feature.properties?.featureType === 'resort')
+    .slice(0, 2).map(feature => feature.properties.id);
+  const sourceUrl = portal.origins[0];
+  const checkedAt = '2026-12-21T12:00:00Z';
+  const blocked = (id, blockedReason, reportTimestampKnown, reason, availability, record, updated = '', evidenceDate = '', evidenceQuote = '') => ({
+    id, checkedAt, reportTimestampKnown, decision: 'blocked', sourceTier: 2,
+    sourceUrl, sourceName: portal.label, accessMode: 'http-only', blockedReason,
+    reason, availability, record, updated, evidenceDate, evidenceQuote
+  });
+  const temporaryDirectory = fs.mkdtempSync(path.join(os.tmpdir(), 'langlauf-findings-'));
+  const findingsPath = path.join(temporaryDirectory, 'invalid-community-blocked-results.json');
+  fs.writeFileSync(findingsPath, JSON.stringify({
+    protocolVersion: 2,
+    regionId: region.id,
+    status: 'ready',
+    assignedResortIds: resortIds,
+    worker: {
+      webAccess: 'visual-browser',
+      preflight: {
+        status: 'passed', opened: true, relevantContentVisible: true,
+        resortId: resortIds[0], sourceUrl, checkedAt
+      }
+    },
+    results: [
+      blocked(resortIds[0], 'browser-start-error', false, '', null, null),
+      blocked(resortIds[1], 'other', true, '', 'partial', {}, '21.12.2026', '21.12.2026', 'Heute geöffnet')
+    ]
+  }));
+
+  try {
+    const validation = spawnSync(process.execPath, [path.join(root, 'scripts/validate-status-findings.js'), findingsPath], {
+      cwd: root,
+      encoding: 'utf8'
+    });
+    assert.equal(validation.status, 1);
+    assert.match(validation.stderr, /browser-start-error requires accessMode none/);
+    assert.match(validation.stderr, /browser\/DOM failure requires a browser access attempt/);
+    assert.match(validation.stderr, /blocked decision requires a specific failure reason/);
+    assert.match(validation.stderr, /blocked result must have null availability and record/);
+    assert.match(validation.stderr, /blocked result must not claim status evidence or a report timestamp/);
+  } finally {
+    fs.rmSync(temporaryDirectory, { recursive: true, force: true });
+  }
+});
+
+test('findings CLI rejects an invalid preflight URL', () => {
+  const region = JSON.parse(fs.readFileSync(path.join(root, 'regions.json'), 'utf8'))[0];
+  const geo = JSON.parse(fs.readFileSync(path.join(root, region.file), 'utf8'));
+  const resortId = geo.features.find(feature => feature.properties?.featureType === 'resort').properties.id;
+  const temporaryDirectory = fs.mkdtempSync(path.join(os.tmpdir(), 'langlauf-findings-'));
+  const findingsPath = path.join(temporaryDirectory, 'invalid-preflight-url.json');
+  fs.writeFileSync(findingsPath, JSON.stringify({
+    protocolVersion: 2,
+    regionId: region.id,
+    status: 'ready',
+    assignedResortIds: [resortId],
+    worker: {
+      webAccess: 'http-only',
+      preflight: {
+        status: 'passed', opened: true, relevantContentVisible: true,
+        resortId, sourceUrl: 'not a URL', checkedAt: '2026-12-21T12:00:00Z'
+      }
+    },
+    results: []
+  }));
+
+  try {
+    const validation = spawnSync(process.execPath, [path.join(root, 'scripts/validate-status-findings.js'), findingsPath], {
+      cwd: root,
+      encoding: 'utf8'
+    });
+    assert.equal(validation.status, 1);
+    assert.match(validation.stderr, /preflight sourceUrl must match a registered status page/);
+  } finally {
+    fs.rmSync(temporaryDirectory, { recursive: true, force: true });
+  }
+});
