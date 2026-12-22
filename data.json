@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "22.12.2026, 18:39 Uhr",
-  "changesSummary": "Hasliberg und Col des Mosses geöffnet; Laax, Sörenberg und Vue-des-Alpes teilweise geöffnet; fünf Gebiete ohne verifizierbaren Status.",
+  "lastUpdated": "22.12.2026, 18:52 Uhr",
+  "changesSummary": "Ostbayern: Finsterau teilweise offen, Lohberg-Scheiben teilweise offen; Rusel und St. Oswald-Riedlhütte geschlossen; Schönsee geschlossen (Bericht vom 12.12.). Fünf Gebiete ohne aktuellen Saisonbericht.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -92,25 +92,25 @@
     },
     {
       "id": "finsterau",
-      "availability": "open",
+      "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 5,
       "ampel": "green",
       "sourceTier": 1,
-      "status": "Geöffnet / gespurt",
-      "details": "8/8 klassische Loipen (43,6/43,6 km) und 6/6 skating Loipen (24,8/24,8 km) offen.",
-      "updated": "21.12.2026",
-      "updatedDisplay": "21.12.2026",
-      "updatedCompact": "21.12",
-      "freshnessLabel": "Tier 1 · 21.12.2026",
+      "status": "Teilweise geöffnet / gespurt",
+      "details": "7 von 8 klassischen Loipen (30,7/43,6 km) und 6 von 6 Skating-Loipen (24,8/24,8 km) offen.",
+      "updated": "22.12.2026",
+      "updatedDisplay": "22.12.2026",
+      "updatedCompact": "22.12",
+      "freshnessLabel": "Tier 1 · 22.12.2026",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Ferienregion",
       "sourceUrl": "https://www.ferienregion-nationalpark.de/winter/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-21T12:55:43Z",
-      "checkedAtDisplay": "Geprüft: 21.12.2026, 13:55 Uhr"
+      "checkedAt": "2026-12-22T17:52:53Z",
+      "checkedAtDisplay": "Geprüft: 22.12.2026, 18:52 Uhr"
     },
     {
       "id": "lohberg-scheiben",
@@ -131,8 +131,8 @@
       "sourceName": "Bayerischer Wald",
       "sourceUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-21T14:05:42Z",
-      "checkedAtDisplay": "Geprüft: 21.12.2026, 15:05 Uhr"
+      "checkedAt": "2026-12-22T17:52:53Z",
+      "checkedAtDisplay": "Geprüft: 22.12.2026, 18:52 Uhr"
     },
     {
       "id": "ochsenkopf",
@@ -2331,30 +2331,30 @@
       "sourceName": "WSV Schönsee",
       "sourceUrl": "https://wsvschoensee.de/nordic-sport-zentrum/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-20T11:20:00Z",
-      "checkedAtDisplay": "Geprüft 20.12.2026, 12:20 Uhr"
+      "checkedAt": "2026-12-22T17:52:53Z",
+      "checkedAtDisplay": "Geprüft: 22.12.2026, 18:52 Uhr"
     },
     {
-      "details": "Alle 11 Loipen sind geschlossen; 0 von 11 Loipen offen und 0,0 von 57,7 km für klassisch sowie skating.",
-      "markerColor": "#dc2626",
-      "availability": "closed",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "displayOrder": 107,
-      "freshnessClass": "freshness-none",
-      "updatedCompact": "–",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "webcamUrl": "",
-      "sourceTier": 1,
-      "checkedAtDisplay": "Geprüft 21.12.2026, 12:31 Uhr",
-      "sourceUrl": "https://skiundbike.de/",
-      "updated": "",
-      "checkedAt": "2026-12-21T11:31:31Z",
-      "markerRadius": 6,
       "id": "rusel",
-      "sourceName": "Ski & Bike",
+      "availability": "closed",
+      "markerColor": "#dc2626",
+      "markerRadius": 6,
+      "displayOrder": 107,
+      "ampel": "unknown",
+      "sourceTier": 1,
       "status": "Geschlossen",
+      "details": "Alle 11 Loipen sind geschlossen; 0 von 11 Loipen offen und 0,0 von 57,7 km für klassisch sowie skating.",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "ampel": "unknown"
+      "sourceName": "Ski & Bike",
+      "sourceUrl": "https://skiundbike.de",
+      "webcamUrl": "",
+      "checkedAt": "2026-12-22T17:52:53Z",
+      "checkedAtDisplay": "Geprüft: 22.12.2026, 18:52 Uhr"
     },
     {
       "id": "st-oswald-riedlhuette",
@@ -2375,8 +2375,8 @@
       "sourceName": "Bayerischer Wald",
       "sourceUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-21T14:05:42Z",
-      "checkedAtDisplay": "Geprüft: 21.12.2026, 15:05 Uhr"
+      "checkedAt": "2026-12-22T17:52:53Z",
+      "checkedAtDisplay": "Geprüft: 22.12.2026, 18:52 Uhr"
     },
     {
       "id": "bernau_schwarzwald",
