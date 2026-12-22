@@ -1,0 +1,10 @@
+name = "langlauf-radar-reports"
+main = "worker.js"
+compatibility_date = "2026-12-21"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "langlauf-radar-reports"
+database_id = "f69f54fa-5f95-4c2f-9984-4c3b404885a6"
+migrations_dir = "migrations"

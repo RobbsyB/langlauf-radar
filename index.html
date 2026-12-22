@@ -143,8 +143,8 @@
     .accordion-detail-row[hidden] { display: none !important; }
     .accordion-detail-row td { padding: 0 10px 12px !important; border-bottom: 1px solid #e2e8f0; }
     .accordion-content { padding: 12px; border: 1px solid #e2e8f0; border-radius: 0 0 10px 10px; background: #fff; }
-    .accordion-panels { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,0.9fr); grid-template-areas: "details status" "weather weather"; gap: 10px 14px; }
-    .accordion-panels.has-webcams { grid-template-areas: "details status" "weather webcams"; }
+    .accordion-panels { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,0.9fr); grid-template-areas: "details status" "weather weather" "reports reports"; gap: 10px 14px; }
+    .accordion-panels.has-webcams { grid-template-areas: "details status" "weather webcams" "reports reports"; }
     .accordion-section { min-width: 0; }
     .accordion-details { grid-area: details; }
     .accordion-status { grid-area: status; }
@@ -169,6 +169,41 @@
     .freshness-older { background: #ffedd5; color: #9a3412; }
     .freshness-none { background: #e2e8f0; color: #475569; }
     .accordion-source { display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
+    .community-reports { grid-area: reports; margin-top: 12px; padding-top: 10px; border-top: 1px solid #e2e8f0; }
+    .community-reports h3 { margin-bottom: 7px; }
+    .community-report-list { display: grid; gap: 7px; margin: 0 0 9px; padding: 0; list-style: none; color: #475569; font-size: 0.78rem; }
+    .community-report-list li { display: grid; gap: 5px; line-height: 1.35; }
+    .community-report-list li:not(.community-report-empty) { padding: 8px 9px; border: 1px solid #e2e8f0; border-radius: 9px; background: #f8fafc; }
+    .community-report-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 8px; }
+    .community-report-time { color: #64748b; font-size: 0.7rem; font-weight: 600; }
+    .community-report-condition { color: #1e293b; font-size: 0.8rem; }
+    .community-report-entry-comment { color: #475569; font-size: 0.76rem; }
+    .community-report-trust { justify-self: start; padding: 2px 7px; border-radius: 999px; background: #e2e8f0; color: #475569; font-size: 0.68rem; }
+    .community-report-trust-verified { border: 1px solid #bfdbfe; background: var(--brand-tint); color: #1e40af; }
+    .community-report-empty { color: #64748b; font-size: 0.78rem; }
+    .community-report-button { min-height: 36px; padding: 7px 11px; border: 1px solid #cbd5e1; border-radius: 9px; background: #f8fafc; color: #1e3a5f; font: inherit; font-size: 0.8rem; font-weight: 700; cursor: pointer; }
+    .community-report-dialog { width: min(440px, calc(100vw - 24px)); max-height: min(96dvh, 820px); overflow: auto; padding: 18px; border: 1px solid #cbd5e1; border-radius: 16px; background: #fff; color: #1e293b; box-shadow: 0 18px 60px #0f172a55; }
+    .community-report-dialog::backdrop { background: #0f172a88; }
+    .community-report-dialog h2 { margin: 0 34px 14px 0; font-size: 1.15rem; }
+    .community-report-close { float: right; width: 34px; height: 34px; border: 0; border-radius: 8px; background: transparent; color: inherit; font-size: 1.3rem; cursor: pointer; }
+    .community-condition-options { display: grid; grid-template-columns: minmax(0, 1fr); gap: 7px; margin: 0; padding: 0; border: 0; }
+    .community-condition-options legend { margin-bottom: 7px; font-size: 0.84rem; font-weight: 700; }
+    .community-condition { display: flex; align-items: center; gap: 8px; min-height: 42px; padding: 7px 9px; border: 1px solid #cbd5e1; border-radius: 9px; font-size: 0.82rem; line-height: 1.25; cursor: pointer; }
+    .community-condition:has(input:checked) { border-color: #2563eb; background: #eff6ff; }
+    .community-tags { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; margin: 13px 0 0; padding: 0; border: 0; }
+    .community-tags legend { margin-bottom: 7px; font-size: 0.84rem; font-weight: 700; }
+    .community-tag { display: flex; align-items: center; gap: 7px; min-height: 38px; padding: 7px 9px; border: 1px solid #cbd5e1; border-radius: 9px; font-size: 0.78rem; cursor: pointer; }
+    .community-tag:has(input:checked) { border-color: #0f766e; background: #f0fdfa; color: #134e4a; }
+    .community-report-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+    .community-report-tag { padding: 2px 7px; border-radius: 999px; background: #e2e8f0; color: #334155; font-size: 0.68rem; }
+    .community-report-comment { display: grid; gap: 5px; margin-top: 13px; font-size: 0.84rem; font-weight: 700; }
+    .community-location-option { display: flex; align-items: flex-start; gap: 8px; margin-top: 10px; color: #334155; font-size: 0.78rem; line-height: 1.35; }
+    .community-location-option input { margin-top: 2px; }
+    .community-report-comment textarea { min-height: 58px; resize: vertical; padding: 8px 10px; border: 1px solid #cbd5e1; border-radius: 9px; color: inherit; font: inherit; font-weight: 400; }
+    .community-report-privacy { margin: 12px 0; color: #475569; font-size: 0.76rem; line-height: 1.4; }
+    .community-report-feedback { min-height: 1.35em; margin: 8px 0; color: #334155; font-size: 0.8rem; }
+    .community-report-submit { width: 100%; min-height: 42px; border: 0; border-radius: 9px; background: #1e3a5f; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+    .community-report-submit:disabled { opacity: 0.65; cursor: wait; }
     .accordion-webcams h3 { margin: 0 0 6px; color: #334155; font-size: 0.8rem; }
     .webcam-gallery { position: relative; display: flex; flex: 1 1 auto; min-height: 0; max-width: 100%; }
     .webcam-viewport { display: flex; flex: 1 1 auto; min-width: 0; overflow: hidden; }
@@ -228,6 +263,7 @@
     .webcam-lightbox-close:hover { background: #222; }
     .webcam-lightbox-close:focus-visible { outline: 3px solid #60a5fa; outline-offset: 3px; }
     .show-on-map-mobile { display: none; align-items: center; justify-content: center; width: fit-content; min-height: 36px; margin: 12px auto 0; padding: 7px 11px; border: 0; border-radius: 8px; background: var(--brand-navy); color: #fff; font-size: 0.8rem; font-weight: 700; cursor: pointer; }
+    .mobile-detail-actions { display: none; }
     .details-list { margin: 0; padding-left: 17px; line-height: 1.35; }
     .details-list li { margin: 0 0 3px; }
     .details-list li:last-child { margin-bottom: 0; }
@@ -331,6 +367,19 @@
     .card-footer { display: block; }
     .card-footer .snowfall-note { display: block; margin-top: 3px; }
     .source-links { display: inline; }
+    @media (max-width: 480px) {
+      .community-report-dialog { width: calc(100vw - 16px); max-height: calc(100dvh - 16px); padding: 13px; }
+      .community-report-dialog h2 { margin-bottom: 10px; }
+      .community-condition-options, .community-tags { gap: 5px; }
+      .community-condition { min-height: 38px; gap: 6px; padding: 6px 7px; font-size: 0.74rem; }
+      .community-tags { margin-top: 10px; }
+      .community-tags legend { margin-bottom: 5px; }
+      .community-tag { min-height: 32px; gap: 5px; padding: 5px 6px; font-size: 0.7rem; }
+      .community-report-comment { margin-top: 10px; }
+      .community-report-comment textarea { min-height: 44px; }
+      .community-report-privacy { margin: 8px 0; font-size: 0.7rem; }
+      .community-report-feedback { margin: 5px 0; }
+    }
     @media (max-width: 768px) {
       body { height: 100vh; height: 100dvh; min-height: 0; overflow: hidden; }
       body { background: var(--brand-navy); color-scheme: dark; }
@@ -408,8 +457,8 @@
       tr.accordion-detail-row { display: block; margin: -6px 0 8px; }
       tr.accordion-detail-row td { display: block; width: 100%; padding: 0 6px 8px !important; border: 0; }
       .accordion-content { padding: 10px; border-radius: 0 0 9px 9px; }
-      .accordion-panels { grid-template-columns: minmax(0,1fr); grid-template-areas: "details" "status" "weather"; gap: 12px; }
-      .accordion-panels.has-webcams { grid-template-areas: "details" "status" "weather" "webcams"; }
+      .accordion-panels { grid-template-columns: minmax(0,1fr); grid-template-areas: "details" "status" "weather" "reports"; gap: 12px; }
+      .accordion-panels.has-webcams { grid-template-areas: "details" "status" "weather" "webcams" "reports"; }
       .accordion-webcams { display: block; }
       .webcam-gallery { display: block; }
       .webcam-viewport { display: block; }
@@ -423,7 +472,9 @@
       .accordion-section .details-list { font-size: 0.78rem; }
       .accordion-heading .desktop-route { display: none; }
       .accordion-heading .mobile-route { display: inline-flex; }
-      .show-on-map-mobile { display: flex; }
+      .mobile-detail-actions { display: flex; gap: 8px; margin-top: 12px; }
+      .community-reports > .community-report-button { display: none; }
+      .mobile-detail-actions .community-report-button, .mobile-detail-actions .show-on-map-mobile { display: inline-flex; flex: 1 1 0; width: auto; min-width: 0; min-height: 36px; align-items: center; justify-content: center; margin: 0; padding: 7px 8px; font-size: 0.74rem; white-space: nowrap; }
       .accordion-weather .weather-days { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 6px; }
       .accordion-weather .weather-day { min-width: 0; }
       .accordion-data { gap: 6px; font-size: 0.76rem; }
@@ -548,6 +599,23 @@
       .accordion-section h3, .accordion-webcams h3 { color: #cbd5e1; }
       .accordion-weather .weather-day { border-color: #334155; background: #1e293b; }
       .accordion-data, .card-footer-cell { color: #cbd5e1; }
+      .community-reports { border-color: #334155; }
+      .community-report-list, .community-report-privacy, .community-location-option { color: #cbd5e1; }
+      .community-report-trust { background: #263449; color: #cbd5e1; }
+      .community-report-trust-verified { border-color: #155e63; background: #123a38; color: #a5f3fc; }
+      .community-report-list li:not(.community-report-empty) { border-color: #334155; background: #172335; }
+      .community-report-time, .community-report-entry-comment { color: #aebccd; }
+      .community-report-condition { color: #f1f5f9; }
+      .community-report-empty { color: #94a3b8; }
+      .community-report-button, .community-condition { border-color: #475569; background: #1e293b; color: #f1f5f9; }
+      .community-condition:has(input:checked) { border-color: #60a5fa; background: #172554; }
+      .community-tag { border-color: #475569; background: #1e293b; color: #f1f5f9; }
+      .community-tag:has(input:checked) { border-color: #2dd4bf; background: #123a38; color: #ccfbf1; }
+      .community-report-tag { background: #263449; color: #cbd5e1; }
+      .community-report-dialog { border-color: #475569; background: #111c2d; color: #f1f5f9; }
+      .community-report-comment textarea { border-color: #475569; background: #1e293b; color: #f1f5f9; color-scheme: dark; }
+      .community-report-comment textarea::placeholder { color: #94a3b8; opacity: 1; }
+      .community-report-feedback { color: #cbd5e1; }
       .freshness-current { background: var(--brand-tint); color: var(--tint-text); }
       .freshness-older { background: #422f17; color: #fdba74; }
       .freshness-none { background: #263449; color: #cbd5e1; }
@@ -868,7 +936,40 @@
   </div>
 </div>
 
+<dialog id="community-report-dialog" class="community-report-dialog" aria-labelledby="community-report-title">
+  <button class="community-report-close" type="button" aria-label="Meldung schließen">×</button>
+  <h2 id="community-report-title">Loipenzustand melden</h2>
+  <form id="community-report-form">
+    <fieldset class="community-condition-options">
+      <legend>Wie ist die Loipe?</legend>
+      <label class="community-condition"><input type="radio" name="condition" value="freshly_groomed" required> Top / Frisch präpariert</label>
+      <label class="community-condition"><input type="radio" name="condition" value="good"> Gut fahrbar</label>
+      <label class="community-condition"><input type="radio" name="condition" value="icy_poor"> Nur Eingeschränkt</label>
+      <label class="community-condition"><input type="radio" name="condition" value="closed"> Nicht fahrbar / Geschlossen</label>
+    </fieldset>
+    <fieldset class="community-tags">
+      <legend>Zusatzinfos (optional)</legend>
+      <label class="community-tag"><input type="checkbox" name="tags" value="classic"> Klassisch gespurt</label>
+      <label class="community-tag"><input type="checkbox" name="tags" value="skating"> Skating präpariert</label>
+      <label class="community-tag"><input type="checkbox" name="tags" value="icy"> Hart / Eisig</label>
+      <label class="community-tag"><input type="checkbox" name="tags" value="soft"> Weich / Sulzig</label>
+      <label class="community-tag"><input type="checkbox" name="tags" value="debris"> Dreck / Tannennadeln</label>
+      <label class="community-tag"><input type="checkbox" name="tags" value="bare_patches"> Schneefreie Stellen</label>
+    </fieldset>
+    <label class="community-report-comment">Kurzkommentar (optional)
+      <textarea name="comment" maxlength="140" placeholder="Zum Beispiel: Südschleife etwas dreckig"></textarea>
+    </label>
+    <label class="community-location-option"><input type="checkbox" name="verify_location"> Standort optional für „Vor Ort geprüft!“ freigeben</label>
+    <p class="community-report-privacy">Ohne Auswahl wird kein Standort abgefragt. Für das Extra-Badge wird dein Standort einmalig geprüft und nicht gespeichert.</p>
+    <p class="community-report-feedback" role="status" aria-live="polite"></p>
+    <button class="community-report-submit" type="submit">Community-Hinweis senden</button>
+  </form>
+</dialog>
+
 <script src="scripts/site-logic.js"></script>
+<script src="scripts/community-reports-config.js"></script>
+<script src="scripts/community-report-logic.js"></script>
+<script src="scripts/community-reports.js"></script>
 <script>
   const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
   const mobileMenu = document.getElementById('mobile-menu');
@@ -2732,6 +2833,7 @@
       const detailRow = detailRows[item.id];
       if (!row || !detailRow) return;
       expandedRowId = item.id;
+      window.communityTrailReports?.load(item.id);
       row.setAttribute('aria-expanded', 'true');
       detailRow.hidden = false;
       detailRow.querySelectorAll('[data-webcam-carousel]').forEach(gallery => gallery.refreshWebcamCarousel?.());
@@ -2917,9 +3019,10 @@
               <section class="accordion-section accordion-details"><div class="accordion-heading"><h3>Alle Details &amp; Schneeinfo</h3><a class="nav-link mobile-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div>${detailList}</section>
               <section class="accordion-section accordion-status"><div class="accordion-heading"><h3>Datenstatus &amp; Links</h3><a class="nav-link desktop-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div><div class="accordion-data"><span><strong>Status:</strong> ${escapeHtml(item.status)}</span><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(item.freshnessLabel)}</span><span><strong>Update:</strong> ${escapeHtml(updatedFull)}</span>${checkedAtDisplay ? `<span><strong>Geprüft:</strong> ${escapeHtml(checkedAtDisplay)}</span>` : ''}${snowfall ? `<span>❄️ Schneefall: ${escapeHtml(snowfall)}</span>` : ''}${sourceHtml}</div></section>
       <section class="accordion-section accordion-weather"><h3>Loipen-Wetter</h3><div id="weather-full-${item.id}">${item.liveWeatherHtml || 'Live-Wetter wird geladen …'}</div></section>
+              <section class="accordion-section community-reports" data-community-reports="${escapeHtml(item.id)}"><h3>Community Meldungen</h3><ul class="community-report-list" aria-live="polite"></ul><button class="community-report-button" type="button" data-trail-report-area="${escapeHtml(item.id)}">Loipenzustand melden</button></section>
               ${webcamGalleryHtml}
             </div>
-            <button class="show-on-map-mobile" type="button" data-show-on-map="${escapeHtml(item.id)}">Auf Karte zeigen</button>
+            <div class="mobile-detail-actions"><button class="community-report-button" type="button" data-trail-report-area="${escapeHtml(item.id)}">Loipenzustand melden</button><button class="show-on-map-mobile" type="button" data-show-on-map="${escapeHtml(item.id)}">Auf Karte zeigen</button></div>
           </div>
         </td>
       `;
