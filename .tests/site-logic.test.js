@@ -2,7 +2,7 @@
 
 const assert = require('node:assert/strict');
 const { test } = require('node:test');
-const { berlinDateKey, eventDateKey, matchesResortFilters, parseFavoriteIds, parseSharedView, toggleFavorite, normalizeCheckedAtDisplay } = require('../scripts/site-logic.js');
+const { berlinDateKey, eventDateKey, matchesResortFilters, parseFavoriteIds, parseSharedView, toggleFavorite, getChangeFeedState, normalizeCheckedAtDisplay } = require('../scripts/site-logic.js');
 
 test('resort filters combine search, region, status and feature choices', () => {
   const item = {
@@ -48,6 +48,20 @@ test('toggling a favorite adds it once and removes it on the next toggle', () =>
   assert.deepEqual(ids, new Set());
 });
 
+test('change feed defaults to favorite events and prompts when no favorites exist', () => {
+  const events = [{ resortId: 'one' }, { resortId: 'two' }, { resortId: '' }, null];
+  assert.deepEqual(getChangeFeedState(events, new Set(['two']), 'favorites'), {
+    state: 'events', events: [{ resortId: 'two' }]
+  });
+  assert.deepEqual(getChangeFeedState(events, new Set(), 'favorites'), { state: 'no-favorites', events: [] });
+});
+
+test('change feed can show all events and reports an empty selection', () => {
+  const events = [{ resortId: 'one' }, { resortId: 'two' }];
+  assert.deepEqual(getChangeFeedState(events, new Set(), 'all'), { state: 'events', events });
+  assert.deepEqual(getChangeFeedState([], new Set(['one']), 'favorites'), { state: 'empty', events: [] });
+});
+
 test('checked-at display removes repeated label prefixes and keeps the timestamp', () => {
   assert.equal(normalizeCheckedAtDisplay('Geprüft: Geprüft: 21.12.2026, 13:55 Uhr'), '21.12.2026, 13:55 Uhr');
   assert.equal(normalizeCheckedAtDisplay('Geprüft 21.12.2026, 13:55 Uhr'), '21.12.2026, 13:55 Uhr');
@@ -76,3 +90,4 @@ test('event day keys use the Europe/Berlin calendar date across UTC midnight', (
   assert.equal(berlinDateKey('2026-03-29T22:30:00Z'), '2026-03-30');
   assert.equal(berlinDateKey('2026-10-25T22:30:00Z'), '2026-10-25');
 });
+
