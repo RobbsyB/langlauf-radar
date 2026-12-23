@@ -1,0 +1,2381 @@
+{
+  "version": 1,
+  "windowHours": 72,
+  "events": [
+    {
+      "id": "b6bf4bee51988e4195b6484f",
+      "resortId": "bregenzerwald",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T13:11:04.000Z",
+      "detectedAtDisplay": "23.12.2026, 14:11 Uhr",
+      "summary": "Status geändert: Langlaufbetrieb möglich → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Langlaufbetrieb möglich"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Bregenzerwald Loipen",
+      "sourceUrl": "https://www.bregenzerwald.at/berichte/loipenbericht/",
+      "sourceTier": 1
+    },
+    {
+      "id": "ed252dc1476a103b00d2b550",
+      "resortId": "schoensee",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T12:51:41.000Z",
+      "detectedAtDisplay": "23.12.2026, 13:51 Uhr",
+      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "WSV Schönsee",
+      "sourceUrl": "https://wsvschoensee.de/nordic-sport-zentrum/",
+      "sourceTier": 1
+    },
+    {
+      "id": "92ff2dc73640b8a3bcf2fbef",
+      "resortId": "zeleznaruda",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T12:51:41.000Z",
+      "detectedAtDisplay": "23.12.2026, 13:51 Uhr",
+      "summary": "Status geändert: Geöffnet / gespurt → Teilweise geöffnet / gespurt.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "sourceName": "Bílé Stopy",
+      "sourceUrl": "https://bilestopy.com",
+      "sourceTier": 1
+    },
+    {
+      "id": "055eab83f51615766a95c482",
+      "resortId": "bad-hindelang",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T12:51:41.000Z",
+      "detectedAtDisplay": "23.12.2026, 13:51 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Bad Hindelang",
+      "sourceUrl": "https://www.badhindelang.de/bergbericht-winter/liste",
+      "sourceTier": 1
+    },
+    {
+      "id": "93d6f5e119dee97beaef0042",
+      "resortId": "isnyer-skistadion",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T12:51:41.000Z",
+      "detectedAtDisplay": "23.12.2026, 13:51 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet / gespurt → Geschlossen.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Isny Loipenbericht",
+      "sourceUrl": "https://www.isny.de/freizeit-urlaub/wintersport/schneehoehen-loipenbericht.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "be61b070ae05d99edc9e580b",
+      "resortId": "disentis",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T12:51:41.000Z",
+      "detectedAtDisplay": "23.12.2026, 13:51 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "62ba114e94507a1d7e294308",
+      "resortId": "meiringen",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T12:51:41.000Z",
+      "detectedAtDisplay": "23.12.2026, 13:51 Uhr",
+      "summary": "Status geändert: Geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "8a3566bb46de7fe991648509",
+      "resortId": "les-pres-dorvin",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T12:18:07.000Z",
+      "detectedAtDisplay": "23.12.2026, 13:18 Uhr",
+      "summary": "Status geändert: Geschlossen → Kein Saison-Update.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "2409edf23acbb89f2f9084b2",
+      "resortId": "lans-en-vercors",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T12:06:31.000Z",
+      "detectedAtDisplay": "23.12.2026, 13:06 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Loipenbericht",
+      "sourceUrl": "https://www.vercors-experience.com/damage-ouverture-pistes-nordiques-allieres-val-de-lans.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "0475252ac2822f0fb8e6dc66",
+      "resortId": "la-brevine",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T12:06:31.000Z",
+      "detectedAtDisplay": "23.12.2026, 13:06 Uhr",
+      "summary": "Status geändert: Geschlossen → Kein Saison-Update.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "d54961e92d3308518dfea231",
+      "resortId": "puy-saint-vincent",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T12:06:31.000Z",
+      "detectedAtDisplay": "23.12.2026, 13:06 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "48de767b51deb848efc3621b",
+      "resortId": "elm",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:54:51.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:54 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/elm/",
+      "sourceTier": 1
+    },
+    {
+      "id": "6e9f19bcfa67f45cc647fff4",
+      "resortId": "moesern-buchen-scharnitz-reith",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:41:55.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:41 Uhr",
+      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Seefeld Loipenbericht",
+      "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "475b2305ee5d5ee5504b6722",
+      "resortId": "hoehenloipe-schoenfeld",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:41:55.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:41 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "a3537ffd7373b12f8b2f6540",
+      "resortId": "grindelwald",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:41:55.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:41 Uhr",
+      "summary": "Status geändert: Geöffnet / präpariert → Kein Saison-Update.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet / präpariert"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "4627113f41b594f48cc67c24",
+      "resortId": "nendaz",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:41:55.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:41 Uhr",
+      "summary": "Status geändert: Geschlossen → Kein Saison-Update.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "836853648489b10630117130",
+      "resortId": "san-bernardino",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:41:55.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:41 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "45725eb7207972f389fcda2e",
+      "resortId": "thomatal",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:22:41.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:22 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "f9311720fc221023a771c8c7",
+      "resortId": "stoos",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:22:41.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:22 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/stoos/",
+      "sourceTier": 1
+    },
+    {
+      "id": "ea05422e1a65b5840ca8847e",
+      "resortId": "isola-2000",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:22:41.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:22 Uhr",
+      "summary": "Status geändert: Loipen geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "open",
+        "status": "Loipen geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "2e34e8950f6f2b6af0d31e97",
+      "resortId": "alta-badia-armentarola",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:10:29.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:10 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Alta Badia",
+      "sourceUrl": "https://www.altabadia.org/it/piste-da-fondo/centro-fondo-alta-badia",
+      "sourceTier": 1
+    },
+    {
+      "id": "12edeacde1cf33b697ebba5b",
+      "resortId": "cogne",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:10:29.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:10 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Cogne",
+      "sourceUrl": "https://www.visitcogne.it/outdoor/sci-nordico-nella-valle-di-cogne/",
+      "sourceTier": 1
+    },
+    {
+      "id": "fcbc4bc63db32e2dd6319618",
+      "resortId": "jizerska-magistrala",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:10:29.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:10 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Jizerská o.p.s.",
+      "sourceUrl": "https://www.jizerskaops.cz/zimni-info/aktualni-uprava-stop/v-podvecer-jsme-upravili-trate-jizerske-magistraly-855cs.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "7acd7f82b3f43da519d49636",
+      "resortId": "krkonosska-magistrala",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:10:29.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:10 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Bílé Stopy",
+      "sourceUrl": "https://www.bilestopy.com/?lang=cs&as=krkonose",
+      "sourceTier": 1
+    },
+    {
+      "id": "bd38c1941cf5eb35858f296d",
+      "resortId": "saignelegier",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:10:29.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:10 Uhr",
+      "summary": "Status geändert: Geschlossen → Kein Saison-Update.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "f51eb5e3613317f6a2e2e172",
+      "resortId": "leysin",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:10:29.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:10 Uhr",
+      "summary": "Status geändert: Geschlossen → Kein Saison-Update.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "964a35a7b1f6db8999a15cfa",
+      "resortId": "champery",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:10:29.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:10 Uhr",
+      "summary": "Status geändert: Geschlossen → Kein Saison-Update.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "c300f32bbb3e1b24ee1aad6a",
+      "resortId": "rigi",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:10:29.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:10 Uhr",
+      "summary": "Status geändert: Geschlossen → Kein Saison-Update.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "a9b067b053447e1b616d0085",
+      "resortId": "kvilda",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T11:10:29.000Z",
+      "detectedAtDisplay": "23.12.2026, 12:10 Uhr",
+      "summary": "Status geändert: Teilweise gespurt → Kein Saison-Update.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise gespurt"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "bc0ea18ad7cb24ca2e9531d3",
+      "resortId": "besse-super-besse",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:56:33.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:56 Uhr",
+      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Sancy",
+      "sourceUrl": "https://www.sancy.com/pratique/enneigement/",
+      "sourceTier": 1
+    },
+    {
+      "id": "fd3f594f50f2c2e09d435fce",
+      "resortId": "serre-chevalier-briancon",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:56:33.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:56 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Serre Chevalier",
+      "sourceUrl": "https://www.serre-chevalier.com",
+      "sourceTier": 1
+    },
+    {
+      "id": "7e3b769227c7e5419066f4dd",
+      "resortId": "les-7-laux",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:56:33.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:56 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Les 7 Laux",
+      "sourceUrl": "https://www.les7laux.com/hiver/ski/infos-pistes/",
+      "sourceTier": 1
+    },
+    {
+      "id": "10a0be64035471638ad763b1",
+      "resortId": "saas-fee",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:56:33.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:56 Uhr",
+      "summary": "Status geändert: Geschlossen → Kein Saison-Update.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "a1c2124b6f6741acde425292",
+      "resortId": "saint-maurice-sur-moselle",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:56:33.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:56 Uhr",
+      "summary": "Status geändert: Geschlossen → Kein Saison-Update.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "fad55b2380700403bb38f7e5",
+      "resortId": "bernau_schwarzwald",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:45:00.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:45 Uhr",
+      "summary": "Status geändert: Geschlossen → Kein Saison-Update.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "82b512976b48ee42a05d5aa6",
+      "resortId": "oberhof",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:27:35.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:27 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Thüringer Wald",
+      "sourceUrl": "https://www.thueringer-wald.com/langlauf-aktuell",
+      "sourceTier": 1
+    },
+    {
+      "id": "0873d4bfc74d170623f7a613",
+      "resortId": "arosa",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:27:35.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:27 Uhr",
+      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Arosa",
+      "sourceUrl": "https://arosalenzerheide.swiss/de/Arosa/Winter/Langlaufen",
+      "sourceTier": 1
+    },
+    {
+      "id": "5c440e7ec0c0e3a41a3cfd2f",
+      "resortId": "rusel",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:27:35.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:27 Uhr",
+      "summary": "Status geändert: Geschlossen → Kein Saison-Update.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "0be77447e667933b7ccd542d",
+      "resortId": "ochsenkopf",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:27:35.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:27 Uhr",
+      "summary": "Status geändert: Geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "2f3812fc65aaafaed57ac667",
+      "resortId": "notschrei",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:27:35.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:27 Uhr",
+      "summary": "Status geändert: Geschlossen → Kein Saison-Update.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "372c912362ef2a8144a17095",
+      "resortId": "suedtirol-arena-antholzertal",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:03:42.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:03 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet / gespurt.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "sourceName": "Antholzertal",
+      "sourceUrl": "https://www.antholzertal.com/en/sports-activities/cross-country-skiing/cross-country-trails",
+      "sourceTier": 1
+    },
+    {
+      "id": "c4a584f3277eb223c3a347a1",
+      "resortId": "lenggries_jachenau",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:03:42.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:03 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Lenggries",
+      "sourceUrl": "https://www.lenggries.de/aktiv/winter/langlauf-skaten",
+      "sourceTier": 1
+    },
+    {
+      "id": "b427a870c39b3019378e4baa",
+      "resortId": "balderschwang",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:03:42.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:03 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet / gespurt → Kein Saison-Update.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "6530656182e824ab4d597c8b",
+      "resortId": "lles-de-cerdanya",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:03:42.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:03 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "80b890933d88fae2fa33666a",
+      "resortId": "aransa",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:03:42.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:03 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "33742b40f8b84930c169963c",
+      "resortId": "tuixent-la-vansa",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:03:42.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:03 Uhr",
+      "summary": "Status geändert: Geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "d41baaee65ada165cd163cc7",
+      "resortId": "tavascan",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T10:03:42.000Z",
+      "detectedAtDisplay": "23.12.2026, 11:03 Uhr",
+      "summary": "Status geändert: Geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "21e936419335b281ebbe6877",
+      "resortId": "pillerseetal",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T09:51:01.000Z",
+      "detectedAtDisplay": "23.12.2026, 10:51 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Pillerseetal Loipen",
+      "sourceUrl": "https://www.kitzbueheler-alpen.com/de/pital/aktuelles/loipen-status.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "ce299b2c2e779e061a67c90c",
+      "resortId": "biathlon-arena-lenzerheide",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T09:51:01.000Z",
+      "detectedAtDisplay": "23.12.2026, 10:51 Uhr",
+      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Lenzerheide",
+      "sourceUrl": "https://arosalenzerheide.swiss/de/Lenzerheide/Winter/Langlaufen",
+      "sourceTier": 1
+    },
+    {
+      "id": "49e76e24ebaafb3bb050611c",
+      "resortId": "val-muestair",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-23T09:51:01.000Z",
+      "detectedAtDisplay": "23.12.2026, 10:51 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet / gespurt → Kein Saison-Update.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "192d04787eacaee5d25252ad",
+      "resortId": "bretterschachten",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T22:20:48.000Z",
+      "detectedAtDisplay": "22.12.2026, 23:20 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet / gespurt → Gespurt.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Gespurt"
+      },
+      "sourceName": "Bodenmais",
+      "sourceUrl": "https://www.bodenmais.de/schneebericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "715e507fb973c39e7e623dc5",
+      "resortId": "cogne",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T22:01:53.000Z",
+      "detectedAtDisplay": "22.12.2026, 23:01 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "829c0923d62227e5bbe4c54f",
+      "resortId": "sappada",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T22:01:53.000Z",
+      "detectedAtDisplay": "22.12.2026, 23:01 Uhr",
+      "summary": "Status geändert: Geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "e5546e3332d066ce5ec248c3",
+      "resortId": "val-muestair",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T21:41:40.000Z",
+      "detectedAtDisplay": "22.12.2026, 22:41 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet / gespurt.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "sourceName": "Val Müstair",
+      "sourceUrl": "https://www.val-muestair.ch/de/erleben/wintersport/langlaufen",
+      "sourceTier": 1
+    },
+    {
+      "id": "4b37698e0d7685a442eb50ac",
+      "resortId": "gsiesertal",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T21:11:00.000Z",
+      "detectedAtDisplay": "22.12.2026, 22:11 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet / gespurt.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "sourceName": "Gsiesertal Loipen",
+      "sourceUrl": "https://www.gsieser-tal.com/de/aktiv-erleben/langlaufen/loipen.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "e0aef7aa43e0a1423fdaa2bd",
+      "resortId": "notschrei",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T21:11:00.000Z",
+      "detectedAtDisplay": "22.12.2026, 22:11 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Notschrei",
+      "sourceUrl": "https://www.notschrei-loipe.de/",
+      "sourceTier": 1
+    },
+    {
+      "id": "653f72576a37d0e3be467477",
+      "resortId": "san-bernardino",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T20:55:03.000Z",
+      "detectedAtDisplay": "22.12.2026, 21:55 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "3ccfd6a6ebf6df59f45e4215",
+      "resortId": "tauferer-ahrntal",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T20:55:03.000Z",
+      "detectedAtDisplay": "22.12.2026, 21:55 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Teilweise geöffnet / gespurt.",
+      "previous": {
+        "availability": "open",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "sourceName": "Ahrntal",
+      "sourceUrl": "https://www.ahrntal.com/de/urlaub/winterurlaub-im-ahrntal/langlaufen.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "b5275deaaf962aba859c67c4",
+      "resortId": "ratschings-jaufental",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T20:55:03.000Z",
+      "detectedAtDisplay": "22.12.2026, 21:55 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet / gespurt.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet / gespurt"
+      },
+      "sourceName": "Ratschings",
+      "sourceUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "5a7a5dbb4b03f73461ac7d1c",
+      "resortId": "biathlon-arena-lenzerheide",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T20:55:03.000Z",
+      "detectedAtDisplay": "22.12.2026, 21:55 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Lenzerheide",
+      "sourceUrl": "https://arosalenzerheide.swiss/de/Lenzerheide/Winter/Langlaufen",
+      "sourceTier": 1
+    },
+    {
+      "id": "513d05915e5d5b15093a538d",
+      "resortId": "arosa",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T20:55:03.000Z",
+      "detectedAtDisplay": "22.12.2026, 21:55 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geschlossen.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Arosa",
+      "sourceUrl": "https://arosalenzerheide.swiss/de/Arosa/Winter/Langlaufen",
+      "sourceTier": 1
+    },
+    {
+      "id": "e0891d5e9bc57ae517485672",
+      "resortId": "lenggries_jachenau",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T18:12:15.000Z",
+      "detectedAtDisplay": "22.12.2026, 19:12 Uhr",
+      "summary": "Status geändert: Geschlossen → Kein Saison-Update.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "2a67944562e7461a7bfdccb4",
+      "resortId": "finsterau",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T17:57:59.000Z",
+      "detectedAtDisplay": "22.12.2026, 18:57 Uhr",
+      "summary": "Status geändert: Geöffnet / gespurt → Teilweise geöffnet / gespurt.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "sourceName": "Ferienregion",
+      "sourceUrl": "https://www.ferienregion-nationalpark.de/winter/schneebericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "6bd4a7b2b377df67834fcf2e",
+      "resortId": "espace-nordique-col-des-mosses",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T17:41:56.000Z",
+      "detectedAtDisplay": "22.12.2026, 18:41 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Alpes Vaudoises",
+      "sourceUrl": "https://www.alpesvaudoises.ch/de/G2599/col-des-mosses/skilanglaufloipe-im-espace-nordique-des-alpes-vaudoises",
+      "sourceTier": 1
+    },
+    {
+      "id": "bcb412de483163da402b0a5f",
+      "resortId": "bad-hindelang",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T17:28:46.000Z",
+      "detectedAtDisplay": "22.12.2026, 18:28 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "debc1215d6c37723f918b84d",
+      "resortId": "bernau_schwarzwald",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T16:39:57.000Z",
+      "detectedAtDisplay": "22.12.2026, 17:39 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Loipenzentrum",
+      "sourceUrl": "https://www.loipenzentrum.de/schneebericht/",
+      "sourceTier": 1
+    },
+    {
+      "id": "7138cd5f3e1ba32ee40c216e",
+      "resortId": "altenmarkt-zauchensee",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T16:39:57.000Z",
+      "detectedAtDisplay": "22.12.2026, 17:39 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Altenmarkt-Zauchensee",
+      "sourceUrl": "https://www.altenmarkt-zauchensee.at/de/aktivitaeten/langlaufloipen.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "917df5a78ad034a8215e5fbe",
+      "resortId": "hoehenloipe-lignitz",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T16:20:36.000Z",
+      "detectedAtDisplay": "22.12.2026, 17:20 Uhr",
+      "summary": "Status geändert: Geschlossen → Geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "d3d2f1ab379b3c1ceb9fd1de",
+      "resortId": "pillerseetal",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T16:05:58.000Z",
+      "detectedAtDisplay": "22.12.2026, 17:05 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Pillerseetal Loipen",
+      "sourceUrl": "https://www.kitzbueheler-alpen.com/de/pital/aktuelles/loipen-status.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "b20bbfa22cfebf0c086e39c5",
+      "resortId": "altenmarkt-zauchensee",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T16:05:58.000Z",
+      "detectedAtDisplay": "22.12.2026, 17:05 Uhr",
+      "summary": "Status geändert: Geschlossen → Kein Saison-Update.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "7ec4073e1332c444d4e5e77b",
+      "resortId": "tuixent-la-vansa",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T15:54:46.000Z",
+      "detectedAtDisplay": "22.12.2026, 16:54 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Tot Nòrdic Neu",
+      "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
+      "sourceTier": 1
+    },
+    {
+      "id": "f7f072347fe2551d33758238",
+      "resortId": "tavascan",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T15:54:46.000Z",
+      "detectedAtDisplay": "22.12.2026, 16:54 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Tot Nòrdic Neu",
+      "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
+      "sourceTier": 1
+    },
+    {
+      "id": "73885ae74bdc32dab25dda63",
+      "resortId": "llanos-del-hospital",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T15:54:46.000Z",
+      "detectedAtDisplay": "22.12.2026, 16:54 Uhr",
+      "summary": "Status geändert: Geschlossen → Geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Llanos Hospital",
+      "sourceUrl": "https://www.llanosdelhospital.com/espacionordico/",
+      "sourceTier": 1
+    },
+    {
+      "id": "ebf80fedc5d30ef8c79955d1",
+      "resortId": "les-diablerets",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T15:47:48.000Z",
+      "detectedAtDisplay": "22.12.2026, 16:47 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "843812a28c6c13791576e3ac",
+      "resortId": "mariapfarr",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T15:32:09.000Z",
+      "detectedAtDisplay": "22.12.2026, 16:32 Uhr",
+      "summary": "Status geändert: Geschlossen → Geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Salzburger Lungau",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "533da8d3c20e3887e2ec5b2c",
+      "resortId": "goeriach",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T15:32:09.000Z",
+      "detectedAtDisplay": "22.12.2026, 16:32 Uhr",
+      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Salzburger Lungau",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "6c95fdb6339b530c1ec95d1f",
+      "resortId": "leysin",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T15:28:26.000Z",
+      "detectedAtDisplay": "22.12.2026, 16:28 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "02a45bfb2f485bf1521d65a6",
+      "resortId": "nendaz",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T15:28:26.000Z",
+      "detectedAtDisplay": "22.12.2026, 16:28 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "779f964a453fc81558894c64",
+      "resortId": "les-pres-dorvin",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T15:28:26.000Z",
+      "detectedAtDisplay": "22.12.2026, 16:28 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "1fdbf1999fe3f2cbff56ac9a",
+      "resortId": "saas-fee",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T15:13:05.000Z",
+      "detectedAtDisplay": "22.12.2026, 16:13 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "5daf2ae6a77fe4440a55b62a",
+      "resortId": "la-brevine",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T15:13:05.000Z",
+      "detectedAtDisplay": "22.12.2026, 16:13 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "661bf0453e5b4d9f5084c57f",
+      "resortId": "buttes-la-robella",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T15:13:05.000Z",
+      "detectedAtDisplay": "22.12.2026, 16:13 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "cd62fc92bade955111a821e6",
+      "resortId": "aeschi-be",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T15:13:05.000Z",
+      "detectedAtDisplay": "22.12.2026, 16:13 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "799d59d5812ee58c6132e314",
+      "resortId": "samnaun",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T14:58:27.000Z",
+      "detectedAtDisplay": "22.12.2026, 15:58 Uhr",
+      "summary": "Status geändert: Geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "26fedc0b9692fb8a2250884f",
+      "resortId": "stoos",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T14:56:36.000Z",
+      "detectedAtDisplay": "22.12.2026, 15:56 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "5cf7fed4a330c6f4d44339af",
+      "resortId": "san-bernardino",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T14:56:36.000Z",
+      "detectedAtDisplay": "22.12.2026, 15:56 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet / gespurt → Kein Saison-Update.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "c8924cbe0d166bb1f59c3e0e",
+      "resortId": "engstligenalp",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T14:52:52.000Z",
+      "detectedAtDisplay": "22.12.2026, 15:52 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Engstligenalp",
+      "sourceUrl": "https://engstligenalp.ch/winter/betriebsinfo/",
+      "sourceTier": 1
+    },
+    {
+      "id": "dd14c381920f24f7ec1a3d3f",
+      "resortId": "grindelwald",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T14:52:52.000Z",
+      "detectedAtDisplay": "22.12.2026, 15:52 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geöffnet / präpariert.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet / präpariert"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "1b2ac99ed8e594bc0bc80077",
+      "resortId": "scuol",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-22T14:52:52.000Z",
+      "detectedAtDisplay": "22.12.2026, 15:52 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "6e81511bdd7427647fa98837",
+      "resortId": "plaetzwiese-prags",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T15:16:50.000Z",
+      "detectedAtDisplay": "21.12.2026, 16:16 Uhr",
+      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Dolomiti NordicSki",
+      "sourceUrl": "https://www.dolomitinordicski.com/de/loipen?region=6",
+      "sourceTier": 1
+    },
+    {
+      "id": "8680050a7f9360b4aafac1ba",
+      "resortId": "prebersee-hohenloipe",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T14:59:58.000Z",
+      "detectedAtDisplay": "21.12.2026, 15:59 Uhr",
+      "summary": "Status geändert: Geöffnet / gespurt → Geschlossen.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "76d1dd27616a841cd3626893",
+      "resortId": "hoehenloipe-lignitz",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T14:59:58.000Z",
+      "detectedAtDisplay": "21.12.2026, 15:59 Uhr",
+      "summary": "Status geändert: Geöffnet / gespurt → Geschlossen.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "21d653b7fe75424dda535f9e",
+      "resortId": "elm",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T14:51:57.000Z",
+      "detectedAtDisplay": "21.12.2026, 15:51 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "59f46e7e505291ea0575b9df",
+      "resortId": "champery",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T14:43:19.000Z",
+      "detectedAtDisplay": "21.12.2026, 15:43 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "161f477e32a8924edb32445b",
+      "resortId": "rigi",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T14:43:19.000Z",
+      "detectedAtDisplay": "21.12.2026, 15:43 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "906380c6148d70dad913e833",
+      "resortId": "saignelegier",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T14:28:20.000Z",
+      "detectedAtDisplay": "21.12.2026, 15:28 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "c473ee61404f053888129931",
+      "resortId": "lohberg-scheiben",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T14:18:32.000Z",
+      "detectedAtDisplay": "21.12.2026, 15:18 Uhr",
+      "summary": "Status geändert: Geöffnet / gespurt → Teilweise geöffnet / gespurt.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "sourceName": "Bayerischer Wald",
+      "sourceUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "bda79ccff0deb6f14685c313",
+      "resortId": "san-bernardino",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T14:18:32.000Z",
+      "detectedAtDisplay": "21.12.2026, 15:18 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet / gespurt.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "7c73a0cb03b98bd2f70e3d23",
+      "resortId": "mont-dore",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T14:18:32.000Z",
+      "detectedAtDisplay": "21.12.2026, 15:18 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Sancy",
+      "sourceUrl": "https://www.sancy.com/pratique/enneigement/ski-de-fond-raquettes-mont-dore-chastreix-tour-d-auvergne/",
+      "sourceTier": 1
+    },
+    {
+      "id": "49f36f103d832e65828dbab9",
+      "resortId": "flumserberg",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T13:34:42.000Z",
+      "detectedAtDisplay": "21.12.2026, 14:34 Uhr",
+      "summary": "Status geändert: 20/20 km gespurt → Kein Saison-Update.",
+      "previous": {
+        "availability": "open",
+        "status": "20/20 km gespurt"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "d02fb6b61c3463b0bed8bef9",
+      "resortId": "rotbuehl",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T13:01:16.000Z",
+      "detectedAtDisplay": "21.12.2026, 14:01 Uhr",
+      "summary": "Status geändert: Geöffnet / gespurt → Teilweise geöffnet / gespurt.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "sourceName": "SC Monte Kaolino",
+      "sourceUrl": "https://sc-montekaolino.com/loipeninformation/",
+      "sourceTier": 1
+    },
+    {
+      "id": "dd772ea29437d26c706bb624",
+      "resortId": "arrach",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T13:01:16.000Z",
+      "detectedAtDisplay": "21.12.2026, 14:01 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "51c4dcb520b41cec25f24bbd",
+      "resortId": "puy-saint-vincent",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T12:46:23.000Z",
+      "detectedAtDisplay": "21.12.2026, 13:46 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Puy St-Vincent",
+      "sourceUrl": "https://www.puysaintvincent.com",
+      "sourceTier": 1
+    },
+    {
+      "id": "66dbad90fce0cd348cf418bf",
+      "resortId": "bayrischzell",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T12:32:06.000Z",
+      "detectedAtDisplay": "21.12.2026, 13:32 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet / bedingt befahrbar → Geschlossen.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / bedingt befahrbar"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Kloo-Ascher",
+      "sourceUrl": "https://www.bayrischzell.de/a-kloo-ascher-runde-1",
+      "sourceTier": 1
+    },
+    {
+      "id": "98bdc8d393db725298332468",
+      "resortId": "hochhaedrich",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T12:32:06.000Z",
+      "detectedAtDisplay": "21.12.2026, 13:32 Uhr",
+      "summary": "Status geändert: Geschlossen → Kein Saison-Update.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "95bf760430237d7c5dbde1c7",
+      "resortId": "valberg",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T12:19:13.000Z",
+      "detectedAtDisplay": "21.12.2026, 13:19 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Valberg",
+      "sourceUrl": "https://www.valberg.com/",
+      "sourceTier": 1
+    },
+    {
+      "id": "1be46621350c00a3d069c32b",
+      "resortId": "monts-jura",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T12:19:13.000Z",
+      "detectedAtDisplay": "21.12.2026, 13:19 Uhr",
+      "summary": "Status geändert: Loipen geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Loipen geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Monts Jura",
+      "sourceUrl": "https://www.paysdegex-montsjura.com/station-monts-jura/se-preparer/bulletin-neige-ouvertures-des-pistes/",
+      "sourceTier": 1
+    },
+    {
+      "id": "8663e67868599317e9faa299",
+      "resortId": "les-7-laux",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T12:19:13.000Z",
+      "detectedAtDisplay": "21.12.2026, 13:19 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Les 7 Laux",
+      "sourceUrl": "https://www.les7laux.com/hiver/ski/infos-pistes/",
+      "sourceTier": 1
+    },
+    {
+      "id": "b4f06ecb82685275dbb0d4bc",
+      "resortId": "besse-super-besse",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T12:19:13.000Z",
+      "detectedAtDisplay": "21.12.2026, 13:19 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Besse neige",
+      "sourceUrl": "https://www.sancy.com/pratique/enneigement/",
+      "sourceTier": 1
+    },
+    {
+      "id": "895d5014c3c633a9a4f8e440",
+      "resortId": "saint-maurice-sur-moselle",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T12:19:13.000Z",
+      "detectedAtDisplay": "21.12.2026, 13:19 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Ballons Vosges",
+      "sourceUrl": "https://www.ballons-hautes-vosges.com/bulletin-neige.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "72ac2de8f1f8246e79d80205",
+      "resortId": "biathlon-arena-lenzerheide",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T11:54:12.000Z",
+      "detectedAtDisplay": "21.12.2026, 12:54 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "44ab5c21cb65b309ff907bce",
+      "resortId": "galtuer-paznaun",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T11:52:21.000Z",
+      "detectedAtDisplay": "21.12.2026, 12:52 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Galtür Loipenstatus",
+      "sourceUrl": "https://www.galtuer.com/de/winter/skigebiet-silvapark/geoeffnete-anlagen?type=cross-country",
+      "sourceTier": 1
+    },
+    {
+      "id": "8bb1667e01739fc91ce5414a",
+      "resortId": "nauders-reschenpass",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T11:52:21.000Z",
+      "detectedAtDisplay": "21.12.2026, 12:52 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Nauders",
+      "sourceUrl": "https://www.nauders.com/en/Your-Nauders/In-Winter/Cross-Country-Skiing",
+      "sourceTier": 1
+    },
+    {
+      "id": "168bf3a9e04de62ccedafd00",
+      "resortId": "pillerseetal",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T11:52:21.000Z",
+      "detectedAtDisplay": "21.12.2026, 12:52 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Kein Saison-Update.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "cfb743440d450a56bf04c11f",
+      "resortId": "englmar",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T11:37:42.000Z",
+      "detectedAtDisplay": "21.12.2026, 12:37 Uhr",
+      "summary": "Status geändert: Geöffnet / gespurt → Geschlossen.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Urlaubsregion Englmar",
+      "sourceUrl": "https://www.urlaubsregion-sankt-englmar.de/informieren/ferienplanung/schnee-und-loipenbericht.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "8118a8674d4b094c8e085598",
+      "resortId": "rusel",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T11:37:42.000Z",
+      "detectedAtDisplay": "21.12.2026, 12:37 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geschlossen.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Ski & Bike",
+      "sourceUrl": "https://skiundbike.de/",
+      "sourceTier": 1
+    },
+    {
+      "id": "19bb51e7d0f9a0afc8b60c50",
+      "resortId": "samnaun",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T11:26:10.000Z",
+      "detectedAtDisplay": "21.12.2026, 12:26 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "ec9f7fe6eb7f7fd9990bb281",
+      "resortId": "bozidar",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T11:26:10.000Z",
+      "detectedAtDisplay": "21.12.2026, 12:26 Uhr",
+      "summary": "Status geändert: Geöffnet / gespurt → Kein Saison-Update.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "sourceName": "",
+      "sourceUrl": "",
+      "sourceTier": null
+    },
+    {
+      "id": "e14f172c7384b0d08c391bac",
+      "resortId": "obertauern",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T11:03:38.000Z",
+      "detectedAtDisplay": "21.12.2026, 12:03 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet / gespurt.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet / gespurt"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "2eec2af5185c4b52c47bbb25",
+      "resortId": "tamsweg",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T11:03:38.000Z",
+      "detectedAtDisplay": "21.12.2026, 12:03 Uhr",
+      "summary": "Status geändert: Geöffnet → Geschlossen.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "8985470aeeed76e6ac41fb11",
+      "resortId": "goeriach",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T11:03:38.000Z",
+      "detectedAtDisplay": "21.12.2026, 12:03 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geschlossen.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "d44214fb4f3e8533d58e80a0",
+      "resortId": "vue-des-alpes-tete-de-ran",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T10:47:12.000Z",
+      "detectedAtDisplay": "21.12.2026, 11:47 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet / gespurt.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "bfb88cdad24350b8518b7ac8",
+      "resortId": "ruhpolding",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T10:35:24.000Z",
+      "detectedAtDisplay": "21.12.2026, 11:35 Uhr",
+      "summary": "Status geändert: Geöffnet / gespurt → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Chiemsee-Chiemgau",
+      "sourceUrl": "https://www.chiemsee-chiemgau.info/schneebericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "d9f5ab8f45ff026095456224",
+      "resortId": "mariapfarr",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-21T10:35:24.000Z",
+      "detectedAtDisplay": "21.12.2026, 11:35 Uhr",
+      "summary": "Status geändert: Geöffnet → Geschlossen.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "0706714d25a7ff29668ce253",
+      "resortId": "bozidar",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-20T20:32:15.000Z",
+      "detectedAtDisplay": "20.12.2026, 21:32 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geöffnet / gespurt.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet / gespurt"
+      },
+      "sourceName": "Bílé Stopy",
+      "sourceUrl": "https://bilestopy.com/",
+      "sourceTier": 1
+    }
+  ]
+}

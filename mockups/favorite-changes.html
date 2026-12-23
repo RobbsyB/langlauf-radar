@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10233b">
+  <title>Änderungen · Langlauf-Radar Mock-up</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #10233b;
+      --ink: #1e293b;
+      --muted: #64748b;
+      --line: #e2e8f0;
+      --surface: #fff;
+      --page: #eef2f6;
+      --teal: #087c78;
+      --green: #15803d;
+      --red: #c2413b;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { min-height: 100vh; margin: 0; background: var(--page); color: var(--ink); }
+    button { font: inherit; }
+    .app-shell { min-height: 100vh; overflow: hidden; background: #f5f7fa; }
+    .app-header { display: flex; align-items: center; justify-content: space-between; min-height: 58px; padding: 10px 24px; background: var(--navy); color: #fff; }
+    .brand { display: flex; align-items: center; gap: 9px; font-size: 1.05rem; font-weight: 750; }
+    .brand-mark { display: grid; width: 30px; height: 30px; place-items: center; border: 1px solid #96a9bc; border-radius: 50%; color: #c8fff1; font-size: 1rem; }
+    .header-meta { display: flex; align-items: center; gap: 10px; color: #dbe5ef; font-size: .8rem; }
+    .header-pill { padding: 7px 12px; border: 1px solid #475569; border-radius: 999px; background: #1e293b; color: #f8fafc; font-weight: 650; }
+    .dashboard-skeleton { display: grid; grid-template-columns: minmax(0, 55fr) minmax(260px, 45fr); height: calc(100vh - 58px); opacity: .42; }
+    .fake-list { padding: 22px; background: #fff; }
+    .fake-toolbar { display: flex; justify-content: space-between; margin-bottom: 14px; }
+    .fake-button { padding: 8px 13px; border: 1px solid #cbd5e1; border-radius: 8px; background: white; font-size: .82rem; font-weight: 700; }
+    .fake-search { width: 190px; height: 36px; border: 1px solid #cbd5e1; border-radius: 8px; background: #f8fafc; }
+    .fake-row { display: flex; align-items: center; gap: 12px; height: 50px; border-bottom: 1px solid var(--line); font-size: .85rem; font-weight: 650; }
+    .fake-dot { width: 9px; height: 9px; border-radius: 50%; background: #16a34a; }
+    .fake-map { background: linear-gradient(135deg,#d9e8d1,#edf0d8 42%,#c9e2d9 43%,#dde8d6 68%,#d1e4d9); }
+    .backdrop { position: fixed; inset: 0; display: grid; place-items: center; padding: 16px; background: rgba(15,23,42,.68); backdrop-filter: blur(2px); }
+    .dialog { display: flex; width: min(840px, calc(100vw - 32px)); height: min(86vh, 900px); max-height: calc(100vh - 32px); flex-direction: column; margin: auto; padding: 0; overflow: hidden; border: 1px solid #cbd5e1; border-radius: 16px; background: var(--surface); color: var(--ink); box-shadow: 0 18px 60px rgba(15,23,42,.32); }
+    .dialog-header { display: flex; flex: 0 0 auto; align-items: center; justify-content: space-between; gap: 16px; min-height: 58px; padding: 8px 14px 8px 20px; background: var(--navy); color: #fff; }
+    .dialog-header span { font-size: .92rem; font-weight: 700; }
+    .dialog-body { flex: 1 1 auto; min-height: 0; overflow: auto; overscroll-behavior: contain; padding: clamp(22px, 5vw, 42px); }
+    .dialog-content { max-width: 760px; margin: 0 auto; }
+    .dialog-content h1 { margin: 0 0 14px; color: var(--ink); font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.2; }
+    .feed-controls { display: flex; align-items: center; gap: 14px; padding-bottom: 2px; }
+    .close-button { display: grid; flex: 0 0 42px; width: 42px; height: 42px; place-items: center; padding: 0; border: 1px solid #64748b; border-radius: 50%; background: #1e293b; color: #f8fafc; cursor: pointer; }
+    .close-button:hover { background: #334155; }
+    .close-button:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
+    .close-button svg { display: block; width: 18px; height: 18px; }
+    .scope-toggle { display: inline-flex; gap: 3px; padding: 3px; border: 1px solid #d6dee8; border-radius: 9px; background: #f5f7fa; }
+    .scope-button { min-height: 34px; padding: 7px 13px; border: 0; border-radius: 6px; background: transparent; color: #526174; font-size: .8rem; font-weight: 650; white-space: nowrap; cursor: pointer; }
+    .scope-button[aria-pressed="true"] { background: #fff; color: var(--navy); box-shadow: 0 1px 3px rgba(15,23,42,.16); }
+    .changes { margin: 0; padding: 0; list-style: none; }
+    .change { display: grid; grid-template-columns: 10px minmax(0,1fr); gap: 12px; padding: 16px 0 15px; border-bottom: 1px solid var(--line); }
+    .change-dot { width: 8px; height: 8px; margin-top: 6px; border-radius: 50%; background: var(--green); }
+    .change.closed .change-dot { background: var(--red); }
+    .resort { display: block; margin: 0 0 3px; color: #1e293b; font-size: .9rem; font-weight: 700; line-height: 1.35; }
+    .change-text { margin: 0; color: #475569; font-size: .85rem; line-height: 1.45; }
+    .change-kind { color: #334155; font-weight: 650; }
+    .change.closed .change-kind { color: #a33a35; }
+    .change-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 6px; color: var(--muted); font-size: .72rem; }
+    .change-meta a { color: #075985; text-decoration: none; }
+    .change-meta a:hover { text-decoration: underline; }
+    .empty-state { padding: 26px 0 6px; }
+    .empty-state h2 { margin: 0 0 7px; color: var(--navy); font-size: 1.08rem; }
+    .empty-state p { margin: 0; color: #526174; font-size: .86rem; line-height: 1.5; }
+    .empty-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 17px; }
+    .primary-link { padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 7px; background: #fff; color: #1e3a5f; font-size: .79rem; font-weight: 650; cursor: pointer; }
+    .preview-state[hidden], .changes[hidden] { display: none; }
+    .backdrop[hidden] { display: none; }
+    .favorite-help { position: fixed; right: 16px; bottom: 18px; left: 16px; width: fit-content; max-width: calc(100vw - 32px); margin: 0 auto; padding: 10px 14px; border: 1px solid #cbd5e1; border-radius: 9px; background: #fff; color: #24344e; box-shadow: 0 5px 22px #0f172a2b; font-size: .82rem; font-weight: 600; }
+    .favorite-help[hidden] { display: none; }
+    @media (max-width: 680px) {
+      .app-header { min-height: 50px; padding: 7px 13px; }
+      .brand { font-size: .94rem; }
+      .header-meta { gap: 6px; font-size: .7rem; }
+      .header-meta > span:first-child { display: none; }
+      .dashboard-skeleton { display: block; height: calc(100vh - 50px); }
+      .fake-list { height: 100%; padding: 10px; }
+      .fake-search { width: 120px; }
+      .fake-row { height: 42px; font-size: .76rem; }
+      .fake-map { display: none; }
+      .feed-controls { gap: 8px; padding-bottom: 12px; }
+      .scope-toggle { flex: 1 1 auto; }
+      .scope-button { flex: 1 1 50%; padding: 7px 8px; font-size: .75rem; }
+      .change { gap: 9px; padding: 15px 0; }
+      .resort { font-size: .86rem; }
+      .change-text { font-size: .82rem; }
+      .empty-state { padding-top: 22px; }
+    }
+    @media (max-width: 600px) {
+      .backdrop { place-items: stretch; padding: 0; }
+      .dialog { width: 100vw; height: 100vh; height: 100dvh; max-height: 100vh; max-height: 100dvh; margin: 0; border: 0; border-radius: 0; }
+      .dialog-header { min-height: calc(56px + env(safe-area-inset-top)); padding: max(8px, env(safe-area-inset-top)) 14px 8px 18px; }
+      .dialog-body { padding: 24px 18px max(28px, env(safe-area-inset-bottom)); }
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { color-scheme: dark; --navy: #0f1b2d; --ink: #e2e8f0; --muted: #9aa8ba; --line: #334155; --surface: #111c2d; --page: #0b1220; --teal: #5eead4; }
+      .app-shell { background: #0b1220; }
+      .fake-list { background: #0f172a; }
+      .fake-button, .fake-search { border-color: #334155; background: #1e293b; color: #dbe5ef; }
+      .fake-row { border-color: #334155; color: #dbe5ef; }
+      .resort, .empty-state h2 { color: #f1f5f9; }
+      .dialog { border-color: #334155; background: #111c2d; color: #e2e8f0; }
+      .dialog-content h1 { color: #f1f5f9; }
+      .change-text, .empty-state p { color: #cbd5e1; }
+      .change-kind { color: #dbe5ef; }
+      .change-meta { color: #9aa8ba; }
+      .change-meta a { color: #67e8f9; }
+      .scope-toggle { border-color: #3a4b61; background: #0f172a; }
+      .scope-button { color: #aab8ca; }
+      .scope-button[aria-pressed="true"] { background: #263449; color: #fff; }
+      .primary-link { border-color: #475569; background: #1e293b; color: #e2e8f0; }
+      .favorite-help { border-color: #475569; background: #162337; color: #e2e8f0; }
+    }
+  </style>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="app-header">
+      <div class="brand"><span class="brand-mark" aria-hidden="true">❄</span>Langlauf-Radar</div>
+      <div class="header-meta"><span>Stand: 22.12.2026, 08:15 Uhr</span><span class="header-pill">Änderungen</span></div>
+    </header>
+    <div class="dashboard-skeleton" aria-hidden="true">
+      <div class="fake-list"><div class="fake-toolbar"><button class="fake-button">Filter</button><div class="fake-search"></div></div><div class="fake-row"><span class="fake-dot"></span>Langlaufzentrum Beispielberg</div><div class="fake-row"><span class="fake-dot"></span>Loipengebiet Musterwald</div><div class="fake-row"><span class="fake-dot"></span>Nordisches Zentrum Beispielalp</div></div>
+      <div class="fake-map"></div>
+    </div>
+  </main>
+  <div class="backdrop">
+    <section class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title">
+      <header class="dialog-header"><span>Langlauf-Radar</span><button class="close-button" type="button" aria-label="Fenster schließen"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 4.5l11 11m0-11l-11 11" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"/></svg></button></header>
+      <div class="dialog-body">
+        <div class="dialog-content">
+        <h1 id="dialog-title">Änderungen der letzten 72 Stunden</h1>
+        <div class="feed-controls">
+          <div class="scope-toggle" role="group" aria-label="Gebietsauswahl">
+            <button class="scope-button" type="button" data-scope="favorites" aria-pressed="true">Nur Favoriten</button>
+            <button class="scope-button" type="button" data-scope="all" aria-pressed="false">Alle Gebiete</button>
+          </div>
+        </div>
+        <ul class="changes" id="change-list">
+          <li class="change" data-favorite="true"><span class="change-dot" aria-hidden="true"></span><div><span class="resort">Langlaufzentrum Beispielberg</span><p class="change-text"><span class="change-kind">Neu geöffnet:</span> 6,2 km klassische Loipe sind präpariert.</p><div class="change-meta"><time datetime="2026-12-22T08:15">Heute, 08:15</time><a href="#quelle-1">Loipenbericht ↗</a></div></div></li>
+          <li class="change" data-favorite="true"><span class="change-dot" aria-hidden="true"></span><div><span class="resort">Loipengebiet Musterwald</span><p class="change-text"><span class="change-kind">Mehr gespurt:</span> Weitere 3 km klassisch und skating geöffnet.</p><div class="change-meta"><time datetime="2026-12-22T07:40">Heute, 07:40</time><a href="#quelle-2">Gemeindebericht ↗</a></div></div></li>
+          <li class="change closed" data-favorite="true"><span class="change-dot" aria-hidden="true"></span><div><span class="resort">Nordisches Zentrum Beispielalp</span><p class="change-text"><span class="change-kind">Geschlossen:</span> Die Höhenloipe ist wegen Wind bis auf Weiteres gesperrt.</p><div class="change-meta"><time datetime="2026-12-21T17:20">Gestern</time><a href="#quelle-3">Betriebsinfo ↗</a></div></div></li>
+          <li class="change" data-favorite="false" hidden><span class="change-dot" aria-hidden="true"></span><div><span class="resort">Loipenzentrum Beispielhöhe</span><p class="change-text"><span class="change-kind">Neu gespurt:</span> 2,4 km Höhenloipe sind frisch präpariert.</p><div class="change-meta"><time datetime="2026-12-21T15:40">Gestern</time><a href="#quelle-4">Tourismusinfo ↗</a></div></div></li>
+          <li class="change closed" data-favorite="false" hidden><span class="change-dot" aria-hidden="true"></span><div><span class="resort">Loipengebiet Beispielsee</span><p class="change-text"><span class="change-kind">Teilbereich gesperrt:</span> Die Seerunde ist wegen dünner Schneedecke geschlossen.</p><div class="change-meta"><time datetime="2026-12-21T12:10">Gestern</time><a href="#quelle-5">Loipenbericht ↗</a></div></div></li>
+        </ul>
+        <section class="empty-state preview-state" id="no-favorites-state" hidden><h2>Du hast noch keine Favoriten</h2><p>Markiere Gebiete mit dem Stern. Hier erscheinen dann neue Meldungen für deine Auswahl.</p><div class="empty-actions"><button class="primary-link" type="button" data-action="choose-favorites">Favoriten auswählen</button></div></section>
+        <section class="empty-state preview-state" id="no-updates-state" hidden><p>Keine neuen Meldungen für deine Favoriten.</p></section>
+        </div>
+      </div>
+    </section>
+  </div>
+  <p class="favorite-help" id="favorite-help" role="status" hidden>Wähle die Sterne neben den Gebieten, die du im Blick behalten möchtest.</p>
+  <script>
+    const list = document.getElementById('change-list');
+    const scopeButtons = [...document.querySelectorAll('.scope-button')];
+    const noFavorites = document.getElementById('no-favorites-state');
+    const noUpdates = document.getElementById('no-updates-state');
+    const rows = [...document.querySelectorAll('.change')];
+    let scope = 'favorites';
+    const preview = new URLSearchParams(location.search).get('preview');
+    const hasFavorites = preview !== 'no-favorites';
+
+    function setScope(next) {
+      scope = next;
+      rows.forEach(row => { row.hidden = scope === 'favorites' && row.dataset.favorite !== 'true'; });
+      scopeButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.scope === scope)));
+      noFavorites.hidden = !(scope === 'favorites' && !hasFavorites);
+      noUpdates.hidden = !(scope === 'favorites' && preview === 'empty');
+      list.hidden = noFavorites.hidden === false || noUpdates.hidden === false;
+    }
+
+    scopeButtons.forEach(button => button.addEventListener('click', () => setScope(button.dataset.scope)));
+    document.querySelector('[data-action="choose-favorites"]').addEventListener('click', () => {
+      document.querySelector('.backdrop').hidden = true;
+      document.getElementById('favorite-help').hidden = false;
+    });
+    document.querySelector('.close-button').addEventListener('click', () => { document.querySelector('.backdrop').hidden = true; });
+    setScope('favorites');
+  </script>
+</body>
+</html>
+
