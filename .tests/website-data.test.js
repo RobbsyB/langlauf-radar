@@ -75,7 +75,48 @@ test('event catalog has unique IDs, valid locations, dates, time zones and sourc
   }
 });
 
+test('published change history has valid, unique events for known resorts in newest-first order', () => {
+  const history = readJson('changes.json');
+  const resortIds = new Set(readJson('data.json').loipen.map(item => item.id));
+  const eventIds = new Set();
+  let previousTimestamp = Infinity;
+  const availabilityValues = new Set(['open', 'partial', 'closed', 'unknown']);
+
+  assert.equal(history.version, 1);
+  assert.equal(history.windowHours, 72);
+  assert.ok(Array.isArray(history.events));
+  for (const event of history.events) {
+    assert.match(event.id, /^[a-f0-9]{24}$/i, 'event id must be a stable 24-character hash');
+    assert.equal(eventIds.has(event.id), false, `duplicate event id: ${event.id}`);
+    eventIds.add(event.id);
+    assert.ok(resortIds.has(event.resortId), `unknown resort in history: ${event.resortId}`);
+    assert.equal(event.changeType, 'status-changed');
+    assert.ok(event.summary && event.detectedAtDisplay);
+    assert.ok(availabilityValues.has(event.previous?.availability), `invalid previous availability: ${event.id}`);
+    assert.ok(availabilityValues.has(event.current?.availability), `invalid current availability: ${event.id}`);
+    assert.notEqual(event.previous.availability, event.current.availability, `event must describe a real availability transition: ${event.id}`);
+    assert.ok(event.sourceTier === null || event.sourceTier === 1 || event.sourceTier === 2, `invalid source tier: ${event.id}`);
+    if (event.sourceUrl) assert.match(event.sourceUrl, /^https?:\/\//, `invalid source URL: ${event.id}`);
+    const timestamp = Date.parse(event.detectedAt);
+    assert.ok(Number.isFinite(timestamp), `invalid event timestamp: ${event.id}`);
+    assert.ok(timestamp <= previousTimestamp, 'change history must be sorted newest first');
+    previousTimestamp = timestamp;
+  }
+});
+
 test('main page includes the unit-tested site logic module', () => {
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   assert.match(html, /<script src="scripts\/site-logic\.js"><\/script>/);
+});
+
+test('standalone and modal changes pages load and initialize the shared change feed', () => {
+  const mainHtml = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const changesHtml = fs.readFileSync(path.join(root, 'aenderungen.html'), 'utf8');
+
+  assert.match(mainHtml, /<script src="scripts\/change-feed-view\.js"><\/script>/);
+  assert.match(mainHtml, /LanglaufChangeFeedView\.initialize\(siteInfoDialogContent\.querySelector\('\.page-content'\)/);
+  assert.match(changesHtml, /<script src="scripts\/site-logic\.js"><\/script>\s*<script src="scripts\/change-feed-view\.js"><\/script>/);
+  assert.match(changesHtml, /LanglaufChangeFeedView\.initialize\(document\.querySelector\('\.page-content'\)/);
+  assert.match(changesHtml, /role="group" aria-label="Gebiete für Änderungen"/);
+  assert.match(changesHtml, /id="changes-status"[^>]*role="status" aria-live="polite"/);
 });
