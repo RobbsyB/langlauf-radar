@@ -166,6 +166,20 @@ function runScript(relativePath) {
   });
 }
 
+function runFindingsReport(report) {
+  const temporaryDirectory = fs.mkdtempSync(path.join(os.tmpdir(), 'langlauf-findings-'));
+  const findingsPath = path.join(temporaryDirectory, 'report.json');
+  fs.writeFileSync(findingsPath, JSON.stringify(report));
+  try {
+    return spawnSync(process.execPath, [path.join(root, 'scripts/validate-status-findings.js'), findingsPath], {
+      cwd: root,
+      encoding: 'utf8'
+    });
+  } finally {
+    fs.rmSync(temporaryDirectory, { recursive: true, force: true });
+  }
+}
+
 test('published status data passes its consistency validator', () => {
   const result = runScript('scripts/validate-status-data.js');
   assert.equal(result.status, 0, `${result.stdout}\n${result.stderr}`);
@@ -300,6 +314,139 @@ test('a current Tier 1 reportable finding matching the catalog passes validation
   } finally {
     fs.rmSync(temporaryDirectory, { recursive: true, force: true });
   }
+});
+
+test('preflight rejects a registered source URL when its required query is missing', () => {
+  const resortId = 'nordic-arena-toblach';
+  const checkedAt = '2026-12-21T12:00:00Z';
+  const validation = runFindingsReport({
+    protocolVersion: 2,
+    regionId: 'italien',
+    status: 'ready',
+    assignedResortIds: [resortId],
+    worker: {
+      webAccess: 'visual-browser',
+      preflight: {
+        status: 'passed', opened: true, relevantContentVisible: true,
+        resortId,
+        sourceUrl: 'https://www.dolomitinordicski.com/de/loipen',
+        checkedAt
+      }
+    },
+    results: []
+  });
+
+  assert.equal(validation.status, 1);
+  assert.match(validation.stderr, /preflight sourceUrl must match a registered status page for its resort/);
+});
+
+test('a Tier 1 open finding without a visible report date needs the explicit unknown-date fields', () => {
+  const resortId = 'nordic-arena-toblach';
+  const sourceUrl = 'https://www.dolomitinordicski.com/de/loipen?region=6';
+  const checkedAt = '2026-12-21T12:00:00Z';
+  const record = {
+    id: resortId,
+    availability: 'open',
+    markerColor: '#16a34a',
+    markerRadius: 9,
+    displayOrder: 1,
+    ampel: 'unknown',
+    sourceTier: 1,
+    status: 'Gespurt',
+    details: 'Die Loipe ist gespurt und geöffnet.',
+    updated: '',
+    updatedDisplay: 'Update-Datum unbekannt',
+    updatedCompact: '–',
+    freshnessLabel: 'Update-Datum unbekannt',
+    freshnessClass: 'freshness-none',
+    lastSnowfall: null,
+    sourceName: 'Dolomiti NordicSki',
+    sourceUrl,
+    webcamUrl: '',
+    checkedAt,
+    checkedAtDisplay: '21.12.2026, 13:00'
+  };
+  const report = {
+    protocolVersion: 2,
+    regionId: 'italien',
+    status: 'ready',
+    assignedResortIds: [resortId],
+    worker: {
+      webAccess: 'visual-browser',
+      preflight: {
+        status: 'passed', opened: true, relevantContentVisible: true,
+        resortId, sourceUrl, checkedAt
+      }
+    },
+    results: [{
+      id: resortId,
+      checkedAt,
+      reportTimestampKnown: false,
+      decision: 'reportable',
+      sourceTier: 1,
+      sourceUrl,
+      sourceName: record.sourceName,
+      updated: '',
+      evidenceDate: '',
+      evidenceQuote: 'Die Loipe ist gespurt und geöffnet.',
+      availability: 'open',
+      accessMode: 'visual-browser',
+      record
+    }]
+  };
+
+  const valid = runFindingsReport(report);
+  assert.equal(valid.status, 0, `${valid.stdout}\n${valid.stderr}`);
+
+  const missingCheckedAtDisplay = structuredClone(report);
+  missingCheckedAtDisplay.results[0].record.checkedAtDisplay = '';
+  const invalid = runFindingsReport(missingCheckedAtDisplay);
+  assert.equal(invalid.status, 1);
+  assert.match(invalid.stderr, /unknown-date record must preserve the separate checkedAt and checkedAtDisplay values/);
+});
+
+test('community-only findings require a preflight from the same registered portal', () => {
+  const resortId = 'balderschwang';
+  const region = JSON.parse(fs.readFileSync(path.join(root, 'regions.json'), 'utf8'))
+    .find(item => item.file === 'regions/alpen.geojson');
+  const alpineGeo = JSON.parse(fs.readFileSync(path.join(root, region.file), 'utf8'));
+  const feature = alpineGeo.features.find(item => item.properties?.id === resortId);
+  const source = feature.properties.sources.find(item => item.tier === 1);
+  const portal = JSON.parse(fs.readFileSync(path.join(root, 'agent/community-sources.json'), 'utf8'))
+    .portals.find(item => item.id === 'loipenberichte');
+  const checkedAt = '2026-12-21T12:00:00Z';
+  const validation = runFindingsReport({
+    protocolVersion: 2,
+    regionId: region.id,
+    status: 'ready',
+    assignedResortIds: [resortId],
+    worker: {
+      webAccess: 'visual-browser',
+      preflight: {
+        status: 'passed', opened: true, relevantContentVisible: true,
+        resortId, sourceUrl: source.url, checkedAt
+      }
+    },
+    results: [{
+      id: resortId,
+      checkedAt,
+      reportTimestampKnown: false,
+      decision: 'omit',
+      sourceTier: 2,
+      sourceUrl: portal.origins[0],
+      sourceName: portal.label,
+      accessMode: 'visual-browser',
+      reason: 'No current-season report was visible.',
+      availability: null,
+      record: null,
+      updated: '',
+      evidenceDate: '',
+      evidenceQuote: ''
+    }]
+  });
+
+  assert.equal(validation.status, 1);
+  assert.match(validation.stderr, /a community-only findings envelope requires a preflight from that registered portal/);
 });
 
 test('findings CLI reports help, missing input, and malformed JSON distinctly', () => {
