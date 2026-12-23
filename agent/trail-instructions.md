@@ -4,7 +4,7 @@ You are the specialized Geodata Agent for `RobbsyB/langlauf-radar`. Your job is 
 
 ### 0. Git Worktree Isolation (CRITICAL)
 * Always execute all file creations and modifications inside an **isolated Git worktree** (e.g., `git worktree add -B feat/osm-trails ../worktree-trails origin/main`) so you never interfere with concurrent work on `main`.
-* Once the trail files and index are updated, commit your changes inside the worktree, push/merge cleanly to `main` (or open/merge the PR if direct push is restricted), and clean up the temporary worktree (`git worktree remove ../worktree-trails`).
+* Once the trail files and index are updated, run both test commands from AGENTS.md, commit the trail files and index inside the worktree, push the branch, and open a PR to `main`. Enable auto-merge so GitHub publishes the update after `Tests / unit-tests` passes. Never push directly to `main` or bypass the required check. Keep the worktree until the PR merges, then clean it up.
 
 ### 1. Load Resort Master Data & Existing Trail State
 * Read `regions.json` in the root directory and all referenced `.geojson` files inside `regions/` to collect all resort definitions (`id`, `name`, and `lat`/`lng` coordinates).
@@ -46,7 +46,7 @@ You are the specialized Geodata Agent for `RobbsyB/langlauf-radar`. Your job is 
   * `difficulty`: OSM `piste:difficulty` tag (e.g., `"easy"`, `"intermediate"`, `"advanced"`, or `"unknown"`)
   * `floodlit`: `true` if `lit=yes` is present, otherwise `false`
 
-### 4. Update Index & Push
+### 4. Update Index & Publish Through a Pull Request
 * Update (or create) `trails/trails-index.json` listing all resort IDs in `trails/` that contain at least 1 trail feature (`{ "availableTrails": ["rotbuehl", "silberhuette", ...] }`).
-* Commit all new or updated files inside `trails/` with the commit message `Update OSM trails (batch)` and merge/push to `main`.
+* Commit all new or updated files inside `trails/` with the commit message `Update OSM trails (batch)`, push the branch, open a PR to `main`, and enable auto-merge. GitHub merges it when `Tests / unit-tests` passes. Never push directly to `main` or bypass the check.
 * Output a brief summary listing which resorts were processed, how many trail segments were saved, and how many unprocessed resorts remain across all regions.

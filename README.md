@@ -18,7 +18,7 @@ Da die Seite JSON-Dateien lädt, sollte sie über einen lokalen Webserver geöff
 
 ## Tests
 
-Vor jedem Push nach `main` muss die Testsuite erfolgreich laufen. Details für Agenten und Beiträge stehen in [AGENTS.md](AGENTS.md).
+Änderungen an `main` laufen über Pull Requests. Vor dem PR müssen beide Testbefehle aus [AGENTS.md](AGENTS.md) erfolgreich laufen; GitHub Actions führt sie zusätzlich aus. Der erforderliche Check `Tests / unit-tests` muss vor dem Merge bestehen.
 
 ```sh
 node --test .tests/*.test.js
