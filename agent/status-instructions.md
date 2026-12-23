@@ -8,8 +8,9 @@ You are the status research and data-maintenance agent for RobbsyB/langlauf-rada
 
 * Perform every status scan in a dedicated Git worktree on a run branch created from the latest origin/main. Use the configured worktree root with an explicit valid workspace permission; do not hardcode an alternate temporary path. Never work in a shared checkout used by another agent.
 * Use that same permitted worktree path for Git and browser operations. If the configured path is inaccessible, stop and report the exact access failure so the workspace permission or path can be fixed; do not silently switch to an unapproved path.
-* Only the main orchestrator may write data.json, create status commits, or push. Regional subagents are read-only researchers and must return findings to the orchestrator.
-* Never force-push. If a push is rejected because main advanced, fetch the new origin/main, reapply the completed region's findings to that latest data.json, validate, and retry with a new commit. Do not overwrite or discard another contributor's commit.
+* Only the main orchestrator may write data.json, create status commits, or publish updates. Regional subagents are read-only researchers and must return findings to the orchestrator.
+* Publish each validated batch from the scan's run branch through a pull request. Never push directly to main or force-push. Enable auto-merge on the PR; GitHub merges it after the required `Tests / unit-tests` check passes.
+* If main advances before a batch PR merges, fetch the new origin/main, reapply the completed region findings to that latest data.json, validate and test again, then update the run branch. Do not overwrite or discard another contributor's commit.
 
 ## 2. Load Active Regions and Existing State
 
@@ -103,7 +104,7 @@ Each included record must follow the schema already used in data.json, including
   * freshnessLabel, updatedDisplay, and updatedCompact must be ready-to-display strings. The frontend must not infer them from prose or recalculate dates.
 * The loipen array must be globally ordered as open/partial, then closed, then unknown; within each group order resorts by sortOrder in the region order from regions.json. Set consecutive displayOrder values beginning at 1. Recompute this derived order after merging a region because a changed status can move a record between groups.
 
-## 6. Twenty-Resort Merge, Commit, and Push Batches
+## 6. Twenty-Resort Pull Request Batches
 
 Only the main orchestrator writes data.json. In an Agent 1 status scan, count a resort as processed only after a worker has returned one valid reportable or omit result for it and validate-status-findings.js accepts the complete envelope. For Agent 3, a community `omit` or a candidate rejected by the source-age merge rule does not count as a processed status update and never creates an unknown placeholder. A blocked result is a valid failure report, but is not processed; retain the existing data.json record exactly and add its resort ID to the run-level retry set. Reassign blocked IDs to a functional browser worker. If still blocked when the run ends, report them as pending and do not replace them with placeholders.
 
@@ -111,10 +112,10 @@ Only the main orchestrator writes data.json. In an Agent 1 status scan, count a 
 2. Immediately before every batch merge, fetch the latest main commit and read its data.json. The latest main snapshot is authoritative. Never merge against a stale local copy.
 3. For each processed Agent 1 resort in the batch, replace its record with the proposed complete report record, or create/retain the exact unknown placeholder above when the valid result explicitly says "omit". For Agent 3, replace a record only with the single selected reportable `open` or `partial` candidate that passes the report window at merge time and the Tier 1/Tier 2 freshness and strictly-newer-report checks in the source hierarchy. A community `omit`, a blocked result, or a candidate rejected by the merge check preserves the current record and does not create an unknown placeholder. A blocked result adds the resort ID to the retry set. Preserve all other resort records and unrelated fields. Recompute the global open/partial, closed, then unknown ordering and consecutive displayOrder values using regions.json and each resort's sortOrder only when at least one record changes.
 4. When at least one record changes, update `lastUpdated` in German format `DD.MM.YYYY, HH:MM Uhr` using the current Europe/Berlin time and set `changesSummary` to a concise German summary of verified changes in the batch. If every Agent 3 candidate was omitted or rejected by merge precedence, do not write or publish a no-op data.json update.
-5. Run node scripts/validate-status-data.js against the merged snapshot and resolve every error before publishing. Verify the batch contains exactly the non-blocked resort IDs marked processed; blocked IDs are excluded and their existing records are unchanged. Verify all other unprocessed entries remain present and unchanged.
-6. Commit only data.json with the message "Update trail status (batch)" and push as a normal fast-forward update to main. Never force-push.
-7. If main advances or the push is rejected, fetch the new main, reload its data.json, reapply only this batch's completed resort results, validate again, make a new commit, and retry. Never overwrite another contributor's changes. If branch protection blocks direct pushes, use the repository's required review path and report that constraint.
-8. Keep collecting and publishing subsequent batches of 20. Do not wait until all resorts are researched. At the end, publish the valid remainder and report completed, omitted, pending, and blocked resort IDs plus the final main commit.
+5. Run `node scripts/validate-status-data.js` against the merged snapshot and resolve every error. Verify the batch contains exactly the non-blocked resort IDs marked processed; blocked IDs are excluded and their existing records are unchanged. Verify all other unprocessed entries remain present and unchanged. Run both test commands from AGENTS.md.
+6. Commit only data.json with the message "Update trail status (batch)". Push the run branch, open a PR to main, and enable auto-merge. Do not push directly to main or bypass the required `Tests / unit-tests` check.
+7. If main advances before auto-merge completes, fetch the new main, reload its data.json, reapply only this batch's completed resort results, validate and test again, then update the run branch. Never overwrite another contributor's changes.
+8. Continue researching while each batch PR is checked, but publish the next batch from the latest main after the prior PR merges. Do not wait until all resorts are researched. At the end, publish the valid remainder and report completed, omitted, pending, and blocked resort IDs plus the final main commit.
 
 ## Scheduled-task prompt
 
