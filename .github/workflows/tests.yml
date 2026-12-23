@@ -1,0 +1,31 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unit-tests:
+    name: unit-tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 26
+
+      - name: Run unit and integration tests
+        run: node --test .tests/*.test.js
+
+      - name: Enforce 95 percent line coverage
+        run: node --experimental-test-coverage --test --test-coverage-lines=95 .tests/*.test.js
