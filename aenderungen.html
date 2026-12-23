@@ -12,24 +12,47 @@
   <a class="page-close" href="index.html?restoreView=1" aria-label="Zurück zum Langlauf-Radar" title="Zurück"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 4.5l11 11m0-11l-11 11" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"/></svg></a>
   <main class="page-content">
     <p class="page-brand">Langlauf-Radar</p>
-    <h1>Änderungen</h1>
-    <p class="page-intro">Was sich beim letzten Datencheck geändert hat.</p>
+    <h1>Änderungen der letzten 72 Stunden</h1>
+    <div class="change-feed-scope" role="group" aria-label="Gebiete für Änderungen">
+      <button class="change-feed-scope-button" type="button" data-change-scope="favorites" aria-pressed="true">Nur Favoriten</button>
+      <button class="change-feed-scope-button" type="button" data-change-scope="all" aria-pressed="false">Alle Gebiete</button>
+    </div>
     <p id="changes-status" class="page-status" role="status" aria-live="polite">Änderungen werden geladen …</p>
-    <p id="changes-updated" class="page-meta"></p>
+    <ul id="changes-list" class="change-feed-list" aria-label="Statusänderungen" hidden></ul>
+    <section id="changes-no-favorites" class="change-feed-empty" hidden>
+      <h2>Noch keine Favoriten</h2>
+      <p>Markiere Gebiete in der Liste mit dem Stern. Ihre Statusänderungen erscheinen dann hier.</p>
+    </section>
+    <section id="changes-no-updates" class="change-feed-empty" hidden>
+      <p>Für diese Auswahl gibt es keine Statusänderungen in den letzten 72 Stunden.</p>
+    </section>
   </main>
+  <script src="scripts/site-logic.js"></script>
+  <script src="scripts/change-feed-view.js"></script>
   <script>
-    fetch('data.json?t=' + Date.now())
-      .then(response => {
-        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    (async () => {
+      const cache = '?t=' + Date.now();
+      const fetchJson = async path => {
+        const response = await fetch(path + cache);
+        if (!response.ok) throw new Error(`${path} HTTP ${response.status}`);
         return response.json();
-      })
-      .then(data => {
-        document.getElementById('changes-status').textContent = data.changesSummary || 'Für den letzten Check liegt keine Änderungszusammenfassung vor.';
-        document.getElementById('changes-updated').textContent = data.lastUpdated ? `Datenstand: ${data.lastUpdated}` : '';
-      })
-      .catch(() => {
-        document.getElementById('changes-status').textContent = 'Die Änderungsdaten konnten gerade nicht geladen werden.';
-      });
+      };
+      try {
+        const [history, regions] = await Promise.all([fetchJson('changes.json'), fetchJson('regions.json')]);
+        const collections = await Promise.all(regions.map(region => fetchJson(region.file)));
+        const names = new Map();
+        collections.forEach(collection => (collection.features || []).forEach(feature => {
+          if (feature.properties?.featureType === 'resort') names.set(feature.properties.id, feature.properties.name);
+        }));
+        let favorites = new Set();
+        try { favorites = LanglaufSiteLogic.parseFavoriteIds(localStorage.getItem('langlauf-radar:favorites:v1'), new Set(names.keys())); } catch {}
+        LanglaufChangeFeedView.initialize(document.querySelector('.page-content'), history, names, favorites);
+      } catch {
+        const status = document.getElementById('changes-status');
+        status.textContent = 'Die Änderungsdaten konnten gerade nicht geladen werden.';
+      }
+    })();
   </script>
 </body>
 </html>
+

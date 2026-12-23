@@ -53,11 +53,25 @@
     return ids.has(id);
   }
 
+  function getChangeFeedState(events, favoriteIds, scope) {
+    const validEvents = Array.isArray(events)
+      ? events.filter(event => event && typeof event.resortId === 'string')
+      : [];
+    if (scope === 'favorites' && favoriteIds.size === 0) return { state: 'no-favorites', events: [] };
+    const visibleEvents = scope === 'favorites'
+      ? validEvents.filter(event => favoriteIds.has(event.resortId))
+      : validEvents;
+    return visibleEvents.length
+      ? { state: 'events', events: visibleEvents }
+      : { state: 'empty', events: [] };
+  }
+
   function normalizeCheckedAtDisplay(value) {
     return String(value ?? '').replace(/^(?:\s*Geprüft\s*:?\s*)+/i, '').trim();
   }
 
-  const api = Object.freeze({ berlinDateKey, eventDateKey, matchesResortFilters, parseSharedView, parseFavoriteIds, toggleFavorite, normalizeCheckedAtDisplay });
+  const api = Object.freeze({ berlinDateKey, eventDateKey, matchesResortFilters, parseSharedView, parseFavoriteIds, toggleFavorite, getChangeFeedState, normalizeCheckedAtDisplay });
   root.LanglaufSiteLogic = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
+
