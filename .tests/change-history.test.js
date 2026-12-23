@@ -107,6 +107,35 @@ test('ignores newly added resorts until they have an earlier status to compare',
   }), []);
 });
 
+test('does not record a current-season report being reset to Kein Saison-Update', () => {
+  const previous = snapshot(resort('rusel', 'closed', 'Geschlossen', {
+    updated: '',
+    checkedAt: '2026-12-22T17:52:53Z'
+  }));
+  const current = snapshot(resort('rusel', 'unknown', 'Kein Saison-Update', {
+    sourceTier: null,
+    checkedAt: undefined
+  }));
+
+  assert.deepEqual(deriveStatusEvents(previous, current, {
+    sourceRevision: 'same-season-regression',
+    detectedAt: new Date('2026-12-23T10:27:35Z')
+  }), []);
+});
+
+test('allows an unknown placeholder after the prior winter season has ended', () => {
+  const previous = snapshot(resort('rusel', 'closed', 'Geschlossen', {
+    updated: '15.02.2026, 12:00 Uhr',
+    checkedAt: '2026-02-15T11:00:00Z'
+  }));
+  const current = snapshot(resort('rusel', 'unknown', 'Kein Saison-Update', { sourceTier: null }));
+
+  assert.equal(deriveStatusEvents(previous, current, {
+    sourceRevision: 'new-season-placeholder',
+    detectedAt: new Date('2026-12-23T10:27:35Z')
+  }).length, 1);
+});
+
 test('retains the 72-hour window, sorts newest first, and deduplicates event IDs', () => {
   const now = new Date('2026-12-22T12:00:00Z');
   const oldEvent = { id: 'expired', detectedAt: '2026-12-19T11:59:59Z' };

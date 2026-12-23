@@ -4,6 +4,7 @@ const crypto = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
 const { spawnSync } = require('node:child_process');
+const { hasCurrentSeasonStatus } = require('./status-transition-logic');
 
 const HISTORY_VERSION = 1;
 const DEFAULT_WINDOW_HOURS = 72;
@@ -106,6 +107,7 @@ function deriveStatusEvents(previousSnapshot, currentSnapshot, options) {
   for (const [resortId, currentResort] of current) {
     const previousResort = previous.get(resortId);
     if (!previousResort || statusSignature(previousResort) === statusSignature(currentResort)) continue;
+    if (currentResort.availability === 'unknown' && hasCurrentSeasonStatus(previousResort, options.detectedAt)) continue;
     events.push(createStatusEvent(resortId, previousResort, currentResort, options));
   }
   return events;

@@ -706,25 +706,6 @@
       "sourceTier": 1
     },
     {
-      "id": "5c440e7ec0c0e3a41a3cfd2f",
-      "resortId": "rusel",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T10:27:35.000Z",
-      "detectedAtDisplay": "23.12.2026, 11:27 Uhr",
-      "summary": "Status geändert: Geschlossen → Kein Saison-Update.",
-      "previous": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "current": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "sourceName": "",
-      "sourceUrl": "",
-      "sourceTier": null
-    },
-    {
       "id": "0be77447e667933b7ccd542d",
       "resortId": "ochsenkopf",
       "changeType": "status-changed",

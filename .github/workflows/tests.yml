@@ -18,6 +18,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
 
       - name: Set up Node.js
         uses: actions/setup-node@v7
@@ -29,3 +31,6 @@ jobs:
 
       - name: Enforce 95 percent line coverage
         run: node --experimental-test-coverage --test --test-coverage-lines=95 .tests/*.test.js
+
+      - name: Reject current-season status downgrades
+        run: node scripts/validate-status-transitions.js --base-ref origin/main
