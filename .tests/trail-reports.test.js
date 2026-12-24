@@ -109,6 +109,20 @@ test('GET rejects unknown areas without querying the database', async () => {
   assert.equal(db.calls.length, 0);
 });
 
+test('GET rejects inherited property names as unknown areas', async () => {
+  const { onRequestGet } = await loadHandlers();
+  for (const areaId of ['constructor', 'toString', '__proto__']) {
+    const db = createDb();
+    const response = await onRequestGet({
+      request: new Request(`https://reports.test/api/trail-reports?area_id=${encodeURIComponent(areaId)}`),
+      env: { DB: db }
+    });
+    assert.equal(response.status, 400, areaId);
+    assert.equal((await json(response)).error, 'unknown_area', areaId);
+    assert.equal(db.calls.length, 0, areaId);
+  }
+});
+
 test('GET hides malformed stored tag data instead of failing the report list', async () => {
   const { onRequestGet } = await loadHandlers();
   const db = createDb({ results: [{ id: 'one', tags_json: '{bad json' }] });
@@ -194,6 +208,20 @@ test('POST validates area, condition, tag, and comment length', async () => {
     const response = await onRequestPost({ request: makePost(body), env: { DB: createDb(), REPORT_HASH_SECRET: 'test-secret' } });
     assert.equal(response.status, 400);
     assert.equal((await json(response)).error, expectedError);
+  }
+});
+
+test('POST rejects inherited property names without writing a report', async () => {
+  const { onRequestPost } = await loadHandlers();
+  for (const areaId of ['constructor', 'toString', '__proto__']) {
+    const db = createDb();
+    const response = await onRequestPost({
+      request: makePost({ ...validBody(), area_id: areaId }),
+      env: { DB: db, REPORT_HASH_SECRET: 'test-secret' }
+    });
+    assert.equal(response.status, 400, areaId);
+    assert.equal((await json(response)).error, 'unknown_area', areaId);
+    assert.equal(db.calls.length, 0, areaId);
   }
 });
 

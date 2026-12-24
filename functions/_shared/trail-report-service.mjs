@@ -9,7 +9,7 @@ const EARTH_RADIUS_METERS = 6371000;
 export function createTrailReportHandlers(areas) {
   async function onRequestGet({ request, env }) {
     const areaId = new URL(request.url).searchParams.get('area_id');
-    if (!areaId || !areas[areaId]) return json({ error: 'unknown_area' }, 400);
+    if (!areaId || !Object.hasOwn(areas, areaId)) return json({ error: 'unknown_area' }, 400);
     const cutoff = new Date(Date.now() - REPORT_WINDOW_MS).toISOString();
     const { results } = await env.DB.prepare(
       `SELECT id, condition, comment, tags_json, is_gps_verified, created_at
@@ -25,8 +25,9 @@ export function createTrailReportHandlers(areas) {
     if (!env.DB || !env.REPORT_HASH_SECRET) return json({ error: 'service_unavailable' }, 503);
     let body;
     try { body = await request.json(); } catch { return json({ error: 'invalid_json' }, 400); }
-    const area = areas[body?.area_id];
-    if (!area) return json({ error: 'unknown_area' }, 400);
+    const areaId = body?.area_id;
+    if (typeof areaId !== 'string' || !Object.hasOwn(areas, areaId)) return json({ error: 'unknown_area' }, 400);
+    const area = areas[areaId];
     if (!CONDITIONS.has(body?.condition)) return json({ error: 'invalid_condition' }, 400);
     const comment = typeof body.comment === 'string' ? body.comment.trim() : '';
     if (comment.length > 140) return json({ error: 'comment_too_long' }, 400);
