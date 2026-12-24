@@ -123,7 +123,10 @@
     event.preventDefault();
     const submissionSession = dialogSession;
     const areaId = activeAreaId;
-    if (!areaId || !form.elements.condition.value) return;
+    const condition = form.elements.condition.value;
+    const tags = Array.from(form.querySelectorAll('input[name="tags"]:checked'), input => input.value);
+    const comment = form.elements.comment.value.trim();
+    if (!areaId || !condition) return;
     if (!apiUrl) {
       feedback.textContent = 'Das Meldesystem ist noch nicht eingerichtet.';
       return;
@@ -148,15 +151,13 @@
       locationCheckFailed = true;
     }
 
-    if (submissionSession !== dialogSession) return;
-
-    feedback.textContent = 'Meldung wird gesendet …';
+    if (submissionSession === dialogSession) feedback.textContent = 'Meldung wird gesendet …';
     try {
       const reportBody = {
         area_id: areaId,
-        condition: form.elements.condition.value,
-        tags: Array.from(form.querySelectorAll('input[name="tags"]:checked'), input => input.value),
-        comment: form.elements.comment.value.trim()
+        condition,
+        tags,
+        comment
       };
       if (position) {
         reportBody.latitude = position.coords.latitude;
