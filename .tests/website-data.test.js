@@ -109,6 +109,12 @@ test('main page includes the unit-tested site logic module', () => {
   assert.match(html, /<script src="scripts\/site-logic\.js"><\/script>/);
 });
 
+test('desktop and mobile freshness badges use the source-date formatter', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  assert.equal((html.match(/LanglaufSiteLogic\.formatFreshnessLabel\(item\)/g) || []).length, 2);
+  assert.equal((html.match(/class="freshness-badge \$\{escapeHtml\(item\.freshnessClass\)\}">\$\{escapeHtml\(freshnessLabel\)\}/g) || []).length, 2);
+});
+
 test('standalone and modal changes pages load and initialize the shared change feed', () => {
   const mainHtml = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   const changesHtml = fs.readFileSync(path.join(root, 'aenderungen.html'), 'utf8');

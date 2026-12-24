@@ -3036,6 +3036,7 @@
       detailRow.hidden = true;
 
       const updatedFull = item.updatedDisplay;
+      const freshnessLabel = LanglaufSiteLogic.formatFreshnessLabel(item);
       const checkedAtDisplay = LanglaufSiteLogic.normalizeCheckedAtDisplay(item.checkedAtDisplay);
       const snowfall = item.lastSnowfall;
       const detailList = formatDetailsList(item.details);
@@ -3060,7 +3061,7 @@
           <div class="accordion-content">
             <div class="accordion-panels${item.webcams?.length ? ' has-webcams' : ''}">
               <section class="accordion-section accordion-details"><div class="accordion-heading"><h3>Alle Details &amp; Schneeinfo</h3><a class="nav-link mobile-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div>${detailList}</section>
-              <section class="accordion-section accordion-status"><div class="accordion-heading"><h3>Datenstatus &amp; Links</h3><a class="nav-link desktop-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div><div class="accordion-data"><span><strong>Status:</strong> ${escapeHtml(item.status)}</span><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(item.freshnessLabel)}</span><span><strong>Update:</strong> ${escapeHtml(updatedFull)}</span>${checkedAtDisplay ? `<span><strong>Geprüft:</strong> ${escapeHtml(checkedAtDisplay)}</span>` : ''}${snowfall ? `<span>❄️ Schneefall: ${escapeHtml(snowfall)}</span>` : ''}${sourceHtml}</div></section>
+              <section class="accordion-section accordion-status"><div class="accordion-heading"><h3>Datenstatus &amp; Links</h3><a class="nav-link desktop-route" href="${gmapsUrl}" target="_blank" rel="noopener noreferrer" aria-label="Route zu ${escapeHtml(item.name)} in Google Maps">Route</a></div><div class="accordion-data"><span><strong>Status:</strong> ${escapeHtml(item.status)}</span><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(freshnessLabel)}</span><span><strong>Update:</strong> ${escapeHtml(updatedFull)}</span>${checkedAtDisplay ? `<span><strong>Geprüft:</strong> ${escapeHtml(checkedAtDisplay)}</span>` : ''}${snowfall ? `<span>❄️ Schneefall: ${escapeHtml(snowfall)}</span>` : ''}${sourceHtml}</div></section>
       <section class="accordion-section accordion-weather"><h3>Loipen-Wetter</h3><div id="weather-full-${item.id}">${item.liveWeatherHtml || 'Live-Wetter wird geladen …'}</div></section>
               <section class="accordion-section community-reports" data-community-reports="${escapeHtml(item.id)}"><h3>Community Meldungen</h3><ul class="community-report-list" aria-live="polite"></ul><button class="community-report-button" type="button" data-trail-report-area="${escapeHtml(item.id)}">Loipenzustand melden</button></section>
               ${webcamGalleryHtml}
@@ -3425,8 +3426,9 @@
 
   function buildMobileInfoPanel(item, favoriteToggle) {
     const areaTitle = `<strong class="mobile-info-name">${escapeHtml(item.name)}</strong>`;
+    const freshnessLabel = LanglaufSiteLogic.formatFreshnessLabel(item);
     const weather = item.liveWeatherHtml || 'Live-Wetter wird geladen …';
-    return `<div class="mobile-info-header"><div class="mobile-info-title">${areaTitle}<div class="mobile-info-status"><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(item.freshnessLabel)}</span><strong>${escapeHtml(item.status)}</strong></div></div>${favoriteToggle}</div><div class="mobile-info-details"><strong>Schnee:</strong> <div class="mobile-info-detail-content">${formatDetails(item.details)}</div></div><div class="mobile-info-weather"><div class="mobile-info-forecast">${weather}</div><button class="mobile-info-all-details" type="button" data-show-details>Alle Details</button></div>`;
+    return `<div class="mobile-info-header"><div class="mobile-info-title">${areaTitle}<div class="mobile-info-status"><span class="freshness-badge ${escapeHtml(item.freshnessClass)}">${escapeHtml(freshnessLabel)}</span><strong>${escapeHtml(item.status)}</strong></div></div>${favoriteToggle}</div><div class="mobile-info-details"><strong>Schnee:</strong> <div class="mobile-info-detail-content">${formatDetails(item.details)}</div></div><div class="mobile-info-weather"><div class="mobile-info-forecast">${weather}</div><button class="mobile-info-all-details" type="button" data-show-details>Alle Details</button></div>`;
   }
 
   function escapeHtml(value) {
