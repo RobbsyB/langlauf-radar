@@ -47,6 +47,11 @@
     #changes-panel { padding: 10px 20px; background: #f8fafc; border-bottom: 1px solid #cbd5e1; color: #334155; font-size: 0.9rem; }
     #changes-panel[hidden] { display: none; }
     .container { display: flex; flex: 1; overflow: hidden; }
+    .leaflet-startup-error { display: flex; flex: 0 0 auto; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 20px; border-bottom: 1px solid #f59e0b; background: #fffbeb; color: #78350f; font-size: 0.9rem; }
+    .leaflet-startup-error[hidden] { display: none; }
+    .leaflet-startup-error p { margin: 0; }
+    .leaflet-startup-error button { min-height: 36px; padding: 6px 12px; border: 1px solid #92400e; border-radius: 8px; background: #fff; color: #78350f; font: inherit; font-weight: 650; cursor: pointer; }
+    .leaflet-startup-error button:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
     .table-pane { flex: 0 0 55%; width: 55%; overflow: auto; padding: 15px; background: #fff; border-right: 1px solid #cbd5e1; }
     .map-pane { flex: 0 0 45%; width: 45%; height: 100%; position: relative; }
     #map { width: 100%; height: 100%; }
@@ -379,6 +384,8 @@
       .community-report-comment textarea { min-height: 44px; }
       .community-report-privacy { margin: 8px 0; font-size: 0.7rem; }
       .community-report-feedback { margin: 5px 0; }
+      .leaflet-startup-error { padding: 8px 12px; font-size: 0.82rem; }
+      .leaflet-startup-error button { flex: 0 0 auto; min-height: 34px; padding: 5px 9px; }
     }
     @media (max-width: 768px) {
       body { height: 100vh; height: 100dvh; min-height: 0; overflow: hidden; }
@@ -868,6 +875,11 @@
 </section>
 <div id="share-view-feedback" class="share-view-feedback" role="status" aria-live="polite" hidden></div>
 
+<section id="leaflet-startup-error" class="leaflet-startup-error" role="alert" hidden>
+  <p id="leaflet-startup-message">Die Loipenliste und Karte konnten nicht geladen werden. Prüfe deine Verbindung und versuche es erneut.</p>
+  <button id="leaflet-startup-retry" type="button" hidden>Erneut versuchen</button>
+</section>
+
 <div class="container" data-mobile-view="list">
   <div class="table-pane">
     <div class="desktop-filter-toolbar">
@@ -1001,6 +1013,7 @@
 <script src="scripts/community-reports-config.js"></script>
 <script src="scripts/community-report-logic.js"></script>
 <script src="scripts/community-reports.js"></script>
+<script src="scripts/leaflet-startup.js"></script>
 <script>
   const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
   const mobileMenu = document.getElementById('mobile-menu');
@@ -1148,10 +1161,14 @@
       openSiteInfoPage(fileName, link);
     }
   });
-  const leafletScript = document.createElement("script");
-  leafletScript.src = cdnBase + "/leaflet.min.js";
-  leafletScript.onload = initApp;
-  document.body.appendChild(leafletScript);
+  LanglaufLeafletStartup.load({
+    document,
+    scriptUrl: cdnBase + "/leaflet.min.js",
+    panel: document.getElementById('leaflet-startup-error'),
+    message: document.getElementById('leaflet-startup-message'),
+    retryButton: document.getElementById('leaflet-startup-retry'),
+    onLoad: initApp
+  });
 
   async function initApp() {
     const restoreViewRequested = new URLSearchParams(window.location.search).get('restoreView') === '1';
