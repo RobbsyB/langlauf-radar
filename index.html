@@ -184,7 +184,7 @@
     .community-report-condition { color: #1e293b; font-size: 0.8rem; }
     .community-report-entry-comment { color: #475569; font-size: 0.76rem; }
     .community-report-trust { justify-self: start; padding: 2px 7px; border-radius: 999px; background: #e2e8f0; color: #475569; font-size: 0.68rem; }
-    .community-report-trust-verified { border: 1px solid #bfdbfe; background: var(--brand-tint); color: #1e40af; }
+    .community-report-location-nearby { border: 1px solid #bfdbfe; background: var(--brand-tint); color: #1e40af; }
     .community-report-empty { color: #64748b; font-size: 0.78rem; }
     .community-report-button { min-height: 36px; padding: 7px 11px; border: 1px solid #cbd5e1; border-radius: 9px; background: #f8fafc; color: #1e3a5f; font: inherit; font-size: 0.8rem; font-weight: 700; cursor: pointer; }
     .community-report-dialog { width: min(440px, calc(100vw - 24px)); max-height: min(96dvh, 820px); overflow: auto; padding: 18px; border: 1px solid #cbd5e1; border-radius: 16px; background: #fff; color: #1e293b; box-shadow: 0 18px 60px #0f172a55; }
@@ -609,7 +609,7 @@
       .community-reports { border-color: #334155; }
       .community-report-list, .community-report-privacy, .community-location-option { color: #cbd5e1; }
       .community-report-trust { background: #263449; color: #cbd5e1; }
-      .community-report-trust-verified { border-color: #155e63; background: #123a38; color: #a5f3fc; }
+      .community-report-location-nearby { border-color: #155e63; background: #123a38; color: #a5f3fc; }
       .community-report-list li:not(.community-report-empty) { border-color: #334155; background: #172335; }
       .community-report-time, .community-report-entry-comment { color: #aebccd; }
       .community-report-condition { color: #f1f5f9; }
@@ -1001,8 +1001,8 @@
     <label class="community-report-comment">Kurzkommentar (optional)
       <textarea name="comment" maxlength="140" placeholder="Zum Beispiel: Südschleife etwas dreckig"></textarea>
     </label>
-    <label class="community-location-option"><input type="checkbox" name="verify_location"> Standort optional für „Vor Ort geprüft!“ freigeben</label>
-    <p class="community-report-privacy">Ohne Auswahl wird kein Standort abgefragt. Für das Extra-Badge wird dein Standort einmalig geprüft und nicht gespeichert.</p>
+    <label class="community-location-option"><input type="checkbox" name="verify_location"> Standort optional freigeben, um Loipennähe anzugeben</label>
+    <p class="community-report-privacy">Ohne Auswahl wird kein Standort abgefragt. Mit Auswahl wird nur gespeichert, ob die angegebene Koordinate höchstens 3 km vom Gebietsmittelpunkt entfernt ist. Die Koordinate selbst wird nicht gespeichert; das bestätigt nicht, dass du vor Ort bist.</p>
     <p class="community-report-feedback" role="status" aria-live="polite"></p>
     <button class="community-report-submit" type="submit">Community-Hinweis senden</button>
   </form>

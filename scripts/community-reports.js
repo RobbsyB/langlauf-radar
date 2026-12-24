@@ -77,10 +77,11 @@
           }
           const badges = document.createElement('div');
           badges.className = 'community-report-badges';
-          if (window.communityReportLogic.isGpsVerified(report)) {
+          const nearbyLocationLabel = window.communityReportLogic.reportedNearbyLocationLabel(report);
+          if (nearbyLocationLabel) {
             const trust = document.createElement('small');
-            trust.className = 'community-report-trust community-report-trust-verified';
-            trust.textContent = 'Vor Ort geprüft!';
+            trust.className = 'community-report-trust community-report-location-nearby';
+            trust.textContent = nearbyLocationLabel;
             badges.append(trust);
           }
           const tags = Array.isArray(report.tags) ? report.tags.filter(tag => tagLabels[tag]) : [];
@@ -122,7 +123,7 @@
     let position = null;
     let locationCheckFailed = false;
     if (wantsLocationCheck && navigator.geolocation) {
-      feedback.textContent = 'Standort wird einmalig geprüft …';
+      feedback.textContent = 'Standort wird einmalig abgerufen …';
       try {
         position = await new Promise((resolve, reject) => navigator.geolocation.getCurrentPosition(resolve, reject, {
           enableHighAccuracy: true,
@@ -156,15 +157,11 @@
       const result = await response.json().catch(() => ({}));
       if (response.status === 429) throw new Error('Von dieser Verbindung wurde für dieses Gebiet vor Kurzem bereits ein Hinweis abgegeben. Versuch es später erneut.');
       if (!response.ok) throw new Error('Die Meldung konnte nicht gespeichert werden. Bitte versuche es später erneut.');
-      if (result.report?.is_gps_verified) {
-        feedback.textContent = 'Danke! Deine Meldung ist „Vor Ort geprüft!“.';
-      } else if (position) {
-        feedback.textContent = 'Danke! Dein Hinweis wurde gespeichert, der Standort lag aber außerhalb des Prüfbereichs.';
-      } else if (locationCheckFailed) {
-        feedback.textContent = 'Danke! Dein Hinweis wurde ohne Vor-Ort-Prüfung gespeichert.';
-      } else {
-        feedback.textContent = 'Danke! Dein Community-Hinweis wurde gespeichert.';
-      }
+      feedback.textContent = window.communityReportLogic.locationSubmissionMessage({
+        reportedNearArea: result.report?.reported_near_area,
+        hasPosition: Boolean(position),
+        locationCheckFailed
+      });
       await load(activeAreaId, { refresh: true });
       window.setTimeout(() => dialog.close(), 1200);
     } catch (error) {

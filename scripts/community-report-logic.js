@@ -19,11 +19,23 @@
       : new Intl.RelativeTimeFormat('de', { numeric: 'auto' }).format(-hours, 'hour');
   }
 
-  function isGpsVerified(report) {
-    return report?.is_gps_verified === true || Number(report?.is_gps_verified) === 1;
+  function hasReportedNearbyLocation(report) {
+    return report?.reported_near_area === true || Number(report?.reported_near_area) === 1;
   }
 
-  const logic = { formatReportTime, isGpsVerified };
+  function reportedNearbyLocationLabel(report) {
+    return hasReportedNearbyLocation(report) ? 'Standortangabe in Loipennähe' : '';
+  }
+
+  function locationSubmissionMessage({ reportedNearArea, hasPosition = false, locationCheckFailed = false } = {}) {
+    if (reportedNearArea === true) return 'Danke! Deine Standortangabe liegt in Loipennähe.';
+    if (reportedNearArea === false && hasPosition) return 'Danke! Dein Hinweis wurde gespeichert, die Standortangabe liegt außerhalb des 3-km-Bereichs.';
+    if (hasPosition) return 'Danke! Dein Hinweis wurde gespeichert; die Standortangabe konnte in dieser Vorschau nicht bewertet werden.';
+    if (locationCheckFailed) return 'Danke! Dein Hinweis wurde ohne Standortangabe gespeichert.';
+    return 'Danke! Dein Community-Hinweis wurde gespeichert.';
+  }
+
+  const logic = { formatReportTime, hasReportedNearbyLocation, reportedNearbyLocationLabel, locationSubmissionMessage };
   if (typeof module !== 'undefined' && module.exports) module.exports = logic;
   root.communityReportLogic = logic;
 })(typeof window !== 'undefined' ? window : globalThis);
