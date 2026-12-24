@@ -101,7 +101,7 @@ Each included record must follow the schema already used in data.json, including
   * markerColor: #16a34a for open or partial; #dc2626 for closed; #94a3b8 for unknown.
   * markerRadius: 9 for open or partial; 6 for closed or unknown.
   * freshnessClass: freshness-current for recent Tier 1 reports, freshness-older for older Tier 1 or Tier 2 fallback reports, and freshness-none for unknown placeholders or eligible undated Tier 1 reports.
-  * freshnessLabel, updatedDisplay, and updatedCompact must be ready-to-display strings. The frontend must not infer them from prose or recalculate dates.
+  * updatedDisplay and updatedCompact must be ready-to-display strings. The frontend derives the freshness badge from sourceTier and updated in Europe/Berlin at render time; never use checkedAt as the report date. Keep freshnessClass in the data for filtering, and use freshnessLabel as the explicit undated fallback where applicable.
 * The loipen array must be globally ordered as open/partial, then closed, then unknown; within each group order resorts by sortOrder in the region order from regions.json. Set consecutive displayOrder values beginning at 1. Recompute this derived order after merging a region because a changed status can move a record between groups.
 
 ## 6. Twenty-Resort Pull Request Batches
