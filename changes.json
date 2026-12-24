@@ -3,6 +3,44 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "807a5d30d467b84e6a272b03",
+      "resortId": "bregenzerwald",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T12:57:49.620Z",
+      "detectedAtDisplay": "24.12.2026, 13:57 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Bregenzerwald Loipen",
+      "sourceUrl": "https://www.bregenzerwald.at/berichte/loipenbericht/",
+      "sourceTier": 1
+    },
+    {
+      "id": "b60bfe68e85b490b706b428b",
+      "resortId": "faistenau",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T12:57:49.620Z",
+      "detectedAtDisplay": "24.12.2026, 13:57 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geschlossen.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Faistenau",
+      "sourceUrl": "https://www.langlaufdorf.at/news.html",
+      "sourceTier": 1
+    },
+    {
       "id": "71d27e617038d97c14c1c997",
       "resortId": "st-cergue",
       "changeType": "status-changed",
@@ -1444,25 +1482,6 @@
       },
       "sourceName": "SC Monte Kaolino",
       "sourceUrl": "https://sc-montekaolino.com/loipeninformation/",
-      "sourceTier": 1
-    },
-    {
-      "id": "51c4dcb520b41cec25f24bbd",
-      "resortId": "puy-saint-vincent",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T12:46:23.000Z",
-      "detectedAtDisplay": "21.12.2026, 13:46 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Puy St-Vincent",
-      "sourceUrl": "https://www.puysaintvincent.com",
       "sourceTier": 1
     }
   ]
