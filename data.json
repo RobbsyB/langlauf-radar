@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "24.12.2026, 14:46 Uhr",
-  "changesSummary": "Status für 11 Langlaufgebiete aktualisiert; 3 bestehende Saisonstände mangels neuer Meldung beibehalten.",
+  "lastUpdated": "24.12.2026, 14:55 Uhr",
+  "changesSummary": "Status für 7 Langlaufgebiete aktualisiert; 5 bestehende Saisonstände mangels neuer Meldung beibehalten.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -385,18 +385,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Die Stadionrunde klein ist mit 0,7 von 0,7 km gemeldet; die übrigen aufgeführten Routen zeigen 0,0 km. Der Bericht nennt den Zustand ausgezeichnet.",
-      "updated": "23.12.2026, 08:19 Uhr",
-      "updatedDisplay": "23.12.2026, 08:19 Uhr",
-      "updatedCompact": "23.12, 08:19",
-      "freshnessLabel": "Tier 1 · 23.12.2026, 08:19 Uhr",
+      "details": "Von acht aufgeführten Loipen ist die Stadionrunde klein mit 0,7/0,7 km verfügbar; die übrigen sieben zeigen 0,0 km. Der Bericht nennt den Zustand „gut“.",
+      "updated": "24.12.2026, 13:49 Uhr",
+      "updatedDisplay": "24.12.2026, 13:49 Uhr",
+      "updatedCompact": "24.12, 13:49",
+      "freshnessLabel": "Tier 1 · 24.12.2026, 13:49 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Berchtesgaden",
       "sourceUrl": "https://www.berchtesgaden.de/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-23T12:28:56Z",
-      "checkedAtDisplay": "Geprüft 23.12.2026, 13:28 Uhr"
+      "checkedAt": "2026-12-24T13:53:22Z",
+      "checkedAtDisplay": "Geprüft: 24.12.2026, 14:53 Uhr"
     },
     {
       "id": "graswangtal-ettal-oberammergau",
@@ -404,21 +404,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 19,
-      "ampel": "orange",
+      "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
       "details": "Im Loipengebiet Graswangtal/Ettal/Oberammergau ist 1 von 11 Loipen offen. Die Kunstschneeloipe an der Ettaler Mühle ist mit 1,2/1,2 km klassisch und skating gespurt.",
-      "updated": "21.12.2026, 08:00 Uhr",
-      "updatedDisplay": "21.12.2026, 08:00 Uhr",
-      "updatedCompact": "21.12, 08:00",
-      "freshnessLabel": "Tier 1 · 21.12.2026, 08:00 Uhr",
-      "freshnessClass": "freshness-older",
+      "updated": "24.12.2026, 08:00 Uhr",
+      "updatedDisplay": "24.12.2026, 08:00 Uhr",
+      "updatedCompact": "24.12, 08:00",
+      "freshnessLabel": "Tier 1 · 24.12.2026, 08:00 Uhr",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "TourInfra Ammergau",
       "sourceUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-23T12:28:56Z",
-      "checkedAtDisplay": "Geprüft 23.12.2026, 13:28 Uhr"
+      "checkedAt": "2026-12-24T13:53:22Z",
+      "checkedAtDisplay": "Geprüft: 24.12.2026, 14:53 Uhr"
     },
     {
       "id": "bad-hindelang",
@@ -429,7 +429,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "2 von 9 Loipen sind geöffnet; die übrigen 7 Loipen sind geschlossen.",
+      "details": "2 von 9 Loipen sind geöffnet (Nachtloipe und Hochmoorrunde Oberjoch); die übrigen 7 Loipen sind geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -439,8 +439,8 @@
       "sourceName": "Bad Hindelang",
       "sourceUrl": "https://www.badhindelang.de/bergbericht-winter/liste",
       "webcamUrl": "",
-      "checkedAt": "2026-12-23T12:46:50Z",
-      "checkedAtDisplay": "Geprüft 23.12.2026, 13:46 Uhr"
+      "checkedAt": "2026-12-24T13:53:22Z",
+      "checkedAtDisplay": "Geprüft: 24.12.2026, 14:53 Uhr"
     },
     {
       "updated": "",
@@ -1442,17 +1442,17 @@
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
       "details": "Klassisch 10,0/16,0 km gut; Skating 18,0/20,0 km gut.",
-      "updated": "23.12.2026, 07:49 Uhr",
-      "updatedDisplay": "Update: 23.12.2026, 07:49 Uhr",
-      "updatedCompact": "07:49",
-      "freshnessLabel": "Tier 1 · heute 07:49 Uhr",
+      "updated": "24.12.2026, 07:54 Uhr",
+      "updatedDisplay": "Update: 24.12.2026, 07:54 Uhr",
+      "updatedCompact": "07:54",
+      "freshnessLabel": "Aktuell",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/BernRegion/Gadmen-275",
       "webcamUrl": "",
-      "checkedAt": "2026-12-23T12:02:43Z",
-      "checkedAtDisplay": "Geprüft: 23.12.2026, 13:02 Uhr"
+      "checkedAt": "2026-12-24T13:52:56Z",
+      "checkedAtDisplay": "Geprüft 24.12.2026, 14:52 Uhr"
     },
     {
       "id": "les-paccots",
@@ -3471,8 +3471,8 @@
       "sourceName": "Isny Loipenbericht",
       "sourceUrl": "https://www.isny.de/freizeit-urlaub/wintersport/schneehoehen-loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-23T12:28:56Z",
-      "checkedAtDisplay": "Geprüft 23.12.2026, 13:28 Uhr"
+      "checkedAt": "2026-12-24T13:53:22Z",
+      "checkedAtDisplay": "Geprüft: 24.12.2026, 14:53 Uhr"
     },
     {
       "id": "saulgrub-bad-kohlgrub-bad-bayersoien",
@@ -3493,8 +3493,8 @@
       "sourceName": "TourInfra Ammergau",
       "sourceUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-23T12:28:56Z",
-      "checkedAtDisplay": "Geprüft 23.12.2026, 13:28 Uhr"
+      "checkedAt": "2026-12-24T13:53:22Z",
+      "checkedAtDisplay": "Geprüft: 24.12.2026, 14:53 Uhr"
     },
     {
       "id": "oberammergau-unterammergau-saulgrub",
@@ -3515,8 +3515,8 @@
       "sourceName": "TourInfra Ammergau",
       "sourceUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-23T12:28:56Z",
-      "checkedAtDisplay": "Geprüft 23.12.2026, 13:28 Uhr"
+      "checkedAt": "2026-12-24T13:53:22Z",
+      "checkedAtDisplay": "Geprüft: 24.12.2026, 14:53 Uhr"
     },
     {
       "id": "altenmarkt-zauchensee",
