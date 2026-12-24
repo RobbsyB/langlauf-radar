@@ -1597,25 +1597,6 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "sourceTier": 1
-    },
-    {
-      "id": "906380c6148d70dad913e833",
-      "resortId": "saignelegier",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T14:28:20.000Z",
-      "detectedAtDisplay": "21.12.2026, 15:28 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Schweiz Tourismus",
-      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
-      "sourceTier": 1
     }
   ]
 }
