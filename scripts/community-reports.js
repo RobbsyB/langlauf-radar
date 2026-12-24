@@ -22,17 +22,30 @@
     bare_patches: 'Schneefreie Stellen'
   };
   let activeAreaId = null;
+  let dialogSession = 0;
   const loadedAreas = new Set();
 
   document.addEventListener('click', event => {
     const trigger = event.target.closest('[data-trail-report-area]');
     if (!trigger) return;
     activeAreaId = trigger.dataset.trailReportArea;
+    dialogSession += 1;
     form.reset();
     feedback.textContent = '';
+    submitButton.disabled = false;
     dialog.showModal();
   });
-  closeButton.addEventListener('click', () => dialog.close());
+  closeButton.addEventListener('click', () => {
+    dialogSession += 1;
+    dialog.close();
+  });
+  dialog.addEventListener('cancel', () => { dialogSession += 1; });
+
+  function closeDialogForSession(session) {
+    if (session !== dialogSession) return;
+    dialogSession += 1;
+    dialog.close();
+  }
 
   async function load(areaId, { refresh = false } = {}) {
     const section = document.querySelector(`[data-community-reports="${CSS.escape(areaId)}"]`);
@@ -108,6 +121,7 @@
 
   form.addEventListener('submit', async event => {
     event.preventDefault();
+    const submissionSession = dialogSession;
     const areaId = activeAreaId;
     const condition = form.elements.condition.value;
     const tags = Array.from(form.querySelectorAll('input[name="tags"]:checked'), input => input.value);
@@ -137,7 +151,7 @@
       locationCheckFailed = true;
     }
 
-    feedback.textContent = 'Meldung wird gesendet …';
+    if (submissionSession === dialogSession) feedback.textContent = 'Meldung wird gesendet …';
     try {
       const reportBody = {
         area_id: areaId,
@@ -157,17 +171,20 @@
       const result = await response.json().catch(() => ({}));
       if (response.status === 429) throw new Error('Von dieser Verbindung wurde für dieses Gebiet vor Kurzem bereits ein Hinweis abgegeben. Versuch es später erneut.');
       if (!response.ok) throw new Error('Die Meldung konnte nicht gespeichert werden. Bitte versuche es später erneut.');
+      await load(areaId, { refresh: true });
+      if (submissionSession !== dialogSession) return;
       feedback.textContent = window.communityReportLogic.locationSubmissionMessage({
         reportedNearArea: result.report?.reported_near_area,
         hasPosition: Boolean(position),
         locationCheckFailed
       });
-      await load(activeAreaId, { refresh: true });
-      window.setTimeout(() => dialog.close(), 1200);
+      window.setTimeout(() => closeDialogForSession(submissionSession), 1200);
     } catch (error) {
-      feedback.textContent = error.message || 'Die Meldung konnte nicht gesendet werden.';
+      if (submissionSession === dialogSession) {
+        feedback.textContent = error.message || 'Die Meldung konnte nicht gesendet werden.';
+      }
     } finally {
-      submitButton.disabled = false;
+      if (submissionSession === dialogSession) submitButton.disabled = false;
     }
   });
 
