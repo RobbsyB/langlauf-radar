@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "24.12.2026, 14:55 Uhr",
-  "changesSummary": "Status für 7 Langlaufgebiete aktualisiert; 5 bestehende Saisonstände mangels neuer Meldung beibehalten.",
+  "lastUpdated": "24.12.2026, 15:08 Uhr",
+  "changesSummary": "Status für 5 Langlaufgebiete aktualisiert; 8 bestehende Saisonstände mangels neuer Meldung beibehalten.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -77,18 +77,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "3 von 13 Strecken geöffnet; die 2-km-Klassik- und Nachtloipe sowie die 2-km-Skatingstrecke sind als gut gemeldet; 10 Strecken geschlossen.",
-      "updated": "23.12.2026, 11:43 Uhr",
-      "updatedDisplay": "23.12.2026, 11:43 Uhr",
-      "updatedCompact": "23.12., 11:43",
-      "freshnessLabel": "Tier 1 · 23.12.2026, 11:43 Uhr",
+      "details": "Klassik- und Skatingstrecke je 2 km: jeweils 1 km befahrbar, jedoch nicht präpariert; 11 weitere Loipen geschlossen.",
+      "updated": "24.12.2026, 08:16 Uhr",
+      "updatedDisplay": "24.12.2026, 08:16 Uhr",
+      "updatedCompact": "24.12., 08:16",
+      "freshnessLabel": "Tier 1 · 24.12.2026, 08:16 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "SLZ Silberhütte",
       "sourceUrl": "https://www.slz-silberhuette.org/de/loipenstatus/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-23T12:35:35Z",
-      "checkedAtDisplay": "Geprüft 23.12.2026, 13:35 Uhr"
+      "checkedAt": "2026-12-24T13:54:27Z",
+      "checkedAtDisplay": "Geprüft 24.12.2026, 14:54 Uhr"
     },
     {
       "id": "bretterschachten",
@@ -109,8 +109,8 @@
       "sourceName": "Bodenmais",
       "sourceUrl": "https://www.bodenmais.de/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-23T10:14:54Z",
-      "checkedAtDisplay": "Geprüft 23.12.2026, 11:14 Uhr"
+      "checkedAt": "2026-12-24T13:54:27Z",
+      "checkedAtDisplay": "Geprüft 24.12.2026, 14:54 Uhr"
     },
     {
       "id": "hohenzollern",
@@ -142,8 +142,8 @@
       "displayOrder": 7,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet / gespurt",
-      "details": "8,4 von 12,1 km gespurt; zuletzt vor 3 Tagen präpariert; nasse Spur.",
+      "status": "Teilweise geöffnet",
+      "details": "8,5 von 12,1 km gespurt; zuletzt vor rund 21 Stunden präpariert; nasse Spur.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -153,8 +153,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://bilestopy.com",
       "webcamUrl": "",
-      "checkedAt": "2026-12-23T12:35:35Z",
-      "checkedAtDisplay": "Geprüft 23.12.2026, 13:35 Uhr"
+      "checkedAt": "2026-12-24T13:54:27Z",
+      "checkedAtDisplay": "Geprüft 24.12.2026, 14:54 Uhr"
     },
     {
       "id": "finsterau",
@@ -1561,8 +1561,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/hasliberg/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-23T11:05:59Z",
-      "checkedAtDisplay": "Geprüft 23.12.2026, 12:05 Uhr"
+      "checkedAt": "2026-12-24T14:06:00Z",
+      "checkedAtDisplay": "Geprüft 24.12.2026, 15:06 Uhr"
     },
     {
       "id": "stoos",
@@ -3923,18 +3923,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Klassisch und Skating 0/4,5 km; vier lokale Routen ausdrücklich geschlossen.",
-      "updated": "22.12.2026, 14:28 Uhr",
-      "updatedDisplay": "Update: 22.12.2026, 14:28 Uhr",
-      "updatedCompact": "22.12.2026, 14:28",
-      "freshnessLabel": "Geschlossen",
+      "details": "Klassisch und Skating 0/4,5 km; der lokale Bericht weist beide Stilarten als geschlossen aus.",
+      "updated": "24.12.2026, 14:26 Uhr",
+      "updatedDisplay": "Update: 24.12.2026, 14:26 Uhr",
+      "updatedCompact": "14:26",
+      "freshnessLabel": "Aktuell",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-22T15:24:34Z",
-      "checkedAtDisplay": "Geprüft: 22.12.2026, 16:24 Uhr"
+      "checkedAt": "2026-12-24T13:52:56Z",
+      "checkedAtDisplay": "Geprüft 24.12.2026, 14:52 Uhr"
     },
     {
       "id": "rigi",
