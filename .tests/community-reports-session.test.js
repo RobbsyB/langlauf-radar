@@ -99,10 +99,11 @@ function createRuntime(fetchImpl) {
 }
 
 test('a late POST response refreshes only its submitted area and cannot close a reopened dialog', async () => {
-  const postResponse = deferred();
+  const postResponses = [deferred(), deferred()];
+  let postCount = 0;
   const getAreas = [];
   const runtime = createRuntime((url, options = {}) => {
-    if (options.method === 'POST') return postResponse.promise;
+    if (options.method === 'POST') return postResponses[postCount++].promise;
     getAreas.push(new URL(url).searchParams.get('area_id'));
     return Promise.resolve({ ok: true, async json() { return { reports: [] }; } });
   });
@@ -116,12 +117,20 @@ test('a late POST response refreshes only its submitted area and cannot close a 
   runtime.closeDialog();
   runtime.openArea('second-area');
   assert.equal(runtime.dialog.isOpen, true);
+  runtime.form.elements.condition.value = 'good';
+  const newerSubmission = runtime.submit();
+  await Promise.resolve();
+  assert.equal(runtime.submitButton.disabled, true);
+  const newerFeedback = runtime.feedback.textContent;
   const refreshStart = getAreas.length;
-  postResponse.resolve({ ok: true, status: 201, async json() { return { report: {} }; } });
+  postResponses[0].resolve({ ok: true, status: 201, async json() { return { report: {} }; } });
   await submission;
 
   assert.deepEqual(getAreas.slice(refreshStart), ['first-area']);
-  assert.equal(runtime.feedback.textContent, '');
+  assert.equal(runtime.feedback.textContent, newerFeedback);
+  assert.equal(runtime.submitButton.disabled, true);
   runtime.delayedCallbacks.forEach(callback => callback());
   assert.equal(runtime.dialog.isOpen, true);
+  assert.equal(postCount, 2);
+  void newerSubmission;
 });
