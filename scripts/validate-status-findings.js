@@ -5,6 +5,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const root = path.resolve(__dirname, '..');
 const errors = [];
+const MAX_FUTURE_CLOCK_SKEW_MS = 5 * 60 * 1000;
 
 function fail(message) { errors.push(message); }
 function readJson(file) { return JSON.parse(fs.readFileSync(path.resolve(root, file), 'utf8')); }
@@ -208,7 +209,9 @@ function main() {
     } else if (preflightSource.requiresBrowser && !isBrowserAccess(access)) {
       fail('preflight for a requiresBrowser source must use headless-js or visual-browser access');
     }
-    if (!Number.isFinite(parseIsoDateTime(preflight.checkedAt))) fail('preflight.checkedAt must be an ISO date-time with an explicit timezone');
+    const preflightCheckedAt = parseIsoDateTime(preflight.checkedAt);
+    if (!Number.isFinite(preflightCheckedAt)) fail('preflight.checkedAt must be an ISO date-time with an explicit timezone');
+    else if (preflightCheckedAt > Date.now() + MAX_FUTURE_CLOCK_SKEW_MS) fail('preflight.checkedAt must not be more than 5 minutes in the future');
     const results = report.results || [];
     const seen = new Set();
     const communityResultPortalIds = new Set();
@@ -220,6 +223,7 @@ function main() {
       seen.add(item.id);
       const checkedAt = parseIsoDateTime(item.checkedAt);
       if (!Number.isFinite(checkedAt)) fail(item.id + ': checkedAt must be an ISO date-time with an explicit timezone for this resort check');
+      else if (checkedAt > Date.now() + MAX_FUTURE_CLOCK_SKEW_MS) fail(item.id + ': checkedAt must not be more than 5 minutes in the future');
       if (typeof item.reportTimestampKnown !== 'boolean') fail(item.id + ': reportTimestampKnown must be a boolean');
       if (!['reportable', 'omit', 'blocked'].includes(item.decision)) fail(item.id + ': decision must be reportable, omit, or blocked');
       const feature = regionResorts.get(item.id);
