@@ -76,8 +76,11 @@ function main() {
   if (!region) fail('Unknown regionId: ' + report.regionId);
   const assignedIds = report.assignedResortIds;
   if (!Array.isArray(assignedIds) || assignedIds.length < 1 || assignedIds.length > 5) fail('assignedResortIds must contain 1 to 5 resort IDs');
-  const assigned = new Set(assignedIds || []);
-  if (assigned.size !== (assignedIds || []).length) fail('assignedResortIds contains duplicates');
+  const safeAssignedIds = Array.isArray(assignedIds) ? assignedIds : [];
+  const assigned = new Set(safeAssignedIds);
+  if (assigned.size !== safeAssignedIds.length) fail('assignedResortIds contains duplicates');
+  if (!Array.isArray(report.results)) fail('results must be an array');
+  const results = Array.isArray(report.results) ? report.results : [];
   if (region) for (const id of assigned) if (!region.resorts.has(id)) fail('Assigned resort is not in region ' + report.regionId + ': ' + id);
   if (!['ready', 'blocked'].includes(report.status)) fail('status must be ready or blocked');
 
@@ -86,7 +89,7 @@ function main() {
   if (report.status === 'blocked') {
     if (worker.webAccess !== 'none' || preflight.status !== 'blocked' || preflight.cameraContentVisible !== false) fail('blocked envelope requires no web access, blocked preflight, and cameraContentVisible false');
     if (typeof preflight.reason !== 'string' || !preflight.reason.trim()) fail('blocked preflight requires a reason');
-    if (!Array.isArray(report.results) || report.results.length !== 0) fail('blocked envelope must have no resort results');
+    if (results.length !== 0) fail('blocked envelope must have no resort results');
     httpUrl(preflight.sourceUrl, 'worker.preflight.sourceUrl', { page: true });
     if (!Number.isFinite(isoDate(preflight.checkedAt))) fail('worker.preflight.checkedAt must be timezone-qualified ISO 8601');
   } else {
@@ -97,9 +100,8 @@ function main() {
     const preflightTime = isoDate(preflight.checkedAt);
     if (!Number.isFinite(preflightTime)) fail('worker.preflight.checkedAt must be timezone-qualified ISO 8601');
     else if (Date.now() - preflightTime > 24 * 60 * 60 * 1000 || preflightTime > Date.now() + 5 * 60 * 1000) fail('worker preflight must be no more than 24 hours old and not in the future');
-    if (!Array.isArray(report.results)) fail('results must be an array');
     const seen = new Set();
-    for (const item of report.results || []) {
+    for (const item of results) {
       if (!item || typeof item !== 'object' || Array.isArray(item)) { fail('Each result must be an object'); continue; }
       const id = item?.id;
       if (!assigned.has(id)) fail('Result is outside assignedResortIds: ' + id);

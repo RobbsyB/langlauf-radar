@@ -180,6 +180,40 @@ function runFindingsReport(report) {
   }
 }
 
+function runWebcamFindingsReport(report) {
+  const temporaryDirectory = fs.mkdtempSync(path.join(os.tmpdir(), 'langlauf-webcam-findings-'));
+  const findingsPath = path.join(temporaryDirectory, 'report.json');
+  fs.writeFileSync(findingsPath, JSON.stringify(report));
+  try {
+    return spawnSync(process.execPath, [path.join(root, 'scripts/validate-webcam-findings.js'), findingsPath], {
+      cwd: root,
+      encoding: 'utf8',
+      env: { ...process.env, NODE_V8_COVERAGE: '' }
+    });
+  } finally {
+    fs.rmSync(temporaryDirectory, { recursive: true, force: true });
+  }
+}
+
+function makeWebcamFindingsShapeFixture(overrides = {}) {
+  const region = JSON.parse(fs.readFileSync(path.join(root, 'regions.json'), 'utf8'))[0];
+  const geo = JSON.parse(fs.readFileSync(path.join(root, region.file), 'utf8'));
+  const feature = geo.features.find(item => item.properties?.featureType === 'resort');
+  const webcam = feature.properties.webcams?.[0];
+  return {
+    protocolVersion: 1,
+    regionId: region.id,
+    status: 'ready',
+    assignedResortIds: [feature.properties.id],
+    results: [],
+    worker: {
+      webAccess: 'headless-js',
+      preflight: { status: 'passed', cameraContentVisible: true, resortId: feature.properties.id, sourceUrl: webcam?.url || feature.properties.sources?.[0]?.url, checkedAt: new Date().toISOString() }
+    },
+    ...overrides
+  };
+}
+
 function makeReadyBlockedFinding({ preflightOffsetMs = 0, findingOffsetMs = 0 } = {}) {
   const region = JSON.parse(fs.readFileSync(path.join(root, 'regions.json'), 'utf8'))[0];
   const geo = JSON.parse(fs.readFileSync(path.join(root, region.file), 'utf8'));
@@ -248,6 +282,34 @@ test('published status data passes its consistency validator', () => {
 test('community portal regression checks pass', () => {
   const result = runScript('scripts/test-community-portal-validation.js');
   assert.equal(result.status, 0, `${result.stdout}\n${result.stderr}`);
+});
+
+test('status findings validator reports malformed assigned IDs and results without a stack trace', async t => {
+  for (const [field, report, message] of [
+    ['assignedResortIds', { ...makeReadyBlockedFinding(), assignedResortIds: {} }, /assignedResortIds must be a non-empty array/],
+    ['results', { ...makeReadyBlockedFinding(), results: {} }, /results must be an array/]
+  ]) {
+    await t.test(field, () => {
+      const result = runFindingsReport(report);
+      assert.equal(result.status, 1, `${result.stdout}\n${result.stderr}`);
+      assert.match(result.stderr, message);
+      assert.doesNotMatch(result.stderr, /TypeError|\n\s+at /);
+    });
+  }
+});
+
+test('webcam findings validator reports malformed assigned IDs and results without a stack trace', async t => {
+  for (const [field, report, message] of [
+    ['assignedResortIds', makeWebcamFindingsShapeFixture({ assignedResortIds: {} }), /assignedResortIds must contain 1 to 5 resort IDs/],
+    ['results', makeWebcamFindingsShapeFixture({ results: {} }), /results must be an array/]
+  ]) {
+    await t.test(field, () => {
+      const result = runWebcamFindingsReport(report);
+      assert.equal(result.status, 1, `${result.stdout}\n${result.stderr}`);
+      assert.match(result.stderr, message);
+      assert.doesNotMatch(result.stderr, /TypeError|\n\s+at /);
+    });
+  }
 });
 
 test('a valid blocked findings envelope asks for reassignment with exit code 2', () => {
