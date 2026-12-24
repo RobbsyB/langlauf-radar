@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "2d1ea07dea8779b3fc56d884",
+      "resortId": "rusel",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T14:57:26.949Z",
+      "detectedAtDisplay": "24.12.2026, 15:57 Uhr",
+      "summary": "Status geändert: Geschlossen → Geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Ski & Bike",
+      "sourceUrl": "https://skiundbike.de",
+      "sourceTier": 1
+    },
+    {
       "id": "129359b9e15bbb196f486e34",
       "resortId": "schonach_schoenwald",
       "changeType": "status-changed",
@@ -1520,82 +1539,6 @@
       },
       "sourceName": "Dolomiti NordicSki",
       "sourceUrl": "https://www.dolomitinordicski.com/de/loipen?region=6",
-      "sourceTier": 1
-    },
-    {
-      "id": "8680050a7f9360b4aafac1ba",
-      "resortId": "prebersee-hohenloipe",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T14:59:58.000Z",
-      "detectedAtDisplay": "21.12.2026, 15:59 Uhr",
-      "summary": "Status geändert: Geöffnet / gespurt → Geschlossen.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet / gespurt"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Lungau Loipen",
-      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "sourceTier": 1
-    },
-    {
-      "id": "76d1dd27616a841cd3626893",
-      "resortId": "hoehenloipe-lignitz",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T14:59:58.000Z",
-      "detectedAtDisplay": "21.12.2026, 15:59 Uhr",
-      "summary": "Status geändert: Geöffnet / gespurt → Geschlossen.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet / gespurt"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Lungau Loipen",
-      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "sourceTier": 1
-    },
-    {
-      "id": "59f46e7e505291ea0575b9df",
-      "resortId": "champery",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T14:43:19.000Z",
-      "detectedAtDisplay": "21.12.2026, 15:43 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Schweiz Tourismus",
-      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
-      "sourceTier": 1
-    },
-    {
-      "id": "161f477e32a8924edb32445b",
-      "resortId": "rigi",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T14:43:19.000Z",
-      "detectedAtDisplay": "21.12.2026, 15:43 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Schweiz Tourismus",
-      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "sourceTier": 1
     }
   ]
