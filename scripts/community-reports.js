@@ -107,8 +107,11 @@
 
   form.addEventListener('submit', async event => {
     event.preventDefault();
+    const areaId = activeAreaId;
     const condition = form.elements.condition.value;
-    if (!activeAreaId || !condition) return;
+    const tags = Array.from(form.querySelectorAll('input[name="tags"]:checked'), input => input.value);
+    const comment = form.elements.comment.value.trim();
+    if (!areaId || !condition) return;
     if (!apiUrl) {
       feedback.textContent = 'Das Meldesystem ist noch nicht eingerichtet.';
       return;
@@ -136,10 +139,10 @@
     feedback.textContent = 'Meldung wird gesendet …';
     try {
       const reportBody = {
-        area_id: activeAreaId,
+        area_id: areaId,
         condition,
-        tags: Array.from(form.querySelectorAll('input[name="tags"]:checked'), input => input.value),
-        comment: form.elements.comment.value.trim()
+        tags,
+        comment
       };
       if (position) {
         reportBody.latitude = position.coords.latitude;
