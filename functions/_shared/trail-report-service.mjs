@@ -13,13 +13,17 @@ export function createTrailReportHandlers(areas) {
     if (!areaId || !Object.hasOwn(areas, areaId)) return json({ error: 'unknown_area' }, 400);
     const cutoff = new Date(Date.now() - REPORT_WINDOW_MS).toISOString();
     const { results } = await env.DB.prepare(
-      `SELECT id, condition, comment, tags_json, is_gps_verified, created_at
+      `SELECT id, condition, comment, tags_json, is_gps_verified AS reported_near_area, created_at
          FROM trail_reports
         WHERE area_id = ? AND created_at >= ?
         ORDER BY created_at DESC
         LIMIT ?`
     ).bind(areaId, cutoff, REPORT_LIMIT).all();
-    return json({ reports: results.map(report => ({ ...report, tags: parseTags(report.tags_json) })) });
+    return json({ reports: results.map(report => ({
+      ...report,
+      is_gps_verified: false,
+      tags: parseTags(report.tags_json)
+    })) });
   }
 
   async function onRequestPost({ request, env }) {
@@ -38,12 +42,12 @@ export function createTrailReportHandlers(areas) {
     const hasLatitude = body.latitude !== undefined;
     const hasLongitude = body.longitude !== undefined;
     if (hasLatitude !== hasLongitude) return json({ error: 'invalid_location' }, 400);
-    let isGpsVerified = false;
+    let reportedNearArea = false;
     if (hasLatitude && hasLongitude) {
       const latitude = Number(body.latitude);
       const longitude = Number(body.longitude);
       if (!Number.isFinite(latitude) || latitude < -90 || latitude > 90 || !Number.isFinite(longitude) || longitude < -180 || longitude > 180) return json({ error: 'invalid_location' }, 400);
-      isGpsVerified = haversineMeters(latitude, longitude, area.lat, area.lng) <= MAX_DISTANCE_METERS;
+      reportedNearArea = haversineMeters(latitude, longitude, area.lat, area.lng) <= MAX_DISTANCE_METERS;
     }
 
     const ip = request.headers.get('CF-Connecting-IP');
@@ -57,13 +61,15 @@ export function createTrailReportHandlers(areas) {
     const legacyPreviousHash = await legacyReporterHash(env.REPORT_HASH_SECRET, ip, userAgent, yesterday);
     const cutoff = new Date(now.getTime() - RATE_LIMIT_MS).toISOString();
 
+    // Keep the legacy D1 column for deployed databases; it now means only that
+    // user-supplied coordinates fell inside the radius, not that presence was verified.
     const report = {
       id: crypto.randomUUID(),
       area_id: body.area_id,
       condition: body.condition,
       tags,
       comment: comment || null,
-      is_gps_verified: isGpsVerified ? 1 : 0,
+      is_gps_verified: reportedNearArea ? 1 : 0,
       reporter_hash: todayHash,
       created_at: now.toISOString()
     };
@@ -79,7 +85,15 @@ export function createTrailReportHandlers(areas) {
       body.area_id, cutoff, todayHash, previousHash, legacyTodayHash, legacyPreviousHash
     ).run();
     if (insertResult.meta?.changes === 0) return json({ error: 'rate_limited', retry_after_seconds: 21600 }, 429);
-    return json({ report: { id: report.id, condition: report.condition, tags: report.tags, comment: report.comment, is_gps_verified: isGpsVerified, created_at: report.created_at } }, 201);
+    return json({ report: {
+      id: report.id,
+      condition: report.condition,
+      tags: report.tags,
+      comment: report.comment,
+      is_gps_verified: false,
+      reported_near_area: reportedNearArea,
+      created_at: report.created_at
+    } }, 201);
   }
 
   return { onRequestGet, onRequestPost };

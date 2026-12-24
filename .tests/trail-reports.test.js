@@ -1,10 +1,17 @@
 'use strict';
 
 const assert = require('node:assert/strict');
+const { spawn } = require('node:child_process');
 const fs = require('node:fs');
+const net = require('node:net');
 const path = require('node:path');
 const { test } = require('node:test');
-const { formatReportTime, isGpsVerified } = require('../scripts/community-report-logic.js');
+const {
+  formatReportTime,
+  hasReportedNearbyLocation,
+  reportedNearbyLocationLabel,
+  locationSubmissionMessage
+} = require('../scripts/community-report-logic.js');
 
 const root = path.resolve(__dirname, '..');
 const areas = JSON.parse(fs.readFileSync(path.join(root, 'functions/_shared/areas.json'), 'utf8'));
@@ -73,13 +80,28 @@ test('report timestamps use relative time, yesterday, vorgestern, then a date', 
   assert.equal(formatReportTime('invalid', now), '');
 });
 
-test('only successful GPS verification gets the extra badge label', () => {
-  assert.equal(isGpsVerified({ is_gps_verified: true }), true);
-  assert.equal(isGpsVerified({ is_gps_verified: 1 }), true);
-  assert.equal(isGpsVerified({ is_gps_verified: false }), false);
-  assert.equal(isGpsVerified({ is_gps_verified: 0 }), false);
-  assert.equal(isGpsVerified({}), false);
-  assert.equal(isGpsVerified(null), false);
+test('only an explicit nearby-location claim gets the proximity badge', () => {
+  assert.equal(hasReportedNearbyLocation({ reported_near_area: true }), true);
+  assert.equal(hasReportedNearbyLocation({ reported_near_area: 1 }), true);
+  assert.equal(hasReportedNearbyLocation({ reported_near_area: false }), false);
+  assert.equal(hasReportedNearbyLocation({ reported_near_area: 0 }), false);
+  assert.equal(hasReportedNearbyLocation({ is_gps_verified: true }), false);
+  assert.equal(hasReportedNearbyLocation({}), false);
+  assert.equal(hasReportedNearbyLocation(null), false);
+});
+
+test('nearby-location badge text does not claim presence verification', () => {
+  assert.equal(reportedNearbyLocationLabel({ reported_near_area: true }), 'Standortangabe in Loipennähe');
+  assert.equal(reportedNearbyLocationLabel({ is_gps_verified: true }), '');
+  assert.equal(reportedNearbyLocationLabel({ reported_near_area: false }), '');
+});
+
+test('location submission feedback distinguishes proximity claims from unverified preview results', () => {
+  assert.equal(locationSubmissionMessage({ reportedNearArea: true }), 'Danke! Deine Standortangabe liegt in Loipennähe.');
+  assert.equal(locationSubmissionMessage({ reportedNearArea: false, hasPosition: true }), 'Danke! Dein Hinweis wurde gespeichert, die Standortangabe liegt außerhalb des 3-km-Bereichs.');
+  assert.equal(locationSubmissionMessage({ reportedNearArea: null, hasPosition: true }), 'Danke! Dein Hinweis wurde gespeichert; die Standortangabe konnte in dieser Vorschau nicht bewertet werden.');
+  assert.equal(locationSubmissionMessage({ locationCheckFailed: true }), 'Danke! Dein Hinweis wurde ohne Standortangabe gespeichert.');
+  assert.equal(locationSubmissionMessage({}), 'Danke! Dein Community-Hinweis wurde gespeichert.');
 });
 
 test('report timestamp uses minutes for reports less than one hour old', () => {
@@ -87,11 +109,11 @@ test('report timestamp uses minutes for reports less than one hour old', () => {
   assert.match(formatReportTime(new Date(2026, 5, 10, 11, 45), now), /Minute/);
 });
 
-test('GET returns each recent report with safe tags and verified state, capped at 20', async () => {
+test('GET returns each recent report with safe tags and proximity claim, capped at 20', async () => {
   const { onRequestGet } = await loadHandlers();
   const db = createDb({ results: [{
     id: 'one', condition: 'good', comment: null, tags_json: '["classic","unknown","classic"]',
-    is_gps_verified: 1, created_at: new Date().toISOString()
+    reported_near_area: 1, created_at: new Date().toISOString()
   }] });
   const response = await onRequestGet({
     request: new Request('https://reports.test/api/trail-reports?area_id=rotbuehl'),
@@ -100,7 +122,8 @@ test('GET returns each recent report with safe tags and verified state, capped a
   const result = await json(response);
   assert.equal(response.status, 200);
   assert.deepEqual(result.reports[0].tags, ['classic', 'classic']);
-  assert.equal(result.reports[0].is_gps_verified, 1);
+  assert.equal(result.reports[0].reported_near_area, 1);
+  assert.equal(result.reports[0].is_gps_verified, false);
   assert.match(db.calls[0].sql, /created_at >= \?/);
   assert.match(db.calls[0].sql, /ORDER BY created_at DESC/);
   assert.equal(db.calls[0].values[0], 'rotbuehl');
@@ -145,12 +168,13 @@ test('GET hides malformed stored tag data instead of failing the report list', a
   assert.deepEqual((await json(response)).reports[0].tags, []);
 });
 
-test('POST saves a normal community hint without coordinates or GPS verification', async () => {
+test('POST saves a normal community hint without a nearby-location claim', async () => {
   const { onRequestPost } = await loadHandlers();
   const db = createDb();
   const response = await onRequestPost({ request: makePost(validBody()), env: { DB: db, REPORT_HASH_SECRET: 'test-secret' } });
   const result = await json(response);
   assert.equal(response.status, 201);
+  assert.equal(result.report.reported_near_area, false);
   assert.equal(result.report.is_gps_verified, false);
   assert.equal(db.calls[0].values[5], 0);
   assert.equal(db.calls[0].values[4], '["classic"]');
@@ -169,25 +193,27 @@ test('POST accepts omitted optional tags and comment', async () => {
   assert.equal(db.calls[0].values[3], null);
 });
 
-test('POST verifies a voluntary location inside the area radius', async () => {
+test('POST describes coordinates inside the area radius as a nearby-location claim', async () => {
   const { onRequestPost } = await loadHandlers();
   const db = createDb();
   const body = { ...validBody(), latitude: areas.rotbuehl.lat, longitude: areas.rotbuehl.lng };
   const response = await onRequestPost({ request: makePost(body), env: { DB: db, REPORT_HASH_SECRET: 'test-secret' } });
   const result = await json(response);
   assert.equal(response.status, 201);
-  assert.equal(result.report.is_gps_verified, true);
+  assert.equal(result.report.reported_near_area, true);
+  assert.equal(result.report.is_gps_verified, false);
   assert.equal(db.calls[0].values[5], 1);
   assert.equal(db.calls[0].values.some(value => value === body.latitude || value === body.longitude), false);
 });
 
-test('POST still saves an out-of-area voluntary attempt as an unverified hint', async () => {
+test('POST marks coordinates outside the area radius as no nearby-location claim', async () => {
   const { onRequestPost } = await loadHandlers();
   const db = createDb();
   const body = { ...validBody(), latitude: 0, longitude: 0 };
   const response = await onRequestPost({ request: makePost(body), env: { DB: db, REPORT_HASH_SECRET: 'test-secret' } });
   const result = await json(response);
   assert.equal(response.status, 201);
+  assert.equal(result.report.reported_near_area, false);
   assert.equal(result.report.is_gps_verified, false);
   assert.equal(db.calls[0].values[5], 0);
 });
@@ -305,4 +331,41 @@ test('POST without a platform client IP reports that verification is unavailable
   const response = await onRequestPost({ request: makePost(validBody(), { ip: null }), env: { DB: createDb(), REPORT_HASH_SECRET: 'test-secret' } });
   assert.equal(response.status, 503);
   assert.equal((await json(response)).error, 'verification_unavailable');
+});
+
+test('preview API does not claim presence verification for submitted coordinates', async t => {
+  const portServer = net.createServer();
+  await new Promise(resolve => portServer.listen(0, '127.0.0.1', resolve));
+  const port = portServer.address().port;
+  await new Promise(resolve => portServer.close(resolve));
+
+  const child = spawn(process.execPath, [path.join(root, 'scripts/preview-server.js')], {
+    cwd: root,
+    env: { ...process.env, PORT: String(port) },
+    stdio: 'ignore'
+  });
+  t.after(() => child.kill());
+
+  const url = `http://127.0.0.1:${port}/api/trail-reports`;
+  let ready = false;
+  for (let attempt = 0; attempt < 50; attempt += 1) {
+    try {
+      await fetch(`${url}?area_id=rotbuehl`);
+      ready = true;
+      break;
+    } catch {
+      await new Promise(resolve => setTimeout(resolve, 20));
+    }
+  }
+  assert.equal(ready, true, 'preview server should start');
+
+  const response = await fetch(url, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ ...validBody(), latitude: 49, longitude: 12 })
+  });
+  const result = await response.json();
+  assert.equal(response.status, 201);
+  assert.equal(result.report.is_gps_verified, false);
+  assert.equal(result.report.reported_near_area, null);
 });

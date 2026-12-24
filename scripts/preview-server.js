@@ -7,38 +7,39 @@ const port = Number(process.env.PORT) || 8000;
 const conditionValues = new Set(['freshly_groomed', 'good', 'icy_poor', 'closed']);
 const tagValues = new Set(['classic', 'skating', 'icy', 'soft', 'debris', 'bare_patches']);
 const hoursAgo = hours => new Date(Date.now() - hours * 60 * 60 * 1000).toISOString();
-const demoReport = (id, condition, hours, { tags = [], comment = null, verified = false } = {}) => ({
+const demoReport = (id, condition, hours, { tags = [], comment = null, nearby = false } = {}) => ({
   id,
   condition,
   tags,
-  is_gps_verified: verified,
+  is_gps_verified: false,
+  reported_near_area: nearby,
   comment,
   created_at: hoursAgo(hours)
 });
 const reportsByArea = new Map([
   ['rotbuehl', [
-    demoReport('preview-rotbuehl-1', 'freshly_groomed', 2, { tags: ['classic', 'skating'], comment: 'Südschleife frisch gespurt', verified: true }),
+    demoReport('preview-rotbuehl-1', 'freshly_groomed', 2, { tags: ['classic', 'skating'], comment: 'Südschleife frisch gespurt', nearby: true }),
     demoReport('preview-rotbuehl-2', 'good', 6, { tags: ['debris'], comment: 'Ein paar Tannennadeln am Waldrand' }),
     demoReport('preview-rotbuehl-3', 'icy_poor', 29, { tags: ['icy'], comment: 'Abfahrt heute früh hart' }),
     demoReport('preview-rotbuehl-4', 'good', 74, { tags: ['classic'], comment: 'Nordrunde gut fahrbar' })
   ]],
   ['englmar', [
     demoReport('preview-englmar-1', 'good', 1, { tags: ['soft'], comment: 'Sonnige Abschnitte sulzig' }),
-    demoReport('preview-englmar-2', 'freshly_groomed', 18, { tags: ['classic', 'skating'], comment: 'Heute Morgen frisch präpariert', verified: true }),
+    demoReport('preview-englmar-2', 'freshly_groomed', 18, { tags: ['classic', 'skating'], comment: 'Heute Morgen frisch präpariert', nearby: true }),
     demoReport('preview-englmar-3', 'closed', 52, { tags: ['bare_patches'], comment: 'Wenig Schnee an der unteren Runde' })
   ]],
   ['bretterschachten', [
-    demoReport('preview-bretterschachten-1', 'freshly_groomed', 3, { tags: ['classic', 'skating'], comment: 'Hauptloipe frisch gespurt', verified: true }),
+    demoReport('preview-bretterschachten-1', 'freshly_groomed', 3, { tags: ['classic', 'skating'], comment: 'Hauptloipe frisch gespurt', nearby: true }),
     demoReport('preview-bretterschachten-2', 'good', 27, { tags: ['icy'], comment: 'Schattenstellen hart' }),
     demoReport('preview-bretterschachten-3', 'good', 51, { tags: ['debris'], comment: 'Tannennadeln am Rand' })
   ]],
   ['ochsenkopf', [
     demoReport('preview-ochsenkopf-1', 'icy_poor', 4, { tags: ['icy'], comment: 'Kantenhalt schwierig auf der Höhenloipe' }),
-    demoReport('preview-ochsenkopf-2', 'good', 16, { tags: ['classic'], comment: 'Bischofsgrün-Runde gepflegt', verified: true }),
+    demoReport('preview-ochsenkopf-2', 'good', 16, { tags: ['classic'], comment: 'Bischofsgrün-Runde gepflegt', nearby: true }),
     demoReport('preview-ochsenkopf-3', 'closed', 98, { tags: ['bare_patches'], comment: 'Freie Stellen an sonnigen Hängen' })
   ]],
   ['oberhof', [
-    demoReport('preview-oberhof-1', 'freshly_groomed', 5, { tags: ['skating'], comment: 'Rennsteigspur in gutem Zustand', verified: true }),
+    demoReport('preview-oberhof-1', 'freshly_groomed', 5, { tags: ['skating'], comment: 'Rennsteigspur in gutem Zustand', nearby: true }),
     demoReport('preview-oberhof-2', 'good', 33, { tags: ['soft'], comment: 'Nachmittagsschnee weich' })
   ]]
 ]);
@@ -95,7 +96,8 @@ const server = http.createServer(async (request, response) => {
         id: `preview-${crypto.randomUUID()}`,
         condition: body.condition,
         tags: [...new Set(body.tags || [])],
-        is_gps_verified: Number.isFinite(Number(body.latitude)) && Number.isFinite(Number(body.longitude)),
+        is_gps_verified: false,
+        reported_near_area: null,
         comment: typeof body.comment === 'string' ? body.comment.trim().slice(0, 140) || null : null,
         created_at: new Date().toISOString()
       };
