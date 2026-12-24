@@ -138,6 +138,34 @@ test('status data validator reports malformed status and registered source URLs'
   }
 });
 
+test('status data validator rejects unregistered paths and required query values on a registered source host', () => {
+  const registeredSources = [
+    { tier: 1, url: 'https://source.example/status?region=6' },
+    { tier: 1, url: 'https://www.source.example/loipen?region=2' }
+  ];
+  const cases = [
+    { sourceUrl: 'https://source.example/unrelated?region=6', expectedStatus: 1 },
+    { sourceUrl: 'https://source.example/api/status?region=6', expectedStatus: 1 },
+    { sourceUrl: 'https://source.example/status.json?region=6', expectedStatus: 1 },
+    { sourceUrl: 'https://source.example/status?region=7', expectedStatus: 1 },
+    { sourceUrl: 'https://source.example/status?region=6', expectedStatus: 0 },
+    { sourceUrl: 'https://source.example/status?region=6&lang=de', expectedStatus: 0 },
+    { sourceUrl: 'https://source.example/status/current?region=6', expectedStatus: 0 },
+    { sourceUrl: 'https://www.source.example/loipen?region=2', expectedStatus: 0 }
+  ];
+
+  for (const { sourceUrl, expectedStatus } of cases) {
+    const temporaryDirectory = makeStatusFixture({ sourceTier: 1, sourceUrl, sources: registeredSources });
+    const captured = captureValidatorOutput();
+    try {
+      const result = validateStatusData(temporaryDirectory, captured.output);
+      assert.equal(result.status, expectedStatus, `${sourceUrl}: ${captured.lines.join('\n')}`);
+    } finally {
+      fs.rmSync(temporaryDirectory, { recursive: true, force: true });
+    }
+  }
+});
+
 test('status data validator applies community source requirements and reports its errors', () => {
   const temporaryDirectory = makeStatusFixture({
     sourceName: 'incorrect',
