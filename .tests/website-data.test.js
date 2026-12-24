@@ -120,6 +120,15 @@ test('main page uses the retryable cache for resort trail loads', () => {
   assert.match(html, /LanglaufSiteLogic\.cachePromise\(trailDataCache, resortId, cacheEntry, loadPromise/);
 });
 
+test('main page exposes an accessible recovery action if Leaflet fails to load', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  assert.match(html, /id="leaflet-startup-error"[^>]*role="alert"[^>]*hidden/);
+  assert.match(html, /id="leaflet-startup-message"[^>]*>[^<]*Loipenliste und Karte konnten nicht geladen werden/);
+  assert.match(html, /id="leaflet-startup-retry"[^>]*>Erneut versuchen</);
+  assert.match(html, /<script src="scripts\/leaflet-startup\.js"><\/script>/);
+  assert.match(html, /LanglaufLeafletStartup\.load\(/);
+});
+
 test('standalone and modal changes pages load and initialize the shared change feed', () => {
   const mainHtml = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   const changesHtml = fs.readFileSync(path.join(root, 'aenderungen.html'), 'utf8');
