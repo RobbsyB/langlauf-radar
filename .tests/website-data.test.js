@@ -3,11 +3,43 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
+const vm = require('node:vm');
 const { test } = require('node:test');
 const { eventDateKey } = require('../scripts/site-logic.js');
 
 const root = path.resolve(__dirname, '..');
 const readJson = relativePath => JSON.parse(fs.readFileSync(path.join(root, relativePath), 'utf8'));
+
+function runFilterReset(mapPaneVisible) {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const resetStart = html.indexOf('const resetFilters = () => {');
+  const resetEnd = html.indexOf('\n      };', resetStart);
+  assert.ok(resetStart >= 0 && resetEnd >= 0, 'filter reset handler must exist');
+  const resetSource = `${html.slice(resetStart, resetEnd + '\n      };'.length)}\nresetFilters`;
+  const filterState = {
+    query: 'example', regionId: 'region', availability: new Set(['open']), freshness: new Set(['freshness-current']),
+    favoritesOnly: true, trailsOnly: true, webcamsOnly: true
+  };
+  const mapView = { center: [47.1, 8.2], zoom: 9 };
+  let pendingFilteredMapFit = false;
+  let shareUrlUpdates = 0;
+  const resetFilters = vm.runInNewContext(resetSource, {
+    filterState,
+    syncFilterControls() {},
+    applyFilters({ fitMap = false, shareUrl = false } = {}) {
+      if (fitMap) {
+        if (mapPaneVisible) {
+          mapView.center = [49.0, 11.0];
+          mapView.zoom = 6;
+        } else pendingFilteredMapFit = true;
+      }
+      if (shareUrl) shareUrlUpdates += 1;
+    }
+  });
+
+  resetFilters();
+  return { filterState, mapView, pendingFilteredMapFit, shareUrlUpdates };
+}
 
 test('region catalog entries point to valid GeoJSON and have unique resort IDs', () => {
   const regions = readJson('regions.json');
@@ -127,6 +159,27 @@ test('main page exposes an accessible recovery action if Leaflet fails to load',
   assert.match(html, /id="leaflet-startup-retry"[^>]*>Erneut versuchen</);
   assert.match(html, /<script src="scripts\/leaflet-startup\.js"><\/script>/);
   assert.match(html, /LanglaufLeafletStartup\.load\(/);
+});
+
+test('resetting filters preserves the desktop map view and shares cleared filters', () => {
+  const result = runFilterReset(true);
+  assert.deepEqual(result.filterState, {
+    query: '', regionId: '', availability: new Set(), freshness: new Set(),
+    favoritesOnly: false, trailsOnly: false, webcamsOnly: false
+  });
+  assert.deepEqual(result.mapView, { center: [47.1, 8.2], zoom: 9 });
+  assert.equal(result.shareUrlUpdates, 1);
+});
+
+test('resetting filters does not defer a map fit when the mobile map is hidden', () => {
+  const result = runFilterReset(false);
+  assert.deepEqual(result.filterState, {
+    query: '', regionId: '', availability: new Set(), freshness: new Set(),
+    favoritesOnly: false, trailsOnly: false, webcamsOnly: false
+  });
+  assert.deepEqual(result.mapView, { center: [47.1, 8.2], zoom: 9 });
+  assert.equal(result.pendingFilteredMapFit, false);
+  assert.equal(result.shareUrlUpdates, 1);
 });
 
 test('standalone and modal changes pages load and initialize the shared change feed', () => {
