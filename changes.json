@@ -1616,63 +1616,6 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "sourceTier": 1
-    },
-    {
-      "id": "c473ee61404f053888129931",
-      "resortId": "lohberg-scheiben",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T14:18:32.000Z",
-      "detectedAtDisplay": "21.12.2026, 15:18 Uhr",
-      "summary": "Status geändert: Geöffnet / gespurt → Teilweise geöffnet / gespurt.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet / gespurt"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet / gespurt"
-      },
-      "sourceName": "Bayerischer Wald",
-      "sourceUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
-      "sourceTier": 1
-    },
-    {
-      "id": "bda79ccff0deb6f14685c313",
-      "resortId": "san-bernardino",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T14:18:32.000Z",
-      "detectedAtDisplay": "21.12.2026, 15:18 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet / gespurt.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet / gespurt"
-      },
-      "sourceName": "Schweiz Tourismus",
-      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
-      "sourceTier": 1
-    },
-    {
-      "id": "7c73a0cb03b98bd2f70e3d23",
-      "resortId": "mont-dore",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T14:18:32.000Z",
-      "detectedAtDisplay": "21.12.2026, 15:18 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Sancy",
-      "sourceUrl": "https://www.sancy.com/pratique/enneigement/ski-de-fond-raquettes-mont-dore-chastreix-tour-d-auvergne/",
-      "sourceTier": 1
     }
   ]
 }
