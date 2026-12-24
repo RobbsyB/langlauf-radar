@@ -186,18 +186,20 @@ function main() {
   const regionResorts = catalog.byRegion.get(report.regionId) || new Map();
   if (report.protocolVersion !== 2) fail('protocolVersion must be 2');
   if (!['ready', 'blocked'].includes(report.status)) fail('status must be ready or blocked');
-  if (!Array.isArray(report.assignedResortIds) || report.assignedResortIds.length === 0) fail('assignedResortIds must not be empty');
-  if ((report.assignedResortIds || []).length > 10) fail('one findings envelope may cover at most 10 resort IDs');
+  const assignedIds = Array.isArray(report.assignedResortIds) ? report.assignedResortIds : [];
+  if (!Array.isArray(report.assignedResortIds) || assignedIds.length === 0) fail('assignedResortIds must be a non-empty array');
+  if (assignedIds.length > 10) fail('one findings envelope may cover at most 10 resort IDs');
   if (!Array.isArray(report.results)) fail('results must be an array');
-  const assigned = new Set(report.assignedResortIds || []);
-  if (assigned.size !== (report.assignedResortIds || []).length) fail('assignedResortIds contains duplicates');
+  const results = Array.isArray(report.results) ? report.results : [];
+  const assigned = new Set(assignedIds);
+  if (assigned.size !== assignedIds.length) fail('assignedResortIds contains duplicates');
   for (const id of assigned) if (!regionResorts.has(id)) fail('Assigned resort is not in this region: ' + id);
 
   const access = report.worker?.webAccess;
   const preflight = report.worker?.preflight || {};
   if (report.status === 'blocked') {
     if (access !== 'none' || preflight.status !== 'blocked') fail('blocked envelope requires webAccess none and preflight status blocked');
-    if ((report.results || []).length !== 0) fail('blocked envelope must not contain resort results');
+    if (results.length !== 0) fail('blocked envelope must not contain resort results');
   } else {
     if (!['headless-js', 'visual-browser', 'http-only'].includes(access)) fail('ready envelope requires usable independent web access');
     if (preflight.status !== 'passed' || preflight.opened !== true || preflight.relevantContentVisible !== true) fail('ready envelope requires a passed page-content preflight');
@@ -212,7 +214,6 @@ function main() {
     const preflightCheckedAt = parseIsoDateTime(preflight.checkedAt);
     if (!Number.isFinite(preflightCheckedAt)) fail('preflight.checkedAt must be an ISO date-time with an explicit timezone');
     else if (preflightCheckedAt > Date.now() + MAX_FUTURE_CLOCK_SKEW_MS) fail('preflight.checkedAt must not be more than 5 minutes in the future');
-    const results = report.results || [];
     const seen = new Set();
     const communityResultPortalIds = new Set();
     let communityResultCount = 0;
