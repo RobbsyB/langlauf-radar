@@ -105,7 +105,17 @@
     return String(value ?? '').replace(/^(?:\s*Geprüft\s*:?\s*)+/i, '').trim();
   }
 
-  const api = Object.freeze({ berlinDateKey, eventDateKey, formatFreshnessLabel, matchesResortFilters, parseSharedView, parseFavoriteIds, toggleFavorite, getChangeFeedState, normalizeCheckedAtDisplay });
+  function cachePromise(cache, key, entry, promise, onError) {
+    entry.promise = Promise.resolve(promise).catch(error => {
+      if (cache.get(key) === entry) cache.delete(key);
+      if (onError) return onError(error);
+      throw error;
+    });
+    cache.set(key, entry);
+    return entry.promise;
+  }
+
+  const api = Object.freeze({ berlinDateKey, cachePromise, eventDateKey, formatFreshnessLabel, matchesResortFilters, parseSharedView, parseFavoriteIds, toggleFavorite, getChangeFeedState, normalizeCheckedAtDisplay });
   root.LanglaufSiteLogic = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

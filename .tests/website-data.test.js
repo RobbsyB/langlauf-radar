@@ -115,6 +115,11 @@ test('desktop and mobile freshness badges use the source-date formatter', () => 
   assert.equal((html.match(/class="freshness-badge \$\{escapeHtml\(item\.freshnessClass\)\}">\$\{escapeHtml\(freshnessLabel\)\}/g) || []).length, 2);
 });
 
+test('main page uses the retryable cache for resort trail loads', () => {
+  const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  assert.match(html, /LanglaufSiteLogic\.cachePromise\(trailDataCache, resortId, cacheEntry, loadPromise/);
+});
+
 test('standalone and modal changes pages load and initialize the shared change feed', () => {
   const mainHtml = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   const changesHtml = fs.readFileSync(path.join(root, 'aenderungen.html'), 'utf8');
