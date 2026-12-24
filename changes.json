@@ -3,6 +3,101 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "e851b0bb0b5c6436cc8701f0",
+      "resortId": "rotbuehl",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T13:46:45.126Z",
+      "detectedAtDisplay": "24.12.2026, 14:46 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "SC Monte Kaolino",
+      "sourceUrl": "https://sc-montekaolino.com/loipeninformation/",
+      "sourceTier": 1
+    },
+    {
+      "id": "b19df1fc37f69e5f77619013",
+      "resortId": "kaiserwinkl",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T13:46:45.126Z",
+      "detectedAtDisplay": "24.12.2026, 14:46 Uhr",
+      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Kaiserwinkl",
+      "sourceUrl": "https://www.kaiserwinkl.com/de/langlaufen-tirol/geoeffnete-loipen.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "4f3ef8d6e655107566fea805",
+      "resortId": "niederthai",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T13:46:45.126Z",
+      "detectedAtDisplay": "24.12.2026, 14:46 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Ötztal",
+      "sourceUrl": "https://www.oetztal.com/de/live-infos/loipenstatus",
+      "sourceTier": 1
+    },
+    {
+      "id": "434f55acf6f2ad2579ecbdc0",
+      "resortId": "centro-nordico-campra",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T13:46:45.126Z",
+      "detectedAtDisplay": "24.12.2026, 14:46 Uhr",
+      "summary": "Status geändert: Geschlossen → Geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Campra Nordic",
+      "sourceUrl": "https://www.campra.ch",
+      "sourceTier": 1
+    },
+    {
+      "id": "28f5cdaebe8db0f1a843d92b",
+      "resortId": "arosa",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T13:46:45.126Z",
+      "detectedAtDisplay": "24.12.2026, 14:46 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geschlossen.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Arosa",
+      "sourceUrl": "https://arosalenzerheide.swiss/de/Arosa/Winter/Langlaufen",
+      "sourceTier": 1
+    },
+    {
       "id": "3aa772aabc694dbc5ce3a907",
       "resortId": "beskydy",
       "changeType": "status-changed",
