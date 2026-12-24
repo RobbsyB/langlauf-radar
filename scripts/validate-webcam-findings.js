@@ -92,7 +92,7 @@ function main() {
   } else {
     if (!['headless-js', 'visual-browser'].includes(worker.webAccess)) fail('ready envelope requires headless-js or visual-browser access');
     if (preflight.status !== 'passed' || preflight.cameraContentVisible !== true) fail('ready envelope requires a passed preflight with visible camera content');
-    if (![...catalog.values()].some(entry => entry.resorts.has(preflight.resortId))) fail('preflight.resortId must be a registered resort');
+    if (region && !region.resorts.has(preflight.resortId)) fail('preflight.resortId must be in region ' + report.regionId);
     httpUrl(preflight.sourceUrl, 'worker.preflight.sourceUrl', { page: true });
     const preflightTime = isoDate(preflight.checkedAt);
     if (!Number.isFinite(preflightTime)) fail('worker.preflight.checkedAt must be timezone-qualified ISO 8601');
