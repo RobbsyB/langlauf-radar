@@ -3,6 +3,44 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "c7a74d29136efff5f46bef4a",
+      "resortId": "tauferer-ahrntal",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T12:03:13.497Z",
+      "detectedAtDisplay": "24.12.2026, 13:03 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet / gespurt → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Ahrntal",
+      "sourceUrl": "https://www.ahrntal.com/de/urlaub/winterurlaub-im-ahrntal/langlaufen.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "36e81eea21a2dff3e9fd2814",
+      "resortId": "plaetzwiese-prags",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T12:03:13.497Z",
+      "detectedAtDisplay": "24.12.2026, 13:03 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Dolomiti NordicSki",
+      "sourceUrl": "https://www.dolomitinordicski.com/de/loipen?region=6",
+      "sourceTier": 1
+    },
+    {
       "id": "acba5792161c3047f891dea8",
       "resortId": "pillerseetal",
       "changeType": "status-changed",
@@ -1406,44 +1444,6 @@
       },
       "sourceName": "Ballons Vosges",
       "sourceUrl": "https://www.ballons-hautes-vosges.com/bulletin-neige.html",
-      "sourceTier": 1
-    },
-    {
-      "id": "44ab5c21cb65b309ff907bce",
-      "resortId": "galtuer-paznaun",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T11:52:21.000Z",
-      "detectedAtDisplay": "21.12.2026, 12:52 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Galtür Loipenstatus",
-      "sourceUrl": "https://www.galtuer.com/de/winter/skigebiet-silvapark/geoeffnete-anlagen?type=cross-country",
-      "sourceTier": 1
-    },
-    {
-      "id": "8bb1667e01739fc91ce5414a",
-      "resortId": "nauders-reschenpass",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T11:52:21.000Z",
-      "detectedAtDisplay": "21.12.2026, 12:52 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Nauders",
-      "sourceUrl": "https://www.nauders.com/en/Your-Nauders/In-Winter/Cross-Country-Skiing",
       "sourceTier": 1
     }
   ]
