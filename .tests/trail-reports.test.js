@@ -245,6 +245,16 @@ test('POST rejects malformed JSON and unavailable service configuration', async 
   assert.equal(unavailable.status, 503);
 });
 
+test('GET returns a service-unavailable response when the database binding is missing', async () => {
+  const { onRequestGet, onRequestPost } = await loadHandlers();
+  const request = new Request('https://reports.test/api/trail-reports?area_id=rotbuehl');
+  const getResponse = await onRequestGet({ request, env: {} });
+  const postResponse = await onRequestPost({ request: makePost(validBody()), env: {} });
+
+  assert.equal(getResponse.status, postResponse.status);
+  assert.deepEqual(await json(getResponse), await json(postResponse));
+});
+
 test('POST rate limits repeated reports for the same area and reporter hash', async () => {
   const { onRequestPost } = await loadHandlers();
   const db = createDb({ prior: { one: 1 } });
