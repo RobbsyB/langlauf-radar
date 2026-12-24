@@ -3,6 +3,7 @@
 
 const fs = require('node:fs');
 const path = require('node:path');
+const { isUnsafeStatusUrl, registeredResortSourceFor } = require('./status-data-validation-helpers');
 const root = path.resolve(__dirname, '..');
 const errors = [];
 const MAX_FUTURE_CLOCK_SKEW_MS = 5 * 60 * 1000;
@@ -94,35 +95,10 @@ function normalizedUrl(raw) {
     return null;
   }
 }
-function isUnsafeStatusUrl(url) {
-  let pathname = url.pathname;
-  try { pathname = decodeURIComponent(pathname); } catch { return true; }
-  return /(?:^|\/)(?:api|rest|graphql|query|wp-json)(?:\/|$)|\.json(?:$|\/)/i.test(pathname)
-    || [...url.searchParams].some(([key, value]) => ['f', 'format', 'output'].includes(key.toLowerCase()) && value.toLowerCase() === 'json');
-}
-function sourcePathMatches(registered, candidate) {
-  const basePath = registered.pathname.replace(/\/+$/, '') || '/';
-  const candidatePath = candidate.pathname.replace(/\/+$/, '') || '/';
-  if (basePath === '/') {
-    if (candidatePath === '/') return true;
-    return /(?:^|\/)(?:langlauf(?:en)?|loipen?|winter(?:sport)?|schneebericht|snowreport|trailstatus|loipenbericht|status)(?:\/|$)/i.test(candidatePath);
-  }
-  return candidatePath === basePath || candidatePath.startsWith(basePath + '/');
-}
 function matchingSource(feature, tier, rawUrl, communityPortals) {
   const candidate = normalizedUrl(rawUrl);
   if (!candidate || isUnsafeStatusUrl(candidate)) return null;
-  const resortSource = (feature.properties.sources || []).find(source => {
-    if (tier !== null && source.tier !== tier) return false;
-    if (source.resortIds !== undefined
-        && (!Array.isArray(source.resortIds) || !source.resortIds.includes(feature.properties.id))) return false;
-    const registered = normalizedUrl(source.url);
-    if (!registered || registered.origin !== candidate.origin || isUnsafeStatusUrl(registered)) return false;
-    for (const [key, value] of registered.searchParams) {
-      if (candidate.searchParams.get(key) !== value) return false;
-    }
-    return sourcePathMatches(registered, candidate);
-  });
+  const resortSource = registeredResortSourceFor(feature.properties.sources, feature.properties.id, tier, rawUrl);
   if (resortSource) return resortSource;
   return (communityPortals || []).find(portal =>
     (tier === null || portal.tier === tier) && portal.origins.includes(candidate.origin)

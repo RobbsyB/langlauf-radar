@@ -1,6 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
-const { communityPortalFor, parseGermanReportDate } = require('./status-data-validation-helpers');
+const { communityPortalFor, parseGermanReportDate, registeredResortSourceFor } = require('./status-data-validation-helpers');
 
 function validateStatusData(root = path.resolve(__dirname, '..'), output = console) {
 const errors = [];
@@ -127,20 +127,12 @@ for (let index = 0; index < data.loipen.length; index += 1) {
     report(typeof item.sourceName === 'string' && item.sourceName.length > 0, `${label}: sourceName is required`);
     report(typeof item.sourceUrl === 'string' && item.sourceUrl.length > 0, `${label}: sourceUrl is required`);
     if (resort && item.sourceUrl) {
-      let host = '';
       try {
-        host = new URL(item.sourceUrl).hostname.toLowerCase().replace(/^www\./, '');
+        new URL(item.sourceUrl);
       } catch {
         errors.push(`${label}: sourceUrl is not an absolute URL`);
       }
-      matchedRegisteredSource = (resort.properties.sources || []).find(source => {
-        try {
-          const sourceHost = new URL(source.url).hostname.toLowerCase().replace(/^www\./, '');
-          return source.tier === item.sourceTier && sourceHost === host;
-        } catch {
-          return false;
-        }
-      });
+      matchedRegisteredSource = registeredResortSourceFor(resort.properties.sources, item.id, item.sourceTier, item.sourceUrl);
       if (!matchedRegisteredSource) matchedRegisteredSource = communityPortalFor(communityPortals, item);
       report(Boolean(matchedRegisteredSource), `${label}: sourceTier/sourceUrl do not match a registered source`);
       if (matchedRegisteredSource?.lookbackDays) {

@@ -18,6 +18,44 @@ function communityPortalFor(portals, item) {
   }
 }
 
+function registeredResortSourceFor(sources, resortId, tier, rawUrl) {
+  let candidate;
+  try {
+    candidate = new URL(rawUrl);
+    if (!['http:', 'https:'].includes(candidate.protocol) || candidate.username || candidate.password || isUnsafeStatusUrl(candidate)) return null;
+  } catch {
+    return null;
+  }
+
+  const pathMatches = (registered, candidateUrl) => {
+    const registeredPath = registered.pathname.replace(/\/+$/, '') || '/';
+    const candidatePath = candidateUrl.pathname.replace(/\/+$/, '') || '/';
+    if (registeredPath === '/') {
+      if (candidatePath === '/') return true;
+      return /(?:^|\/)(?:langlauf(?:en)?|loipen?|winter(?:sport)?|schneebericht|snowreport|trailstatus|loipenbericht|status)(?:\/|$)/i.test(candidatePath);
+    }
+    return candidatePath === registeredPath || candidatePath.startsWith(registeredPath + '/');
+  };
+
+  return (Array.isArray(sources) ? sources : []).find(source => {
+    if (tier !== null && source.tier !== tier) return false;
+    if (source.resortIds !== undefined
+        && (!Array.isArray(source.resortIds) || !source.resortIds.includes(resortId))) return false;
+    let registered;
+    try {
+      registered = new URL(source.url);
+      if (!['http:', 'https:'].includes(registered.protocol) || registered.username || registered.password || isUnsafeStatusUrl(registered)) return false;
+    } catch {
+      return false;
+    }
+    if (registered.origin !== candidate.origin) return false;
+    for (const [key, value] of registered.searchParams) {
+      if (candidate.searchParams.get(key) !== value) return false;
+    }
+    return pathMatches(registered, candidate);
+  }) || null;
+}
+
 function parseGermanReportDate(value) {
   const match = /^(\d{2})\.(\d{2})\.(\d{4})(?:,\s*(\d{1,2}):(\d{2})\s*Uhr)?$/.exec(value || '');
   if (!match) return null;
@@ -33,4 +71,4 @@ function parseGermanReportDate(value) {
   return dayNumber >= Date.UTC(2026, 10, 1) ? dayNumber : null;
 }
 
-module.exports = { communityPortalFor, isUnsafeStatusUrl, parseGermanReportDate };
+module.exports = { communityPortalFor, isUnsafeStatusUrl, parseGermanReportDate, registeredResortSourceFor };
