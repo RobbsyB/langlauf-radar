@@ -49,16 +49,12 @@ export function createTrailReportHandlers(areas) {
     const userAgent = request.headers.get('User-Agent') || '';
     if (!ip) return json({ error: 'verification_unavailable' }, 503);
     const now = new Date();
-    const todayHash = await reporterHash(env.REPORT_HASH_SECRET, ip, userAgent, now);
+    const todayHash = await reporterHash(env.REPORT_HASH_SECRET, ip, now);
     const yesterday = new Date(now.getTime() - 24 * 60 * 60 * 1000);
-    const previousHash = await reporterHash(env.REPORT_HASH_SECRET, ip, userAgent, yesterday);
+    const previousHash = await reporterHash(env.REPORT_HASH_SECRET, ip, yesterday);
+    const legacyTodayHash = await legacyReporterHash(env.REPORT_HASH_SECRET, ip, userAgent, now);
+    const legacyPreviousHash = await legacyReporterHash(env.REPORT_HASH_SECRET, ip, userAgent, yesterday);
     const cutoff = new Date(now.getTime() - RATE_LIMIT_MS).toISOString();
-    const prior = await env.DB.prepare(
-      `SELECT 1 FROM trail_reports
-        WHERE area_id = ? AND created_at > ? AND reporter_hash IN (?, ?)
-        LIMIT 1`
-    ).bind(body.area_id, cutoff, todayHash, previousHash).first();
-    if (prior) return json({ error: 'rate_limited', retry_after_seconds: 21600 }, 429);
 
     const report = {
       id: crypto.randomUUID(),
@@ -70,10 +66,18 @@ export function createTrailReportHandlers(areas) {
       reporter_hash: todayHash,
       created_at: now.toISOString()
     };
-    await env.DB.prepare(
+    const insertResult = await env.DB.prepare(
       `INSERT INTO trail_reports (id, area_id, condition, comment, tags_json, is_gps_verified, reporter_hash, created_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?)`
-    ).bind(report.id, report.area_id, report.condition, report.comment, JSON.stringify(report.tags), report.is_gps_verified, report.reporter_hash, report.created_at).run();
+       SELECT ?, ?, ?, ?, ?, ?, ?, ?
+        WHERE NOT EXISTS (
+          SELECT 1 FROM trail_reports
+           WHERE area_id = ? AND created_at > ? AND reporter_hash IN (?, ?, ?, ?)
+        )`
+    ).bind(
+      report.id, report.area_id, report.condition, report.comment, JSON.stringify(report.tags), report.is_gps_verified, report.reporter_hash, report.created_at,
+      body.area_id, cutoff, todayHash, previousHash, legacyTodayHash, legacyPreviousHash
+    ).run();
+    if (insertResult.meta?.changes === 0) return json({ error: 'rate_limited', retry_after_seconds: 21600 }, 429);
     return json({ report: { id: report.id, condition: report.condition, tags: report.tags, comment: report.comment, is_gps_verified: isGpsVerified, created_at: report.created_at } }, 201);
   }
 
@@ -98,7 +102,14 @@ export function haversineMeters(lat1, lon1, lat2, lon2) {
   return 2 * EARTH_RADIUS_METERS * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
 }
 
-async function reporterHash(secret, ip, userAgent, date) {
+async function reporterHash(secret, ip, date) {
+  const day = date.toISOString().slice(0, 10);
+  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+  const signature = await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(`${day}\n${ip}`));
+  return Array.from(new Uint8Array(signature), byte => byte.toString(16).padStart(2, '0')).join('');
+}
+
+async function legacyReporterHash(secret, ip, userAgent, date) {
   const day = date.toISOString().slice(0, 10);
   const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
   const signature = await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(`${day}\n${ip}\n${userAgent}`));
