@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "6ca477d2af35b54ac1351a9c",
+      "resortId": "rusel",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T15:23:03.382Z",
+      "detectedAtDisplay": "24.12.2026, 16:23 Uhr",
+      "summary": "Status geändert: Geöffnet → Geschlossen.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Ski & Bike",
+      "sourceUrl": "https://skiundbike.de",
+      "sourceTier": 1
+    },
+    {
       "id": "2d1ea07dea8779b3fc56d884",
       "resortId": "rusel",
       "changeType": "status-changed",
@@ -1520,25 +1539,6 @@
       },
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
-      "sourceTier": 1
-    },
-    {
-      "id": "6e81511bdd7427647fa98837",
-      "resortId": "plaetzwiese-prags",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T15:16:50.000Z",
-      "detectedAtDisplay": "21.12.2026, 16:16 Uhr",
-      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
-      "previous": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Dolomiti NordicSki",
-      "sourceUrl": "https://www.dolomitinordicski.com/de/loipen?region=6",
       "sourceTier": 1
     }
   ]
