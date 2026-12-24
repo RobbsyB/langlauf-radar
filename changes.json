@@ -3,6 +3,101 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "3aa772aabc694dbc5ce3a907",
+      "resortId": "beskydy",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T13:30:10.702Z",
+      "detectedAtDisplay": "24.12.2026, 14:30 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Bílé Stopy",
+      "sourceUrl": "https://www.bilestopy.com/?lang=cs",
+      "sourceTier": 1
+    },
+    {
+      "id": "d4671870ab6e1b1f9ec926d3",
+      "resortId": "jesenicka-magistrala",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T13:30:10.702Z",
+      "detectedAtDisplay": "24.12.2026, 14:30 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Bílé Stopy",
+      "sourceUrl": "https://www.bilestopy.com/?lang=cs",
+      "sourceTier": 1
+    },
+    {
+      "id": "e9e4c70fd0cef9c1e07107cd",
+      "resortId": "les-7-laux",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T13:30:10.702Z",
+      "detectedAtDisplay": "24.12.2026, 14:30 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Les 7 Laux",
+      "sourceUrl": "https://www.les7laux.com/hiver/ski/infos-pistes/",
+      "sourceTier": 1
+    },
+    {
+      "id": "32054fdc7d534b1e0369b622",
+      "resortId": "lans-en-vercors",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T13:30:10.702Z",
+      "detectedAtDisplay": "24.12.2026, 14:30 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Nordic Pulse",
+      "sourceUrl": "https://www.vercors-experience.com/damage-ouverture-pistes-nordiques-allieres-val-de-lans.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "b20ff5be0c308ec315fd2e77",
+      "resortId": "naturland-la-rabassa",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T13:30:10.702Z",
+      "detectedAtDisplay": "24.12.2026, 14:30 Uhr",
+      "summary": "Status geändert: Geschlossen → Geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Naturland Status",
+      "sourceUrl": "https://web.naturland.ad/en/activity-status",
+      "sourceTier": 1
+    },
+    {
       "id": "807a5d30d467b84e6a272b03",
       "resortId": "bregenzerwald",
       "changeType": "status-changed",
@@ -1463,25 +1558,6 @@
       },
       "sourceName": "Sancy",
       "sourceUrl": "https://www.sancy.com/pratique/enneigement/ski-de-fond-raquettes-mont-dore-chastreix-tour-d-auvergne/",
-      "sourceTier": 1
-    },
-    {
-      "id": "d02fb6b61c3463b0bed8bef9",
-      "resortId": "rotbuehl",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T13:01:16.000Z",
-      "detectedAtDisplay": "21.12.2026, 14:01 Uhr",
-      "summary": "Status geändert: Geöffnet / gespurt → Teilweise geöffnet / gespurt.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet / gespurt"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet / gespurt"
-      },
-      "sourceName": "SC Monte Kaolino",
-      "sourceUrl": "https://sc-montekaolino.com/loipeninformation/",
       "sourceTier": 1
     }
   ]
