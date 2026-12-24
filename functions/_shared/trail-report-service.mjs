@@ -8,6 +8,7 @@ const EARTH_RADIUS_METERS = 6371000;
 
 export function createTrailReportHandlers(areas) {
   async function onRequestGet({ request, env }) {
+    if (!env.DB) return json({ error: 'service_unavailable' }, 503);
     const areaId = new URL(request.url).searchParams.get('area_id');
     if (!areaId || !Object.hasOwn(areas, areaId)) return json({ error: 'unknown_area' }, 400);
     const cutoff = new Date(Date.now() - REPORT_WINDOW_MS).toISOString();
