@@ -3,6 +3,44 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "71d27e617038d97c14c1c997",
+      "resortId": "st-cergue",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T12:43:46.308Z",
+      "detectedAtDisplay": "24.12.2026, 13:43 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
+      "id": "a4139fd55aa0d1926b55643e",
+      "resortId": "melchsee-frutt",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T12:43:46.308Z",
+      "detectedAtDisplay": "24.12.2026, 13:43 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
       "id": "e3da2d7e8de25133463e9f1a",
       "resortId": "aussois",
       "changeType": "status-changed",
@@ -1425,25 +1463,6 @@
       },
       "sourceName": "Puy St-Vincent",
       "sourceUrl": "https://www.puysaintvincent.com",
-      "sourceTier": 1
-    },
-    {
-      "id": "66dbad90fce0cd348cf418bf",
-      "resortId": "bayrischzell",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T12:32:06.000Z",
-      "detectedAtDisplay": "21.12.2026, 13:32 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet / bedingt befahrbar → Geschlossen.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet / bedingt befahrbar"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Kloo-Ascher",
-      "sourceUrl": "https://www.bayrischzell.de/a-kloo-ascher-runde-1",
       "sourceTier": 1
     }
   ]
