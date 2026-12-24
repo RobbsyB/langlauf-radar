@@ -3,6 +3,44 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "acba5792161c3047f891dea8",
+      "resortId": "pillerseetal",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T11:43:36.924Z",
+      "detectedAtDisplay": "24.12.2026, 12:43 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Pillerseetal Loipen",
+      "sourceUrl": "https://www.kitzbueheler-alpen.com/de/pital/aktuelles/loipen-status.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "047c348e09861e82df530ec6",
+      "resortId": "obertauern",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T11:43:36.924Z",
+      "detectedAtDisplay": "24.12.2026, 12:43 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
       "id": "b6bf4bee51988e4195b6484f",
       "resortId": "bregenzerwald",
       "changeType": "status-changed",
@@ -1406,196 +1444,6 @@
       },
       "sourceName": "Nauders",
       "sourceUrl": "https://www.nauders.com/en/Your-Nauders/In-Winter/Cross-Country-Skiing",
-      "sourceTier": 1
-    },
-    {
-      "id": "cfb743440d450a56bf04c11f",
-      "resortId": "englmar",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T11:37:42.000Z",
-      "detectedAtDisplay": "21.12.2026, 12:37 Uhr",
-      "summary": "Status geändert: Geöffnet / gespurt → Geschlossen.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet / gespurt"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Urlaubsregion Englmar",
-      "sourceUrl": "https://www.urlaubsregion-sankt-englmar.de/informieren/ferienplanung/schnee-und-loipenbericht.html",
-      "sourceTier": 1
-    },
-    {
-      "id": "8118a8674d4b094c8e085598",
-      "resortId": "rusel",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T11:37:42.000Z",
-      "detectedAtDisplay": "21.12.2026, 12:37 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geschlossen.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Ski & Bike",
-      "sourceUrl": "https://skiundbike.de/",
-      "sourceTier": 1
-    },
-    {
-      "id": "19bb51e7d0f9a0afc8b60c50",
-      "resortId": "samnaun",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T11:26:10.000Z",
-      "detectedAtDisplay": "21.12.2026, 12:26 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Geöffnet.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Schweiz Tourismus",
-      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
-      "sourceTier": 1
-    },
-    {
-      "id": "e14f172c7384b0d08c391bac",
-      "resortId": "obertauern",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T11:03:38.000Z",
-      "detectedAtDisplay": "21.12.2026, 12:03 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet / gespurt.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet / gespurt"
-      },
-      "sourceName": "Lungau Loipen",
-      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "sourceTier": 1
-    },
-    {
-      "id": "2eec2af5185c4b52c47bbb25",
-      "resortId": "tamsweg",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T11:03:38.000Z",
-      "detectedAtDisplay": "21.12.2026, 12:03 Uhr",
-      "summary": "Status geändert: Geöffnet → Geschlossen.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Lungau Loipen",
-      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "sourceTier": 1
-    },
-    {
-      "id": "8985470aeeed76e6ac41fb11",
-      "resortId": "goeriach",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T11:03:38.000Z",
-      "detectedAtDisplay": "21.12.2026, 12:03 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geschlossen.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Lungau Loipen",
-      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "sourceTier": 1
-    },
-    {
-      "id": "d44214fb4f3e8533d58e80a0",
-      "resortId": "vue-des-alpes-tete-de-ran",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T10:47:12.000Z",
-      "detectedAtDisplay": "21.12.2026, 11:47 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet / gespurt.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet / gespurt"
-      },
-      "sourceName": "Schweiz Tourismus",
-      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
-      "sourceTier": 1
-    },
-    {
-      "id": "bfb88cdad24350b8518b7ac8",
-      "resortId": "ruhpolding",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T10:35:24.000Z",
-      "detectedAtDisplay": "21.12.2026, 11:35 Uhr",
-      "summary": "Status geändert: Geöffnet / gespurt → Teilweise geöffnet.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet / gespurt"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Chiemsee-Chiemgau",
-      "sourceUrl": "https://www.chiemsee-chiemgau.info/schneebericht",
-      "sourceTier": 1
-    },
-    {
-      "id": "d9f5ab8f45ff026095456224",
-      "resortId": "mariapfarr",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T10:35:24.000Z",
-      "detectedAtDisplay": "21.12.2026, 11:35 Uhr",
-      "summary": "Status geändert: Geöffnet → Geschlossen.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Lungau Loipen",
-      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "sourceTier": 1
-    },
-    {
-      "id": "0706714d25a7ff29668ce253",
-      "resortId": "bozidar",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-20T20:32:15.000Z",
-      "detectedAtDisplay": "20.12.2026, 21:32 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Geöffnet / gespurt.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet / gespurt"
-      },
-      "sourceName": "Bílé Stopy",
-      "sourceUrl": "https://bilestopy.com/",
       "sourceTier": 1
     }
   ]
