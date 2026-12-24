@@ -2479,7 +2479,7 @@
       if (cached) return cached.promise;
 
       const cacheEntry = { data: null, layer: null, promise: null };
-      cacheEntry.promise = fetch(`trails/${encodeURIComponent(resortId)}.geojson?t=${Date.now()}`)
+      const loadPromise = fetch(`trails/${encodeURIComponent(resortId)}.geojson?t=${Date.now()}`)
         .then(response => {
           if (response.status === 404) return null;
           if (!response.ok) throw new Error(`trails/${resortId}.geojson HTTP ${response.status}`);
@@ -2498,14 +2498,12 @@
           const item = resortById[resortId];
           if (item && visibleResortIds.has(resortId)) trailLayerGroup.addLayer(layer);
           return data;
-        })
-        .catch(error => {
-          console.warn(`Loipendaten für ${resortId} konnten nicht geladen werden:`, error);
-          return null;
         });
 
-      trailDataCache.set(resortId, cacheEntry);
-      return cacheEntry.promise;
+      return LanglaufSiteLogic.cachePromise(trailDataCache, resortId, cacheEntry, loadPromise, error => {
+        console.warn(`Loipendaten für ${resortId} konnten nicht geladen werden:`, error);
+        return null;
+      });
     }
 
     function closeAccordion(resortId) {

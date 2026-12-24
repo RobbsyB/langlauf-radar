@@ -2,7 +2,7 @@
 
 const assert = require('node:assert/strict');
 const { test } = require('node:test');
-const { berlinDateKey, eventDateKey, formatFreshnessLabel, matchesResortFilters, parseFavoriteIds, parseSharedView, toggleFavorite, getChangeFeedState, normalizeCheckedAtDisplay } = require('../scripts/site-logic.js');
+const { berlinDateKey, cachePromise, eventDateKey, formatFreshnessLabel, matchesResortFilters, parseFavoriteIds, parseSharedView, toggleFavorite, getChangeFeedState, normalizeCheckedAtDisplay } = require('../scripts/site-logic.js');
 
 test('resort filters combine search, region, status and feature choices', () => {
   const item = {
@@ -148,5 +148,31 @@ test('freshness badge supports date-only reports and keeps their tier qualifier'
   };
 
   assert.equal(formatFreshnessLabel(item, new Date('2026-12-23T09:00:00Z')), 'Tier 2 · 09.12.2026 · älter / Aggregator');
+});
+
+test('failed cached trail loads can retry and successful loads remain cached', async () => {
+  assert.equal(typeof cachePromise, 'function', 'trail cache must evict rejected promises');
+  const cache = new Map();
+  let attempts = 0;
+  const load = () => {
+    const cached = cache.get('resort-one');
+    if (cached) return cached.promise;
+    const entry = { promise: null };
+    const promise = Promise.resolve().then(() => {
+      attempts += 1;
+      if (attempts === 1) throw new Error('temporary fetch failure');
+      return { type: 'FeatureCollection', features: [] };
+    });
+    return cachePromise(cache, 'resort-one', entry, promise, () => null);
+  };
+
+  assert.equal(await load(), null);
+  assert.equal(cache.has('resort-one'), false);
+  const loaded = await load();
+  const successfulEntry = cache.get('resort-one');
+  assert.deepEqual(loaded, { type: 'FeatureCollection', features: [] });
+  assert.equal(await load(), loaded);
+  assert.equal(cache.get('resort-one'), successfulEntry);
+  assert.equal(attempts, 2);
 });
 
