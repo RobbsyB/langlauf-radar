@@ -65,7 +65,7 @@ function createRuntime(fetchImpl, getCurrentPosition) {
   };
   const window = {
     COMMUNITY_REPORTS_API_URL: 'https://reports.test/api/trail-reports',
-    communityReportLogic: {},
+    communityReportLogic: { locationSubmissionMessage: () => 'Danke!' },
     setTimeout() {}
   };
   vm.runInNewContext(source, {
