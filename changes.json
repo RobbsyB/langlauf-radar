@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "129359b9e15bbb196f486e34",
+      "resortId": "schonach_schoenwald",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T14:17:44.567Z",
+      "detectedAtDisplay": "24.12.2026, 15:17 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Schwarzwald",
+      "sourceUrl": "https://www.schwarzwald-tourismus.info/erleben/winterurlaub/schneebericht",
+      "sourceTier": 1
+    },
+    {
       "id": "e851b0bb0b5c6436cc8701f0",
       "resortId": "rotbuehl",
       "changeType": "status-changed",
