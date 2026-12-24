@@ -2,7 +2,7 @@
 
 const assert = require('node:assert/strict');
 const { test } = require('node:test');
-const { berlinDateKey, eventDateKey, matchesResortFilters, parseFavoriteIds, parseSharedView, toggleFavorite, getChangeFeedState, normalizeCheckedAtDisplay } = require('../scripts/site-logic.js');
+const { berlinDateKey, eventDateKey, formatFreshnessLabel, matchesResortFilters, parseFavoriteIds, parseSharedView, toggleFavorite, getChangeFeedState, normalizeCheckedAtDisplay } = require('../scripts/site-logic.js');
 
 test('resort filters combine search, region, status and feature choices', () => {
   const item = {
@@ -89,5 +89,64 @@ test('event dates use explicit date fields and reject impossible dates', () => {
 test('event day keys use the Europe/Berlin calendar date across UTC midnight', () => {
   assert.equal(berlinDateKey('2026-03-29T22:30:00Z'), '2026-03-30');
   assert.equal(berlinDateKey('2026-10-25T22:30:00Z'), '2026-10-25');
+});
+
+test('freshness badge uses the absolute source report date for an older report', () => {
+  const item = {
+    sourceTier: 1,
+    updated: '18.12.2026, 10:59 Uhr',
+    freshnessLabel: 'Tier 1 · heute 10:59 Uhr',
+    freshnessClass: 'freshness-current'
+  };
+
+  assert.equal(formatFreshnessLabel(item, new Date('2026-12-23T09:00:00Z')), 'Tier 1 · 18.12.2026, 10:59 Uhr');
+  assert.equal(item.freshnessClass, 'freshness-current');
+});
+
+test('freshness badge uses heute for a report from the current Berlin day', () => {
+  const item = {
+    sourceTier: 1,
+    updated: '23.12.2026, 07:49 Uhr',
+    freshnessLabel: 'Tier 1 · heute 07:49 Uhr',
+    freshnessClass: 'freshness-current'
+  };
+
+  assert.equal(formatFreshnessLabel(item, new Date('2026-12-23T09:00:00Z')), 'Tier 1 · heute 07:49 Uhr');
+});
+
+test('freshness badge changes at Berlin midnight and preserves the report time', () => {
+  const item = {
+    sourceTier: 1,
+    updated: '22.12.2026, 23:59 Uhr',
+    freshnessLabel: 'Tier 1 · heute 23:59 Uhr',
+    freshnessClass: 'freshness-current'
+  };
+
+  assert.equal(formatFreshnessLabel(item, new Date('2026-12-22T22:59:00Z')), 'Tier 1 · heute 23:59 Uhr');
+  assert.equal(formatFreshnessLabel(item, new Date('2026-12-22T23:01:00Z')), 'Tier 1 · 22.12.2026, 23:59 Uhr');
+});
+
+test('freshness badge preserves the unknown-date label without using checkedAt', () => {
+  const item = {
+    sourceTier: 1,
+    updated: '',
+    updatedDisplay: 'Update-Datum unbekannt',
+    freshnessLabel: 'Update-Datum unbekannt',
+    checkedAt: '2026-12-23T09:00:00Z',
+    freshnessClass: 'freshness-none'
+  };
+
+  assert.equal(formatFreshnessLabel(item, new Date('2026-12-23T09:00:00Z')), 'Update-Datum unbekannt');
+});
+
+test('freshness badge supports date-only reports and keeps their tier qualifier', () => {
+  const item = {
+    sourceTier: 2,
+    updated: '09.12.2026',
+    freshnessLabel: 'Tier 2 · älter / Aggregator',
+    freshnessClass: 'freshness-older'
+  };
+
+  assert.equal(formatFreshnessLabel(item, new Date('2026-12-23T09:00:00Z')), 'Tier 2 · 09.12.2026 · älter / Aggregator');
 });
 

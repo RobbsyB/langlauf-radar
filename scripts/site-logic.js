@@ -9,6 +9,41 @@
     return `${fields.year}-${fields.month}-${fields.day}`;
   }
 
+  function parseGermanReportDate(value) {
+    const match = /^(\d{2})\.(\d{2})\.(\d{4})(?:,\s*(\d{2}):(\d{2})\s*Uhr)?$/.exec(String(value || '').trim());
+    if (!match) return null;
+    const [, day, month, year, hour, minute] = match;
+    const date = new Date(Date.UTC(Number(year), Number(month) - 1, Number(day)));
+    if (date.getUTCFullYear() !== Number(year) || date.getUTCMonth() !== Number(month) - 1 || date.getUTCDate() !== Number(day)) return null;
+    if (hour !== undefined && (Number(hour) > 23 || Number(minute) > 59)) return null;
+    return { dayKey: `${year}-${month}-${day}`, dateText: `${day}.${month}.${year}`, timeText: hour === undefined ? '' : `${hour}:${minute} Uhr` };
+  }
+
+  function formatFreshnessLabel(item, now = new Date()) {
+    const fallback = item?.updatedDisplay === 'Update-Datum unbekannt' || item?.freshnessLabel === 'Update-Datum unbekannt'
+      ? 'Update-Datum unbekannt'
+      : String(item?.freshnessLabel || '');
+    const reportDate = parseGermanReportDate(item?.updated);
+    if (!reportDate) return fallback;
+
+    const storedLabel = String(item?.freshnessLabel || '');
+    const storedTier = storedLabel.match(/^(Tier [12]) ·\s*(.*)$/);
+    const tierName = item?.sourceTier === 1 || item?.sourceTier === 2
+      ? `Tier ${item.sourceTier}`
+      : (storedTier?.[1] || '');
+    const tier = tierName ? `${tierName} · ` : '';
+    if (!tier) return fallback;
+
+    const storedDetail = storedTier?.[2] || '';
+    const descriptor = /^(Bericht|älter(?:\s*\/\s*Aggregator)?|Community)$/i.exec(storedDetail)?.[1] || '';
+
+    const dateLabel = reportDate.dayKey === berlinDateKey(now)
+      ? `heute${reportDate.timeText ? ` ${reportDate.timeText}` : ''}`
+      : `${reportDate.dateText}${reportDate.timeText ? `, ${reportDate.timeText}` : ''}`;
+    if (descriptor.toLocaleLowerCase('de-DE') === 'bericht') return `${tier}${descriptor} ${dateLabel}`;
+    return `${tier}${dateLabel}${descriptor ? ` · ${descriptor}` : ''}`;
+  }
+
   function eventDateKey(event, endpoint) {
     const field = endpoint === 'endDate' ? 'endDate' : 'startDate';
     const fallback = endpoint === 'endDate' ? (event.endsAt || event.startsAt) : event.startsAt;
@@ -70,7 +105,7 @@
     return String(value ?? '').replace(/^(?:\s*Geprüft\s*:?\s*)+/i, '').trim();
   }
 
-  const api = Object.freeze({ berlinDateKey, eventDateKey, matchesResortFilters, parseSharedView, parseFavoriteIds, toggleFavorite, getChangeFeedState, normalizeCheckedAtDisplay });
+  const api = Object.freeze({ berlinDateKey, eventDateKey, formatFreshnessLabel, matchesResortFilters, parseSharedView, parseFavoriteIds, toggleFavorite, getChangeFeedState, normalizeCheckedAtDisplay });
   root.LanglaufSiteLogic = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
