@@ -26,6 +26,7 @@ function createRuntime(fetchImpl, getCurrentPosition) {
   let closeHandler;
   const dialog = {
     isOpen: false,
+    addEventListener() {},
     querySelector(selector) {
       if (selector === '.community-report-feedback') return feedback;
       if (selector === '.community-report-close') return { addEventListener(type, handler) { if (type === 'click') closeHandler = handler; } };
