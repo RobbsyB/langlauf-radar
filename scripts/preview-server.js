@@ -109,7 +109,14 @@ const server = http.createServer(async (request, response) => {
     }
   }
 
-  const requestedPath = decodeURIComponent(url.pathname).replace(/^\/+/, '') || 'index.html';
+  let requestedPath;
+  try {
+    requestedPath = decodeURIComponent(url.pathname).replace(/^\/+/, '') || 'index.html';
+  } catch {
+    response.writeHead(400, { 'content-type': 'text/plain; charset=utf-8' });
+    response.end('Bad Request');
+    return;
+  }
   const filePath = path.resolve(root, requestedPath);
   if (filePath !== root && !filePath.startsWith(root + path.sep)) {
     response.writeHead(403);
