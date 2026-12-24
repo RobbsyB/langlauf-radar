@@ -180,6 +180,66 @@ function runFindingsReport(report) {
   }
 }
 
+function makeReadyBlockedFinding({ preflightOffsetMs = 0, findingOffsetMs = 0 } = {}) {
+  const region = JSON.parse(fs.readFileSync(path.join(root, 'regions.json'), 'utf8'))[0];
+  const geo = JSON.parse(fs.readFileSync(path.join(root, region.file), 'utf8'));
+  const feature = geo.features.find(item => item.properties?.featureType === 'resort');
+  const resortId = feature.properties.id;
+  const source = feature.properties.sources.find(item => item.tier === 1);
+  const now = Date.now();
+  return {
+    protocolVersion: 2,
+    regionId: region.id,
+    status: 'ready',
+    assignedResortIds: [resortId],
+    worker: {
+      webAccess: 'headless-js',
+      preflight: {
+        status: 'passed',
+        opened: true,
+        relevantContentVisible: true,
+        resortId,
+        sourceUrl: source.url,
+        checkedAt: new Date(now + preflightOffsetMs).toISOString()
+      }
+    },
+    results: [{
+      id: resortId,
+      checkedAt: new Date(now + findingOffsetMs).toISOString(),
+      reportTimestampKnown: false,
+      decision: 'blocked',
+      sourceTier: 1,
+      sourceUrl: source.url,
+      accessMode: 'headless-js',
+      blockedReason: 'other',
+      reason: 'Statusseite konnte nicht verlässlich geprüft werden.',
+      availability: null,
+      record: null,
+      updated: '',
+      evidenceDate: '',
+      evidenceQuote: ''
+    }]
+  };
+}
+
+test('preflight checkedAt rejects timestamps more than five minutes in the future', () => {
+  const withinClockSkew = runFindingsReport(makeReadyBlockedFinding({ preflightOffsetMs: 2 * 60 * 1000 }));
+  assert.equal(withinClockSkew.status, 0, `${withinClockSkew.stdout}\n${withinClockSkew.stderr}`);
+
+  const future = runFindingsReport(makeReadyBlockedFinding({ preflightOffsetMs: 10 * 60 * 1000 }));
+  assert.equal(future.status, 1);
+  assert.match(future.stderr, /preflight\.checkedAt must not be more than 5 minutes in the future/);
+});
+
+test('resort checkedAt rejects timestamps more than five minutes in the future', () => {
+  const withinClockSkew = runFindingsReport(makeReadyBlockedFinding({ findingOffsetMs: 2 * 60 * 1000 }));
+  assert.equal(withinClockSkew.status, 0, `${withinClockSkew.stdout}\n${withinClockSkew.stderr}`);
+
+  const future = runFindingsReport(makeReadyBlockedFinding({ findingOffsetMs: 10 * 60 * 1000 }));
+  assert.equal(future.status, 1);
+  assert.match(future.stderr, /checkedAt must not be more than 5 minutes in the future/);
+});
+
 test('published status data passes its consistency validator', () => {
   const result = runScript('scripts/validate-status-data.js');
   assert.equal(result.status, 0, `${result.stdout}\n${result.stderr}`);
