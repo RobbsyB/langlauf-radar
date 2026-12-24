@@ -20,8 +20,10 @@ function loadHandlers() {
 
 function createDb({ results = [], prior = null } = {}) {
   const calls = [];
+  const insertedReports = [];
   return {
     calls,
+    insertedReports,
     prepare(sql) {
       const call = { sql, values: null, ran: false };
       calls.push(call);
@@ -29,7 +31,16 @@ function createDb({ results = [], prior = null } = {}) {
         bind(...values) { call.values = values; return statement; },
         async all() { return { results }; },
         async first() { return prior; },
-        async run() { call.ran = true; return { success: true }; }
+        async run() {
+          call.ran = true;
+          if (!call.sql.includes('WHERE NOT EXISTS')) return { success: true, meta: { changes: 1 } };
+          const values = call.values;
+          const blocked = prior || insertedReports.some(report => report.areaId === values[8]
+            && report.createdAt > values[9] && values.slice(10).includes(report.reporterHash));
+          if (blocked) return { success: true, meta: { changes: 0 } };
+          insertedReports.push({ areaId: values[1], reporterHash: values[6], createdAt: values[7] });
+          return { success: true, meta: { changes: 1 } };
+        }
       };
       return statement;
     }
@@ -141,9 +152,9 @@ test('POST saves a normal community hint without coordinates or GPS verification
   const result = await json(response);
   assert.equal(response.status, 201);
   assert.equal(result.report.is_gps_verified, false);
-  assert.equal(db.calls[1].values[5], 0);
-  assert.equal(db.calls[1].values[4], '["classic"]');
-  assert.doesNotMatch(db.calls[1].sql, /latitude|longitude/i);
+  assert.equal(db.calls[0].values[5], 0);
+  assert.equal(db.calls[0].values[4], '["classic"]');
+  assert.doesNotMatch(db.calls[0].sql, /latitude|longitude/i);
 });
 
 test('POST accepts omitted optional tags and comment', async () => {
@@ -154,8 +165,8 @@ test('POST accepts omitted optional tags and comment', async () => {
     env: { DB: db, REPORT_HASH_SECRET: 'test-secret' }
   });
   assert.equal(response.status, 201);
-  assert.deepEqual(db.calls[1].values[4], '[]');
-  assert.equal(db.calls[1].values[3], null);
+  assert.deepEqual(db.calls[0].values[4], '[]');
+  assert.equal(db.calls[0].values[3], null);
 });
 
 test('POST verifies a voluntary location inside the area radius', async () => {
@@ -166,8 +177,8 @@ test('POST verifies a voluntary location inside the area radius', async () => {
   const result = await json(response);
   assert.equal(response.status, 201);
   assert.equal(result.report.is_gps_verified, true);
-  assert.equal(db.calls[1].values[5], 1);
-  assert.equal(db.calls[1].values.some(value => value === body.latitude || value === body.longitude), false);
+  assert.equal(db.calls[0].values[5], 1);
+  assert.equal(db.calls[0].values.some(value => value === body.latitude || value === body.longitude), false);
 });
 
 test('POST still saves an out-of-area voluntary attempt as an unverified hint', async () => {
@@ -178,7 +189,7 @@ test('POST still saves an out-of-area voluntary attempt as an unverified hint', 
   const result = await json(response);
   assert.equal(response.status, 201);
   assert.equal(result.report.is_gps_verified, false);
-  assert.equal(db.calls[1].values[5], 0);
+  assert.equal(db.calls[0].values[5], 0);
 });
 
 test('POST rejects incomplete or invalid optional coordinates', async () => {
@@ -240,7 +251,43 @@ test('POST rate limits repeated reports for the same area and reporter hash', as
   const response = await onRequestPost({ request: makePost(validBody()), env: { DB: db, REPORT_HASH_SECRET: 'test-secret' } });
   assert.equal(response.status, 429);
   assert.equal((await json(response)).error, 'rate_limited');
-  assert.equal(db.calls.some(call => call.ran), false);
+  assert.equal(db.calls.length, 1);
+  assert.equal(db.calls[0].ran, true);
+  assert.deepEqual(db.insertedReports, []);
+});
+
+test('POST rate-limit identity does not change when User-Agent changes', async () => {
+  const { onRequestPost } = await loadHandlers();
+  const firstDb = createDb();
+  const secondDb = createDb();
+  const env = { REPORT_HASH_SECRET: 'test-secret' };
+  await onRequestPost({ request: makePost(validBody(), { userAgent: 'browser-one' }), env: { ...env, DB: firstDb } });
+  await onRequestPost({ request: makePost(validBody(), { userAgent: 'browser-two' }), env: { ...env, DB: secondDb } });
+  const firstInsert = firstDb.calls.find(call => call.sql.startsWith('INSERT'));
+  const secondInsert = secondDb.calls.find(call => call.sql.startsWith('INSERT'));
+  assert.equal(firstInsert.values[6], secondInsert.values[6]);
+});
+
+test('POST blocks a repeat report after User-Agent rotation', async () => {
+  const { onRequestPost } = await loadHandlers();
+  const db = createDb();
+  const env = { DB: db, REPORT_HASH_SECRET: 'test-secret' };
+  const first = await onRequestPost({ request: makePost(validBody(), { userAgent: 'browser-one' }), env });
+  const second = await onRequestPost({ request: makePost(validBody(), { userAgent: 'browser-two' }), env });
+  assert.equal(first.status, 201);
+  assert.equal(second.status, 429);
+});
+
+test('POST atomically rate limits concurrent reports from the same reporter', async () => {
+  const { onRequestPost } = await loadHandlers();
+  const db = createDb();
+  const env = { DB: db, REPORT_HASH_SECRET: 'test-secret' };
+  const responses = await Promise.all([
+    onRequestPost({ request: makePost(validBody()), env }),
+    onRequestPost({ request: makePost(validBody()), env })
+  ]);
+  assert.deepEqual(responses.map(response => response.status).sort(), [201, 429]);
+  assert.equal(db.insertedReports.length, 1);
 });
 
 test('POST without a platform client IP reports that verification is unavailable', async () => {
