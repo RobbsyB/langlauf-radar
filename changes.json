@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "e3da2d7e8de25133463e9f1a",
+      "resortId": "aussois",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T12:28:28.667Z",
+      "detectedAtDisplay": "24.12.2026, 13:28 Uhr",
+      "summary": "Status geändert: Loipen geöffnet → Geschlossen.",
+      "previous": {
+        "availability": "open",
+        "status": "Loipen geöffnet"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Aussois",
+      "sourceUrl": "https://www.aussois.com/",
+      "sourceTier": 1
+    },
+    {
       "id": "51f0c85578d54a62035c198f",
       "resortId": "areches-beaufort",
       "changeType": "status-changed",
