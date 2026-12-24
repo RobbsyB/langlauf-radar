@@ -3,6 +3,82 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "51f0c85578d54a62035c198f",
+      "resortId": "areches-beaufort",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T12:19:47.891Z",
+      "detectedAtDisplay": "24.12.2026, 13:19 Uhr",
+      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Arêches-Bft",
+      "sourceUrl": "https://www.areches-beaufort.com/a-faire/toutes-les-glisses/ski-de-fond/",
+      "sourceTier": 1
+    },
+    {
+      "id": "d93799fa78d16b62c44bcf95",
+      "resortId": "lles-de-cerdanya",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T12:19:47.891Z",
+      "detectedAtDisplay": "24.12.2026, 13:19 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Tot Nòrdic Neu",
+      "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
+      "sourceTier": 1
+    },
+    {
+      "id": "3d1f69cfe8dbf13b315d13d3",
+      "resortId": "aransa",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T12:19:47.891Z",
+      "detectedAtDisplay": "24.12.2026, 13:19 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Tot Nòrdic Neu",
+      "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
+      "sourceTier": 1
+    },
+    {
+      "id": "7c34259989201df60abcb82f",
+      "resortId": "sant-joan-de-lerm",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-24T12:19:47.891Z",
+      "detectedAtDisplay": "24.12.2026, 13:19 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Tot Nòrdic Neu",
+      "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
+      "sourceTier": 1
+    },
+    {
       "id": "c7a74d29136efff5f46bef4a",
       "resortId": "tauferer-ahrntal",
       "changeType": "status-changed",
@@ -1349,101 +1425,6 @@
       },
       "sourceName": "Kloo-Ascher",
       "sourceUrl": "https://www.bayrischzell.de/a-kloo-ascher-runde-1",
-      "sourceTier": 1
-    },
-    {
-      "id": "95bf760430237d7c5dbde1c7",
-      "resortId": "valberg",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T12:19:13.000Z",
-      "detectedAtDisplay": "21.12.2026, 13:19 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Valberg",
-      "sourceUrl": "https://www.valberg.com/",
-      "sourceTier": 1
-    },
-    {
-      "id": "1be46621350c00a3d069c32b",
-      "resortId": "monts-jura",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T12:19:13.000Z",
-      "detectedAtDisplay": "21.12.2026, 13:19 Uhr",
-      "summary": "Status geändert: Loipen geöffnet → Teilweise geöffnet.",
-      "previous": {
-        "availability": "open",
-        "status": "Loipen geöffnet"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Monts Jura",
-      "sourceUrl": "https://www.paysdegex-montsjura.com/station-monts-jura/se-preparer/bulletin-neige-ouvertures-des-pistes/",
-      "sourceTier": 1
-    },
-    {
-      "id": "8663e67868599317e9faa299",
-      "resortId": "les-7-laux",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T12:19:13.000Z",
-      "detectedAtDisplay": "21.12.2026, 13:19 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Les 7 Laux",
-      "sourceUrl": "https://www.les7laux.com/hiver/ski/infos-pistes/",
-      "sourceTier": 1
-    },
-    {
-      "id": "b4f06ecb82685275dbb0d4bc",
-      "resortId": "besse-super-besse",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T12:19:13.000Z",
-      "detectedAtDisplay": "21.12.2026, 13:19 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Besse neige",
-      "sourceUrl": "https://www.sancy.com/pratique/enneigement/",
-      "sourceTier": 1
-    },
-    {
-      "id": "895d5014c3c633a9a4f8e440",
-      "resortId": "saint-maurice-sur-moselle",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-21T12:19:13.000Z",
-      "detectedAtDisplay": "21.12.2026, 13:19 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Ballons Vosges",
-      "sourceUrl": "https://www.ballons-hautes-vosges.com/bulletin-neige.html",
       "sourceTier": 1
     }
   ]
