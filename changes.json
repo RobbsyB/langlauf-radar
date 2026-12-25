@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "4660722b79dbad3356b17e7d",
+      "resortId": "tauferer-ahrntal",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-25T09:21:21.834Z",
+      "detectedAtDisplay": "25.12.2026, 10:21 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Ahrntal",
+      "sourceUrl": "https://www.ahrntal.com/de/urlaub/winterurlaub-im-ahrntal/langlaufen.html",
+      "sourceTier": 1
+    },
+    {
       "id": "d57ce6c25d42ef5a9a5464ad",
       "resortId": "finsterau",
       "changeType": "status-changed",
