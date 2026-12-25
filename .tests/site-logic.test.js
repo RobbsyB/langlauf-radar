@@ -2,7 +2,7 @@
 
 const assert = require('node:assert/strict');
 const { test } = require('node:test');
-const { berlinDateKey, cachePromise, eventDateKey, formatFreshnessLabel, matchesResortFilters, parseFavoriteIds, parseSharedView, toggleFavorite, getChangeFeedState, normalizeCheckedAtDisplay } = require('../scripts/site-logic.js');
+const { berlinDateKey, cachePromise, eventDateKey, formatFreshnessLabel, matchesResortFilters, getVisibleTrailLoadIds, parseFavoriteIds, parseSharedView, toggleFavorite, getChangeFeedState, normalizeCheckedAtDisplay } = require('../scripts/site-logic.js');
 
 test('resort filters combine search, region, status and feature choices', () => {
   const item = {
@@ -19,6 +19,23 @@ test('resort filters combine search, region, status and feature choices', () => 
   assert.equal(matchesResortFilters(item, filters, new Set(), new Set([item.id])), false);
   assert.equal(matchesResortFilters(item, filters, new Set([item.id]), new Set()), false);
   assert.equal(matchesResortFilters({ ...item, webcams: [] }, filters, new Set([item.id]), new Set([item.id])), false);
+});
+
+test('automatic trail loading requires zoom 11, an eligible resort, a visible marker and viewport inclusion', () => {
+  const items = [
+    { id: 'inside', lat: 48, lng: 11 },
+    { id: 'outside', lat: 50, lng: 12 },
+    { id: 'filtered', lat: 48, lng: 11 },
+    { id: 'hidden', lat: 48, lng: 11 },
+    { id: 'no-trails', lat: 48, lng: 11 }
+  ];
+  const visibleResortIds = new Set(['inside', 'outside', 'filtered', 'no-trails']);
+  const availableTrailIds = new Set(['inside', 'outside', 'filtered', 'hidden']);
+  const bounds = { contains: ([lat, lng]) => lat < 49 && lng < 12 };
+  const options = { bounds, visibleResortIds, availableTrailIds, hasMarker: id => id !== 'filtered' };
+
+  assert.deepEqual(getVisibleTrailLoadIds(items, { ...options, zoom: 10.99 }), []);
+  assert.deepEqual(getVisibleTrailLoadIds(items, { ...options, zoom: 11 }), ['inside']);
 });
 
 test('resort filters allow empty criteria and reject each missing feature', () => {

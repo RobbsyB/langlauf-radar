@@ -67,6 +67,13 @@
     return true;
   }
 
+  function getVisibleTrailLoadIds(items, { zoom, bounds, visibleResortIds, availableTrailIds, hasMarker }) {
+    if (zoom < 11) return [];
+    return items
+      .filter(item => availableTrailIds.has(item.id) && visibleResortIds.has(item.id) && hasMarker(item.id) && bounds.contains([item.lat, item.lng]))
+      .map(item => item.id);
+  }
+
   function parseSharedView(value) {
     if (!value) return null;
     const [latitude, longitude, zoom, ...extra] = value.split(',').map(Number);
@@ -115,7 +122,7 @@
     return entry.promise;
   }
 
-  const api = Object.freeze({ berlinDateKey, cachePromise, eventDateKey, formatFreshnessLabel, matchesResortFilters, parseSharedView, parseFavoriteIds, toggleFavorite, getChangeFeedState, normalizeCheckedAtDisplay });
+  const api = Object.freeze({ berlinDateKey, cachePromise, eventDateKey, formatFreshnessLabel, matchesResortFilters, getVisibleTrailLoadIds, parseSharedView, parseFavoriteIds, toggleFavorite, getChangeFeedState, normalizeCheckedAtDisplay });
   root.LanglaufSiteLogic = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
