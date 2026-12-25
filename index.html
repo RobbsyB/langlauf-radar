@@ -2489,6 +2489,7 @@
     }
 
     function loadResortTrails(resortId) {
+      if (map.getZoom() < 11) return Promise.resolve(null);
       if (!availableTrailIds.has(resortId)) return Promise.resolve(null);
 
       const cached = trailDataCache.get(resortId);
@@ -3017,7 +3018,6 @@
       });
 
       marker.on('mouseover', function() {
-        loadResortTrails(item.id);
         if (window.innerWidth <= 768) return;
         setResortMarkerRadius(item, 14);
         document.querySelectorAll('tr.loipe-row.active-highlight').forEach(row => row.classList.remove('active-highlight'));
@@ -3087,7 +3087,6 @@
       detailRow.querySelectorAll('[data-webcam-carousel]').forEach(initializeWebcamCarousel);
 
       tr.addEventListener('mouseenter', () => {
-        loadResortTrails(item.id);
         if (window.innerWidth <= 768) return;
         if (markers[item.id]) setResortMarkerRadius(item, 14);
       });
@@ -3229,20 +3228,36 @@
       sessionStorage.removeItem('langlauf-radar:return-view:v1');
     }
     sharedUrlInitialized = true;
+    let visibleTrailLoadTimer = null;
+    const scheduleVisibleTrailLoads = () => {
+      window.clearTimeout(visibleTrailLoadTimer);
+      visibleTrailLoadTimer = null;
+      if (map.getZoom() < 11) return;
+      visibleTrailLoadTimer = window.setTimeout(() => {
+        visibleTrailLoadTimer = null;
+        const trailIds = LanglaufSiteLogic.getVisibleTrailLoadIds(merged, {
+          zoom: map.getZoom(),
+          bounds: map.getBounds(),
+          visibleResortIds,
+          availableTrailIds,
+          hasMarker: resortId => {
+            const marker = markers[resortId];
+            return Boolean(marker && map.hasLayer(marker));
+          }
+        });
+        trailIds.forEach(loadResortTrails);
+      }, 140);
+    };
     map.on('zoomend', () => {
       updateTrailLayerVisibility();
       updateResortNameLabelVisibility();
       updateWebcamLayerVisibility();
-      if (map.getZoom() < 11) return;
-      const bounds = map.getBounds();
-      merged.forEach(item => {
-        const marker = markers[item.id];
-        if (marker && map.hasLayer(marker) && bounds.contains(marker.getLatLng())) loadResortTrails(item.id);
-      });
+      scheduleVisibleTrailLoads();
     });
     map.on('moveend', () => {
       updateWebcamLayerVisibility();
       updateResortNameLabelVisibility();
+      scheduleVisibleTrailLoads();
     });
     if (map.getZoom() >= 11) map.fire('zoomend');
     updateWebcamLayerVisibility();
