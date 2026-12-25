@@ -1,6 +1,7 @@
 const CONDITIONS = new Set(['freshly_groomed', 'good', 'icy_poor', 'closed']);
 const TAGS = new Set(['classic', 'skating', 'icy', 'soft', 'debris', 'bare_patches']);
 const MAX_DISTANCE_METERS = 3000;
+const MAX_REPORT_REQUEST_BYTES = 8 * 1024;
 const RATE_LIMIT_MS = 6 * 60 * 60 * 1000;
 const REPORT_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
 const REPORT_LIMIT = 20;
@@ -31,7 +32,10 @@ export function createTrailReportHandlers(areas) {
     const contentType = request.headers.get('content-type')?.split(';', 1)[0].trim().toLowerCase();
     if (contentType !== 'application/json') return json({ error: 'unsupported_media_type' }, 415);
     let body;
-    try { body = await request.json(); } catch { return json({ error: 'invalid_json' }, 400); }
+    try { body = await readJsonRequestBody(request); } catch (error) {
+      if (error instanceof RequestBodyTooLargeError) return json({ error: 'request_too_large' }, 413);
+      return json({ error: 'invalid_json' }, 400);
+    }
     const areaId = body?.area_id;
     if (typeof areaId !== 'string' || !Object.hasOwn(areas, areaId)) return json({ error: 'unknown_area' }, 400);
     const area = areas[areaId];
@@ -99,6 +103,43 @@ export function createTrailReportHandlers(areas) {
   }
 
   return { onRequestGet, onRequestPost };
+}
+
+class RequestBodyTooLargeError extends Error {}
+
+async function readJsonRequestBody(request) {
+  const contentLength = request.headers.get('content-length');
+  if (contentLength !== null && /^\d+$/.test(contentLength) && Number(contentLength) > MAX_REPORT_REQUEST_BYTES) {
+    throw new RequestBodyTooLargeError();
+  }
+
+  if (!request.body) throw new SyntaxError('Request body is empty');
+  const reader = request.body.getReader();
+  const chunks = [];
+  let totalBytes = 0;
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      const chunk = value instanceof Uint8Array ? value : new Uint8Array(value);
+      totalBytes += chunk.byteLength;
+      if (totalBytes > MAX_REPORT_REQUEST_BYTES) {
+        await reader.cancel();
+        throw new RequestBodyTooLargeError();
+      }
+      chunks.push(chunk);
+    }
+  } finally {
+    reader.releaseLock();
+  }
+
+  const bytes = new Uint8Array(totalBytes);
+  let offset = 0;
+  for (const chunk of chunks) {
+    bytes.set(chunk, offset);
+    offset += chunk.byteLength;
+  }
+  return JSON.parse(new TextDecoder().decode(bytes));
 }
 
 function parseTags(value) {
