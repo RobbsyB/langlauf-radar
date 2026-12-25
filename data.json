@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "25.12.2026, 13:24 Uhr",
-  "changesSummary": "3 Langlaufgebiete anhand aktueller Quellen geprüft und aktualisiert.",
+  "lastUpdated": "25.12.2026, 14:57 Uhr",
+  "changesSummary": "20 Langlaufgebiete erneut geprüft; Statusdaten unverändert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -1319,8 +1319,8 @@
       "sourceName": "Campra Nordic",
       "sourceUrl": "https://www.campra.ch",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T13:42:24Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 14:42 Uhr"
+      "checkedAt": "2026-12-25T10:19:55Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 11:19 Uhr"
     },
     {
       "id": "espace-nordique-vallee-de-joux",
@@ -1363,8 +1363,8 @@
       "sourceName": "Alpes Vaudoises",
       "sourceUrl": "https://www.alpesvaudoises.ch/de/G2599/col-des-mosses/skilanglaufloipe-im-espace-nordique-des-alpes-vaudoises",
       "webcamUrl": "",
-      "checkedAt": "2026-12-22T17:37:13Z",
-      "checkedAtDisplay": "Geprüft: 22.12.2026, 18:37 Uhr"
+      "checkedAt": "2026-12-25T10:19:55Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 11:19 Uhr"
     },
     {
       "id": "flumserberg",
@@ -1605,8 +1605,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:33:00Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:33 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "laax",
@@ -1737,8 +1737,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:33:00Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:33 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "engelberg",
@@ -2199,8 +2199,8 @@
       "sourceName": "Alta Badia",
       "sourceUrl": "https://www.altabadia.org/it/piste-da-fondo/centro-fondo-alta-badia",
       "webcamUrl": "",
-      "checkedAt": "2026-12-23T10:59:34Z",
-      "checkedAtDisplay": "Geprüft 23.12.2026, 11:59 Uhr"
+      "checkedAt": "2026-12-25T09:19:10Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:19 Uhr"
     },
     {
       "id": "groeden-wolkenstein",
@@ -3057,8 +3057,8 @@
       "sourceName": "Tot Nòrdic Neu",
       "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:09:36Z",
-      "checkedAtDisplay": "Geprüft: 24.12.2026, 13:09 Uhr"
+      "checkedAt": "2026-12-25T09:33:26Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:33 Uhr"
     },
     {
       "id": "sant-joan-de-lerm",
@@ -3603,8 +3603,8 @@
       "sourceName": "Altenmarkt-Zauchensee",
       "sourceUrl": "https://www.altenmarkt-zauchensee.at/de/aktivitaeten/langlaufloipen.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:49:20Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:49 Uhr"
+      "checkedAt": "2026-12-25T08:35:11Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
     },
     {
       "id": "faistenau",
@@ -3977,8 +3977,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T13:52:56Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 14:52 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "rigi",
@@ -4043,8 +4043,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-18T15:47:57.005Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 16:47 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "les-pres-dorvin",
@@ -4109,8 +4109,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-18T15:48:41.687Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 16:48 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "buttes-la-robella",
@@ -4131,8 +4131,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-23T12:29:26Z",
-      "checkedAtDisplay": "Geprüft: 23.12.2026, 13:29 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "aeschi-be",
@@ -4153,8 +4153,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-23T12:02:43Z",
-      "checkedAtDisplay": "Geprüft: 23.12.2026, 13:02 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "saint-maurice-sur-moselle",
@@ -4882,7 +4882,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T10:19:55Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 11:19 Uhr"
     },
     {
       "id": "gais",
@@ -4902,7 +4904,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T10:19:55Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 11:19 Uhr"
     },
     {
       "id": "reigoldswil-wasserfallen",
@@ -5102,7 +5106,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "moleson-sur-gruyeres",
@@ -5182,7 +5188,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "degersheim",
@@ -5202,7 +5210,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "airolo",
@@ -5222,7 +5232,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "bosco-gurin",
@@ -5242,7 +5254,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "jakobsbad",
@@ -5282,7 +5296,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "kuessnacht-am-rigi",
