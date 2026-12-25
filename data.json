@@ -4805,7 +4805,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "weisspriach",
+      "id": "schoenau-am-koenigssee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4825,7 +4825,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "mauterndorf",
+      "id": "weisspriach",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4845,7 +4845,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "mettmach",
+      "id": "mauterndorf",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4865,7 +4865,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "crans-montana",
+      "id": "mettmach",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4885,7 +4885,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "gais",
+      "id": "crans-montana",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4905,7 +4905,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "reigoldswil-wasserfallen",
+      "id": "gais",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4925,7 +4925,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "pilatus",
+      "id": "reigoldswil-wasserfallen",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4945,7 +4945,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "jaun-dorf",
+      "id": "pilatus",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4965,7 +4965,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "rothenthurm",
+      "id": "jaun-dorf",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -4985,7 +4985,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "villars-sur-ollon",
+      "id": "rothenthurm",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5005,7 +5005,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "ibergeregg",
+      "id": "villars-sur-ollon",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5025,7 +5025,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "rosswald",
+      "id": "ibergeregg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5045,7 +5045,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "kiental",
+      "id": "rosswald",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5065,7 +5065,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "schwarzsee",
+      "id": "kiental",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5085,7 +5085,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "cari",
+      "id": "schwarzsee",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5105,7 +5105,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "moleson-sur-gruyeres",
+      "id": "cari",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5125,7 +5125,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "heimenschwand",
+      "id": "moleson-sur-gruyeres",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5145,7 +5145,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "zermatt",
+      "id": "heimenschwand",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5165,7 +5165,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "goldingen-atmaennig",
+      "id": "zermatt",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5185,7 +5185,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "degersheim",
+      "id": "goldingen-atmaennig",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5205,7 +5205,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "airolo",
+      "id": "degersheim",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5225,7 +5225,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "bosco-gurin",
+      "id": "airolo",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5245,7 +5245,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "jakobsbad",
+      "id": "bosco-gurin",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5265,7 +5265,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "caux",
+      "id": "jakobsbad",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5285,7 +5285,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "kuessnacht-am-rigi",
+      "id": "caux",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5305,7 +5305,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "oberiberg",
+      "id": "kuessnacht-am-rigi",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5325,7 +5325,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "sattel-hochstuckli",
+      "id": "oberiberg",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5345,7 +5345,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "nove-mesto-na-morave",
+      "id": "sattel-hochstuckli",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5365,7 +5365,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "ventron",
+      "id": "nove-mesto-na-morave",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5385,7 +5385,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "peisey-vallandry",
+      "id": "ventron",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5405,7 +5405,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "greolieres-les-neiges",
+      "id": "peisey-vallandry",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5425,7 +5425,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "saint-francois-longchamp",
+      "id": "greolieres-les-neiges",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5445,7 +5445,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "le-col-de-marcieu-chartreuse",
+      "id": "saint-francois-longchamp",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5465,7 +5465,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "guils-fontanera",
+      "id": "le-col-de-marcieu-chartreuse",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5485,7 +5485,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "viros-vallferrera",
+      "id": "guils-fontanera",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5505,7 +5505,7 @@
       "webcamUrl": ""
     },
     {
-      "id": "larra-belagua",
+      "id": "viros-vallferrera",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
@@ -5525,11 +5525,31 @@
       "webcamUrl": ""
     },
     {
-      "id": "puerto-de-la-ragua",
+      "id": "larra-belagua",
       "availability": "unknown",
       "markerColor": "#94a3b8",
       "markerRadius": 6,
       "displayOrder": 258,
+      "ampel": "unknown",
+      "sourceTier": null,
+      "status": "Kein Saison-Update",
+      "details": "",
+      "updated": "",
+      "updatedDisplay": "–",
+      "updatedCompact": "–",
+      "freshnessLabel": "Ohne Datenstand",
+      "freshnessClass": "freshness-none",
+      "lastSnowfall": "",
+      "sourceName": "",
+      "sourceUrl": "",
+      "webcamUrl": ""
+    },
+    {
+      "id": "puerto-de-la-ragua",
+      "availability": "unknown",
+      "markerColor": "#94a3b8",
+      "markerRadius": 6,
+      "displayOrder": 259,
       "ampel": "unknown",
       "sourceTier": null,
       "status": "Kein Saison-Update",

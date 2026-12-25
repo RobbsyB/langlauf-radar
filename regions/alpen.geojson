@@ -678,6 +678,42 @@
         "imageUrl": "https://www.foto-webcam.eu/webcam/eibsee-hotel/current/720.jpg",
         "imageClickThroughUrl": "https://www.foto-webcam.eu/webcam/eibsee-hotel/"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.9708993,
+          47.6135185
+        ]
+      },
+      "properties": {
+        "id": "schoenau-am-koenigssee",
+        "featureType": "resort",
+        "name": "Schönau a. Königssee",
+        "sortOrder": 39,
+        "defaultUrl": "https://sdds4.intermaps.com/basic_report/reportdesign_v1.aspx?font=bayern&region_id=5445",
+        "sources": [
+          {
+            "url": "https://sdds4.intermaps.com/basic_report/reportdesign_v1.aspx?font=bayern&region_id=5445",
+            "tier": 1,
+            "label": "Schönau a. Königssee",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.berchtesgaden.de/schneebericht",
+            "tier": 1,
+            "label": "Berchtesgaden Schneebericht",
+            "requiresBrowser": true
+          },
+          {
+            "url": "https://www.openstreetmap.org/way/138075526",
+            "tier": 2,
+            "label": "Parkplatz nahe Gasthaus Bodner"
+          }
+        ]
+      }
     }
   ]
 }
