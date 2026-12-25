@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "25.12.2026, 15:05 Uhr",
-  "changesSummary": "14 Langlaufgebiete erneut geprüft; Statusdaten unverändert.",
+  "lastUpdated": "25.12.2026, 15:26 Uhr",
+  "changesSummary": "7 Loipengebiete geprüft; keine Statusänderung.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -219,8 +219,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://bilestopy.com/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-20T20:28:23Z",
-      "checkedAtDisplay": "Geprüft 20.12.2026, 21:28 Uhr"
+      "checkedAt": "2026-12-25T14:24:50.326Z",
+      "checkedAtDisplay": "Geprüft: 25.12.2026, 15:24 Uhr"
     },
     {
       "id": "oberhof",
@@ -2793,8 +2793,8 @@
       "sourceName": "Les Contamines",
       "sourceUrl": "https://www.lescontamines.com/hiver/skier/domaine-nordique/ouvertures-des-pistes-de-ski-de-fond",
       "webcamUrl": "",
-      "checkedAt": "2026-12-22T18:30:24Z",
-      "checkedAtDisplay": "Geprüft: 22.12.2026, 19:30 Uhr"
+      "checkedAt": "2026-12-25T14:24:50.326Z",
+      "checkedAtDisplay": "Geprüft: 25.12.2026, 15:24 Uhr"
     },
     {
       "id": "villard-de-lans-correncon",
@@ -2903,8 +2903,8 @@
       "sourceName": "Loipenbericht",
       "sourceUrl": "https://www.orcieres.com/activites/hiver/ski/ski-nordique/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-23T11:48:58Z",
-      "checkedAtDisplay": "Geprüft 23.12.2026, 12:48 Uhr"
+      "checkedAt": "2026-12-25T14:24:50.326Z",
+      "checkedAtDisplay": "Geprüft: 25.12.2026, 15:24 Uhr"
     },
     {
       "id": "pralognan-la-vanoise",
@@ -5482,7 +5482,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T14:24:50.326Z",
+      "checkedAtDisplay": "Geprüft: 25.12.2026, 15:24 Uhr"
     },
     {
       "id": "greolieres-les-neiges",
@@ -5502,7 +5504,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T14:24:50.326Z",
+      "checkedAtDisplay": "Geprüft: 25.12.2026, 15:24 Uhr"
     },
     {
       "id": "saint-francois-longchamp",
@@ -5522,7 +5526,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T14:24:50.326Z",
+      "checkedAtDisplay": "Geprüft: 25.12.2026, 15:24 Uhr"
     },
     {
       "id": "le-col-de-marcieu-chartreuse",
@@ -5542,7 +5548,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T14:24:50.326Z",
+      "checkedAtDisplay": "Geprüft: 25.12.2026, 15:24 Uhr"
     },
     {
       "id": "guils-fontanera",
