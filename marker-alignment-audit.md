@@ -46,18 +46,17 @@
 | Hasliberg | `[8.2169505, 46.7439677]` | [way 1260554156](https://www.openstreetmap.org/way/1260554156), Loipe Bidmi | 1,35 km | 0 m |
 | Saas-Fee | `[7.9402332, 46.1125845]` | [way 440494733](https://www.openstreetmap.org/way/440494733), nächster Punkt der Trail-Geometrie | 1,07 km | 0 m |
 
-## Offene Fälle
+## Nachtrag: bestätigte Korrekturen
 
-Diese Marker blieben unverändert, weil die aktuelle Linie nicht eindeutig zum Resort gehört oder kein belastbarer Zugangspunkt gefunden wurde:
+Die folgenden Angaben ersetzen die frühere Liste der sieben offenen Fälle. Die Koordinaten und Quellzuordnungen wurden anhand der Angaben des Nutzers bzw. der genannten offiziellen Quellen aktualisiert.
 
-| Gebiet | Abstand vor Anpassung | Grund |
-| --- | ---: | --- |
-| Fahrenberg-Mitterberg | 6,33 km | Alle 48 Linien duplizieren Silberhütte-Geometrien und tragen Silberhütte-Namen. |
-| Ratschings-Jaufental | 6,07 km | Alle 16 Linien duplizieren Ridnauntal-Geometrien; kein passender öffentlicher Loipenzugang bestätigt. |
-| Gadmen | 4,95 km | Alle 19 Linien duplizieren Melchsee-Frutt-Geometrien; kein passender öffentlicher Loipenzugang bestätigt. |
-| Wipptal | 3,94 km | Nächster Parkplatz ist `access=no`; übrige Parkflächen nahe der Linien haben unklaren Zugang. |
-| Altenmarkt-Zauchensee | 3,70 km | Linien überschneiden Obertauern/Untertauern; kein klar zuordenbarer Zugangspunkt. |
-| Lles de Cerdanya | 3,13 km | Linien überschneiden Aransa; kein klar zuordenbarer Parkplatz gefunden. |
-| Aschauerweiher | 3,39 km | Einziger loipennaher Parkplatz ist auf `access=customers` beschränkt. |
+| Gebiet | Ergebnis | Entfernung / Hinweis |
+| --- | --- | --- |
+| Fahrenberg-Mitterberg | Marker auf den offiziellen Einstieg am Skilanglaufzentrum gesetzt. Die zuvor zugeordneten Silberhütte-Geometrien wurden entfernt, da sie ein anderes Gebiet abbilden. | Die offizielle GPX/KML-Seite schränkt Downloads auf private Nutzung ein. Keine Datei übernommen; wartet auf Freigabe mit passenden Veröffentlichungsrechten oder eine alternative öffentliche Quelle. |
+| Ratschings-Jaufental | Marker auf 46.89975 N, 11.3197222 E gesetzt. | Nächste aktuelle Linie ca. 524 m; die Track-Zuordnung bleibt separat zu prüfen. |
+| Wipptal | Bestehende verteilte Loipengruppen beibehalten. | Nächste aktuelle Linie ca. 3,94 km; das Gebiet umfasst mehrere räumlich getrennte Teilgebiete. |
+| Altenmarkt-Zauchensee | Marker auf 47.3763056 N, 13.4279722 E gesetzt. | Nächste aktuelle Linie ca. 28 m. |
+| Lles de Cerdanya | Marker auf 42.4308333 N, 1.6665833 E gesetzt. | Fünf OSM-Abschnitte bei ca. 1.625–1.628 E / 42.417–42.424 N, rund 3,2 km vom Marker entfernt. |
+| Aschauerweiher | Falsche OSM-Zuordnung aus dem Gebiet entfernt. Neues Gebiet „Schönau a. Königssee“ mit den nahen OSM-Geometrien und offiziellen Statusquellen angelegt. | Marker am OSM-Parkplatz nahe Gasthaus Bodner; nächste übernommene Linie rund 0,25 km entfernt. Entfernte, weit entfernte generische OSM-Abschnitte wurden nicht Schönau zugeordnet. |
 
-Nach den Anpassungen liegen die 41 versetzten Marker gerundet maximal 190 m von ihrer Liniengeometrie entfernt. Die sieben offenen Fälle benötigen eine Klärung der Trail-Zuordnung oder einen belegten Zugangspunkt.
+Die Intermaps-Seite für Schönau a. Königssee führt die Loipen Dorf Königssee, Hochkalter, Jenner, Königssee Bob- & Rodelbahn, Untersberg und Watzmann. Die Geometrien in der App stammen aus OpenStreetMap (ODbL); die Statusquelle ist der Berchtesgadener Schneebericht. Die vom Nutzer gelieferte Aschauerweiher-Karte wurde nur zur Prüfung herangezogen.
