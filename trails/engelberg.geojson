@@ -1,0 +1,6324 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4155678,
+            46.8140604
+          ],
+          [
+            8.4155934,
+            46.8140758
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 26681654,
+        "osmUrl": "https://www.openstreetmap.org/way/26681654"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4496361,
+            46.8005379
+          ],
+          [
+            8.4499059,
+            46.8006603
+          ],
+          [
+            8.4499626,
+            46.8007073
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 26681659,
+        "osmUrl": "https://www.openstreetmap.org/way/26681659"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4499626,
+            46.8007073
+          ],
+          [
+            8.4500902,
+            46.8008196
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Schlänggenbrücke",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 26682620,
+        "osmUrl": "https://www.openstreetmap.org/way/26682620"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4500902,
+            46.8008196
+          ],
+          [
+            8.4502502,
+            46.8009274
+          ],
+          [
+            8.4503313,
+            46.8009544
+          ],
+          [
+            8.4504767,
+            46.8010372
+          ],
+          [
+            8.4505857,
+            46.8011174
+          ],
+          [
+            8.450696,
+            46.8011855
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 26682621,
+        "osmUrl": "https://www.openstreetmap.org/way/26682621"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4271899,
+            46.8079614
+          ],
+          [
+            8.4273026,
+            46.8079382
+          ],
+          [
+            8.4277492,
+            46.8078886
+          ],
+          [
+            8.4282143,
+            46.8078651
+          ],
+          [
+            8.4283621,
+            46.8078593
+          ],
+          [
+            8.4284889,
+            46.8078661
+          ],
+          [
+            8.4291469,
+            46.8079551
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 39177506,
+        "osmUrl": "https://www.openstreetmap.org/way/39177506"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4347024,
+            46.8077097
+          ],
+          [
+            8.4353492,
+            46.8078021
+          ],
+          [
+            8.4360737,
+            46.8077171
+          ],
+          [
+            8.436291,
+            46.8077403
+          ],
+          [
+            8.4363947,
+            46.8077791
+          ],
+          [
+            8.4365506,
+            46.8077963
+          ],
+          [
+            8.4370803,
+            46.8077705
+          ],
+          [
+            8.4372432,
+            46.8077093
+          ],
+          [
+            8.4373824,
+            46.8076145
+          ],
+          [
+            8.4374583,
+            46.8075553
+          ],
+          [
+            8.4375995,
+            46.8074826
+          ],
+          [
+            8.4379808,
+            46.8074212
+          ],
+          [
+            8.4385414,
+            46.8073022
+          ],
+          [
+            8.4388021,
+            46.8072281
+          ],
+          [
+            8.4388948,
+            46.8071752
+          ],
+          [
+            8.43907,
+            46.8070558
+          ],
+          [
+            8.4391611,
+            46.8069938
+          ],
+          [
+            8.4392569,
+            46.8069066
+          ],
+          [
+            8.4393443,
+            46.8068708
+          ],
+          [
+            8.4394343,
+            46.8068519
+          ],
+          [
+            8.4396307,
+            46.8068495
+          ],
+          [
+            8.4397325,
+            46.8068147
+          ],
+          [
+            8.4399253,
+            46.8066877
+          ],
+          [
+            8.4401768,
+            46.8065481
+          ],
+          [
+            8.4405205,
+            46.8063276
+          ],
+          [
+            8.4408005,
+            46.8061794
+          ],
+          [
+            8.4410738,
+            46.805944
+          ],
+          [
+            8.4413841,
+            46.8057644
+          ],
+          [
+            8.441624,
+            46.8056081
+          ],
+          [
+            8.441811,
+            46.80554
+          ],
+          [
+            8.4419819,
+            46.8055351
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 39178223,
+        "osmUrl": "https://www.openstreetmap.org/way/39178223"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4554145,
+            46.7998912
+          ],
+          [
+            8.4555061,
+            46.7998545
+          ],
+          [
+            8.4556028,
+            46.7998118
+          ],
+          [
+            8.4556741,
+            46.7997723
+          ],
+          [
+            8.4557473,
+            46.7997223
+          ],
+          [
+            8.4558711,
+            46.7996413
+          ],
+          [
+            8.4559144,
+            46.7996181
+          ],
+          [
+            8.4559584,
+            46.7996066
+          ],
+          [
+            8.456018,
+            46.7996027
+          ],
+          [
+            8.4560829,
+            46.7996071
+          ],
+          [
+            8.4561608,
+            46.7996285
+          ],
+          [
+            8.4563472,
+            46.7996994
+          ],
+          [
+            8.4564914,
+            46.7997402
+          ],
+          [
+            8.4565755,
+            46.799757
+          ],
+          [
+            8.4566182,
+            46.7997603
+          ],
+          [
+            8.456661,
+            46.7997581
+          ],
+          [
+            8.4567223,
+            46.7997436
+          ],
+          [
+            8.4568214,
+            46.7996978
+          ],
+          [
+            8.4569662,
+            46.7996354
+          ],
+          [
+            8.4570466,
+            46.7996116
+          ],
+          [
+            8.457119,
+            46.7996024
+          ],
+          [
+            8.4571853,
+            46.7996038
+          ],
+          [
+            8.4572587,
+            46.7996146
+          ],
+          [
+            8.4574018,
+            46.7996428
+          ],
+          [
+            8.4574601,
+            46.7996474
+          ],
+          [
+            8.457508,
+            46.7996404
+          ],
+          [
+            8.4575398,
+            46.7996271
+          ],
+          [
+            8.4575725,
+            46.7995953
+          ],
+          [
+            8.4575862,
+            46.7995629
+          ],
+          [
+            8.4575851,
+            46.799536
+          ],
+          [
+            8.4575738,
+            46.7994907
+          ],
+          [
+            8.4575386,
+            46.7994267
+          ],
+          [
+            8.457482,
+            46.7993481
+          ],
+          [
+            8.4574724,
+            46.7993096
+          ],
+          [
+            8.4574703,
+            46.7992693
+          ],
+          [
+            8.457479,
+            46.7992436
+          ],
+          [
+            8.4575012,
+            46.799211
+          ],
+          [
+            8.4575392,
+            46.7991763
+          ],
+          [
+            8.457604,
+            46.7991361
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 39193898,
+        "osmUrl": "https://www.openstreetmap.org/way/39193898"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4291469,
+            46.8079551
+          ],
+          [
+            8.4294718,
+            46.8079675
+          ],
+          [
+            8.4299836,
+            46.8083285
+          ],
+          [
+            8.4300435,
+            46.8083573
+          ],
+          [
+            8.4301263,
+            46.8083863
+          ],
+          [
+            8.430192,
+            46.8083729
+          ],
+          [
+            8.4302335,
+            46.8083497
+          ],
+          [
+            8.4302507,
+            46.8083264
+          ],
+          [
+            8.4303944,
+            46.8080025
+          ],
+          [
+            8.4304181,
+            46.8079759
+          ],
+          [
+            8.430456,
+            46.8079579
+          ],
+          [
+            8.4305112,
+            46.8079517
+          ],
+          [
+            8.4314564,
+            46.8079193
+          ],
+          [
+            8.4317828,
+            46.807898
+          ],
+          [
+            8.4319723,
+            46.8078646
+          ],
+          [
+            8.4321271,
+            46.8078226
+          ],
+          [
+            8.4322575,
+            46.8077713
+          ],
+          [
+            8.4322998,
+            46.8077547
+          ],
+          [
+            8.4324069,
+            46.8077266
+          ],
+          [
+            8.4326422,
+            46.8076891
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 39225634,
+        "osmUrl": "https://www.openstreetmap.org/way/39225634"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4209803,
+            46.8098525
+          ],
+          [
+            8.4208275,
+            46.8099274
+          ],
+          [
+            8.4204187,
+            46.8099962
+          ],
+          [
+            8.4198818,
+            46.8102881
+          ],
+          [
+            8.4195403,
+            46.8105033
+          ],
+          [
+            8.4189391,
+            46.8108739
+          ],
+          [
+            8.4179843,
+            46.8113385
+          ],
+          [
+            8.4177073,
+            46.8116105
+          ],
+          [
+            8.4174602,
+            46.8118812
+          ],
+          [
+            8.4165271,
+            46.813148
+          ],
+          [
+            8.4161276,
+            46.8135733
+          ],
+          [
+            8.4155678,
+            46.8140604
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Professorenweg",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 39602654,
+        "osmUrl": "https://www.openstreetmap.org/way/39602654"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.393909,
+            46.8119225
+          ],
+          [
+            8.3937126,
+            46.8116269
+          ],
+          [
+            8.3936739,
+            46.8113318
+          ],
+          [
+            8.3938105,
+            46.8111591
+          ],
+          [
+            8.3941497,
+            46.8109985
+          ],
+          [
+            8.3951089,
+            46.81077
+          ],
+          [
+            8.3952235,
+            46.8107004
+          ],
+          [
+            8.3952676,
+            46.8104648
+          ],
+          [
+            8.3953711,
+            46.8102635
+          ],
+          [
+            8.3954759,
+            46.8100894
+          ],
+          [
+            8.3955105,
+            46.8100542
+          ],
+          [
+            8.3954893,
+            46.8099477
+          ],
+          [
+            8.395414,
+            46.8098719
+          ],
+          [
+            8.394919,
+            46.8096968
+          ],
+          [
+            8.3947314,
+            46.8096135
+          ],
+          [
+            8.3943464,
+            46.8094427
+          ],
+          [
+            8.3942625,
+            46.8093781
+          ],
+          [
+            8.3942444,
+            46.8093297
+          ],
+          [
+            8.3942142,
+            46.8092489
+          ],
+          [
+            8.3942624,
+            46.8090459
+          ],
+          [
+            8.3942981,
+            46.8088957
+          ],
+          [
+            8.3945142,
+            46.8083932
+          ],
+          [
+            8.3948707,
+            46.8078663
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 40138985,
+        "osmUrl": "https://www.openstreetmap.org/way/40138985"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4155934,
+            46.8140758
+          ],
+          [
+            8.415745,
+            46.814171
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 356143544,
+        "osmUrl": "https://www.openstreetmap.org/way/356143544"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4230754,
+            46.8085483
+          ],
+          [
+            8.4224336,
+            46.8088459
+          ],
+          [
+            8.4219605,
+            46.8091387
+          ],
+          [
+            8.4215761,
+            46.8094289
+          ],
+          [
+            8.4213044,
+            46.8095889
+          ],
+          [
+            8.4211349,
+            46.8096912
+          ],
+          [
+            8.4209803,
+            46.8098525
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Professorenweg",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 372313412,
+        "osmUrl": "https://www.openstreetmap.org/way/372313412"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4477489,
+            46.8011282
+          ],
+          [
+            8.4475283,
+            46.8011869
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 391803984,
+        "osmUrl": "https://www.openstreetmap.org/way/391803984"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4475283,
+            46.8011869
+          ],
+          [
+            8.4474643,
+            46.8012063
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 391803985,
+        "osmUrl": "https://www.openstreetmap.org/way/391803985"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4474643,
+            46.8012063
+          ],
+          [
+            8.4474092,
+            46.801215
+          ],
+          [
+            8.4473327,
+            46.8012184
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 391803986,
+        "osmUrl": "https://www.openstreetmap.org/way/391803986"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.427075,
+            46.8077485
+          ],
+          [
+            8.4271473,
+            46.807891
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 391805569,
+        "osmUrl": "https://www.openstreetmap.org/way/391805569"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4271473,
+            46.807891
+          ],
+          [
+            8.4271899,
+            46.8079614
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 391805570,
+        "osmUrl": "https://www.openstreetmap.org/way/391805570"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.3954759,
+            46.8100894
+          ],
+          [
+            8.3961523,
+            46.8100686
+          ],
+          [
+            8.3969687,
+            46.8101116
+          ],
+          [
+            8.3974838,
+            46.8102933
+          ],
+          [
+            8.3980657,
+            46.8106048
+          ],
+          [
+            8.3983402,
+            46.8109344
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 448331003,
+        "osmUrl": "https://www.openstreetmap.org/way/448331003"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4433032,
+            46.8047632
+          ],
+          [
+            8.4432331,
+            46.8046814
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 455336338,
+        "osmUrl": "https://www.openstreetmap.org/way/455336338"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4432331,
+            46.8046814
+          ],
+          [
+            8.4431694,
+            46.8045832
+          ],
+          [
+            8.4431321,
+            46.8045296
+          ],
+          [
+            8.4430959,
+            46.8044908
+          ],
+          [
+            8.4429926,
+            46.8043893
+          ],
+          [
+            8.4429242,
+            46.8043353
+          ],
+          [
+            8.442855,
+            46.8042986
+          ],
+          [
+            8.4427283,
+            46.8042627
+          ],
+          [
+            8.4426052,
+            46.8042447
+          ],
+          [
+            8.4424493,
+            46.8042262
+          ],
+          [
+            8.4423602,
+            46.8042176
+          ],
+          [
+            8.4422975,
+            46.8042167
+          ],
+          [
+            8.4422368,
+            46.8042223
+          ],
+          [
+            8.4421638,
+            46.8042355
+          ],
+          [
+            8.4420931,
+            46.8042536
+          ],
+          [
+            8.4419823,
+            46.8042941
+          ],
+          [
+            8.4418805,
+            46.8043346
+          ],
+          [
+            8.4415027,
+            46.8045154
+          ],
+          [
+            8.4413957,
+            46.8045606
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 455336339,
+        "osmUrl": "https://www.openstreetmap.org/way/455336339"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4307302,
+            46.8090661
+          ],
+          [
+            8.4317498,
+            46.8089074
+          ],
+          [
+            8.4318223,
+            46.808902
+          ],
+          [
+            8.4321226,
+            46.8088829
+          ],
+          [
+            8.4325419,
+            46.8088333
+          ],
+          [
+            8.4330133,
+            46.8087512
+          ],
+          [
+            8.4333792,
+            46.8087179
+          ],
+          [
+            8.4334493,
+            46.8086982
+          ],
+          [
+            8.4335239,
+            46.8086704
+          ],
+          [
+            8.4336294,
+            46.8085858
+          ],
+          [
+            8.4337994,
+            46.8083776
+          ],
+          [
+            8.4339191,
+            46.8082879
+          ],
+          [
+            8.4340985,
+            46.808186
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 500167023,
+        "osmUrl": "https://www.openstreetmap.org/way/500167023"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4326422,
+            46.8076891
+          ],
+          [
+            8.4327284,
+            46.8076759
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 500167027,
+        "osmUrl": "https://www.openstreetmap.org/way/500167027"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4327284,
+            46.8076759
+          ],
+          [
+            8.4331065,
+            46.8076605
+          ],
+          [
+            8.4336835,
+            46.8076011
+          ],
+          [
+            8.433867,
+            46.8076082
+          ],
+          [
+            8.4344277,
+            46.8076638
+          ],
+          [
+            8.4345265,
+            46.8076774
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 500167028,
+        "osmUrl": "https://www.openstreetmap.org/way/500167028"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4307302,
+            46.8090661
+          ],
+          [
+            8.4305575,
+            46.8090801
+          ],
+          [
+            8.4302635,
+            46.809073
+          ],
+          [
+            8.4299466,
+            46.8090396
+          ],
+          [
+            8.4293686,
+            46.8089605
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 500167031,
+        "osmUrl": "https://www.openstreetmap.org/way/500167031"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4285193,
+            46.8089497
+          ],
+          [
+            8.4283579,
+            46.8089904
+          ],
+          [
+            8.4283004,
+            46.809005
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 500167032,
+        "osmUrl": "https://www.openstreetmap.org/way/500167032"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4433426,
+            46.8048212
+          ],
+          [
+            8.4435878,
+            46.8047683
+          ],
+          [
+            8.4437157,
+            46.8046924
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 546129931,
+        "osmUrl": "https://www.openstreetmap.org/way/546129931"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4550969,
+            46.8001091
+          ],
+          [
+            8.4550713,
+            46.8002492
+          ],
+          [
+            8.4548944,
+            46.8003367
+          ],
+          [
+            8.4540421,
+            46.8005044
+          ],
+          [
+            8.453535,
+            46.8006926
+          ],
+          [
+            8.4530214,
+            46.8007962
+          ],
+          [
+            8.4527401,
+            46.8007638
+          ],
+          [
+            8.4524854,
+            46.800777
+          ],
+          [
+            8.4521521,
+            46.8009202
+          ],
+          [
+            8.4515462,
+            46.8010963
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 546158938,
+        "osmUrl": "https://www.openstreetmap.org/way/546158938"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4430146,
+            46.8026887
+          ],
+          [
+            8.4433819,
+            46.80264
+          ],
+          [
+            8.4437066,
+            46.8025932
+          ],
+          [
+            8.4438139,
+            46.8025822
+          ],
+          [
+            8.4441304,
+            46.8026042
+          ],
+          [
+            8.4446132,
+            46.8025748
+          ],
+          [
+            8.4450853,
+            46.8024904
+          ],
+          [
+            8.4455198,
+            46.8024169
+          ],
+          [
+            8.445671,
+            46.8023615
+          ],
+          [
+            8.4464037,
+            46.8017724
+          ],
+          [
+            8.4466578,
+            46.8015548
+          ],
+          [
+            8.4469584,
+            46.801381
+          ],
+          [
+            8.4473327,
+            46.8012184
+          ],
+          [
+            8.4473486,
+            46.8011571
+          ],
+          [
+            8.4473348,
+            46.8011051
+          ],
+          [
+            8.4473115,
+            46.8009995
+          ],
+          [
+            8.4472203,
+            46.800893
+          ],
+          [
+            8.4470809,
+            46.8008391
+          ],
+          [
+            8.4468824,
+            46.8008293
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 747124233,
+        "osmUrl": "https://www.openstreetmap.org/way/747124233"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4413957,
+            46.8045606
+          ],
+          [
+            8.4411746,
+            46.8046346
+          ],
+          [
+            8.4410218,
+            46.804671
+          ],
+          [
+            8.4409004,
+            46.8046853
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 747124234,
+        "osmUrl": "https://www.openstreetmap.org/way/747124234"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4407272,
+            46.8046813
+          ],
+          [
+            8.440693,
+            46.8046845
+          ],
+          [
+            8.4405798,
+            46.804695
+          ],
+          [
+            8.4405097,
+            46.8047343
+          ],
+          [
+            8.4404895,
+            46.8048087
+          ],
+          [
+            8.4404509,
+            46.8048443
+          ],
+          [
+            8.4403739,
+            46.8048804
+          ],
+          [
+            8.4402821,
+            46.8049127
+          ],
+          [
+            8.4395282,
+            46.8050659
+          ],
+          [
+            8.4391005,
+            46.8051661
+          ],
+          [
+            8.4384386,
+            46.8053084
+          ],
+          [
+            8.4381508,
+            46.8053672
+          ],
+          [
+            8.4378638,
+            46.8054531
+          ],
+          [
+            8.4376895,
+            46.8054976
+          ],
+          [
+            8.4374057,
+            46.8055397
+          ],
+          [
+            8.437263,
+            46.8055449
+          ],
+          [
+            8.4371485,
+            46.805542
+          ],
+          [
+            8.4367812,
+            46.8054736
+          ],
+          [
+            8.4363181,
+            46.8053971
+          ],
+          [
+            8.4360916,
+            46.8053451
+          ],
+          [
+            8.4357335,
+            46.8052331
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 747124235,
+        "osmUrl": "https://www.openstreetmap.org/way/747124235"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4409004,
+            46.8046853
+          ],
+          [
+            8.4407272,
+            46.8046813
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 747124236,
+        "osmUrl": "https://www.openstreetmap.org/way/747124236"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.405769,
+            46.8172443
+          ],
+          [
+            8.4057056,
+            46.8170618
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911477,
+        "osmUrl": "https://www.openstreetmap.org/way/903911477"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4060213,
+            46.8179935
+          ],
+          [
+            8.405769,
+            46.8172443
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911478,
+        "osmUrl": "https://www.openstreetmap.org/way/903911478"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.3942624,
+            46.8090459
+          ],
+          [
+            8.3941646,
+            46.8088185
+          ],
+          [
+            8.3939498,
+            46.8086527
+          ],
+          [
+            8.393258,
+            46.8082151
+          ],
+          [
+            8.3926087,
+            46.807928
+          ],
+          [
+            8.3918794,
+            46.8077912
+          ],
+          [
+            8.3910303,
+            46.8078664
+          ],
+          [
+            8.390341,
+            46.8079622
+          ],
+          [
+            8.3896717,
+            46.8081673
+          ],
+          [
+            8.3891423,
+            46.808598
+          ],
+          [
+            8.3888126,
+            46.8092134
+          ],
+          [
+            8.3879935,
+            46.8098219
+          ],
+          [
+            8.3868846,
+            46.8104714
+          ],
+          [
+            8.3859656,
+            46.8111551
+          ],
+          [
+            8.3853162,
+            46.8115175
+          ],
+          [
+            8.3847868,
+            46.8115448
+          ],
+          [
+            8.3838777,
+            46.8114149
+          ],
+          [
+            8.3835281,
+            46.8113124
+          ],
+          [
+            8.3830486,
+            46.810909
+          ],
+          [
+            8.3831185,
+            46.8105945
+          ],
+          [
+            8.3828388,
+            46.8102116
+          ],
+          [
+            8.3821196,
+            46.8100202
+          ],
+          [
+            8.3811506,
+            46.8098287
+          ],
+          [
+            8.3802115,
+            46.8095211
+          ],
+          [
+            8.3799118,
+            46.809333
+          ],
+          [
+            8.379752,
+            46.8091894
+          ],
+          [
+            8.379807,
+            46.8090766
+          ],
+          [
+            8.3799768,
+            46.8090288
+          ],
+          [
+            8.3808509,
+            46.8091382
+          ],
+          [
+            8.3825291,
+            46.8091792
+          ],
+          [
+            8.3838278,
+            46.8091826
+          ],
+          [
+            8.3852663,
+            46.8089741
+          ],
+          [
+            8.3870245,
+            46.8085194
+          ],
+          [
+            8.3875389,
+            46.8083382
+          ],
+          [
+            8.3890474,
+            46.8077946
+          ],
+          [
+            8.3898116,
+            46.8075622
+          ],
+          [
+            8.3915398,
+            46.8071451
+          ],
+          [
+            8.3939423,
+            46.8070425
+          ],
+          [
+            8.3945367,
+            46.806981
+          ],
+          [
+            8.3946066,
+            46.80681
+          ],
+          [
+            8.3945567,
+            46.8064442
+          ],
+          [
+            8.394232,
+            46.805781
+          ],
+          [
+            8.3941221,
+            46.8054152
+          ],
+          [
+            8.394272,
+            46.8051075
+          ],
+          [
+            8.3946116,
+            46.8047553
+          ],
+          [
+            8.3950961,
+            46.804451
+          ],
+          [
+            8.3953509,
+            46.8042801
+          ],
+          [
+            8.3958853,
+            46.8042083
+          ],
+          [
+            8.396175,
+            46.8043006
+          ],
+          [
+            8.3964647,
+            46.8044476
+          ],
+          [
+            8.3965646,
+            46.8046322
+          ],
+          [
+            8.3964547,
+            46.8048442
+          ],
+          [
+            8.3959452,
+            46.805275
+          ],
+          [
+            8.3948614,
+            46.8059588
+          ],
+          [
+            8.3947565,
+            46.8063964
+          ],
+          [
+            8.3949912,
+            46.806875
+          ],
+          [
+            8.3949213,
+            46.8072271
+          ],
+          [
+            8.3948064,
+            46.8075895
+          ],
+          [
+            8.3948707,
+            46.8078663
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911482,
+        "osmUrl": "https://www.openstreetmap.org/way/903911482"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4011587,
+            46.8084871
+          ],
+          [
+            8.4013515,
+            46.8083658
+          ],
+          [
+            8.4013927,
+            46.8083212
+          ],
+          [
+            8.4014794,
+            46.8082289
+          ],
+          [
+            8.4015319,
+            46.8081712
+          ],
+          [
+            8.4016202,
+            46.8081395
+          ],
+          [
+            8.4017592,
+            46.8081014
+          ],
+          [
+            8.4019879,
+            46.808097
+          ],
+          [
+            8.402403,
+            46.8081177
+          ],
+          [
+            8.40265,
+            46.8081001
+          ],
+          [
+            8.4029461,
+            46.8080381
+          ],
+          [
+            8.4031964,
+            46.8079373
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "advanced",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911483,
+        "osmUrl": "https://www.openstreetmap.org/way/903911483"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4031964,
+            46.8079373
+          ],
+          [
+            8.4036123,
+            46.8078015
+          ],
+          [
+            8.4038421,
+            46.8077861
+          ],
+          [
+            8.4040618,
+            46.8077878
+          ],
+          [
+            8.4042816,
+            46.807863
+          ],
+          [
+            8.4043765,
+            46.8079861
+          ],
+          [
+            8.4043465,
+            46.8080989
+          ],
+          [
+            8.4042217,
+            46.8081827
+          ],
+          [
+            8.4040543,
+            46.8082049
+          ],
+          [
+            8.4038021,
+            46.8081912
+          ],
+          [
+            8.4032677,
+            46.8083912
+          ],
+          [
+            8.4026982,
+            46.8084544
+          ],
+          [
+            8.4025659,
+            46.8085485
+          ],
+          [
+            8.4024735,
+            46.8086476
+          ],
+          [
+            8.4025434,
+            46.8088083
+          ],
+          [
+            8.4027981,
+            46.8089826
+          ],
+          [
+            8.4035524,
+            46.8092647
+          ],
+          [
+            8.4041467,
+            46.809574
+          ],
+          [
+            8.4044265,
+            46.8096048
+          ],
+          [
+            8.4046113,
+            46.8095125
+          ],
+          [
+            8.4047087,
+            46.8093501
+          ],
+          [
+            8.4048735,
+            46.8087946
+          ],
+          [
+            8.404896,
+            46.8081827
+          ],
+          [
+            8.4048011,
+            46.8078886
+          ],
+          [
+            8.4047311,
+            46.8077758
+          ],
+          [
+            8.4045588,
+            46.8077126
+          ],
+          [
+            8.4042941,
+            46.8076972
+          ],
+          [
+            8.4038595,
+            46.807622
+          ],
+          [
+            8.403435,
+            46.8074357
+          ],
+          [
+            8.4031078,
+            46.8071741
+          ],
+          [
+            8.4026208,
+            46.8068835
+          ],
+          [
+            8.4025734,
+            46.8067895
+          ],
+          [
+            8.4025509,
+            46.8066032
+          ],
+          [
+            8.4027032,
+            46.8065126
+          ],
+          [
+            8.402923,
+            46.806528
+          ],
+          [
+            8.4031503,
+            46.8066596
+          ],
+          [
+            8.4032327,
+            46.8069365
+          ],
+          [
+            8.4033551,
+            46.8070579
+          ],
+          [
+            8.4036822,
+            46.8072254
+          ],
+          [
+            8.4049659,
+            46.8074117
+          ],
+          [
+            8.4054254,
+            46.8074254
+          ],
+          [
+            8.4057426,
+            46.8074083
+          ],
+          [
+            8.4060048,
+            46.8072733
+          ],
+          [
+            8.4061447,
+            46.8071126
+          ],
+          [
+            8.4061547,
+            46.806981
+          ],
+          [
+            8.4060997,
+            46.8068374
+          ],
+          [
+            8.4059449,
+            46.8067348
+          ],
+          [
+            8.4054654,
+            46.8065656
+          ],
+          [
+            8.4053355,
+            46.8064237
+          ],
+          [
+            8.4054204,
+            46.8062682
+          ],
+          [
+            8.40579,
+            46.8061707
+          ],
+          [
+            8.4059798,
+            46.8060545
+          ],
+          [
+            8.4060548,
+            46.8058733
+          ],
+          [
+            8.4061172,
+            46.8057177
+          ],
+          [
+            8.4063445,
+            46.8055297
+          ],
+          [
+            8.4066442,
+            46.8054186
+          ],
+          [
+            8.4069139,
+            46.8054442
+          ],
+          [
+            8.4070962,
+            46.8056408
+          ],
+          [
+            8.4072086,
+            46.8059673
+          ],
+          [
+            8.4071187,
+            46.8060989
+          ],
+          [
+            8.4069064,
+            46.8061571
+          ],
+          [
+            8.4064718,
+            46.8061964
+          ],
+          [
+            8.4061871,
+            46.8062203
+          ],
+          [
+            8.4060473,
+            46.8063229
+          ],
+          [
+            8.4060398,
+            46.8064767
+          ],
+          [
+            8.4062246,
+            46.8066853
+          ],
+          [
+            8.4063645,
+            46.8069434
+          ],
+          [
+            8.4061672,
+            46.8076015
+          ],
+          [
+            8.4062071,
+            46.8078596
+          ],
+          [
+            8.4064743,
+            46.8081758
+          ],
+          [
+            8.4066392,
+            46.8085878
+          ],
+          [
+            8.4064768,
+            46.808769
+          ],
+          [
+            8.4049484,
+            46.8096048
+          ],
+          [
+            8.4041492,
+            46.8099244
+          ],
+          [
+            8.4038196,
+            46.810092
+          ],
+          [
+            8.4036897,
+            46.8103859
+          ],
+          [
+            8.4036847,
+            46.8106355
+          ],
+          [
+            8.4037871,
+            46.810815
+          ],
+          [
+            8.4042941,
+            46.8110355
+          ],
+          [
+            8.4046787,
+            46.8111637
+          ],
+          [
+            8.4049484,
+            46.811138
+          ],
+          [
+            8.405363,
+            46.810962
+          ],
+          [
+            8.4056677,
+            46.8109534
+          ],
+          [
+            8.4060698,
+            46.8109962
+          ],
+          [
+            8.4065243,
+            46.8109825
+          ],
+          [
+            8.4067241,
+            46.8110218
+          ],
+          [
+            8.4068315,
+            46.8111722
+          ],
+          [
+            8.4066741,
+            46.8112542
+          ],
+          [
+            8.4065193,
+            46.8111842
+          ],
+          [
+            8.406277,
+            46.811085
+          ],
+          [
+            8.4060673,
+            46.8111021
+          ],
+          [
+            8.4058425,
+            46.8111978
+          ],
+          [
+            8.4052356,
+            46.8116884
+          ],
+          [
+            8.4048535,
+            46.8118901
+          ],
+          [
+            8.4044564,
+            46.8119465
+          ],
+          [
+            8.4041867,
+            46.8118935
+          ],
+          [
+            8.4038471,
+            46.811779
+          ],
+          [
+            8.4035349,
+            46.8116149
+          ],
+          [
+            8.4031128,
+            46.8111978
+          ],
+          [
+            8.4028606,
+            46.8110201
+          ],
+          [
+            8.4026508,
+            46.8109927
+          ],
+          [
+            8.4024335,
+            46.8109996
+          ],
+          [
+            8.4015594,
+            46.8110816
+          ],
+          [
+            8.4013471,
+            46.8111534
+          ],
+          [
+            8.4011074,
+            46.8113636
+          ],
+          [
+            8.4008626,
+            46.8117038
+          ],
+          [
+            8.4006728,
+            46.8118285
+          ],
+          [
+            8.4003282,
+            46.8118644
+          ],
+          [
+            8.3991519,
+            46.8119414
+          ],
+          [
+            8.3987324,
+            46.8118627
+          ],
+          [
+            8.3985101,
+            46.8116286
+          ],
+          [
+            8.3983353,
+            46.8110491
+          ],
+          [
+            8.3983402,
+            46.8109344
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "advanced",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911485,
+        "osmUrl": "https://www.openstreetmap.org/way/903911485"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4011587,
+            46.8084871
+          ],
+          [
+            8.4012373,
+            46.8085925
+          ],
+          [
+            8.4011998,
+            46.8088237
+          ],
+          [
+            8.40101,
+            46.8094903
+          ],
+          [
+            8.4006504,
+            46.8100031
+          ],
+          [
+            8.4004855,
+            46.8102458
+          ],
+          [
+            8.4005355,
+            46.8104646
+          ],
+          [
+            8.4006054,
+            46.8106082
+          ],
+          [
+            8.4008052,
+            46.8106697
+          ],
+          [
+            8.4011798,
+            46.8106697
+          ],
+          [
+            8.4016393,
+            46.8106492
+          ],
+          [
+            8.4022387,
+            46.8106731
+          ],
+          [
+            8.402933,
+            46.810574
+          ],
+          [
+            8.4033476,
+            46.8106389
+          ],
+          [
+            8.4035823,
+            46.8108645
+          ],
+          [
+            8.4040419,
+            46.8111483
+          ],
+          [
+            8.4047611,
+            46.8113465
+          ],
+          [
+            8.4050258,
+            46.8114115
+          ],
+          [
+            8.4050458,
+            46.8115414
+          ],
+          [
+            8.404906,
+            46.8117123
+          ],
+          [
+            8.4045913,
+            46.8116952
+          ],
+          [
+            8.4041567,
+            46.8114833
+          ],
+          [
+            8.4034475,
+            46.8111893
+          ],
+          [
+            8.4029879,
+            46.8109261
+          ],
+          [
+            8.4025184,
+            46.8108714
+          ],
+          [
+            8.4016793,
+            46.8108406
+          ],
+          [
+            8.4008801,
+            46.8109124
+          ],
+          [
+            8.4004506,
+            46.8110696
+          ],
+          [
+            8.3998612,
+            46.8111893
+          ],
+          [
+            8.3992868,
+            46.8112166
+          ],
+          [
+            8.3988023,
+            46.8111893
+          ],
+          [
+            8.3984127,
+            46.8110218
+          ],
+          [
+            8.3983378,
+            46.8108372
+          ],
+          [
+            8.3983378,
+            46.8105654
+          ],
+          [
+            8.3983677,
+            46.8101945
+          ],
+          [
+            8.3983827,
+            46.8098424
+          ],
+          [
+            8.3986424,
+            46.8093826
+          ],
+          [
+            8.3992243,
+            46.8087724
+          ],
+          [
+            8.3997363,
+            46.8084972
+          ],
+          [
+            8.4001459,
+            46.8083502
+          ],
+          [
+            8.4001759,
+            46.8081673
+          ],
+          [
+            8.3998637,
+            46.8080527
+          ],
+          [
+            8.3993018,
+            46.8079792
+          ],
+          [
+            8.3985775,
+            46.8079143
+          ],
+          [
+            8.3982454,
+            46.8077451
+          ],
+          [
+            8.3980381,
+            46.8076869
+          ],
+          [
+            8.3978108,
+            46.8077382
+          ],
+          [
+            8.397586,
+            46.8078374
+          ],
+          [
+            8.3972564,
+            46.807822
+          ],
+          [
+            8.3969367,
+            46.8077228
+          ],
+          [
+            8.3967569,
+            46.8077006
+          ],
+          [
+            8.3965072,
+            46.8077246
+          ],
+          [
+            8.396175,
+            46.8079023
+          ],
+          [
+            8.3957804,
+            46.8080066
+          ],
+          [
+            8.3953908,
+            46.8080681
+          ],
+          [
+            8.3950562,
+            46.8080579
+          ],
+          [
+            8.3949013,
+            46.8079963
+          ],
+          [
+            8.3948707,
+            46.8078663
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "advanced",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911486,
+        "osmUrl": "https://www.openstreetmap.org/way/903911486"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4049643,
+            46.8170811
+          ],
+          [
+            8.4050242,
+            46.8167686
+          ],
+          [
+            8.4052993,
+            46.8164267
+          ],
+          [
+            8.4055973,
+            46.816251
+          ],
+          [
+            8.4059732,
+            46.8161694
+          ],
+          [
+            8.4062987,
+            46.8161224
+          ],
+          [
+            8.4063851,
+            46.8160495
+          ],
+          [
+            8.4063307,
+            46.8159781
+          ],
+          [
+            8.4061336,
+            46.8160189
+          ],
+          [
+            8.4059319,
+            46.8160691
+          ],
+          [
+            8.4056752,
+            46.8160691
+          ],
+          [
+            8.4054827,
+            46.816044
+          ],
+          [
+            8.4054277,
+            46.8159436
+          ],
+          [
+            8.405501,
+            46.8158463
+          ],
+          [
+            8.4055331,
+            46.8157051
+          ],
+          [
+            8.4054781,
+            46.8155483
+          ],
+          [
+            8.4052855,
+            46.8154698
+          ],
+          [
+            8.4051664,
+            46.8154918
+          ],
+          [
+            8.4051893,
+            46.8156267
+          ],
+          [
+            8.4052718,
+            46.8157334
+          ],
+          [
+            8.4051709,
+            46.815771
+          ],
+          [
+            8.4049692,
+            46.8156957
+          ],
+          [
+            8.4048271,
+            46.8156047
+          ],
+          [
+            8.4046942,
+            46.8156236
+          ],
+          [
+            8.4045796,
+            46.8157773
+          ],
+          [
+            8.4045016,
+            46.8160063
+          ],
+          [
+            8.4045612,
+            46.8162839
+          ],
+          [
+            8.4046713,
+            46.8169443
+          ],
+          [
+            8.4048409,
+            46.817098
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "skating",
+        "difficulty": "advanced",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911487,
+        "osmUrl": "https://www.openstreetmap.org/way/903911487"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4057056,
+            46.8170618
+          ],
+          [
+            8.405391,
+            46.8170227
+          ],
+          [
+            8.4049643,
+            46.8170811
+          ],
+          [
+            8.4048409,
+            46.817098
+          ],
+          [
+            8.4042495,
+            46.8170384
+          ],
+          [
+            8.4038461,
+            46.8169977
+          ],
+          [
+            8.4034289,
+            46.8171075
+          ],
+          [
+            8.4030851,
+            46.817302
+          ],
+          [
+            8.402833,
+            46.8174055
+          ],
+          [
+            8.4025579,
+            46.8173333
+          ],
+          [
+            8.4025258,
+            46.8170729
+          ],
+          [
+            8.4026771,
+            46.8166871
+          ],
+          [
+            8.4028376,
+            46.8163012
+          ],
+          [
+            8.4027963,
+            46.8160816
+          ],
+          [
+            8.4026267,
+            46.8159561
+          ],
+          [
+            8.4023791,
+            46.8158777
+          ],
+          [
+            8.4023562,
+            46.8157083
+          ],
+          [
+            8.4024387,
+            46.8156769
+          ],
+          [
+            8.4026771,
+            46.8157146
+          ],
+          [
+            8.4028605,
+            46.8157773
+          ],
+          [
+            8.4029568,
+            46.8159122
+          ],
+          [
+            8.4030209,
+            46.8161067
+          ],
+          [
+            8.402998,
+            46.8164424
+          ],
+          [
+            8.4028421,
+            46.8167686
+          ],
+          [
+            8.4028421,
+            46.8170071
+          ],
+          [
+            8.4029888,
+            46.8170604
+          ],
+          [
+            8.4031951,
+            46.8169475
+          ],
+          [
+            8.4032456,
+            46.8166275
+          ],
+          [
+            8.4032914,
+            46.816113
+          ],
+          [
+            8.403385,
+            46.8160228
+          ],
+          [
+            8.4036031,
+            46.8159812
+          ],
+          [
+            8.4037896,
+            46.8160502
+          ],
+          [
+            8.4038583,
+            46.8162479
+          ],
+          [
+            8.4037957,
+            46.8164894
+          ],
+          [
+            8.4036811,
+            46.8167404
+          ],
+          [
+            8.4037624,
+            46.8169435
+          ],
+          [
+            8.4039309,
+            46.8169773
+          ],
+          [
+            8.4040845,
+            46.8169694
+          ],
+          [
+            8.4042151,
+            46.8168847
+          ],
+          [
+            8.4042243,
+            46.8166667
+          ],
+          [
+            8.4041617,
+            46.8164655
+          ],
+          [
+            8.4042084,
+            46.8162936
+          ],
+          [
+            8.4043481,
+            46.8162573
+          ],
+          [
+            8.4045612,
+            46.8162839
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911488,
+        "osmUrl": "https://www.openstreetmap.org/way/903911488"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4263529,
+            46.8120797
+          ],
+          [
+            8.4266295,
+            46.8121415
+          ],
+          [
+            8.4267988,
+            46.8120334
+          ],
+          [
+            8.4269116,
+            46.8116896
+          ],
+          [
+            8.427081,
+            46.8112841
+          ],
+          [
+            8.4273744,
+            46.8110717
+          ],
+          [
+            8.4276284,
+            46.811006
+          ],
+          [
+            8.4279049,
+            46.8110833
+          ],
+          [
+            8.428108,
+            46.8112686
+          ],
+          [
+            8.4283959,
+            46.8114425
+          ],
+          [
+            8.4287006,
+            46.811454
+          ],
+          [
+            8.4290223,
+            46.8112648
+          ],
+          [
+            8.4297277,
+            46.8111296
+          ],
+          [
+            8.429897,
+            46.8110562
+          ],
+          [
+            8.4300889,
+            46.8106623
+          ],
+          [
+            8.4308338,
+            46.8103571
+          ],
+          [
+            8.4319286,
+            46.8101138
+          ],
+          [
+            8.4326792,
+            46.8100211
+          ],
+          [
+            8.4337627,
+            46.8100443
+          ],
+          [
+            8.4340562,
+            46.8099709
+          ],
+          [
+            8.4343383,
+            46.8097662
+          ],
+          [
+            8.4346318,
+            46.8094456
+          ],
+          [
+            8.4349817,
+            46.8093683
+          ],
+          [
+            8.4353654,
+            46.809434
+          ],
+          [
+            8.4358282,
+            46.8096039
+          ],
+          [
+            8.4364038,
+            46.8096928
+          ],
+          [
+            8.4367989,
+            46.809658
+          ],
+          [
+            8.4370528,
+            46.8093683
+          ],
+          [
+            8.4372729,
+            46.8090709
+          ],
+          [
+            8.4375551,
+            46.8088701
+          ],
+          [
+            8.4380743,
+            46.8089821
+          ],
+          [
+            8.4383847,
+            46.809013
+          ],
+          [
+            8.4385878,
+            46.8089164
+          ],
+          [
+            8.4389038,
+            46.8084027
+          ],
+          [
+            8.4391747,
+            46.8081594
+          ],
+          [
+            8.4396149,
+            46.8079971
+          ],
+          [
+            8.4397786,
+            46.8080473
+          ],
+          [
+            8.4397616,
+            46.8081594
+          ],
+          [
+            8.4396093,
+            46.8081941
+          ],
+          [
+            8.4391747,
+            46.8081594
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911489,
+        "osmUrl": "https://www.openstreetmap.org/way/903911489"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4252327,
+            46.8116085
+          ],
+          [
+            8.4263529,
+            46.8120797
+          ],
+          [
+            8.4266577,
+            46.8123248
+          ],
+          [
+            8.4268044,
+            46.8124428
+          ],
+          [
+            8.4273081,
+            46.8135495
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911490,
+        "osmUrl": "https://www.openstreetmap.org/way/903911490"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4271899,
+            46.8079614
+          ],
+          [
+            8.4273942,
+            46.8081246
+          ],
+          [
+            8.4276284,
+            46.8082366
+          ],
+          [
+            8.4280657,
+            46.8084993
+          ],
+          [
+            8.4282463,
+            46.8087078
+          ],
+          [
+            8.4283004,
+            46.809005
+          ],
+          [
+            8.42825,
+            46.8090931
+          ],
+          [
+            8.4280685,
+            46.8091559
+          ],
+          [
+            8.4277215,
+            46.8091849
+          ],
+          [
+            8.4273377,
+            46.8093857
+          ],
+          [
+            8.4271063,
+            46.8095402
+          ],
+          [
+            8.4269145,
+            46.8095653
+          ],
+          [
+            8.4267508,
+            46.8096619
+          ],
+          [
+            8.4266746,
+            46.80977
+          ],
+          [
+            8.4266464,
+            46.810052
+          ],
+          [
+            8.4265505,
+            46.8102915
+          ],
+          [
+            8.4262344,
+            46.8106584
+          ],
+          [
+            8.4258535,
+            46.8108728
+          ],
+          [
+            8.4254698,
+            46.8112706
+          ],
+          [
+            8.4252694,
+            46.8115564
+          ],
+          [
+            8.4252327,
+            46.8116085
+          ],
+          [
+            8.4248518,
+            46.8117456
+          ],
+          [
+            8.4243411,
+            46.8120121
+          ],
+          [
+            8.4242593,
+            46.8121184
+          ],
+          [
+            8.424279,
+            46.8122246
+          ],
+          [
+            8.4244342,
+            46.8123153
+          ],
+          [
+            8.4248038,
+            46.8123675
+          ],
+          [
+            8.4249901,
+            46.8124312
+          ],
+          [
+            8.4251255,
+            46.8125258
+          ],
+          [
+            8.4251283,
+            46.8126919
+          ],
+          [
+            8.4249534,
+            46.8128812
+          ],
+          [
+            8.4246853,
+            46.8129796
+          ],
+          [
+            8.4233309,
+            46.813306
+          ],
+          [
+            8.4229048,
+            46.8133639
+          ],
+          [
+            8.4225437,
+            46.8133446
+          ],
+          [
+            8.4222897,
+            46.8132809
+          ],
+          [
+            8.4220978,
+            46.8132056
+          ],
+          [
+            8.4219314,
+            46.8130434
+          ],
+          [
+            8.4218665,
+            46.8128676
+          ],
+          [
+            8.4219003,
+            46.8127093
+          ],
+          [
+            8.4221373,
+            46.812549
+          ],
+          [
+            8.4224957,
+            46.8123752
+          ],
+          [
+            8.422586,
+            46.8122941
+          ],
+          [
+            8.4226001,
+            46.8122033
+          ],
+          [
+            8.4225042,
+            46.8120971
+          ],
+          [
+            8.4223715,
+            46.812072
+          ],
+          [
+            8.4222022,
+            46.8120913
+          ],
+          [
+            8.4217141,
+            46.8121995
+          ],
+          [
+            8.4213219,
+            46.8124042
+          ],
+          [
+            8.4209607,
+            46.812661
+          ],
+          [
+            8.4202355,
+            46.8132848
+          ],
+          [
+            8.4198377,
+            46.8136304
+          ],
+          [
+            8.4194821,
+            46.8137347
+          ],
+          [
+            8.4182067,
+            46.8138255
+          ],
+          [
+            8.417902,
+            46.8138969
+          ],
+          [
+            8.4176001,
+            46.8140514
+          ],
+          [
+            8.4174787,
+            46.8143044
+          ],
+          [
+            8.4175126,
+            46.8146404
+          ],
+          [
+            8.4176988,
+            46.8149667
+          ],
+          [
+            8.4178794,
+            46.8153162
+          ],
+          [
+            8.4178343,
+            46.815546
+          ],
+          [
+            8.4175634,
+            46.8156715
+          ],
+          [
+            8.4167451,
+            46.8158801
+          ],
+          [
+            8.4157434,
+            46.8164034
+          ],
+          [
+            8.4153117,
+            46.8167819
+          ],
+          [
+            8.4151142,
+            46.8172183
+          ],
+          [
+            8.4149138,
+            46.8173689
+          ],
+          [
+            8.4146288,
+            46.817365
+          ],
+          [
+            8.4143382,
+            46.8171932
+          ],
+          [
+            8.4140899,
+            46.816946
+          ],
+          [
+            8.414056,
+            46.8168301
+          ],
+          [
+            8.414135,
+            46.8166332
+          ],
+          [
+            8.415591,
+            46.8155171
+          ],
+          [
+            8.4158478,
+            46.8154186
+          ],
+          [
+            8.4160735,
+            46.8154147
+          ],
+          [
+            8.4161949,
+            46.8154572
+          ],
+          [
+            8.4163077,
+            46.8155673
+          ],
+          [
+            8.4164432,
+            46.8157295
+          ],
+          [
+            8.4165645,
+            46.8158202
+          ],
+          [
+            8.4166999,
+            46.8158318
+          ],
+          [
+            8.4169906,
+            46.8157044
+          ],
+          [
+            8.4173659,
+            46.8154997
+          ],
+          [
+            8.4175408,
+            46.8153085
+          ],
+          [
+            8.4174957,
+            46.8151251
+          ],
+          [
+            8.4173405,
+            46.8149455
+          ],
+          [
+            8.4170583,
+            46.8147504
+          ],
+          [
+            8.4169821,
+            46.8146307
+          ],
+          [
+            8.4170527,
+            46.8145264
+          ],
+          [
+            8.4171683,
+            46.8144144
+          ],
+          [
+            8.4176001,
+            46.8140514
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911491,
+        "osmUrl": "https://www.openstreetmap.org/way/903911491"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4357335,
+            46.8052331
+          ],
+          [
+            8.4355912,
+            46.8050963
+          ],
+          [
+            8.4355122,
+            46.8048992
+          ],
+          [
+            8.4354162,
+            46.8047563
+          ],
+          [
+            8.4347898,
+            46.8046057
+          ],
+          [
+            8.4344061,
+            46.8046385
+          ],
+          [
+            8.4340422,
+            46.8046909
+          ],
+          [
+            8.4338135,
+            46.8049012
+          ],
+          [
+            8.4333564,
+            46.8052797
+          ],
+          [
+            8.432936,
+            46.8054709
+          ],
+          [
+            8.4320274,
+            46.8057722
+          ],
+          [
+            8.4313812,
+            46.8059461
+          ],
+          [
+            8.4312232,
+            46.806031
+          ],
+          [
+            8.4312147,
+            46.8061315
+          ],
+          [
+            8.4312712,
+            46.8062358
+          ],
+          [
+            8.4313953,
+            46.8063111
+          ],
+          [
+            8.4316662,
+            46.8063652
+          ],
+          [
+            8.4320161,
+            46.8064501
+          ],
+          [
+            8.4324196,
+            46.8066182
+          ],
+          [
+            8.4326877,
+            46.806848
+          ],
+          [
+            8.4329049,
+            46.807016
+          ],
+          [
+            8.4331956,
+            46.8071976
+          ],
+          [
+            8.4334439,
+            46.807269
+          ],
+          [
+            8.4337289,
+            46.8072632
+          ],
+          [
+            8.4338756,
+            46.8071358
+          ],
+          [
+            8.4339377,
+            46.8069156
+          ],
+          [
+            8.434107,
+            46.8064868
+          ],
+          [
+            8.4342791,
+            46.8063729
+          ],
+          [
+            8.4346544,
+            46.8063285
+          ],
+          [
+            8.4348604,
+            46.8062203
+          ],
+          [
+            8.4350466,
+            46.8061179
+          ],
+          [
+            8.4353372,
+            46.8057645
+          ],
+          [
+            8.435563,
+            46.8056757
+          ],
+          [
+            8.4359693,
+            46.8056776
+          ],
+          [
+            8.4361809,
+            46.8057201
+          ],
+          [
+            8.43648,
+            46.8058958
+          ],
+          [
+            8.436765,
+            46.8060967
+          ],
+          [
+            8.4370359,
+            46.8061643
+          ],
+          [
+            8.4373011,
+            46.8061527
+          ],
+          [
+            8.4377865,
+            46.8059982
+          ],
+          [
+            8.4386442,
+            46.8056448
+          ],
+          [
+            8.438901,
+            46.8055926
+          ],
+          [
+            8.4390816,
+            46.8056274
+          ],
+          [
+            8.4392001,
+            46.8057143
+          ],
+          [
+            8.4392368,
+            46.8058302
+          ],
+          [
+            8.4391973,
+            46.8059383
+          ],
+          [
+            8.4387994,
+            46.806284
+          ],
+          [
+            8.4385906,
+            46.8063323
+          ],
+          [
+            8.4382238,
+            46.8063883
+          ],
+          [
+            8.4378006,
+            46.8064907
+          ],
+          [
+            8.4374902,
+            46.8066433
+          ],
+          [
+            8.4370641,
+            46.806736
+          ],
+          [
+            8.4366296,
+            46.8067263
+          ],
+          [
+            8.4361781,
+            46.8067785
+          ],
+          [
+            8.4360003,
+            46.8068422
+          ],
+          [
+            8.4356956,
+            46.8071049
+          ],
+          [
+            8.4353429,
+            46.807271
+          ],
+          [
+            8.4351568,
+            46.807315
+          ],
+          [
+            8.4349068,
+            46.8073742
+          ],
+          [
+            8.4347098,
+            46.8073952
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911492,
+        "osmUrl": "https://www.openstreetmap.org/way/903911492"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4433032,
+            46.8047632
+          ],
+          [
+            8.4433426,
+            46.8048212
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911494,
+        "osmUrl": "https://www.openstreetmap.org/way/903911494"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.445671,
+            46.8023615
+          ],
+          [
+            8.4456082,
+            46.802512
+          ],
+          [
+            8.4453599,
+            46.8027978
+          ],
+          [
+            8.444756,
+            46.8030489
+          ],
+          [
+            8.443712,
+            46.8034739
+          ],
+          [
+            8.4433339,
+            46.8038138
+          ],
+          [
+            8.4431025,
+            46.8040649
+          ],
+          [
+            8.4428655,
+            46.8041267
+          ],
+          [
+            8.4427283,
+            46.8042627
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911496,
+        "osmUrl": "https://www.openstreetmap.org/way/903911496"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4406301,
+            46.8026385
+          ],
+          [
+            8.4405856,
+            46.8028326
+          ],
+          [
+            8.4406251,
+            46.8032498
+          ],
+          [
+            8.4406984,
+            46.8036709
+          ],
+          [
+            8.4409242,
+            46.8038254
+          ],
+          [
+            8.441212,
+            46.8038447
+          ],
+          [
+            8.4421996,
+            46.8032305
+          ],
+          [
+            8.4425438,
+            46.8027824
+          ],
+          [
+            8.4430146,
+            46.8026887
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911497,
+        "osmUrl": "https://www.openstreetmap.org/way/903911497"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4432863,
+            46.8007252
+          ],
+          [
+            8.4425822,
+            46.8009443
+          ],
+          [
+            8.4423327,
+            46.8010957
+          ],
+          [
+            8.4419088,
+            46.8013171
+          ],
+          [
+            8.441583,
+            46.8014155
+          ],
+          [
+            8.4414246,
+            46.8015033
+          ],
+          [
+            8.4413879,
+            46.8016327
+          ],
+          [
+            8.4413315,
+            46.8017331
+          ],
+          [
+            8.4412638,
+            46.8018644
+          ],
+          [
+            8.4410269,
+            46.8021366
+          ],
+          [
+            8.4409037,
+            46.8024474
+          ],
+          [
+            8.4407984,
+            46.8025402
+          ],
+          [
+            8.4406301,
+            46.8026385
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Professorenweg",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911499,
+        "osmUrl": "https://www.openstreetmap.org/way/903911499"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4432863,
+            46.8007252
+          ],
+          [
+            8.4436725,
+            46.8007736
+          ],
+          [
+            8.4443384,
+            46.8006345
+          ],
+          [
+            8.4450438,
+            46.8004105
+          ],
+          [
+            8.445484,
+            46.8004955
+          ],
+          [
+            8.4461838,
+            46.8008238
+          ],
+          [
+            8.4465055,
+            46.8009088
+          ],
+          [
+            8.4466861,
+            46.8008856
+          ],
+          [
+            8.4468824,
+            46.8008293
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911500,
+        "osmUrl": "https://www.openstreetmap.org/way/903911500"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4482521,
+            46.8019576
+          ],
+          [
+            8.4482944,
+            46.8017239
+          ],
+          [
+            8.4485879,
+            46.8014844
+          ],
+          [
+            8.4489914,
+            46.8012932
+          ],
+          [
+            8.4493977,
+            46.8010865
+          ],
+          [
+            8.4497758,
+            46.8010498
+          ],
+          [
+            8.4501963,
+            46.8010672
+          ],
+          [
+            8.4505857,
+            46.8011174
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911503,
+        "osmUrl": "https://www.openstreetmap.org/way/903911503"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4496361,
+            46.8005379
+          ],
+          [
+            8.4495525,
+            46.8005293
+          ],
+          [
+            8.4493893,
+            46.8005631
+          ],
+          [
+            8.4492197,
+            46.8007416
+          ],
+          [
+            8.449014,
+            46.8008316
+          ],
+          [
+            8.4487995,
+            46.8008045
+          ],
+          [
+            8.448593,
+            46.8008609
+          ],
+          [
+            8.4483075,
+            46.8010005
+          ],
+          [
+            8.4480484,
+            46.801069
+          ],
+          [
+            8.4477489,
+            46.8011282
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Professorenweg",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911504,
+        "osmUrl": "https://www.openstreetmap.org/way/903911504"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4515462,
+            46.8010963
+          ],
+          [
+            8.4511754,
+            46.8012449
+          ],
+          [
+            8.4507916,
+            46.8014651
+          ],
+          [
+            8.4506167,
+            46.8016312
+          ],
+          [
+            8.450532,
+            46.8018224
+          ],
+          [
+            8.4503599,
+            46.8019963
+          ],
+          [
+            8.449979,
+            46.8021624
+          ],
+          [
+            8.4496122,
+            46.8022107
+          ],
+          [
+            8.4494739,
+            46.8022416
+          ],
+          [
+            8.4493751,
+            46.8023246
+          ],
+          [
+            8.4494288,
+            46.802456
+          ],
+          [
+            8.4496658,
+            46.8026066
+          ],
+          [
+            8.4497279,
+            46.8027206
+          ],
+          [
+            8.4496489,
+            46.8028886
+          ],
+          [
+            8.4492736,
+            46.8031358
+          ],
+          [
+            8.4491297,
+            46.8033753
+          ],
+          [
+            8.4490111,
+            46.8036303
+          ],
+          [
+            8.4488814,
+            46.8037674
+          ],
+          [
+            8.4486979,
+            46.8037925
+          ],
+          [
+            8.4485089,
+            46.8036921
+          ],
+          [
+            8.448444,
+            46.803526
+          ],
+          [
+            8.4486048,
+            46.8033386
+          ],
+          [
+            8.4488672,
+            46.803244
+          ],
+          [
+            8.4490027,
+            46.8030914
+          ],
+          [
+            8.4491127,
+            46.8028017
+          ],
+          [
+            8.4492961,
+            46.8025854
+          ],
+          [
+            8.4492905,
+            46.8023266
+          ],
+          [
+            8.4493074,
+            46.8022319
+          ],
+          [
+            8.449457,
+            46.802116
+          ],
+          [
+            8.4496235,
+            46.8020813
+          ],
+          [
+            8.4497533,
+            46.8019557
+          ],
+          [
+            8.4500411,
+            46.801637
+          ],
+          [
+            8.4504389,
+            46.8014014
+          ],
+          [
+            8.4506393,
+            46.8012971
+          ],
+          [
+            8.450696,
+            46.8011855
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911505,
+        "osmUrl": "https://www.openstreetmap.org/way/903911505"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4556421,
+            46.7988787
+          ],
+          [
+            8.4557663,
+            46.7989251
+          ],
+          [
+            8.455865,
+            46.7990584
+          ],
+          [
+            8.4558509,
+            46.7992728
+          ],
+          [
+            8.4556534,
+            46.7996378
+          ],
+          [
+            8.4554474,
+            46.7998368
+          ],
+          [
+            8.4554145,
+            46.7998912
+          ],
+          [
+            8.4550969,
+            46.8001091
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911508,
+        "osmUrl": "https://www.openstreetmap.org/way/903911508"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4505857,
+            46.8011174
+          ],
+          [
+            8.45047,
+            46.801158
+          ],
+          [
+            8.4501793,
+            46.8012661
+          ],
+          [
+            8.4496827,
+            46.8013338
+          ],
+          [
+            8.4488475,
+            46.8015037
+          ],
+          [
+            8.4484496,
+            46.8017432
+          ],
+          [
+            8.4482521,
+            46.8019576
+          ],
+          [
+            8.4480094,
+            46.8022744
+          ],
+          [
+            8.447194,
+            46.8028229
+          ],
+          [
+            8.4471065,
+            46.8030296
+          ],
+          [
+            8.4468243,
+            46.8032015
+          ],
+          [
+            8.4466099,
+            46.8033406
+          ],
+          [
+            8.4463277,
+            46.8035685
+          ],
+          [
+            8.4462741,
+            46.8036882
+          ],
+          [
+            8.4462826,
+            46.8037771
+          ],
+          [
+            8.4463785,
+            46.8038717
+          ],
+          [
+            8.4466184,
+            46.8039528
+          ],
+          [
+            8.4468864,
+            46.8040359
+          ],
+          [
+            8.4469682,
+            46.8040958
+          ],
+          [
+            8.447019,
+            46.8041943
+          ],
+          [
+            8.4469344,
+            46.8042947
+          ],
+          [
+            8.4468243,
+            46.804372
+          ],
+          [
+            8.4466945,
+            46.8044087
+          ],
+          [
+            8.4463193,
+            46.8043797
+          ],
+          [
+            8.4460568,
+            46.8043874
+          ],
+          [
+            8.4458339,
+            46.8045033
+          ],
+          [
+            8.4456364,
+            46.8047138
+          ],
+          [
+            8.4454361,
+            46.8048297
+          ],
+          [
+            8.445199,
+            46.8048452
+          ],
+          [
+            8.4448717,
+            46.8047409
+          ],
+          [
+            8.4444541,
+            46.8044705
+          ],
+          [
+            8.4442905,
+            46.8044299
+          ],
+          [
+            8.444028,
+            46.8045188
+          ],
+          [
+            8.4438362,
+            46.8046308
+          ],
+          [
+            8.4437157,
+            46.8046924
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911509,
+        "osmUrl": "https://www.openstreetmap.org/way/903911509"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4581717,
+            46.798637
+          ],
+          [
+            8.4582855,
+            46.7987177
+          ],
+          [
+            8.4585262,
+            46.7987721
+          ],
+          [
+            8.4589267,
+            46.7988005
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Klettersteig Fürenwand Zustieg",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911510,
+        "osmUrl": "https://www.openstreetmap.org/way/903911510"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4589267,
+            46.7988005
+          ],
+          [
+            8.4590789,
+            46.798871
+          ],
+          [
+            8.4590479,
+            46.7989811
+          ],
+          [
+            8.458746,
+            46.7991086
+          ],
+          [
+            8.4584187,
+            46.7991646
+          ],
+          [
+            8.4580744,
+            46.7991743
+          ],
+          [
+            8.4578035,
+            46.7991646
+          ],
+          [
+            8.457604,
+            46.7991361
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911512,
+        "osmUrl": "https://www.openstreetmap.org/way/903911512"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4579579,
+            46.7984436
+          ],
+          [
+            8.4581717,
+            46.798637
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911513,
+        "osmUrl": "https://www.openstreetmap.org/way/903911513"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4579579,
+            46.7984436
+          ],
+          [
+            8.4579948,
+            46.7983613
+          ],
+          [
+            8.4581283,
+            46.7981194
+          ],
+          [
+            8.4582067,
+            46.7979725
+          ],
+          [
+            8.4582505,
+            46.7978827
+          ],
+          [
+            8.4582751,
+            46.7978057
+          ],
+          [
+            8.4583158,
+            46.7976828
+          ],
+          [
+            8.4583451,
+            46.7976179
+          ],
+          [
+            8.4583845,
+            46.7975598
+          ],
+          [
+            8.4584441,
+            46.797486
+          ],
+          [
+            8.4585441,
+            46.7973774
+          ],
+          [
+            8.4586212,
+            46.7973221
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911514,
+        "osmUrl": "https://www.openstreetmap.org/way/903911514"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4586212,
+            46.7973221
+          ],
+          [
+            8.4587798,
+            46.7973121
+          ],
+          [
+            8.4588955,
+            46.7973585
+          ],
+          [
+            8.4589125,
+            46.7974203
+          ],
+          [
+            8.4589068,
+            46.797542
+          ],
+          [
+            8.4588984,
+            46.7976966
+          ],
+          [
+            8.4587234,
+            46.7978704
+          ],
+          [
+            8.4584554,
+            46.7980848
+          ],
+          [
+            8.45843,
+            46.7982142
+          ],
+          [
+            8.4585174,
+            46.798249
+          ],
+          [
+            8.4586529,
+            46.7982432
+          ],
+          [
+            8.4587629,
+            46.7981659
+          ],
+          [
+            8.4589153,
+            46.797996
+          ],
+          [
+            8.4592003,
+            46.7979129
+          ],
+          [
+            8.459584,
+            46.7978318
+          ],
+          [
+            8.4598323,
+            46.7977429
+          ],
+          [
+            8.4601032,
+            46.7975594
+          ],
+          [
+            8.4601738,
+            46.7974512
+          ],
+          [
+            8.4600524,
+            46.7973064
+          ],
+          [
+            8.4601314,
+            46.7971557
+          ],
+          [
+            8.4603177,
+            46.7970359
+          ],
+          [
+            8.4607579,
+            46.7969702
+          ],
+          [
+            8.4611247,
+            46.7967153
+          ],
+          [
+            8.461198,
+            46.7965202
+          ],
+          [
+            8.4611557,
+            46.79641
+          ],
+          [
+            8.4609526,
+            46.7962748
+          ],
+          [
+            8.4607014,
+            46.7960372
+          ],
+          [
+            8.4604193,
+            46.7959233
+          ],
+          [
+            8.4601625,
+            46.7959271
+          ],
+          [
+            8.4598718,
+            46.7960565
+          ],
+          [
+            8.4598239,
+            46.7961918
+          ],
+          [
+            8.4599621,
+            46.7964274
+          ],
+          [
+            8.4600835,
+            46.7967867
+          ],
+          [
+            8.4600242,
+            46.7969587
+          ],
+          [
+            8.459869,
+            46.7970842
+          ],
+          [
+            8.4594881,
+            46.7972156
+          ],
+          [
+            8.4594824,
+            46.7973546
+          ],
+          [
+            8.4596376,
+            46.7975304
+          ],
+          [
+            8.4595897,
+            46.7976656
+          ],
+          [
+            8.4594317,
+            46.7977526
+          ],
+          [
+            8.4592962,
+            46.7977758
+          ],
+          [
+            8.4591185,
+            46.7977004
+          ],
+          [
+            8.458983,
+            46.7975575
+          ],
+          [
+            8.4590423,
+            46.7972851
+          ],
+          [
+            8.4590197,
+            46.7970108
+          ],
+          [
+            8.4589407,
+            46.7968118
+          ],
+          [
+            8.4587178,
+            46.7966786
+          ],
+          [
+            8.4585428,
+            46.7966264
+          ],
+          [
+            8.4583143,
+            46.7966496
+          ],
+          [
+            8.4581224,
+            46.7967307
+          ],
+          [
+            8.4577132,
+            46.7969973
+          ],
+          [
+            8.4576709,
+            46.7970939
+          ],
+          [
+            8.4577584,
+            46.7972059
+          ],
+          [
+            8.4578854,
+            46.797372
+          ],
+          [
+            8.457654,
+            46.7979766
+          ],
+          [
+            8.4574254,
+            46.7986276
+          ],
+          [
+            8.4572477,
+            46.7988633
+          ],
+          [
+            8.456957,
+            46.7988285
+          ],
+          [
+            8.4565789,
+            46.7987474
+          ],
+          [
+            8.4556421,
+            46.7988787
+          ],
+          [
+            8.455343,
+            46.7990371
+          ],
+          [
+            8.4551568,
+            46.7993867
+          ],
+          [
+            8.4550383,
+            46.799549
+          ],
+          [
+            8.4537036,
+            46.8001999
+          ],
+          [
+            8.453492,
+            46.800169
+          ],
+          [
+            8.453334,
+            46.800057
+          ],
+          [
+            8.4533707,
+            46.7999566
+          ],
+          [
+            8.4534468,
+            46.7998465
+          ],
+          [
+            8.4536331,
+            46.7996977
+          ],
+          [
+            8.4550185,
+            46.799068
+          ],
+          [
+            8.4556816,
+            46.7986682
+          ],
+          [
+            8.4560851,
+            46.7983707
+          ],
+          [
+            8.4561557,
+            46.7982683
+          ],
+          [
+            8.4560992,
+            46.7981756
+          ],
+          [
+            8.455992,
+            46.7981621
+          ],
+          [
+            8.4558284,
+            46.7981679
+          ],
+          [
+            8.4556591,
+            46.7982374
+          ],
+          [
+            8.455422,
+            46.7983726
+          ],
+          [
+            8.4551765,
+            46.7986353
+          ],
+          [
+            8.4549423,
+            46.7988092
+          ],
+          [
+            8.4547223,
+            46.7989521
+          ],
+          [
+            8.4544796,
+            46.7990661
+          ],
+          [
+            8.4538616,
+            46.7991472
+          ],
+          [
+            8.4535647,
+            46.7992369
+          ],
+          [
+            8.4535766,
+            46.7994949
+          ],
+          [
+            8.4532634,
+            46.7998561
+          ],
+          [
+            8.453018,
+            46.8000976
+          ],
+          [
+            8.4523464,
+            46.8004317
+          ],
+          [
+            8.4519993,
+            46.800594
+          ],
+          [
+            8.4516494,
+            46.8007601
+          ],
+          [
+            8.4505857,
+            46.8011174
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911516,
+        "osmUrl": "https://www.openstreetmap.org/way/903911516"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4433426,
+            46.8048212
+          ],
+          [
+            8.4430066,
+            46.8050924
+          ],
+          [
+            8.4421601,
+            46.8054787
+          ],
+          [
+            8.4419819,
+            46.8055351
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911517,
+        "osmUrl": "https://www.openstreetmap.org/way/903911517"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4413841,
+            46.8057644
+          ],
+          [
+            8.4415449,
+            46.8057645
+          ],
+          [
+            8.4417143,
+            46.8058282
+          ],
+          [
+            8.4418497,
+            46.8060484
+          ],
+          [
+            8.4417143,
+            46.8062029
+          ],
+          [
+            8.4413869,
+            46.806369
+          ],
+          [
+            8.4410568,
+            46.8063594
+          ],
+          [
+            8.4406477,
+            46.80651
+          ],
+          [
+            8.4401651,
+            46.8066896
+          ],
+          [
+            8.4397814,
+            46.8068905
+          ],
+          [
+            8.4392791,
+            46.8070334
+          ],
+          [
+            8.4387797,
+            46.8073366
+          ],
+          [
+            8.4381984,
+            46.8075452
+          ],
+          [
+            8.437973,
+            46.8076519
+          ],
+          [
+            8.4377498,
+            46.8077576
+          ],
+          [
+            8.4372532,
+            46.8078755
+          ],
+          [
+            8.4368158,
+            46.8079508
+          ],
+          [
+            8.4364687,
+            46.8080821
+          ],
+          [
+            8.4361104,
+            46.8081343
+          ],
+          [
+            8.4352244,
+            46.8080589
+          ],
+          [
+            8.4349478,
+            46.8080319
+          ],
+          [
+            8.4345472,
+            46.8080686
+          ],
+          [
+            8.4340985,
+            46.808186
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911519,
+        "osmUrl": "https://www.openstreetmap.org/way/903911519"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4179843,
+            46.8113385
+          ],
+          [
+            8.418424,
+            46.8107665
+          ],
+          [
+            8.4193608,
+            46.8100327
+          ],
+          [
+            8.4205403,
+            46.8094726
+          ],
+          [
+            8.4210651,
+            46.80904
+          ],
+          [
+            8.4213586,
+            46.8090362
+          ],
+          [
+            8.4215448,
+            46.8091289
+          ],
+          [
+            8.4215014,
+            46.8092841
+          ],
+          [
+            8.4215761,
+            46.8094289
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911523,
+        "osmUrl": "https://www.openstreetmap.org/way/903911523"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4101464,
+            46.8167687
+          ],
+          [
+            8.4099843,
+            46.816975
+          ],
+          [
+            8.4100408,
+            46.8172395
+          ],
+          [
+            8.4101,
+            46.8175581
+          ],
+          [
+            8.4102072,
+            46.8177628
+          ],
+          [
+            8.4100887,
+            46.8178806
+          ],
+          [
+            8.409863,
+            46.8178497
+          ],
+          [
+            8.4097924,
+            46.8177126
+          ],
+          [
+            8.4097388,
+            46.8175504
+          ],
+          [
+            8.4095554,
+            46.8174461
+          ],
+          [
+            8.4093635,
+            46.8174133
+          ],
+          [
+            8.4091068,
+            46.8174287
+          ],
+          [
+            8.4089121,
+            46.8175581
+          ],
+          [
+            8.4088161,
+            46.8177261
+          ],
+          [
+            8.4088077,
+            46.8178053
+          ],
+          [
+            8.4086158,
+            46.8179462
+          ],
+          [
+            8.4083816,
+            46.8179559
+          ],
+          [
+            8.40817,
+            46.8178922
+          ],
+          [
+            8.4079442,
+            46.8178149
+          ],
+          [
+            8.4077016,
+            46.8177145
+          ],
+          [
+            8.4074109,
+            46.8177338
+          ],
+          [
+            8.4073601,
+            46.8178767
+          ],
+          [
+            8.4073404,
+            46.8179926
+          ],
+          [
+            8.4073235,
+            46.8181702
+          ],
+          [
+            8.4067986,
+            46.8185487
+          ],
+          [
+            8.4067337,
+            46.8186645
+          ],
+          [
+            8.4068184,
+            46.8187669
+          ],
+          [
+            8.4070441,
+            46.8188287
+          ],
+          [
+            8.4073376,
+            46.8188325
+          ],
+          [
+            8.4075802,
+            46.8188036
+          ],
+          [
+            8.4077326,
+            46.8187572
+          ],
+          [
+            8.4078342,
+            46.8188306
+          ],
+          [
+            8.4078031,
+            46.8189407
+          ],
+          [
+            8.4076197,
+            46.8190063
+          ],
+          [
+            8.4071824,
+            46.8190816
+          ],
+          [
+            8.4067817,
+            46.8190488
+          ],
+          [
+            8.4065785,
+            46.818931
+          ],
+          [
+            8.4064685,
+            46.8188055
+          ],
+          [
+            8.4063895,
+            46.8187128
+          ],
+          [
+            8.4063528,
+            46.8185661
+          ],
+          [
+            8.4063754,
+            46.8184367
+          ],
+          [
+            8.4064685,
+            46.8183324
+          ],
+          [
+            8.4066942,
+            46.818232
+          ],
+          [
+            8.4068127,
+            46.8181818
+          ],
+          [
+            8.4068917,
+            46.8181162
+          ],
+          [
+            8.406872,
+            46.8180215
+          ],
+          [
+            8.4068071,
+            46.8179752
+          ],
+          [
+            8.4066829,
+            46.8179636
+          ],
+          [
+            8.4063951,
+            46.8180138
+          ],
+          [
+            8.4060481,
+            46.818178
+          ],
+          [
+            8.4057913,
+            46.8183517
+          ],
+          [
+            8.4055543,
+            46.8183286
+          ],
+          [
+            8.4055345,
+            46.8182938
+          ],
+          [
+            8.4060213,
+            46.8179935
+          ],
+          [
+            8.406223,
+            46.817869
+          ],
+          [
+            8.4067817,
+            46.8177029
+          ],
+          [
+            8.4074138,
+            46.8176952
+          ],
+          [
+            8.4077919,
+            46.817645
+          ],
+          [
+            8.4079386,
+            46.8174674
+          ],
+          [
+            8.407995,
+            46.8172472
+          ],
+          [
+            8.4081474,
+            46.8171932
+          ],
+          [
+            8.4083111,
+            46.8172009
+          ],
+          [
+            8.4086497,
+            46.8174287
+          ],
+          [
+            8.4088641,
+            46.8174481
+          ],
+          [
+            8.4090898,
+            46.8173515
+          ],
+          [
+            8.4095639,
+            46.8170155
+          ],
+          [
+            8.4099138,
+            46.8168301
+          ],
+          [
+            8.4101464,
+            46.8167687
+          ],
+          [
+            8.4115955,
+            46.816386
+          ],
+          [
+            8.4118405,
+            46.8163345
+          ],
+          [
+            8.4118831,
+            46.8162955
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 903911525,
+        "osmUrl": "https://www.openstreetmap.org/way/903911525"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4270332,
+            46.8076599
+          ],
+          [
+            8.4272689,
+            46.8075966
+          ],
+          [
+            8.4274737,
+            46.8075211
+          ],
+          [
+            8.427563,
+            46.8074663
+          ],
+          [
+            8.4276589,
+            46.8073809
+          ],
+          [
+            8.4276996,
+            46.8073324
+          ],
+          [
+            8.4278138,
+            46.8071661
+          ],
+          [
+            8.4278545,
+            46.807123
+          ],
+          [
+            8.4279175,
+            46.8070844
+          ],
+          [
+            8.4282457,
+            46.8069262
+          ],
+          [
+            8.4283048,
+            46.8069136
+          ],
+          [
+            8.4283783,
+            46.8069073
+          ],
+          [
+            8.4284768,
+            46.8069226
+          ],
+          [
+            8.4285884,
+            46.8069415
+          ],
+          [
+            8.4286632,
+            46.8069433
+          ],
+          [
+            8.428742,
+            46.8069343
+          ],
+          [
+            8.4288221,
+            46.8069154
+          ],
+          [
+            8.4289022,
+            46.8068831
+          ],
+          [
+            8.4289455,
+            46.8068453
+          ],
+          [
+            8.4289888,
+            46.8067752
+          ],
+          [
+            8.4290413,
+            46.8066755
+          ],
+          [
+            8.4290952,
+            46.8066126
+          ],
+          [
+            8.4291845,
+            46.8065425
+          ],
+          [
+            8.4293486,
+            46.8064508
+          ],
+          [
+            8.4294766,
+            46.8063991
+          ],
+          [
+            8.4296252,
+            46.8063761
+          ],
+          [
+            8.4297119,
+            46.8063046
+          ],
+          [
+            8.4297571,
+            46.8062371
+          ],
+          [
+            8.4298075,
+            46.8061618
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Professorenweg",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1054257072,
+        "osmUrl": "https://www.openstreetmap.org/way/1054257072"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4236312,
+            46.8085171
+          ],
+          [
+            8.4237525,
+            46.8085706
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Professorenweg",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1083985677,
+        "osmUrl": "https://www.openstreetmap.org/way/1083985677"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4230754,
+            46.8085483
+          ],
+          [
+            8.4232157,
+            46.8085187
+          ],
+          [
+            8.4234601,
+            46.8084925
+          ],
+          [
+            8.4236312,
+            46.8085171
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Professorenweg",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1084029215,
+        "osmUrl": "https://www.openstreetmap.org/way/1084029215"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4237237,
+            46.8083675
+          ],
+          [
+            8.4234819,
+            46.8083922
+          ],
+          [
+            8.423116,
+            46.8084909
+          ],
+          [
+            8.4230754,
+            46.8085483
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Leiterliweg",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1084029216,
+        "osmUrl": "https://www.openstreetmap.org/way/1084029216"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4237525,
+            46.8085706
+          ],
+          [
+            8.4238027,
+            46.8085793
+          ],
+          [
+            8.4239579,
+            46.8085705
+          ],
+          [
+            8.424112,
+            46.8085326
+          ],
+          [
+            8.4243338,
+            46.808522
+          ],
+          [
+            8.4245187,
+            46.8084693
+          ],
+          [
+            8.4249931,
+            46.8083955
+          ],
+          [
+            8.4253197,
+            46.8083849
+          ],
+          [
+            8.4255319,
+            46.8083289
+          ],
+          [
+            8.4256501,
+            46.8083029
+          ],
+          [
+            8.4258024,
+            46.8082786
+          ],
+          [
+            8.4259678,
+            46.8082364
+          ],
+          [
+            8.4262488,
+            46.8081393
+          ],
+          [
+            8.4263328,
+            46.8080926
+          ],
+          [
+            8.4263998,
+            46.8080144
+          ],
+          [
+            8.4264216,
+            46.8079898
+          ],
+          [
+            8.4264786,
+            46.8079255
+          ],
+          [
+            8.4265823,
+            46.8078706
+          ],
+          [
+            8.4270332,
+            46.8076599
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Professorenweg",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1443416233,
+        "osmUrl": "https://www.openstreetmap.org/way/1443416233"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4270332,
+            46.8076599
+          ],
+          [
+            8.427075,
+            46.8077485
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1443416234,
+        "osmUrl": "https://www.openstreetmap.org/way/1443416234"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4345265,
+            46.8076774
+          ],
+          [
+            8.4347024,
+            46.8077097
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1443416236,
+        "osmUrl": "https://www.openstreetmap.org/way/1443416236"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4293686,
+            46.8089605
+          ],
+          [
+            8.4292173,
+            46.8089351
+          ],
+          [
+            8.4287835,
+            46.8089442
+          ],
+          [
+            8.4285193,
+            46.8089497
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1478821733,
+        "osmUrl": "https://www.openstreetmap.org/way/1478821733"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4270199,
+            46.807121
+          ],
+          [
+            8.4267613,
+            46.807285
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1483875637,
+        "osmUrl": "https://www.openstreetmap.org/way/1483875637"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4119506,
+            46.8162262
+          ],
+          [
+            8.4120357,
+            46.8161389
+          ],
+          [
+            8.4142818,
+            46.8151347
+          ],
+          [
+            8.4151057,
+            46.814818
+          ],
+          [
+            8.4156023,
+            46.8144704
+          ],
+          [
+            8.4157575,
+            46.8143333
+          ],
+          [
+            8.415745,
+            46.814171
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1511545149,
+        "osmUrl": "https://www.openstreetmap.org/way/1511545149"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4118831,
+            46.8162955
+          ],
+          [
+            8.4119506,
+            46.8162262
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "engelberg",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1511545150,
+        "osmUrl": "https://www.openstreetmap.org/way/1511545150"
+      }
+    }
+  ]
+}

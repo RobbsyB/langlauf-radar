@@ -1,0 +1,4356 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0577263,
+            46.9848447
+          ],
+          [
+            9.0575711,
+            46.9847502
+          ],
+          [
+            9.0574899,
+            46.9847026
+          ],
+          [
+            9.0572695,
+            46.9845893
+          ],
+          [
+            9.0571719,
+            46.9845455
+          ],
+          [
+            9.0567813,
+            46.9844052
+          ],
+          [
+            9.0566067,
+            46.9843597
+          ],
+          [
+            9.0561113,
+            46.9842538
+          ],
+          [
+            9.0538159,
+            46.983826
+          ],
+          [
+            9.0534023,
+            46.9837411
+          ],
+          [
+            9.053122,
+            46.9836618
+          ],
+          [
+            9.052889,
+            46.9835651
+          ],
+          [
+            9.0527242,
+            46.9834828
+          ],
+          [
+            9.0523206,
+            46.98323
+          ],
+          [
+            9.0522402,
+            46.9831774
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Langlaufloipe Töditritt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 52110836,
+        "osmUrl": "https://www.openstreetmap.org/way/52110836"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0427096,
+            46.9677205
+          ],
+          [
+            9.0424562,
+            46.9678398
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 76235933,
+        "osmUrl": "https://www.openstreetmap.org/way/76235933"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0423293,
+            46.9678761
+          ],
+          [
+            9.0424562,
+            46.9678398
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 558538745,
+        "osmUrl": "https://www.openstreetmap.org/way/558538745"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.030114,
+            46.9474461
+          ],
+          [
+            9.0302353,
+            46.9476343
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 569054662,
+        "osmUrl": "https://www.openstreetmap.org/way/569054662"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.033635,
+            46.9565201
+          ],
+          [
+            9.0335385,
+            46.9563869
+          ],
+          [
+            9.0334754,
+            46.9562397
+          ],
+          [
+            9.0334626,
+            46.9562256
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 569137711,
+        "osmUrl": "https://www.openstreetmap.org/way/569137711"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0334251,
+            46.9561727
+          ],
+          [
+            9.0334626,
+            46.9562256
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 569137723,
+        "osmUrl": "https://www.openstreetmap.org/way/569137723"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0066299,
+            46.9263885
+          ],
+          [
+            9.0067908,
+            46.9264187
+          ],
+          [
+            9.0069866,
+            46.9264755
+          ],
+          [
+            9.0072589,
+            46.9264938
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 583305892,
+        "osmUrl": "https://www.openstreetmap.org/way/583305892"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0075928,
+            46.9268968
+          ],
+          [
+            9.0075702,
+            46.9267289
+          ],
+          [
+            9.0074627,
+            46.9265982
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 583305893,
+        "osmUrl": "https://www.openstreetmap.org/way/583305893"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.9369233,
+            46.9029732
+          ],
+          [
+            8.9369159,
+            46.9028898
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Gulispur Urnerboden",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 624813316,
+        "osmUrl": "https://www.openstreetmap.org/way/624813316"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0144706,
+            46.9327698
+          ],
+          [
+            9.0145487,
+            46.9328714
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 833578860,
+        "osmUrl": "https://www.openstreetmap.org/way/833578860"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0145582,
+            46.9328847
+          ],
+          [
+            9.0145487,
+            46.9328714
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 833925206,
+        "osmUrl": "https://www.openstreetmap.org/way/833925206"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0395272,
+            46.9621993
+          ],
+          [
+            9.0396043,
+            46.9622697
+          ],
+          [
+            9.0396097,
+            46.9622899
+          ],
+          [
+            9.0396017,
+            46.9623322
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 837148934,
+        "osmUrl": "https://www.openstreetmap.org/way/837148934"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0420561,
+            46.9667889
+          ],
+          [
+            9.0420817,
+            46.9668163
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 837177238,
+        "osmUrl": "https://www.openstreetmap.org/way/837177238"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0408706,
+            46.9656708
+          ],
+          [
+            9.0409127,
+            46.9657107
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 837177240,
+        "osmUrl": "https://www.openstreetmap.org/way/837177240"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0100239,
+            46.9288075
+          ],
+          [
+            9.0096398,
+            46.9291481
+          ],
+          [
+            9.0095636,
+            46.9293389
+          ],
+          [
+            9.0096208,
+            46.9295274
+          ],
+          [
+            9.009935,
+            46.9298894
+          ],
+          [
+            9.0102493,
+            46.9305051
+          ],
+          [
+            9.0105191,
+            46.9308671
+          ],
+          [
+            9.010481,
+            46.9311272
+          ],
+          [
+            9.0102461,
+            46.9314567
+          ],
+          [
+            9.0098589,
+            46.9317515
+          ],
+          [
+            9.0093319,
+            46.9319119
+          ],
+          [
+            9.0088843,
+            46.9319509
+          ],
+          [
+            9.0083955,
+            46.9319227
+          ],
+          [
+            9.0079098,
+            46.9318598
+          ],
+          [
+            9.007075,
+            46.9316908
+          ],
+          [
+            9.0065735,
+            46.9314762
+          ],
+          [
+            9.0061386,
+            46.9312139
+          ],
+          [
+            9.0059259,
+            46.9310405
+          ],
+          [
+            9.0059354,
+            46.9309191
+          ],
+          [
+            9.0060116,
+            46.9308259
+          ],
+          [
+            9.0068909,
+            46.9305246
+          ],
+          [
+            9.0070782,
+            46.9305007
+          ],
+          [
+            9.0072369,
+            46.9305181
+          ],
+          [
+            9.007767,
+            46.9307305
+          ],
+          [
+            9.0085955,
+            46.9311402
+          ],
+          [
+            9.0092811,
+            46.9314198
+          ],
+          [
+            9.0095319,
+            46.9314437
+          ],
+          [
+            9.0096938,
+            46.9314328
+          ],
+          [
+            9.009843,
+            46.9313418
+          ],
+          [
+            9.0098398,
+            46.9312204
+          ],
+          [
+            9.0097097,
+            46.9311185
+          ],
+          [
+            9.0093827,
+            46.9310253
+          ],
+          [
+            9.0087542,
+            46.9306893
+          ],
+          [
+            9.0076432,
+            46.9299762
+          ],
+          [
+            9.0074496,
+            46.9297832
+          ],
+          [
+            9.007421,
+            46.9295816
+          ],
+          [
+            9.0074908,
+            46.9294646
+          ],
+          [
+            9.0077289,
+            46.929341
+          ],
+          [
+            9.0080336,
+            46.9293649
+          ],
+          [
+            9.0096208,
+            46.9295274
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629358,
+        "osmUrl": "https://www.openstreetmap.org/way/906629358"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0066299,
+            46.9263885
+          ],
+          [
+            9.0064116,
+            46.926291
+          ],
+          [
+            9.0062227,
+            46.926136
+          ],
+          [
+            9.0060973,
+            46.9260774
+          ],
+          [
+            9.0057783,
+            46.9260731
+          ],
+          [
+            9.0055498,
+            46.9261273
+          ],
+          [
+            9.0054133,
+            46.926188
+          ],
+          [
+            9.0053006,
+            46.9263094
+          ],
+          [
+            9.0052958,
+            46.9264308
+          ],
+          [
+            9.0053863,
+            46.9266411
+          ],
+          [
+            9.0054164,
+            46.9268015
+          ],
+          [
+            9.0053212,
+            46.926911
+          ],
+          [
+            9.0051562,
+            46.9269348
+          ],
+          [
+            9.0050451,
+            46.9268557
+          ],
+          [
+            9.0049863,
+            46.9267538
+          ],
+          [
+            9.0049784,
+            46.9266519
+          ],
+          [
+            9.0044007,
+            46.9258932
+          ],
+          [
+            9.0043943,
+            46.9257891
+          ],
+          [
+            9.0044848,
+            46.9256699
+          ],
+          [
+            9.0046483,
+            46.9255539
+          ],
+          [
+            9.0047975,
+            46.9254769
+          ],
+          [
+            9.0050689,
+            46.9254682
+          ],
+          [
+            9.0053577,
+            46.9256102
+          ],
+          [
+            9.0056085,
+            46.9258325
+          ],
+          [
+            9.0058434,
+            46.9259766
+          ],
+          [
+            9.0060973,
+            46.9260774
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629360,
+        "osmUrl": "https://www.openstreetmap.org/way/906629360"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0072589,
+            46.9264938
+          ],
+          [
+            9.0073178,
+            46.9265197
+          ],
+          [
+            9.0074627,
+            46.9265982
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629361,
+        "osmUrl": "https://www.openstreetmap.org/way/906629361"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0075702,
+            46.9267289
+          ],
+          [
+            9.0076213,
+            46.9268061
+          ],
+          [
+            9.0077003,
+            46.9269586
+          ],
+          [
+            9.0077448,
+            46.9270822
+          ],
+          [
+            9.0078559,
+            46.9271191
+          ],
+          [
+            9.0083765,
+            46.9267787
+          ],
+          [
+            9.0086526,
+            46.9267527
+          ],
+          [
+            9.0087923,
+            46.9268524
+          ],
+          [
+            9.008659,
+            46.9271039
+          ],
+          [
+            9.0087129,
+            46.9273142
+          ],
+          [
+            9.0086431,
+            46.9276545
+          ],
+          [
+            9.0087669,
+            46.9279688
+          ],
+          [
+            9.0092526,
+            46.9283677
+          ],
+          [
+            9.0098969,
+            46.928591
+          ],
+          [
+            9.010754,
+            46.9287297
+          ],
+          [
+            9.0112373,
+            46.9287362
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629362,
+        "osmUrl": "https://www.openstreetmap.org/way/906629362"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0067948,
+            46.9285234
+          ],
+          [
+            9.0067211,
+            46.9282917
+          ],
+          [
+            9.0067291,
+            46.9281067
+          ],
+          [
+            9.0067841,
+            46.9279931
+          ],
+          [
+            9.0069088,
+            46.9278429
+          ],
+          [
+            9.0069893,
+            46.9277678
+          ],
+          [
+            9.0071569,
+            46.9276231
+          ],
+          [
+            9.007291,
+            46.9275379
+          ],
+          [
+            9.0073474,
+            46.9274582
+          ],
+          [
+            9.0073487,
+            46.9273749
+          ],
+          [
+            9.0073608,
+            46.9272979
+          ],
+          [
+            9.0074064,
+            46.9272256
+          ],
+          [
+            9.0075204,
+            46.9271148
+          ],
+          [
+            9.0075445,
+            46.9270415
+          ],
+          [
+            9.0075673,
+            46.9269719
+          ],
+          [
+            9.0075928,
+            46.9268968
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629363,
+        "osmUrl": "https://www.openstreetmap.org/way/906629363"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0125221,
+            46.9289248
+          ],
+          [
+            9.0124205,
+            46.9288511
+          ],
+          [
+            9.01223,
+            46.9287655
+          ],
+          [
+            9.0119079,
+            46.9287145
+          ],
+          [
+            9.011392,
+            46.9287091
+          ],
+          [
+            9.0112373,
+            46.9287362
+          ],
+          [
+            9.0110016,
+            46.9287774
+          ],
+          [
+            9.0104064,
+            46.9288067
+          ],
+          [
+            9.0100239,
+            46.9288075
+          ],
+          [
+            9.0099049,
+            46.9288078
+          ],
+          [
+            9.0095922,
+            46.928746
+          ],
+          [
+            9.0088351,
+            46.9285639
+          ],
+          [
+            9.0083606,
+            46.9284891
+          ],
+          [
+            9.0078337,
+            46.9284934
+          ],
+          [
+            9.0075416,
+            46.9285238
+          ],
+          [
+            9.0072686,
+            46.9284674
+          ],
+          [
+            9.007056,
+            46.928552
+          ],
+          [
+            9.0069068,
+            46.9285758
+          ],
+          [
+            9.0067948,
+            46.9285234
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629365,
+        "osmUrl": "https://www.openstreetmap.org/way/906629365"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0144706,
+            46.9327698
+          ],
+          [
+            9.0144425,
+            46.9325903
+          ],
+          [
+            9.0140902,
+            46.9320137
+          ],
+          [
+            9.0141314,
+            46.9316929
+          ],
+          [
+            9.0140711,
+            46.9313223
+          ],
+          [
+            9.0140553,
+            46.9309104
+          ],
+          [
+            9.0138616,
+            46.9302515
+          ],
+          [
+            9.0136236,
+            46.9297962
+          ],
+          [
+            9.0134172,
+            46.9293323
+          ],
+          [
+            9.0132077,
+            46.9291134
+          ],
+          [
+            9.0128427,
+            46.9290375
+          ],
+          [
+            9.0125221,
+            46.9289248
+          ],
+          [
+            9.0130649,
+            46.9293215
+          ],
+          [
+            9.0134839,
+            46.9297702
+          ],
+          [
+            9.0136331,
+            46.9300282
+          ],
+          [
+            9.0138489,
+            46.9309581
+          ],
+          [
+            9.0138013,
+            46.9314133
+          ],
+          [
+            9.0137664,
+            46.9316908
+          ],
+          [
+            9.0138306,
+            46.9319035
+          ],
+          [
+            9.0142251,
+            46.9324207
+          ],
+          [
+            9.0144338,
+            46.9326944
+          ],
+          [
+            9.0144706,
+            46.9327698
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629366,
+        "osmUrl": "https://www.openstreetmap.org/way/906629366"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0197912,
+            46.9396129
+          ],
+          [
+            9.0194706,
+            46.9394503
+          ],
+          [
+            9.0193214,
+            46.9393701
+          ],
+          [
+            9.0192198,
+            46.9392314
+          ],
+          [
+            9.0192135,
+            46.9389497
+          ],
+          [
+            9.0192516,
+            46.9387264
+          ],
+          [
+            9.0189659,
+            46.9383211
+          ],
+          [
+            9.0186453,
+            46.9380589
+          ],
+          [
+            9.0182167,
+            46.9377121
+          ],
+          [
+            9.0180453,
+            46.93753
+          ],
+          [
+            9.0179914,
+            46.937309
+          ],
+          [
+            9.018058,
+            46.9371204
+          ],
+          [
+            9.0181215,
+            46.9370532
+          ],
+          [
+            9.0180961,
+            46.9369069
+          ],
+          [
+            9.0180517,
+            46.9367335
+          ],
+          [
+            9.0179025,
+            46.9365103
+          ],
+          [
+            9.0177501,
+            46.936261
+          ],
+          [
+            9.0176232,
+            46.9360172
+          ],
+          [
+            9.0174882,
+            46.9358839
+          ],
+          [
+            9.0172962,
+            46.9357603
+          ],
+          [
+            9.016636,
+            46.9355078
+          ],
+          [
+            9.016236,
+            46.9352705
+          ],
+          [
+            9.0160408,
+            46.9350993
+          ],
+          [
+            9.0158583,
+            46.9348229
+          ],
+          [
+            9.0158376,
+            46.9345845
+          ],
+          [
+            9.0157932,
+            46.9342658
+          ],
+          [
+            9.0156488,
+            46.9339808
+          ],
+          [
+            9.015298,
+            46.9336969
+          ],
+          [
+            9.0148409,
+            46.9333165
+          ],
+          [
+            9.0146473,
+            46.9329827
+          ],
+          [
+            9.0145582,
+            46.9328847
+          ],
+          [
+            9.0148187,
+            46.9330347
+          ],
+          [
+            9.0151794,
+            46.9334239
+          ],
+          [
+            9.0155027,
+            46.9336535
+          ],
+          [
+            9.0157821,
+            46.9338161
+          ],
+          [
+            9.0158456,
+            46.934009
+          ],
+          [
+            9.0159313,
+            46.934462
+          ],
+          [
+            9.0161106,
+            46.9348402
+          ],
+          [
+            9.0162312,
+            46.935005
+          ],
+          [
+            9.0170978,
+            46.9355588
+          ],
+          [
+            9.0174549,
+            46.9357853
+          ],
+          [
+            9.0176232,
+            46.9360172
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629367,
+        "osmUrl": "https://www.openstreetmap.org/way/906629367"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.026635,
+            46.9437371
+          ],
+          [
+            9.0262382,
+            46.9437696
+          ],
+          [
+            9.0258154,
+            46.9437223
+          ],
+          [
+            9.0257144,
+            46.9437111
+          ],
+          [
+            9.0251303,
+            46.9437111
+          ],
+          [
+            9.0246637,
+            46.9436461
+          ],
+          [
+            9.0237337,
+            46.9432148
+          ],
+          [
+            9.0233115,
+            46.9430067
+          ],
+          [
+            9.0228004,
+            46.9428572
+          ],
+          [
+            9.022337,
+            46.9425841
+          ],
+          [
+            9.0215878,
+            46.94196
+          ],
+          [
+            9.0208704,
+            46.9415504
+          ],
+          [
+            9.0203499,
+            46.940898
+          ],
+          [
+            9.0200356,
+            46.9402739
+          ],
+          [
+            9.019915,
+            46.9397516
+          ],
+          [
+            9.0197912,
+            46.9396129
+          ],
+          [
+            9.0201054,
+            46.9398079
+          ],
+          [
+            9.0208387,
+            46.9408525
+          ],
+          [
+            9.021318,
+            46.9415027
+          ],
+          [
+            9.0219307,
+            46.9420662
+          ],
+          [
+            9.0222132,
+            46.9423588
+          ],
+          [
+            9.0232639,
+            46.942751
+          ],
+          [
+            9.0239019,
+            46.9430739
+          ],
+          [
+            9.024832,
+            46.9434402
+          ],
+          [
+            9.0258154,
+            46.9437223
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629368,
+        "osmUrl": "https://www.openstreetmap.org/way/906629368"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0282538,
+            46.9454101
+          ],
+          [
+            9.0273539,
+            46.9452822
+          ],
+          [
+            9.0268968,
+            46.9452335
+          ],
+          [
+            9.0267889,
+            46.9451749
+          ],
+          [
+            9.0267857,
+            46.9450915
+          ],
+          [
+            9.0269254,
+            46.9448672
+          ],
+          [
+            9.0269952,
+            46.9446494
+          ],
+          [
+            9.027092,
+            46.9442778
+          ],
+          [
+            9.0270222,
+            46.943944
+          ],
+          [
+            9.0269524,
+            46.9438118
+          ],
+          [
+            9.0267778,
+            46.9437165
+          ],
+          [
+            9.026635,
+            46.9437371
+          ],
+          [
+            9.0268064,
+            46.943775
+          ],
+          [
+            9.026927,
+            46.943892
+          ],
+          [
+            9.0269746,
+            46.9441326
+          ],
+          [
+            9.0269587,
+            46.9443244
+          ],
+          [
+            9.0268159,
+            46.9444761
+          ],
+          [
+            9.0266254,
+            46.9446126
+          ],
+          [
+            9.0264334,
+            46.944774
+          ],
+          [
+            9.0264016,
+            46.9448586
+          ],
+          [
+            9.0264413,
+            46.9449951
+          ],
+          [
+            9.0265175,
+            46.9451814
+          ],
+          [
+            9.0266238,
+            46.9453071
+          ],
+          [
+            9.0267476,
+            46.9453689
+          ],
+          [
+            9.0268619,
+            46.945409
+          ],
+          [
+            9.027127,
+            46.9454263
+          ],
+          [
+            9.0280031,
+            46.9453982
+          ],
+          [
+            9.0282538,
+            46.9454101
+          ],
+          [
+            9.0285078,
+            46.9454588
+          ],
+          [
+            9.0287808,
+            46.9455217
+          ],
+          [
+            9.0290538,
+            46.9455769
+          ],
+          [
+            9.0294537,
+            46.9457871
+          ],
+          [
+            9.0299886,
+            46.946149
+          ],
+          [
+            9.0304504,
+            46.9464979
+          ],
+          [
+            9.0306536,
+            46.9467038
+          ],
+          [
+            9.0309075,
+            46.9470874
+          ],
+          [
+            9.0309202,
+            46.9471827
+          ],
+          [
+            9.0308552,
+            46.947225
+          ],
+          [
+            9.0305155,
+            46.9472791
+          ],
+          [
+            9.030187,
+            46.9473647
+          ],
+          [
+            9.030114,
+            46.9474461
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629369,
+        "osmUrl": "https://www.openstreetmap.org/way/906629369"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0326947,
+            46.9501904
+          ],
+          [
+            9.0324439,
+            46.9501817
+          ],
+          [
+            9.0322947,
+            46.9501189
+          ],
+          [
+            9.0322439,
+            46.9500983
+          ],
+          [
+            9.0321868,
+            46.9499791
+          ],
+          [
+            9.0318265,
+            46.9495577
+          ],
+          [
+            9.0314027,
+            46.9490485
+          ],
+          [
+            9.0313583,
+            46.9487928
+          ],
+          [
+            9.0312472,
+            46.9484634
+          ],
+          [
+            9.0307806,
+            46.9481752
+          ],
+          [
+            9.0303282,
+            46.9477808
+          ],
+          [
+            9.0302353,
+            46.9476343
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629370,
+        "osmUrl": "https://www.openstreetmap.org/way/906629370"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0341215,
+            46.9548804
+          ],
+          [
+            9.0340406,
+            46.9551112
+          ],
+          [
+            9.0338596,
+            46.9553213
+          ],
+          [
+            9.0336025,
+            46.9555228
+          ],
+          [
+            9.0334826,
+            46.9556484
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629371,
+        "osmUrl": "https://www.openstreetmap.org/way/906629371"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0334251,
+            46.9561727
+          ],
+          [
+            9.0334724,
+            46.9560287
+          ],
+          [
+            9.0334819,
+            46.9557276
+          ],
+          [
+            9.0334826,
+            46.9556484
+          ],
+          [
+            9.0334835,
+            46.955551
+          ],
+          [
+            9.0335216,
+            46.9553701
+          ],
+          [
+            9.0336327,
+            46.9552054
+          ],
+          [
+            9.0338644,
+            46.9550971
+          ],
+          [
+            9.0339787,
+            46.9550537
+          ],
+          [
+            9.0341215,
+            46.9548804
+          ],
+          [
+            9.0344405,
+            46.9539086
+          ],
+          [
+            9.0348913,
+            46.9531763
+          ],
+          [
+            9.0349547,
+            46.9527863
+          ],
+          [
+            9.0351135,
+            46.9524396
+          ],
+          [
+            9.0337676,
+            46.9509531
+          ],
+          [
+            9.0336342,
+            46.9507105
+          ],
+          [
+            9.033412,
+            46.9504418
+          ],
+          [
+            9.0331518,
+            46.9502424
+          ],
+          [
+            9.0326947,
+            46.9501904
+          ],
+          [
+            9.0333549,
+            46.9502164
+          ],
+          [
+            9.0340342,
+            46.9503291
+          ],
+          [
+            9.0345738,
+            46.9504808
+          ],
+          [
+            9.0348405,
+            46.9507755
+          ],
+          [
+            9.0348532,
+            46.9513908
+          ],
+          [
+            9.0351643,
+            46.9517505
+          ],
+          [
+            9.0354245,
+            46.9520366
+          ],
+          [
+            9.0353738,
+            46.9523659
+          ],
+          [
+            9.0349547,
+            46.9527863
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629372,
+        "osmUrl": "https://www.openstreetmap.org/way/906629372"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0388988,
+            46.9608493
+          ],
+          [
+            9.0390147,
+            46.9611753
+          ],
+          [
+            9.0391797,
+            46.9614483
+          ],
+          [
+            9.0394337,
+            46.961639
+          ],
+          [
+            9.0395352,
+            46.9617863
+          ],
+          [
+            9.0395257,
+            46.9619444
+          ],
+          [
+            9.0394082,
+            46.9620766
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629373,
+        "osmUrl": "https://www.openstreetmap.org/way/906629373"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.033635,
+            46.9565201
+          ],
+          [
+            9.0338565,
+            46.9567643
+          ],
+          [
+            9.0340437,
+            46.9570503
+          ],
+          [
+            9.0344834,
+            46.9579018
+          ],
+          [
+            9.0344421,
+            46.9581163
+          ],
+          [
+            9.0345262,
+            46.9582961
+          ],
+          [
+            9.0346976,
+            46.9585203
+          ],
+          [
+            9.0349214,
+            46.9587424
+          ],
+          [
+            9.0353087,
+            46.9589255
+          ],
+          [
+            9.035469,
+            46.9590197
+          ],
+          [
+            9.0357769,
+            46.9592212
+          ],
+          [
+            9.0360197,
+            46.9592591
+          ],
+          [
+            9.0363102,
+            46.9592407
+          ],
+          [
+            9.0365371,
+            46.9592548
+          ],
+          [
+            9.0370022,
+            46.9594422
+          ],
+          [
+            9.0374132,
+            46.9596393
+          ],
+          [
+            9.037783,
+            46.95987
+          ],
+          [
+            9.038629,
+            46.9602947
+          ],
+          [
+            9.0388131,
+            46.9605308
+          ],
+          [
+            9.0388988,
+            46.9608493
+          ],
+          [
+            9.0389131,
+            46.9612003
+          ],
+          [
+            9.0389845,
+            46.9615848
+          ],
+          [
+            9.0390226,
+            46.9616844
+          ],
+          [
+            9.0391178,
+            46.9617809
+          ],
+          [
+            9.0392654,
+            46.9618762
+          ],
+          [
+            9.0393622,
+            46.9620116
+          ],
+          [
+            9.0394082,
+            46.9620766
+          ],
+          [
+            9.0394464,
+            46.9621307
+          ],
+          [
+            9.0395272,
+            46.9621993
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629374,
+        "osmUrl": "https://www.openstreetmap.org/way/906629374"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0409494,
+            46.9645646
+          ],
+          [
+            9.0412017,
+            46.9648625
+          ],
+          [
+            9.0413367,
+            46.965117
+          ],
+          [
+            9.0412398,
+            46.9653434
+          ],
+          [
+            9.0410684,
+            46.9654604
+          ],
+          [
+            9.0409002,
+            46.9655968
+          ],
+          [
+            9.0408706,
+            46.9656708
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629375,
+        "osmUrl": "https://www.openstreetmap.org/way/906629375"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0408706,
+            46.9656708
+          ],
+          [
+            9.0408589,
+            46.965573
+          ],
+          [
+            9.0409335,
+            46.9654441
+          ],
+          [
+            9.0410891,
+            46.9653336
+          ],
+          [
+            9.0411398,
+            46.9651603
+          ],
+          [
+            9.0411351,
+            46.9649285
+          ],
+          [
+            9.0410462,
+            46.9646903
+          ],
+          [
+            9.0409494,
+            46.9645646
+          ],
+          [
+            9.0407462,
+            46.9643989
+          ],
+          [
+            9.040532,
+            46.9642451
+          ],
+          [
+            9.0403495,
+            46.9640035
+          ],
+          [
+            9.0402304,
+            46.9636483
+          ],
+          [
+            9.0402066,
+            46.9635042
+          ],
+          [
+            9.040136,
+            46.9633412
+          ],
+          [
+            9.0400495,
+            46.9631944
+          ],
+          [
+            9.0399177,
+            46.96302
+          ],
+          [
+            9.0397003,
+            46.9628283
+          ],
+          [
+            9.0395971,
+            46.9626961
+          ],
+          [
+            9.0395511,
+            46.9625835
+          ],
+          [
+            9.0395686,
+            46.9623799
+          ],
+          [
+            9.0396017,
+            46.9623322
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629376,
+        "osmUrl": "https://www.openstreetmap.org/way/906629376"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.042014,
+            46.9667577
+          ],
+          [
+            9.0421413,
+            46.9666962
+          ],
+          [
+            9.042162,
+            46.9665906
+          ],
+          [
+            9.0420842,
+            46.9664211
+          ],
+          [
+            9.0416081,
+            46.9658633
+          ],
+          [
+            9.04157,
+            46.9657366
+          ],
+          [
+            9.0416382,
+            46.9656228
+          ],
+          [
+            9.0417604,
+            46.9655643
+          ],
+          [
+            9.0419223,
+            46.9655286
+          ],
+          [
+            9.0421953,
+            46.9655784
+          ],
+          [
+            9.0424159,
+            46.9658351
+          ],
+          [
+            9.0427556,
+            46.9660431
+          ],
+          [
+            9.0428143,
+            46.9660994
+          ],
+          [
+            9.0428,
+            46.9661806
+          ],
+          [
+            9.0427079,
+            46.9662435
+          ],
+          [
+            9.0426159,
+            46.966238
+          ],
+          [
+            9.0425111,
+            46.9661785
+          ],
+          [
+            9.0419779,
+            46.965795
+          ],
+          [
+            9.041881,
+            46.9657691
+          ],
+          [
+            9.0418033,
+            46.9658048
+          ],
+          [
+            9.0417842,
+            46.9658828
+          ],
+          [
+            9.0417985,
+            46.9659835
+          ],
+          [
+            9.0422064,
+            46.9664384
+          ],
+          [
+            9.0422731,
+            46.9665608
+          ],
+          [
+            9.0421921,
+            46.9666605
+          ],
+          [
+            9.0421413,
+            46.9666962
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629377,
+        "osmUrl": "https://www.openstreetmap.org/way/906629377"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0409127,
+            46.9657107
+          ],
+          [
+            9.0411375,
+            46.9659434
+          ],
+          [
+            9.0413676,
+            46.9661747
+          ],
+          [
+            9.0419787,
+            46.9667314
+          ],
+          [
+            9.042014,
+            46.9667577
+          ],
+          [
+            9.0420561,
+            46.9667889
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629378,
+        "osmUrl": "https://www.openstreetmap.org/way/906629378"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0444522,
+            46.9681898
+          ],
+          [
+            9.0445919,
+            46.9682158
+          ],
+          [
+            9.0447569,
+            46.9681595
+          ],
+          [
+            9.0449125,
+            46.9679515
+          ],
+          [
+            9.0451791,
+            46.9676851
+          ],
+          [
+            9.0455569,
+            46.9674641
+          ],
+          [
+            9.0458235,
+            46.9675334
+          ],
+          [
+            9.04596,
+            46.9676829
+          ],
+          [
+            9.0459505,
+            46.9678627
+          ],
+          [
+            9.0458394,
+            46.9679927
+          ],
+          [
+            9.0457283,
+            46.9680403
+          ],
+          [
+            9.0456299,
+            46.968062
+          ],
+          [
+            9.0453537,
+            46.967984
+          ],
+          [
+            9.045141,
+            46.9679927
+          ],
+          [
+            9.0449315,
+            46.9680836
+          ],
+          [
+            9.0447189,
+            46.9682201
+          ],
+          [
+            9.0445538,
+            46.9682829
+          ],
+          [
+            9.0444697,
+            46.9683836
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629379,
+        "osmUrl": "https://www.openstreetmap.org/way/906629379"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0457061,
+            46.9702822
+          ],
+          [
+            9.0458394,
+            46.9703061
+          ],
+          [
+            9.0460298,
+            46.9705032
+          ],
+          [
+            9.0461663,
+            46.9706375
+          ],
+          [
+            9.0462425,
+            46.9706743
+          ],
+          [
+            9.0463441,
+            46.9706591
+          ],
+          [
+            9.0464647,
+            46.970579
+          ],
+          [
+            9.0465631,
+            46.9704165
+          ],
+          [
+            9.0467313,
+            46.9702432
+          ],
+          [
+            9.0468932,
+            46.9702086
+          ],
+          [
+            9.0469853,
+            46.9702519
+          ],
+          [
+            9.046998,
+            46.9703515
+          ],
+          [
+            9.0468869,
+            46.9704534
+          ],
+          [
+            9.0467313,
+            46.9705335
+          ],
+          [
+            9.046652,
+            46.970618
+          ],
+          [
+            9.0466044,
+            46.9707219
+          ],
+          [
+            9.0465155,
+            46.9707826
+          ],
+          [
+            9.0463504,
+            46.9708151
+          ],
+          [
+            9.046233,
+            46.9707739
+          ],
+          [
+            9.0460997,
+            46.9706526
+          ],
+          [
+            9.0459632,
+            46.9705118
+          ],
+          [
+            9.0458584,
+            46.9703797
+          ],
+          [
+            9.0457061,
+            46.9702822
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629380,
+        "osmUrl": "https://www.openstreetmap.org/way/906629380"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0425857,
+            46.9669529
+          ],
+          [
+            9.0427556,
+            46.9670774
+          ],
+          [
+            9.0429555,
+            46.967371
+          ],
+          [
+            9.042973,
+            46.9674988
+          ],
+          [
+            9.0428714,
+            46.9676352
+          ],
+          [
+            9.0427334,
+            46.9677117
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629381,
+        "osmUrl": "https://www.openstreetmap.org/way/906629381"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.044522,
+            46.9693097
+          ],
+          [
+            9.0443998,
+            46.9691732
+          ],
+          [
+            9.0443935,
+            46.9689111
+          ],
+          [
+            9.0444697,
+            46.9683836
+          ],
+          [
+            9.0444522,
+            46.9681898
+          ],
+          [
+            9.0440872,
+            46.9677955
+          ],
+          [
+            9.0437824,
+            46.9674511
+          ],
+          [
+            9.0436809,
+            46.9670894
+          ],
+          [
+            9.0434999,
+            46.9668576
+          ],
+          [
+            9.0432587,
+            46.9667796
+          ],
+          [
+            9.0429635,
+            46.9668381
+          ],
+          [
+            9.0427667,
+            46.9669442
+          ],
+          [
+            9.0425857,
+            46.9669529
+          ],
+          [
+            9.0421651,
+            46.9668684
+          ],
+          [
+            9.0420817,
+            46.9668163
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629382,
+        "osmUrl": "https://www.openstreetmap.org/way/906629382"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0462901,
+            46.9710923
+          ],
+          [
+            9.0458251,
+            46.9707436
+          ],
+          [
+            9.045495,
+            46.9704263
+          ],
+          [
+            9.0453505,
+            46.9702302
+          ],
+          [
+            9.0451918,
+            46.9699432
+          ],
+          [
+            9.0450966,
+            46.9696779
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629383,
+        "osmUrl": "https://www.openstreetmap.org/way/906629383"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0427334,
+            46.9677117
+          ],
+          [
+            9.0428175,
+            46.9676856
+          ],
+          [
+            9.0429468,
+            46.9676694
+          ],
+          [
+            9.0430952,
+            46.9676851
+          ],
+          [
+            9.0432357,
+            46.9677625
+          ],
+          [
+            9.0441602,
+            46.9690801
+          ],
+          [
+            9.044522,
+            46.9693097
+          ],
+          [
+            9.0448807,
+            46.9694808
+          ],
+          [
+            9.0450966,
+            46.9696779
+          ],
+          [
+            9.0454204,
+            46.970044
+          ],
+          [
+            9.0455537,
+            46.9701934
+          ],
+          [
+            9.0457061,
+            46.9702822
+          ],
+          [
+            9.0459854,
+            46.970657
+          ],
+          [
+            9.0462901,
+            46.9710923
+          ],
+          [
+            9.0465187,
+            46.9712764
+          ],
+          [
+            9.046744,
+            46.971244
+          ],
+          [
+            9.0470646,
+            46.9710339
+          ],
+          [
+            9.0473726,
+            46.9710577
+          ],
+          [
+            9.047855,
+            46.9713804
+          ],
+          [
+            9.0483026,
+            46.9715689
+          ],
+          [
+            9.0483502,
+            46.9716858
+          ],
+          [
+            9.0482296,
+            46.9718093
+          ],
+          [
+            9.048036,
+            46.9718266
+          ],
+          [
+            9.0478138,
+            46.9716923
+          ],
+          [
+            9.0476138,
+            46.9714801
+          ],
+          [
+            9.0474583,
+            46.9712548
+          ],
+          [
+            9.04729,
+            46.97114
+          ],
+          [
+            9.0471186,
+            46.971114
+          ],
+          [
+            9.0470075,
+            46.9711508
+          ],
+          [
+            9.046944,
+            46.9712093
+          ],
+          [
+            9.0468964,
+            46.9713696
+          ],
+          [
+            9.0469059,
+            46.9714887
+          ],
+          [
+            9.0471726,
+            46.9717768
+          ],
+          [
+            9.0474487,
+            46.9719804
+          ],
+          [
+            9.0482233,
+            46.9723226
+          ],
+          [
+            9.0483566,
+            46.9725782
+          ],
+          [
+            9.0484169,
+            46.9729811
+          ],
+          [
+            9.0488613,
+            46.9734381
+          ],
+          [
+            9.0488994,
+            46.9735854
+          ],
+          [
+            9.0488422,
+            46.9737077
+          ],
+          [
+            9.0486312,
+            46.9737467
+          ],
+          [
+            9.0484851,
+            46.9736439
+          ],
+          [
+            9.0479455,
+            46.9729681
+          ],
+          [
+            9.0473249,
+            46.9722652
+          ],
+          [
+            9.0466869,
+            46.9715125
+          ],
+          [
+            9.0465187,
+            46.9712764
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629384,
+        "osmUrl": "https://www.openstreetmap.org/way/906629384"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0427334,
+            46.9677117
+          ],
+          [
+            9.0427096,
+            46.9677205
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629385,
+        "osmUrl": "https://www.openstreetmap.org/way/906629385"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0469483,
+            46.9749866
+          ],
+          [
+            9.0471535,
+            46.9751621
+          ],
+          [
+            9.047436,
+            46.9752683
+          ],
+          [
+            9.0477281,
+            46.9753246
+          ],
+          [
+            9.0479344,
+            46.9752726
+          ],
+          [
+            9.0481122,
+            46.9751427
+          ],
+          [
+            9.0481344,
+            46.9749001
+          ],
+          [
+            9.047763,
+            46.9740489
+          ],
+          [
+            9.0471059,
+            46.9731305
+          ],
+          [
+            9.0467155,
+            46.9727125
+          ],
+          [
+            9.0459727,
+            46.9724006
+          ],
+          [
+            9.0458108,
+            46.9722338
+          ],
+          [
+            9.0455886,
+            46.9716967
+          ],
+          [
+            9.0448903,
+            46.9706938
+          ],
+          [
+            9.043465,
+            46.9692295
+          ],
+          [
+            9.0426778,
+            46.9683934
+          ],
+          [
+            9.0423508,
+            46.9681638
+          ],
+          [
+            9.0423254,
+            46.9679927
+          ],
+          [
+            9.0423293,
+            46.9678761
+          ],
+          [
+            9.042281,
+            46.9679255
+          ],
+          [
+            9.0421731,
+            46.967958
+          ],
+          [
+            9.0420207,
+            46.9678887
+          ],
+          [
+            9.0419414,
+            46.9678237
+          ],
+          [
+            9.0418334,
+            46.9676677
+          ],
+          [
+            9.0417445,
+            46.9674511
+          ],
+          [
+            9.0415033,
+            46.9669941
+          ],
+          [
+            9.0409319,
+            46.9663442
+          ],
+          [
+            9.0401669,
+            46.9655383
+          ],
+          [
+            9.0400971,
+            46.9654344
+          ],
+          [
+            9.0399923,
+            46.9654127
+          ],
+          [
+            9.0399352,
+            46.9654279
+          ],
+          [
+            9.0398908,
+            46.9654777
+          ],
+          [
+            9.0399574,
+            46.9655687
+          ],
+          [
+            9.0406431,
+            46.9662294
+          ],
+          [
+            9.0419382,
+            46.9681075
+          ],
+          [
+            9.0431285,
+            46.9697559
+          ],
+          [
+            9.0434841,
+            46.9701436
+          ],
+          [
+            9.0445062,
+            46.9708367
+          ],
+          [
+            9.0457314,
+            46.9723226
+          ],
+          [
+            9.0460901,
+            46.9725132
+          ],
+          [
+            9.0465949,
+            46.9726735
+          ],
+          [
+            9.0468424,
+            46.9731045
+          ],
+          [
+            9.0469821,
+            46.9737522
+          ],
+          [
+            9.0469483,
+            46.9749866
+          ],
+          [
+            9.046944,
+            46.9751437
+          ],
+          [
+            9.047017,
+            46.9754091
+          ],
+          [
+            9.0471056,
+            46.9755185
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629386,
+        "osmUrl": "https://www.openstreetmap.org/way/906629386"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0476122,
+            46.9759992
+          ],
+          [
+            9.0478582,
+            46.9762537
+          ],
+          [
+            9.0480407,
+            46.9766078
+          ],
+          [
+            9.0482074,
+            46.9771525
+          ],
+          [
+            9.0481376,
+            46.978008
+          ],
+          [
+            9.0482677,
+            46.9781813
+          ],
+          [
+            9.0486994,
+            46.9785061
+          ],
+          [
+            9.04902,
+            46.9789241
+          ],
+          [
+            9.0494771,
+            46.9799485
+          ],
+          [
+            9.0496787,
+            46.9802733
+          ],
+          [
+            9.0498437,
+            46.9804293
+          ],
+          [
+            9.0499312,
+            46.9805821
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629387,
+        "osmUrl": "https://www.openstreetmap.org/way/906629387"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0522402,
+            46.9831774
+          ],
+          [
+            9.0521054,
+            46.9830626
+          ],
+          [
+            9.0517213,
+            46.9826187
+          ],
+          [
+            9.0511595,
+            46.9817828
+          ],
+          [
+            9.0509579,
+            46.9815229
+          ],
+          [
+            9.050385,
+            46.9809848
+          ],
+          [
+            9.0499755,
+            46.9806339
+          ],
+          [
+            9.0499312,
+            46.9805821
+          ],
+          [
+            9.0497977,
+            46.980426
+          ],
+          [
+            9.0495057,
+            46.9802138
+          ],
+          [
+            9.0492708,
+            46.9799734
+          ],
+          [
+            9.0486645,
+            46.9791721
+          ],
+          [
+            9.0482772,
+            46.9783881
+          ],
+          [
+            9.0481376,
+            46.978008
+          ],
+          [
+            9.0477249,
+            46.9767844
+          ],
+          [
+            9.0476725,
+            46.9764205
+          ],
+          [
+            9.0476646,
+            46.9761346
+          ],
+          [
+            9.0476122,
+            46.9759992
+          ],
+          [
+            9.0472884,
+            46.9757729
+          ],
+          [
+            9.0471631,
+            46.9755845
+          ],
+          [
+            9.0471056,
+            46.9755185
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629388,
+        "osmUrl": "https://www.openstreetmap.org/way/906629388"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0596459,
+            46.9852065
+          ],
+          [
+            9.0595174,
+            46.9852595
+          ],
+          [
+            9.0594047,
+            46.9853028
+          ],
+          [
+            9.059138,
+            46.9853202
+          ],
+          [
+            9.0588508,
+            46.985292
+          ],
+          [
+            9.0586889,
+            46.9852487
+          ],
+          [
+            9.0584794,
+            46.9852325
+          ],
+          [
+            9.0583365,
+            46.9851956
+          ],
+          [
+            9.0578104,
+            46.9848697
+          ],
+          [
+            9.0577263,
+            46.9848447
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Langlaufloipe Töditritt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629390,
+        "osmUrl": "https://www.openstreetmap.org/way/906629390"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0601871,
+            46.9855649
+          ],
+          [
+            9.0600522,
+            46.9853245
+          ],
+          [
+            9.0598173,
+            46.9852184
+          ],
+          [
+            9.0596459,
+            46.9852065
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Langlaufloipe Töditritt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629391,
+        "osmUrl": "https://www.openstreetmap.org/way/906629391"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            9.0634405,
+            46.9893158
+          ],
+          [
+            9.0629408,
+            46.9887761
+          ],
+          [
+            9.0625028,
+            46.9883268
+          ],
+          [
+            9.0615807,
+            46.9872874
+          ],
+          [
+            9.0612251,
+            46.9868327
+          ],
+          [
+            9.0611426,
+            46.9866248
+          ],
+          [
+            9.0611156,
+            46.9864624
+          ],
+          [
+            9.0612077,
+            46.9859817
+          ],
+          [
+            9.0612093,
+            46.9858983
+          ],
+          [
+            9.0611442,
+            46.9858085
+          ],
+          [
+            9.0610537,
+            46.9857771
+          ],
+          [
+            9.0605712,
+            46.9857338
+          ],
+          [
+            9.0603347,
+            46.9856526
+          ],
+          [
+            9.0601871,
+            46.9855649
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Langlaufloipe Töditritt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 906629392,
+        "osmUrl": "https://www.openstreetmap.org/way/906629392"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.9369233,
+            46.9029732
+          ],
+          [
+            8.9370432,
+            46.9031406
+          ],
+          [
+            8.9373225,
+            46.903278
+          ],
+          [
+            8.9375086,
+            46.9032821
+          ],
+          [
+            8.9378779,
+            46.9032103
+          ],
+          [
+            8.9382773,
+            46.9032206
+          ],
+          [
+            8.9385805,
+            46.9032883
+          ],
+          [
+            8.9386796,
+            46.9034031
+          ],
+          [
+            8.9387366,
+            46.903518
+          ],
+          [
+            8.9386526,
+            46.9036124
+          ],
+          [
+            8.9384304,
+            46.903637
+          ],
+          [
+            8.93795,
+            46.9035467
+          ],
+          [
+            8.9366289,
+            46.9033888
+          ],
+          [
+            8.9358843,
+            46.9033519
+          ],
+          [
+            8.9351877,
+            46.9034031
+          ],
+          [
+            8.9348814,
+            46.9033662
+          ],
+          [
+            8.9347433,
+            46.903317
+          ],
+          [
+            8.9345241,
+            46.9031734
+          ],
+          [
+            8.9343049,
+            46.903077
+          ],
+          [
+            8.9338846,
+            46.9030482
+          ],
+          [
+            8.9334162,
+            46.9030893
+          ],
+          [
+            8.9332721,
+            46.9031488
+          ],
+          [
+            8.9332,
+            46.9032575
+          ],
+          [
+            8.933224,
+            46.9033334
+          ],
+          [
+            8.9333411,
+            46.9033949
+          ],
+          [
+            8.9336174,
+            46.9034442
+          ],
+          [
+            8.9339807,
+            46.903479
+          ],
+          [
+            8.9341188,
+            46.9035262
+          ],
+          [
+            8.9341728,
+            46.9036103
+          ],
+          [
+            8.9341515,
+            46.9036774
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Gulispur Urnerboden",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 912508402,
+        "osmUrl": "https://www.openstreetmap.org/way/912508402"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.9147091,
+            46.8946854
+          ],
+          [
+            8.9148607,
+            46.8947558
+          ],
+          [
+            8.9154011,
+            46.8949322
+          ],
+          [
+            8.9161758,
+            46.8951405
+          ],
+          [
+            8.9169294,
+            46.8953118
+          ],
+          [
+            8.9174999,
+            46.8954062
+          ],
+          [
+            8.9185327,
+            46.8954554
+          ],
+          [
+            8.9190011,
+            46.8955252
+          ],
+          [
+            8.9192113,
+            46.8955806
+          ],
+          [
+            8.9198839,
+            46.8959355
+          ],
+          [
+            8.9203132,
+            46.896036
+          ],
+          [
+            8.9209798,
+            46.8960873
+          ],
+          [
+            8.9215142,
+            46.8961263
+          ],
+          [
+            8.9217995,
+            46.8962002
+          ],
+          [
+            8.9226012,
+            46.8965695
+          ],
+          [
+            8.9234479,
+            46.8968936
+          ],
+          [
+            8.9237541,
+            46.8969511
+          ],
+          [
+            8.9240213,
+            46.8970496
+          ],
+          [
+            8.9242946,
+            46.897304
+          ],
+          [
+            8.9243726,
+            46.8974804
+          ],
+          [
+            8.9243997,
+            46.8976507
+          ],
+          [
+            8.9243216,
+            46.8979543
+          ],
+          [
+            8.9243696,
+            46.8981492
+          ],
+          [
+            8.9246969,
+            46.8983647
+          ],
+          [
+            8.9250242,
+            46.8985616
+          ],
+          [
+            8.9262552,
+            46.8993884
+          ],
+          [
+            8.9264954,
+            46.8994766
+          ],
+          [
+            8.9269128,
+            46.8995956
+          ],
+          [
+            8.927198,
+            46.8997289
+          ],
+          [
+            8.9273601,
+            46.8998869
+          ],
+          [
+            8.9273962,
+            46.9000839
+          ],
+          [
+            8.9274652,
+            46.9002213
+          ],
+          [
+            8.9276304,
+            46.9003588
+          ],
+          [
+            8.9283359,
+            46.9006378
+          ],
+          [
+            8.9291676,
+            46.901206
+          ],
+          [
+            8.9297291,
+            46.9015671
+          ],
+          [
+            8.9301164,
+            46.9017456
+          ],
+          [
+            8.9304467,
+            46.9017887
+          ],
+          [
+            8.930753,
+            46.9017538
+          ],
+          [
+            8.931993,
+            46.9013107
+          ],
+          [
+            8.9323083,
+            46.9012758
+          ],
+          [
+            8.9326355,
+            46.9013496
+          ],
+          [
+            8.9329388,
+            46.901522
+          ],
+          [
+            8.9333381,
+            46.9015979
+          ],
+          [
+            8.9335423,
+            46.9015979
+          ],
+          [
+            8.9338756,
+            46.9015425
+          ],
+          [
+            8.9341698,
+            46.9015179
+          ],
+          [
+            8.934332,
+            46.9015794
+          ],
+          [
+            8.934383,
+            46.9016881
+          ],
+          [
+            8.934332,
+            46.9017681
+          ],
+          [
+            8.9342179,
+            46.9018789
+          ],
+          [
+            8.9337044,
+            46.9021066
+          ],
+          [
+            8.9335843,
+            46.9022708
+          ],
+          [
+            8.9336714,
+            46.9024246
+          ],
+          [
+            8.9340407,
+            46.9025108
+          ],
+          [
+            8.9356981,
+            46.9026318
+          ],
+          [
+            8.9358632,
+            46.9025723
+          ],
+          [
+            8.9358812,
+            46.9024964
+          ],
+          [
+            8.9358092,
+            46.9023405
+          ],
+          [
+            8.9351456,
+            46.9017928
+          ],
+          [
+            8.9347043,
+            46.9015097
+          ],
+          [
+            8.9345962,
+            46.901403
+          ],
+          [
+            8.9346322,
+            46.9013537
+          ],
+          [
+            8.9347193,
+            46.9013394
+          ],
+          [
+            8.9348634,
+            46.9013702
+          ],
+          [
+            8.9351817,
+            46.9016533
+          ],
+          [
+            8.935599,
+            46.9020636
+          ],
+          [
+            8.9358722,
+            46.9022872
+          ],
+          [
+            8.9362596,
+            46.9023569
+          ],
+          [
+            8.9364787,
+            46.902402
+          ],
+          [
+            8.936779,
+            46.9027385
+          ],
+          [
+            8.9369159,
+            46.9028898
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Gulispur Urnerboden",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 912508403,
+        "osmUrl": "https://www.openstreetmap.org/way/912508403"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.9341515,
+            46.9036774
+          ],
+          [
+            8.9340918,
+            46.9037888
+          ],
+          [
+            8.9339416,
+            46.9038216
+          ],
+          [
+            8.9335333,
+            46.903756
+          ],
+          [
+            8.933137,
+            46.903715
+          ],
+          [
+            8.9327646,
+            46.903596
+          ],
+          [
+            8.9322602,
+            46.9033867
+          ],
+          [
+            8.932044,
+            46.9033949
+          ],
+          [
+            8.93199,
+            46.903477
+          ],
+          [
+            8.9320861,
+            46.9035714
+          ],
+          [
+            8.9322422,
+            46.9036411
+          ],
+          [
+            8.9330048,
+            46.9037642
+          ],
+          [
+            8.9341878,
+            46.9040309
+          ],
+          [
+            8.9345722,
+            46.9040021
+          ],
+          [
+            8.9354129,
+            46.9038586
+          ],
+          [
+            8.9357491,
+            46.903875
+          ],
+          [
+            8.9359533,
+            46.9039406
+          ],
+          [
+            8.9361455,
+            46.9041129
+          ],
+          [
+            8.9363256,
+            46.9041663
+          ],
+          [
+            8.93683,
+            46.9041211
+          ],
+          [
+            8.9373645,
+            46.9040719
+          ],
+          [
+            8.9376077,
+            46.9041724
+          ],
+          [
+            8.9376798,
+            46.904275
+          ],
+          [
+            8.9376197,
+            46.9043673
+          ],
+          [
+            8.9373945,
+            46.904476
+          ],
+          [
+            8.9370582,
+            46.9045252
+          ],
+          [
+            8.936728,
+            46.9044801
+          ],
+          [
+            8.9346292,
+            46.9041437
+          ],
+          [
+            8.934374,
+            46.9041416
+          ],
+          [
+            8.9340557,
+            46.9042114
+          ],
+          [
+            8.9337915,
+            46.9042996
+          ],
+          [
+            8.9335543,
+            46.9042729
+          ],
+          [
+            8.933197,
+            46.9039837
+          ],
+          [
+            8.9326475,
+            46.9038114
+          ],
+          [
+            8.9316927,
+            46.9036185
+          ],
+          [
+            8.930774,
+            46.9035324
+          ],
+          [
+            8.9304827,
+            46.903477
+          ],
+          [
+            8.9302275,
+            46.903396
+          ],
+          [
+            8.9300909,
+            46.9032308
+          ],
+          [
+            8.9300008,
+            46.9030144
+          ],
+          [
+            8.9299783,
+            46.9025908
+          ],
+          [
+            8.9299993,
+            46.9023692
+          ],
+          [
+            8.9299063,
+            46.9022297
+          ],
+          [
+            8.92966,
+            46.902002
+          ],
+          [
+            8.9289304,
+            46.9015589
+          ],
+          [
+            8.9287143,
+            46.9015343
+          ],
+          [
+            8.92845,
+            46.9015609
+          ],
+          [
+            8.9280777,
+            46.9017148
+          ],
+          [
+            8.9279306,
+            46.9017271
+          ],
+          [
+            8.9278195,
+            46.9016799
+          ],
+          [
+            8.9277234,
+            46.9015733
+          ],
+          [
+            8.9276604,
+            46.9014604
+          ],
+          [
+            8.9277655,
+            46.9009476
+          ],
+          [
+            8.9276784,
+            46.9007978
+          ],
+          [
+            8.9275733,
+            46.9006993
+          ],
+          [
+            8.9274142,
+            46.9006316
+          ],
+          [
+            8.9269818,
+            46.9006439
+          ],
+          [
+            8.9268467,
+            46.900607
+          ],
+          [
+            8.9267446,
+            46.900529
+          ],
+          [
+            8.9266395,
+            46.9003977
+          ],
+          [
+            8.9264173,
+            46.9003321
+          ],
+          [
+            8.9262432,
+            46.9003424
+          ],
+          [
+            8.926051,
+            46.9002603
+          ],
+          [
+            8.9251983,
+            46.8990417
+          ],
+          [
+            8.9249101,
+            46.8987401
+          ],
+          [
+            8.9242225,
+            46.8982395
+          ],
+          [
+            8.9239042,
+            46.8980569
+          ],
+          [
+            8.923562,
+            46.8979646
+          ],
+          [
+            8.9233368,
+            46.8979523
+          ],
+          [
+            8.9231836,
+            46.897979
+          ],
+          [
+            8.9227543,
+            46.8982313
+          ],
+          [
+            8.9225681,
+            46.8982498
+          ],
+          [
+            8.922397,
+            46.8982251
+          ],
+          [
+            8.9221928,
+            46.8981615
+          ],
+          [
+            8.9215983,
+            46.8978189
+          ],
+          [
+            8.9210038,
+            46.8974168
+          ],
+          [
+            8.9206916,
+            46.8972568
+          ],
+          [
+            8.9197608,
+            46.896947
+          ],
+          [
+            8.9189831,
+            46.896711
+          ],
+          [
+            8.9184127,
+            46.8966454
+          ],
+          [
+            8.917653,
+            46.8965633
+          ],
+          [
+            8.9174669,
+            46.8965305
+          ],
+          [
+            8.9172927,
+            46.8963971
+          ],
+          [
+            8.9169384,
+            46.8958432
+          ],
+          [
+            8.9167162,
+            46.8957016
+          ],
+          [
+            8.9148697,
+            46.8950492
+          ],
+          [
+            8.9147766,
+            46.8949989
+          ],
+          [
+            8.9146876,
+            46.8949192
+          ],
+          [
+            8.9147181,
+            46.8947332
+          ],
+          [
+            8.9147091,
+            46.8946854
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "braunwald",
+        "name": "Gulispur Urnerboden",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 912508405,
+        "osmUrl": "https://www.openstreetmap.org/way/912508405"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2521 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1203556,
+            46.3169654
+          ],
+          [
+            7.1203758,
+            46.316941
+          ],
+          [
+            7.1203971,
+            46.3168988
+          ],
+          [
+            7.1203625,
+            46.316479
+          ],
+          [
+            7.1203422,
+            46.3163622
+          ],
+          [
+            7.1202952,
+            46.3162668
+          ],
+          [
+            7.1199941,
+            46.3157772
+          ],
+          [
+            7.1198769,
+            46.3156397
+          ],
+          [
+            7.1194449,
+            46.3153145
+          ],
+          [
+            7.1191637,
+            46.3149412
+          ],
+          [
+            7.1188765,
+            46.3147276
+          ],
+          [
+            7.1186648,
+            46.3145625
+          ],
+          [
+            7.1185354,
+            46.3143949
+          ],
+          [
+            7.1184901,
+            46.3141672
+          ],
+          [
+            7.1183446,
+            46.314021
+          ],
+          [
+            7.1182458,
+            46.3139426
+          ],
+          [
+            7.1182635,
+            46.3138822
+          ],
+          [
+            7.1183151,
+            46.3138251
+          ],
+          [
+            7.1184324,
+            46.3138243
+          ],
+          [
+            7.1187023,
+            46.3138841
+          ],
+          [
+            7.1188515,
+            46.3138677
+          ],
+          [
+            7.1189977,
+            46.3137548
+          ],
+          [
+            7.1192286,
+            46.31357
+          ],
+          [
+            7.1194508,
+            46.3134675
+          ],
+          [
+            7.1196676,
+            46.3133891
+          ],
+          [
+            7.1198435,
+            46.3132917
+          ],
+          [
+            7.1199686,
+            46.3132177
+          ],
+          [
+            7.1200907,
+            46.3131262
+          ],
+          [
+            7.1202526,
+            46.3130511
+          ],
+          [
+            7.12045,
+            46.3130198
+          ],
+          [
+            7.1205202,
+            46.3130145
+          ],
+          [
+            7.1206072,
+            46.3130175
+          ],
+          [
+            7.1206686,
+            46.3130206
+          ],
+          [
+            7.1207344,
+            46.3130454
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 25790024,
+        "osmUrl": "https://www.openstreetmap.org/way/25790024"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.131884,
+            46.3082652
+          ],
+          [
+            7.1318783,
+            46.3082418
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 25790158,
+        "osmUrl": "https://www.openstreetmap.org/way/25790158"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1192426,
+            46.3177796
+          ],
+          [
+            7.1192272,
+            46.317542
+          ],
+          [
+            7.1191987,
+            46.3172962
+          ],
+          [
+            7.1191917,
+            46.3172034
+          ],
+          [
+            7.1191776,
+            46.3171327
+          ],
+          [
+            7.1191587,
+            46.3170522
+          ],
+          [
+            7.11913,
+            46.3169706
+          ],
+          [
+            7.1190923,
+            46.3168905
+          ],
+          [
+            7.1190379,
+            46.3168083
+          ],
+          [
+            7.1189868,
+            46.3167488
+          ],
+          [
+            7.1189049,
+            46.3166712
+          ],
+          [
+            7.1187907,
+            46.3165732
+          ],
+          [
+            7.1186883,
+            46.3164916
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Route du Col de la Croix",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 26329270,
+        "osmUrl": "https://www.openstreetmap.org/way/26329270"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1618563,
+            46.3392544
+          ],
+          [
+            7.1619216,
+            46.3389159
+          ],
+          [
+            7.1619343,
+            46.3386151
+          ],
+          [
+            7.1613439,
+            46.3381137
+          ],
+          [
+            7.1610605,
+            46.3376958
+          ],
+          [
+            7.1613008,
+            46.3368757
+          ],
+          [
+            7.1620402,
+            46.336195
+          ],
+          [
+            7.16302,
+            46.3350846
+          ],
+          [
+            7.1631556,
+            46.3346591
+          ],
+          [
+            7.1629337,
+            46.3345996
+          ],
+          [
+            7.1625578,
+            46.3348506
+          ],
+          [
+            7.1621696,
+            46.3351697
+          ],
+          [
+            7.1618122,
+            46.335744
+          ],
+          [
+            7.1607092,
+            46.3365056
+          ],
+          [
+            7.1602039,
+            46.3370884
+          ],
+          [
+            7.1600437,
+            46.3377861
+          ],
+          [
+            7.1599987,
+            46.3386763
+          ],
+          [
+            7.1590235,
+            46.340039
+          ],
+          [
+            7.1589542,
+            46.3400828
+          ],
+          [
+            7.1587497,
+            46.3400357
+          ],
+          [
+            7.1586192,
+            46.3401299
+          ],
+          [
+            7.1586712,
+            46.3405105
+          ],
+          [
+            7.159783,
+            46.3415572
+          ],
+          [
+            7.1573802,
+            46.3427827
+          ],
+          [
+            7.1561936,
+            46.3443123
+          ],
+          [
+            7.1567482,
+            46.3444077
+          ],
+          [
+            7.1579494,
+            46.3435392
+          ],
+          [
+            7.1584666,
+            46.3438959
+          ],
+          [
+            7.1581518,
+            46.3443521
+          ],
+          [
+            7.1578013,
+            46.3447707
+          ],
+          [
+            7.1567784,
+            46.3457364
+          ],
+          [
+            7.1563842,
+            46.3460295
+          ],
+          [
+            7.1564179,
+            46.3462522
+          ],
+          [
+            7.1567528,
+            46.3464479
+          ],
+          [
+            7.1575777,
+            46.3465445
+          ],
+          [
+            7.1578234,
+            46.3465031
+          ],
+          [
+            7.1580255,
+            46.3462243
+          ],
+          [
+            7.156962,
+            46.3460058
+          ],
+          [
+            7.1590692,
+            46.3440632
+          ],
+          [
+            7.1600045,
+            46.3445012
+          ],
+          [
+            7.1611347,
+            46.3440379
+          ],
+          [
+            7.1598187,
+            46.3421702
+          ],
+          [
+            7.1603129,
+            46.3419744
+          ],
+          [
+            7.1612241,
+            46.343072
+          ],
+          [
+            7.1619044,
+            46.3428781
+          ],
+          [
+            7.1621294,
+            46.3428721
+          ],
+          [
+            7.162327,
+            46.3428317
+          ],
+          [
+            7.1624072,
+            46.3428101
+          ],
+          [
+            7.1624527,
+            46.3428059
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Chemin du Vernex",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 29279544,
+        "osmUrl": "https://www.openstreetmap.org/way/29279544"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1624527,
+            46.3428059
+          ],
+          [
+            7.1625909,
+            46.3428108
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 29279547,
+        "osmUrl": "https://www.openstreetmap.org/way/29279547"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.162035,
+            46.3395713
+          ],
+          [
+            7.1621493,
+            46.3395967
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 29279548,
+        "osmUrl": "https://www.openstreetmap.org/way/29279548"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1617342,
+            46.339555
+          ],
+          [
+            7.1618727,
+            46.3395408
+          ],
+          [
+            7.162035,
+            46.3395713
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 29279549,
+        "osmUrl": "https://www.openstreetmap.org/way/29279549"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1621493,
+            46.3395967
+          ],
+          [
+            7.1624617,
+            46.3396554
+          ],
+          [
+            7.1630976,
+            46.3392729
+          ],
+          [
+            7.1635365,
+            46.3390555
+          ],
+          [
+            7.1635947,
+            46.3391764
+          ],
+          [
+            7.1635617,
+            46.3393316
+          ],
+          [
+            7.1637506,
+            46.3399383
+          ],
+          [
+            7.1639034,
+            46.3399201
+          ],
+          [
+            7.165186,
+            46.3401771
+          ],
+          [
+            7.1655014,
+            46.3400288
+          ],
+          [
+            7.165352,
+            46.3396901
+          ],
+          [
+            7.164632,
+            46.3389267
+          ],
+          [
+            7.1644134,
+            46.3388728
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 29279551,
+        "osmUrl": "https://www.openstreetmap.org/way/29279551"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1567528,
+            46.3464479
+          ],
+          [
+            7.1563916,
+            46.3465597
+          ],
+          [
+            7.1561265,
+            46.347146
+          ],
+          [
+            7.1557422,
+            46.3474651
+          ],
+          [
+            7.1555656,
+            46.3475623
+          ],
+          [
+            7.1548455,
+            46.3478942
+          ],
+          [
+            7.1546459,
+            46.3480276
+          ],
+          [
+            7.1540404,
+            46.3484265
+          ],
+          [
+            7.1536256,
+            46.3489573
+          ],
+          [
+            7.1533272,
+            46.3493797
+          ],
+          [
+            7.1533272,
+            46.349685
+          ],
+          [
+            7.1534587,
+            46.3501389
+          ],
+          [
+            7.1534329,
+            46.3502941
+          ],
+          [
+            7.1533989,
+            46.350436
+          ],
+          [
+            7.1532554,
+            46.3505928
+          ],
+          [
+            7.1526962,
+            46.3508009
+          ],
+          [
+            7.1515538,
+            46.3513204
+          ],
+          [
+            7.1507036,
+            46.3514209
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 29279559,
+        "osmUrl": "https://www.openstreetmap.org/way/29279559"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1617342,
+            46.339555
+          ],
+          [
+            7.1614689,
+            46.3398114
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 51042721,
+        "osmUrl": "https://www.openstreetmap.org/way/51042721"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1343268,
+            46.3536237
+          ],
+          [
+            7.1343919,
+            46.3536552
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 66231589,
+        "osmUrl": "https://www.openstreetmap.org/way/66231589"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1341073,
+            46.3535469
+          ],
+          [
+            7.1343268,
+            46.3536237
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 66231591,
+        "osmUrl": "https://www.openstreetmap.org/way/66231591"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1343919,
+            46.3536552
+          ],
+          [
+            7.1344945,
+            46.3536922
+          ],
+          [
+            7.1371557,
+            46.3544676
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 66231596,
+        "osmUrl": "https://www.openstreetmap.org/way/66231596"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1614186,
+            46.3398536
+          ],
+          [
+            7.1613923,
+            46.3400283
+          ],
+          [
+            7.1612923,
+            46.3402165
+          ],
+          [
+            7.1611011,
+            46.3402888
+          ],
+          [
+            7.1613159,
+            46.3406308
+          ],
+          [
+            7.1614642,
+            46.3413439
+          ],
+          [
+            7.1618876,
+            46.3419982
+          ],
+          [
+            7.1619284,
+            46.3422559
+          ],
+          [
+            7.1617753,
+            46.3424592
+          ],
+          [
+            7.1621294,
+            46.3428721
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 92724972,
+        "osmUrl": "https://www.openstreetmap.org/way/92724972"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1637506,
+            46.3399383
+          ],
+          [
+            7.163481,
+            46.3401067
+          ],
+          [
+            7.1637965,
+            46.3410531
+          ],
+          [
+            7.1636666,
+            46.3413186
+          ],
+          [
+            7.163352,
+            46.3413337
+          ],
+          [
+            7.1630922,
+            46.3411206
+          ],
+          [
+            7.1631569,
+            46.3404725
+          ],
+          [
+            7.1629734,
+            46.3403392
+          ],
+          [
+            7.1627887,
+            46.340461
+          ],
+          [
+            7.1629306,
+            46.3412105
+          ],
+          [
+            7.1635126,
+            46.3429388
+          ],
+          [
+            7.1641683,
+            46.3437374
+          ],
+          [
+            7.1643042,
+            46.3441681
+          ],
+          [
+            7.1641031,
+            46.344497
+          ],
+          [
+            7.1636461,
+            46.3445827
+          ],
+          [
+            7.1633551,
+            46.3442148
+          ],
+          [
+            7.1629153,
+            46.3428363
+          ],
+          [
+            7.1627539,
+            46.342822
+          ],
+          [
+            7.1625909,
+            46.3428108
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 92724976,
+        "osmUrl": "https://www.openstreetmap.org/way/92724976"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1614689,
+            46.3398114
+          ],
+          [
+            7.1614186,
+            46.3398536
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 92724977,
+        "osmUrl": "https://www.openstreetmap.org/way/92724977"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1297097,
+            46.3076445
+          ],
+          [
+            7.1295793,
+            46.307678
+          ],
+          [
+            7.12947,
+            46.3077074
+          ],
+          [
+            7.1293716,
+            46.3077453
+          ],
+          [
+            7.1292803,
+            46.3077881
+          ],
+          [
+            7.1291755,
+            46.3078464
+          ],
+          [
+            7.12883,
+            46.3080307
+          ],
+          [
+            7.1284375,
+            46.3082784
+          ],
+          [
+            7.1283497,
+            46.3083338
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 93102896,
+        "osmUrl": "https://www.openstreetmap.org/way/93102896"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1618727,
+            46.3395408
+          ],
+          [
+            7.1618226,
+            46.339421
+          ],
+          [
+            7.1618563,
+            46.3392544
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 93483007,
+        "osmUrl": "https://www.openstreetmap.org/way/93483007"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1635365,
+            46.3390555
+          ],
+          [
+            7.1636905,
+            46.3389744
+          ],
+          [
+            7.1640345,
+            46.3388981
+          ],
+          [
+            7.1644134,
+            46.3388728
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 93490061,
+        "osmUrl": "https://www.openstreetmap.org/way/93490061"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1629153,
+            46.3428363
+          ],
+          [
+            7.1630604,
+            46.3423835
+          ],
+          [
+            7.1630113,
+            46.341832
+          ],
+          [
+            7.162741,
+            46.3413245
+          ],
+          [
+            7.162305,
+            46.3406884
+          ],
+          [
+            7.1624617,
+            46.3396554
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 93491664,
+        "osmUrl": "https://www.openstreetmap.org/way/93491664"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1207344,
+            46.3130454
+          ],
+          [
+            7.1208045,
+            46.3130876
+          ],
+          [
+            7.1208713,
+            46.3131217
+          ],
+          [
+            7.120987,
+            46.3132019
+          ],
+          [
+            7.1210658,
+            46.3132279
+          ],
+          [
+            7.1211786,
+            46.3132347
+          ],
+          [
+            7.1212706,
+            46.3132108
+          ],
+          [
+            7.1213278,
+            46.313175
+          ],
+          [
+            7.1213907,
+            46.313095
+          ],
+          [
+            7.1213995,
+            46.3129596
+          ],
+          [
+            7.1213885,
+            46.3128309
+          ],
+          [
+            7.1213464,
+            46.3126877
+          ],
+          [
+            7.1212605,
+            46.3125167
+          ],
+          [
+            7.1212292,
+            46.3124391
+          ],
+          [
+            7.1212345,
+            46.3123814
+          ],
+          [
+            7.1213271,
+            46.3122864
+          ],
+          [
+            7.1214192,
+            46.312205
+          ],
+          [
+            7.1214574,
+            46.3121309
+          ],
+          [
+            7.121486,
+            46.3119998
+          ],
+          [
+            7.1215588,
+            46.3118999
+          ],
+          [
+            7.1224876,
+            46.3114364
+          ],
+          [
+            7.122808,
+            46.3112876
+          ],
+          [
+            7.1230874,
+            46.3112035
+          ],
+          [
+            7.1234105,
+            46.3111364
+          ],
+          [
+            7.1240477,
+            46.3110089
+          ],
+          [
+            7.1249935,
+            46.3108473
+          ],
+          [
+            7.1252555,
+            46.3107584
+          ],
+          [
+            7.1254585,
+            46.3106705
+          ],
+          [
+            7.1256651,
+            46.310662
+          ],
+          [
+            7.126087,
+            46.3106327
+          ],
+          [
+            7.1263945,
+            46.3105501
+          ],
+          [
+            7.126712,
+            46.3104071
+          ],
+          [
+            7.1270916,
+            46.3102791
+          ],
+          [
+            7.1278309,
+            46.3100542
+          ],
+          [
+            7.128389,
+            46.3099037
+          ],
+          [
+            7.1287618,
+            46.3097815
+          ],
+          [
+            7.1290115,
+            46.3095916
+          ],
+          [
+            7.1295154,
+            46.3093772
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 125934693,
+        "osmUrl": "https://www.openstreetmap.org/way/125934693"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1295154,
+            46.3093772
+          ],
+          [
+            7.1298936,
+            46.3092546
+          ],
+          [
+            7.1303035,
+            46.3091553
+          ],
+          [
+            7.1311984,
+            46.3089796
+          ],
+          [
+            7.131325,
+            46.3089504
+          ],
+          [
+            7.1313937,
+            46.3089281
+          ],
+          [
+            7.1314473,
+            46.3089035
+          ],
+          [
+            7.1315737,
+            46.3088273
+          ],
+          [
+            7.1316551,
+            46.3087707
+          ],
+          [
+            7.1317051,
+            46.3087271
+          ],
+          [
+            7.1317414,
+            46.3086894
+          ],
+          [
+            7.1317742,
+            46.3086491
+          ],
+          [
+            7.1318005,
+            46.308608
+          ],
+          [
+            7.1318268,
+            46.3085573
+          ],
+          [
+            7.1318488,
+            46.3084947
+          ],
+          [
+            7.1318832,
+            46.3083474
+          ],
+          [
+            7.1318902,
+            46.3083126
+          ],
+          [
+            7.131884,
+            46.3082652
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 125934701,
+        "osmUrl": "https://www.openstreetmap.org/way/125934701"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1318783,
+            46.3082418
+          ],
+          [
+            7.1318634,
+            46.3082038
+          ],
+          [
+            7.1318461,
+            46.308165
+          ],
+          [
+            7.1317847,
+            46.3080565
+          ],
+          [
+            7.1317198,
+            46.3079539
+          ],
+          [
+            7.1316419,
+            46.3078505
+          ],
+          [
+            7.1315944,
+            46.3077982
+          ],
+          [
+            7.1315417,
+            46.3077514
+          ],
+          [
+            7.1314932,
+            46.3077176
+          ],
+          [
+            7.1314396,
+            46.3076856
+          ],
+          [
+            7.1313791,
+            46.3076595
+          ],
+          [
+            7.1313099,
+            46.3076358
+          ],
+          [
+            7.1312329,
+            46.3076157
+          ],
+          [
+            7.1311649,
+            46.3076026
+          ],
+          [
+            7.1310704,
+            46.3075907
+          ],
+          [
+            7.1309864,
+            46.3075843
+          ],
+          [
+            7.1308597,
+            46.3075797
+          ],
+          [
+            7.1302604,
+            46.3075928
+          ],
+          [
+            7.1300368,
+            46.3076018
+          ],
+          [
+            7.1299187,
+            46.3076107
+          ],
+          [
+            7.1298217,
+            46.3076238
+          ],
+          [
+            7.1297097,
+            46.3076445
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 243396864,
+        "osmUrl": "https://www.openstreetmap.org/way/243396864"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1502035,
+            46.3517238
+          ],
+          [
+            7.1504944,
+            46.3515348
+          ],
+          [
+            7.1507036,
+            46.3514209
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Route des Côtes",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 263934009,
+        "osmUrl": "https://www.openstreetmap.org/way/263934009"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1199265,
+            46.3170474
+          ],
+          [
+            7.1200264,
+            46.3170487
+          ],
+          [
+            7.1201236,
+            46.3170389
+          ],
+          [
+            7.1202172,
+            46.3170153
+          ],
+          [
+            7.1203231,
+            46.316984
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 660414055,
+        "osmUrl": "https://www.openstreetmap.org/way/660414055"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1198528,
+            46.3170302
+          ],
+          [
+            7.1199265,
+            46.3170474
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 660414056,
+        "osmUrl": "https://www.openstreetmap.org/way/660414056"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1203231,
+            46.316984
+          ],
+          [
+            7.1203556,
+            46.3169654
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 660414057,
+        "osmUrl": "https://www.openstreetmap.org/way/660414057"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1186883,
+            46.3164916
+          ],
+          [
+            7.1187162,
+            46.3164569
+          ],
+          [
+            7.1190612,
+            46.3165261
+          ],
+          [
+            7.1191579,
+            46.3165532
+          ],
+          [
+            7.1193184,
+            46.3166335
+          ],
+          [
+            7.1194428,
+            46.3167143
+          ],
+          [
+            7.1195521,
+            46.3167957
+          ],
+          [
+            7.1196245,
+            46.3168684
+          ],
+          [
+            7.1196847,
+            46.316951
+          ],
+          [
+            7.1197161,
+            46.3169784
+          ],
+          [
+            7.1197609,
+            46.3170058
+          ],
+          [
+            7.1198528,
+            46.3170302
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 660414058,
+        "osmUrl": "https://www.openstreetmap.org/way/660414058"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1240049,
+            46.309422
+          ],
+          [
+            7.1240051,
+            46.3093295
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 660414064,
+        "osmUrl": "https://www.openstreetmap.org/way/660414064"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1260232,
+            46.3088548
+          ],
+          [
+            7.1260527,
+            46.308809
+          ],
+          [
+            7.1261063,
+            46.3087345
+          ],
+          [
+            7.1261264,
+            46.3087145
+          ],
+          [
+            7.126174,
+            46.3086803
+          ],
+          [
+            7.1262196,
+            46.308658
+          ],
+          [
+            7.1262746,
+            46.3086446
+          ],
+          [
+            7.1263383,
+            46.3086386
+          ],
+          [
+            7.1263947,
+            46.308639
+          ],
+          [
+            7.1264812,
+            46.3086395
+          ],
+          [
+            7.1265368,
+            46.3086344
+          ],
+          [
+            7.126577,
+            46.3086261
+          ],
+          [
+            7.1266173,
+            46.3086163
+          ],
+          [
+            7.1266669,
+            46.3085983
+          ],
+          [
+            7.1267574,
+            46.3085482
+          ],
+          [
+            7.1268868,
+            46.3084676
+          ],
+          [
+            7.1269827,
+            46.3084047
+          ],
+          [
+            7.1271349,
+            46.3083046
+          ],
+          [
+            7.1272322,
+            46.308243
+          ],
+          [
+            7.1273341,
+            46.3081851
+          ],
+          [
+            7.1274132,
+            46.3081476
+          ],
+          [
+            7.1274702,
+            46.3081202
+          ],
+          [
+            7.1275601,
+            46.3080897
+          ],
+          [
+            7.1276137,
+            46.3080758
+          ],
+          [
+            7.1276633,
+            46.3080679
+          ],
+          [
+            7.1277042,
+            46.3080674
+          ],
+          [
+            7.1277324,
+            46.3080725
+          ],
+          [
+            7.1277814,
+            46.3080892
+          ],
+          [
+            7.1278149,
+            46.3081082
+          ],
+          [
+            7.127839,
+            46.3081314
+          ],
+          [
+            7.1278598,
+            46.3081541
+          ],
+          [
+            7.127886,
+            46.3081907
+          ],
+          [
+            7.1279316,
+            46.3082634
+          ],
+          [
+            7.128002,
+            46.3083676
+          ],
+          [
+            7.1280335,
+            46.3084042
+          ],
+          [
+            7.1280663,
+            46.3084297
+          ],
+          [
+            7.1281005,
+            46.3084436
+          ],
+          [
+            7.1281227,
+            46.30845
+          ],
+          [
+            7.1281636,
+            46.3084496
+          ],
+          [
+            7.1282078,
+            46.3084408
+          ],
+          [
+            7.1282454,
+            46.3084255
+          ],
+          [
+            7.1282776,
+            46.3084028
+          ],
+          [
+            7.1283051,
+            46.3083801
+          ],
+          [
+            7.1283497,
+            46.3083338
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1456401804,
+        "osmUrl": "https://www.openstreetmap.org/way/1456401804"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1465647,
+            46.3527682
+          ],
+          [
+            7.146797,
+            46.352682
+          ],
+          [
+            7.147213,
+            46.3525472
+          ],
+          [
+            7.1474913,
+            46.3524604
+          ],
+          [
+            7.1476812,
+            46.3524235
+          ],
+          [
+            7.1478377,
+            46.3524013
+          ],
+          [
+            7.1481279,
+            46.3523607
+          ],
+          [
+            7.148338,
+            46.3523404
+          ],
+          [
+            7.1484795,
+            46.3523275
+          ],
+          [
+            7.1487219,
+            46.3522942
+          ],
+          [
+            7.1488852,
+            46.3522611
+          ],
+          [
+            7.1491112,
+            46.3522038
+          ],
+          [
+            7.149392,
+            46.3521148
+          ],
+          [
+            7.1496315,
+            46.3520209
+          ],
+          [
+            7.1499088,
+            46.3518935
+          ],
+          [
+            7.150037,
+            46.3518294
+          ],
+          [
+            7.1502035,
+            46.3517238
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Route des Côtes",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1457067745,
+        "osmUrl": "https://www.openstreetmap.org/way/1457067745"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.1371557,
+            46.3544676
+          ],
+          [
+            7.1371754,
+            46.3544785
+          ],
+          [
+            7.1371973,
+            46.354487
+          ],
+          [
+            7.1372214,
+            46.3544946
+          ],
+          [
+            7.1372499,
+            46.3544996
+          ],
+          [
+            7.1372799,
+            46.3545047
+          ],
+          [
+            7.1373142,
+            46.3545052
+          ],
+          [
+            7.1373574,
+            46.3545032
+          ],
+          [
+            7.1374041,
+            46.3544976
+          ],
+          [
+            7.137456,
+            46.3544916
+          ],
+          [
+            7.1375028,
+            46.354487
+          ],
+          [
+            7.1375488,
+            46.354485
+          ],
+          [
+            7.1375956,
+            46.3544865
+          ],
+          [
+            7.1376555,
+            46.3544901
+          ],
+          [
+            7.1377366,
+            46.3545027
+          ],
+          [
+            7.1378353,
+            46.3545198
+          ],
+          [
+            7.1380347,
+            46.3545592
+          ],
+          [
+            7.138213,
+            46.3545934
+          ],
+          [
+            7.1383519,
+            46.3546222
+          ],
+          [
+            7.1384491,
+            46.3546429
+          ],
+          [
+            7.1385302,
+            46.354662
+          ],
+          [
+            7.1386953,
+            46.3547079
+          ],
+          [
+            7.1389036,
+            46.354771
+          ],
+          [
+            7.1390614,
+            46.3548204
+          ],
+          [
+            7.1391893,
+            46.3548562
+          ],
+          [
+            7.1393157,
+            46.3548905
+          ],
+          [
+            7.1395569,
+            46.354943
+          ],
+          [
+            7.1396752,
+            46.3549631
+          ],
+          [
+            7.139752,
+            46.3549717
+          ],
+          [
+            7.1398163,
+            46.3549762
+          ],
+          [
+            7.1398579,
+            46.3549762
+          ],
+          [
+            7.1399083,
+            46.3549712
+          ],
+          [
+            7.1399602,
+            46.3549657
+          ],
+          [
+            7.1400143,
+            46.3549556
+          ],
+          [
+            7.1400874,
+            46.3549354
+          ],
+          [
+            7.1401736,
+            46.3549094
+          ],
+          [
+            7.1402569,
+            46.3548807
+          ],
+          [
+            7.1403074,
+            46.3548663
+          ],
+          [
+            7.1403314,
+            46.3548595
+          ],
+          [
+            7.1403957,
+            46.3548459
+          ],
+          [
+            7.1404498,
+            46.3548368
+          ],
+          [
+            7.1405017,
+            46.3548322
+          ],
+          [
+            7.1405645,
+            46.3548302
+          ],
+          [
+            7.1406142,
+            46.3548302
+          ],
+          [
+            7.140688,
+            46.3548338
+          ],
+          [
+            7.1407801,
+            46.3548368
+          ],
+          [
+            7.1408488,
+            46.3548398
+          ],
+          [
+            7.1409058,
+            46.3548403
+          ],
+          [
+            7.1409825,
+            46.3548378
+          ],
+          [
+            7.141049,
+            46.3548317
+          ],
+          [
+            7.1411082,
+            46.3548237
+          ],
+          [
+            7.1411812,
+            46.3548106
+          ],
+          [
+            7.141258,
+            46.3547934
+          ],
+          [
+            7.1413486,
+            46.3547732
+          ],
+          [
+            7.1414129,
+            46.3547566
+          ],
+          [
+            7.141475,
+            46.35474
+          ],
+          [
+            7.1415773,
+            46.3547102
+          ],
+          [
+            7.1417015,
+            46.3546714
+          ],
+          [
+            7.1418002,
+            46.3546416
+          ],
+          [
+            7.14192,
+            46.3546063
+          ],
+          [
+            7.1420399,
+            46.3545715
+          ],
+          [
+            7.142118,
+            46.3545508
+          ],
+          [
+            7.1422298,
+            46.3545261
+          ],
+          [
+            7.1423504,
+            46.3544994
+          ],
+          [
+            7.1424637,
+            46.3544797
+          ],
+          [
+            7.1425645,
+            46.3544641
+          ],
+          [
+            7.1426975,
+            46.3544434
+          ],
+          [
+            7.1427969,
+            46.3544247
+          ],
+          [
+            7.1428539,
+            46.3544116
+          ],
+          [
+            7.1429138,
+            46.3543925
+          ],
+          [
+            7.1429693,
+            46.3543708
+          ],
+          [
+            7.1430158,
+            46.3543503
+          ],
+          [
+            7.1430584,
+            46.3543296
+          ],
+          [
+            7.1431108,
+            46.3543028
+          ],
+          [
+            7.1431457,
+            46.354278
+          ],
+          [
+            7.1431854,
+            46.3542506
+          ],
+          [
+            7.1432261,
+            46.3542192
+          ],
+          [
+            7.1432581,
+            46.3541924
+          ],
+          [
+            7.143294,
+            46.3541549
+          ],
+          [
+            7.1433202,
+            46.3541228
+          ],
+          [
+            7.1434424,
+            46.3539749
+          ],
+          [
+            7.1434773,
+            46.3539374
+          ],
+          [
+            7.1435219,
+            46.3538966
+          ],
+          [
+            7.1435626,
+            46.3538645
+          ],
+          [
+            7.143614,
+            46.3538324
+          ],
+          [
+            7.1436566,
+            46.3538083
+          ],
+          [
+            7.1436915,
+            46.3537902
+          ],
+          [
+            7.1437303,
+            46.3537728
+          ],
+          [
+            7.1437827,
+            46.3537534
+          ],
+          [
+            7.1438738,
+            46.3537199
+          ],
+          [
+            7.1440212,
+            46.3536617
+          ],
+          [
+            7.1442907,
+            46.35356
+          ],
+          [
+            7.1444691,
+            46.3535004
+          ],
+          [
+            7.1446592,
+            46.3534342
+          ],
+          [
+            7.1448502,
+            46.3533713
+          ],
+          [
+            7.1450557,
+            46.353307
+          ],
+          [
+            7.1451032,
+            46.353295
+          ],
+          [
+            7.1451818,
+            46.3532769
+          ],
+          [
+            7.1452826,
+            46.3532582
+          ],
+          [
+            7.1453757,
+            46.3532461
+          ],
+          [
+            7.145526,
+            46.3532274
+          ],
+          [
+            7.1455851,
+            46.3532174
+          ],
+          [
+            7.1456258,
+            46.3532087
+          ],
+          [
+            7.1456695,
+            46.3531939
+          ],
+          [
+            7.1457034,
+            46.3531779
+          ],
+          [
+            7.1457393,
+            46.3531551
+          ],
+          [
+            7.1457849,
+            46.353119
+          ],
+          [
+            7.1458576,
+            46.3530641
+          ],
+          [
+            7.1459031,
+            46.353034
+          ],
+          [
+            7.14597,
+            46.3530019
+          ],
+          [
+            7.1460728,
+            46.3529557
+          ],
+          [
+            7.1462183,
+            46.3528948
+          ],
+          [
+            7.1464233,
+            46.3528207
+          ],
+          [
+            7.1465647,
+            46.3527682
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "les-diablerets",
+        "name": "Route des Côtes",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1457067746,
+        "osmUrl": "https://www.openstreetmap.org/way/1457067746"
+      }
+    }
+  ]
+}

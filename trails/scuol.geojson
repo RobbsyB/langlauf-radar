@@ -1,0 +1,3961 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3182262,
+            46.7993175
+          ],
+          [
+            10.3193964,
+            46.7992115
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 26088402,
+        "osmUrl": "https://www.openstreetmap.org/way/26088402"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3193964,
+            46.7992115
+          ],
+          [
+            10.3195549,
+            46.799185
+          ],
+          [
+            10.3200139,
+            46.799153
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 26088404,
+        "osmUrl": "https://www.openstreetmap.org/way/26088404"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3623166,
+            46.8153006
+          ],
+          [
+            10.3623873,
+            46.8153978
+          ],
+          [
+            10.3625276,
+            46.8154906
+          ],
+          [
+            10.3628038,
+            46.8155817
+          ],
+          [
+            10.3628774,
+            46.8156408
+          ],
+          [
+            10.3628773,
+            46.815698
+          ],
+          [
+            10.3628697,
+            46.8157601
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 26220535,
+        "osmUrl": "https://www.openstreetmap.org/way/26220535"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3200139,
+            46.799153
+          ],
+          [
+            10.319737,
+            46.7989644
+          ],
+          [
+            10.3195387,
+            46.7988529
+          ],
+          [
+            10.319388,
+            46.7987862
+          ],
+          [
+            10.31841,
+            46.7983901
+          ],
+          [
+            10.3181894,
+            46.7982858
+          ],
+          [
+            10.3180742,
+            46.7982378
+          ],
+          [
+            10.317945,
+            46.7981979
+          ],
+          [
+            10.3173877,
+            46.7980889
+          ],
+          [
+            10.3171593,
+            46.7980214
+          ],
+          [
+            10.3167981,
+            46.7978358
+          ],
+          [
+            10.3162437,
+            46.7975277
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 26328283,
+        "osmUrl": "https://www.openstreetmap.org/way/26328283"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3628369,
+            46.8158487
+          ],
+          [
+            10.3627835,
+            46.8158947
+          ],
+          [
+            10.362666,
+            46.8159375
+          ],
+          [
+            10.3625892,
+            46.8159933
+          ],
+          [
+            10.3625326,
+            46.8160649
+          ],
+          [
+            10.3624692,
+            46.8162087
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 29032905,
+        "osmUrl": "https://www.openstreetmap.org/way/29032905"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3628697,
+            46.8157601
+          ],
+          [
+            10.3628369,
+            46.8158487
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 29032907,
+        "osmUrl": "https://www.openstreetmap.org/way/29032907"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3112383,
+            46.7988172
+          ],
+          [
+            10.3114557,
+            46.7990173
+          ],
+          [
+            10.3116985,
+            46.7992786
+          ],
+          [
+            10.3134482,
+            46.8003544
+          ],
+          [
+            10.3137703,
+            46.8005979
+          ],
+          [
+            10.3146935,
+            46.8011905
+          ],
+          [
+            10.3154653,
+            46.8017455
+          ],
+          [
+            10.3158685,
+            46.8020198
+          ],
+          [
+            10.3164243,
+            46.8022821
+          ],
+          [
+            10.3170569,
+            46.8026403
+          ],
+          [
+            10.3179879,
+            46.8030728
+          ],
+          [
+            10.3183093,
+            46.803022
+          ],
+          [
+            10.3185736,
+            46.8028806
+          ],
+          [
+            10.3187518,
+            46.8026567
+          ],
+          [
+            10.3187031,
+            46.8014631
+          ],
+          [
+            10.3187215,
+            46.8012561
+          ],
+          [
+            10.318712,
+            46.8010465
+          ],
+          [
+            10.3186513,
+            46.8008409
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Serras-Duasasa",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": true,
+        "source": "OpenStreetMap",
+        "osmId": 151358812,
+        "osmUrl": "https://www.openstreetmap.org/way/151358812"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3651288,
+            46.8193418
+          ],
+          [
+            10.3651457,
+            46.8194211
+          ],
+          [
+            10.3651882,
+            46.8194527
+          ],
+          [
+            10.365791,
+            46.8197618
+          ],
+          [
+            10.367022,
+            46.8203672
+          ],
+          [
+            10.3676764,
+            46.8207343
+          ],
+          [
+            10.3681149,
+            46.8210551
+          ],
+          [
+            10.3685233,
+            46.8214547
+          ],
+          [
+            10.3688727,
+            46.8218722
+          ],
+          [
+            10.369039,
+            46.8222613
+          ],
+          [
+            10.3691087,
+            46.8224669
+          ],
+          [
+            10.3691945,
+            46.8225623
+          ],
+          [
+            10.3695164,
+            46.8227422
+          ],
+          [
+            10.369739,
+            46.822911
+          ],
+          [
+            10.3699071,
+            46.8230876
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Chanvers Sot",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 153228123,
+        "osmUrl": "https://www.openstreetmap.org/way/153228123"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3624692,
+            46.8162087
+          ],
+          [
+            10.3623674,
+            46.8161958
+          ],
+          [
+            10.3622739,
+            46.8161952
+          ],
+          [
+            10.3622167,
+            46.816224
+          ],
+          [
+            10.3621796,
+            46.8162762
+          ],
+          [
+            10.3621229,
+            46.8164588
+          ],
+          [
+            10.3620711,
+            46.8166279
+          ],
+          [
+            10.3619681,
+            46.8167936
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 175771747,
+        "osmUrl": "https://www.openstreetmap.org/way/175771747"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3208385,
+            46.8009503
+          ],
+          [
+            10.320955,
+            46.8011838
+          ],
+          [
+            10.3210086,
+            46.8016593
+          ],
+          [
+            10.3210515,
+            46.802234
+          ],
+          [
+            10.3213574,
+            46.8024874
+          ],
+          [
+            10.3214808,
+            46.8025976
+          ],
+          [
+            10.3216685,
+            46.802649
+          ],
+          [
+            10.3221299,
+            46.8026803
+          ],
+          [
+            10.3226086,
+            46.8026022
+          ],
+          [
+            10.3229392,
+            46.8026256
+          ],
+          [
+            10.3232805,
+            46.8026527
+          ],
+          [
+            10.3245125,
+            46.8026685
+          ],
+          [
+            10.3253963,
+            46.8027763
+          ],
+          [
+            10.3263033,
+            46.8029042
+          ],
+          [
+            10.3265916,
+            46.8028715
+          ],
+          [
+            10.3270967,
+            46.8027551
+          ],
+          [
+            10.3273572,
+            46.8026677
+          ],
+          [
+            10.3274872,
+            46.8026411
+          ],
+          [
+            10.3277134,
+            46.8025513
+          ],
+          [
+            10.3280151,
+            46.802504
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Pradella - Centrala OEE/EKW",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 220208220,
+        "osmUrl": "https://www.openstreetmap.org/way/220208220"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3208384,
+            46.8008554
+          ],
+          [
+            10.3208385,
+            46.8009503
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 220208222,
+        "osmUrl": "https://www.openstreetmap.org/way/220208222"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3448141,
+            46.8072742
+          ],
+          [
+            10.3447839,
+            46.8074014
+          ],
+          [
+            10.3449241,
+            46.8077767
+          ],
+          [
+            10.3453577,
+            46.8082
+          ],
+          [
+            10.3457275,
+            46.8086146
+          ],
+          [
+            10.3459498,
+            46.8087867
+          ],
+          [
+            10.3462017,
+            46.808992
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Ischla Dadaint",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 555509517,
+        "osmUrl": "https://www.openstreetmap.org/way/555509517"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3473325,
+            46.8097344
+          ],
+          [
+            10.3476166,
+            46.8098539
+          ],
+          [
+            10.3480039,
+            46.8100005
+          ],
+          [
+            10.3487402,
+            46.8102449
+          ],
+          [
+            10.3490105,
+            46.8103082
+          ],
+          [
+            10.3496074,
+            46.8103848
+          ],
+          [
+            10.3500094,
+            46.810497
+          ],
+          [
+            10.3502423,
+            46.8105345
+          ],
+          [
+            10.3506261,
+            46.8105826
+          ],
+          [
+            10.3513998,
+            46.8106882
+          ],
+          [
+            10.3524903,
+            46.810852
+          ],
+          [
+            10.3527251,
+            46.8108731
+          ],
+          [
+            10.353011,
+            46.8109038
+          ],
+          [
+            10.3532555,
+            46.8109437
+          ],
+          [
+            10.3540671,
+            46.8112459
+          ],
+          [
+            10.3555399,
+            46.8117878
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Ischla Dadaint - Ischla Dadoura",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 555509518,
+        "osmUrl": "https://www.openstreetmap.org/way/555509518"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3603439,
+            46.8128112
+          ],
+          [
+            10.3609989,
+            46.8128778
+          ],
+          [
+            10.361135,
+            46.8129156
+          ],
+          [
+            10.3613861,
+            46.8130107
+          ],
+          [
+            10.3616153,
+            46.8131302
+          ],
+          [
+            10.3619391,
+            46.8133156
+          ],
+          [
+            10.3621743,
+            46.8134695
+          ],
+          [
+            10.3623535,
+            46.8136133
+          ],
+          [
+            10.362483,
+            46.8137891
+          ],
+          [
+            10.3625761,
+            46.8139728
+          ],
+          [
+            10.3626108,
+            46.8141518
+          ],
+          [
+            10.3626091,
+            46.8143748
+          ],
+          [
+            10.362583,
+            46.8145341
+          ],
+          [
+            10.3624992,
+            46.8148566
+          ],
+          [
+            10.3624443,
+            46.8149683
+          ],
+          [
+            10.362344,
+            46.8151496
+          ],
+          [
+            10.3623201,
+            46.8152103
+          ],
+          [
+            10.3623166,
+            46.8153006
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Ischla Dadoura - Sur En",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 555509521,
+        "osmUrl": "https://www.openstreetmap.org/way/555509521"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3555399,
+            46.8117878
+          ],
+          [
+            10.3556409,
+            46.8122454
+          ],
+          [
+            10.3558082,
+            46.8125338
+          ],
+          [
+            10.3561586,
+            46.8127994
+          ],
+          [
+            10.3567452,
+            46.8128082
+          ],
+          [
+            10.3576761,
+            46.8126205
+          ],
+          [
+            10.3586835,
+            46.8122627
+          ],
+          [
+            10.3590915,
+            46.8123674
+          ],
+          [
+            10.3598428,
+            46.8126835
+          ],
+          [
+            10.3603439,
+            46.8128112
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Ischla Dadora",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 555509522,
+        "osmUrl": "https://www.openstreetmap.org/way/555509522"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3619681,
+            46.8167936
+          ],
+          [
+            10.362017,
+            46.8170046
+          ],
+          [
+            10.3622423,
+            46.8173057
+          ],
+          [
+            10.3626715,
+            46.8174819
+          ],
+          [
+            10.3629497,
+            46.8176316
+          ],
+          [
+            10.363187,
+            46.8177865
+          ],
+          [
+            10.3636002,
+            46.8179399
+          ],
+          [
+            10.3642162,
+            46.8180644
+          ],
+          [
+            10.3643271,
+            46.8181006
+          ],
+          [
+            10.3647875,
+            46.8182509
+          ],
+          [
+            10.3650371,
+            46.8183406
+          ],
+          [
+            10.3656516,
+            46.8185186
+          ],
+          [
+            10.3658756,
+            46.8185748
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Sur En-Sur En Plan da la Punt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": true,
+        "source": "OpenStreetMap",
+        "osmId": 555509524,
+        "osmUrl": "https://www.openstreetmap.org/way/555509524"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3109918,
+            46.7987276
+          ],
+          [
+            10.3106018,
+            46.7987103
+          ],
+          [
+            10.3103203,
+            46.7986879
+          ],
+          [
+            10.3100965,
+            46.7986652
+          ],
+          [
+            10.3099044,
+            46.7985989
+          ],
+          [
+            10.3096078,
+            46.7983902
+          ],
+          [
+            10.3093637,
+            46.7982032
+          ],
+          [
+            10.3092443,
+            46.7981062
+          ],
+          [
+            10.3090703,
+            46.798014
+          ],
+          [
+            10.3089358,
+            46.7978895
+          ],
+          [
+            10.3088966,
+            46.7977542
+          ],
+          [
+            10.3089919,
+            46.7976041
+          ],
+          [
+            10.3091937,
+            46.7973908
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 555748575,
+        "osmUrl": "https://www.openstreetmap.org/way/555748575"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3208077,
+            46.8005566
+          ],
+          [
+            10.3207208,
+            46.800349
+          ],
+          [
+            10.3207104,
+            46.8002658
+          ],
+          [
+            10.3207177,
+            46.8001784
+          ],
+          [
+            10.3207254,
+            46.8000629
+          ],
+          [
+            10.3207015,
+            46.7999519
+          ],
+          [
+            10.3206611,
+            46.7998732
+          ],
+          [
+            10.3204519,
+            46.7995931
+          ],
+          [
+            10.3202406,
+            46.7993459
+          ],
+          [
+            10.3201411,
+            46.7992495
+          ],
+          [
+            10.3200139,
+            46.799153
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 555762067,
+        "osmUrl": "https://www.openstreetmap.org/way/555762067"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3208547,
+            46.8008245
+          ],
+          [
+            10.3208384,
+            46.8008554
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 684678907,
+        "osmUrl": "https://www.openstreetmap.org/way/684678907"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3162437,
+            46.7975277
+          ],
+          [
+            10.3160176,
+            46.7975129
+          ],
+          [
+            10.3158017,
+            46.7975434
+          ],
+          [
+            10.315596,
+            46.7975965
+          ],
+          [
+            10.3153801,
+            46.7976218
+          ],
+          [
+            10.3150602,
+            46.7975469
+          ],
+          [
+            10.3147811,
+            46.7974441
+          ],
+          [
+            10.31373,
+            46.7969343
+          ],
+          [
+            10.3130096,
+            46.7965018
+          ],
+          [
+            10.3128512,
+            46.7964068
+          ],
+          [
+            10.3125628,
+            46.7963531
+          ],
+          [
+            10.3122711,
+            46.796211
+          ],
+          [
+            10.3119721,
+            46.7959969
+          ],
+          [
+            10.3119402,
+            46.7958677
+          ],
+          [
+            10.3120693,
+            46.795742
+          ],
+          [
+            10.3122672,
+            46.7956372
+          ],
+          [
+            10.3124426,
+            46.795658
+          ],
+          [
+            10.3133254,
+            46.7962538
+          ],
+          [
+            10.3143096,
+            46.7967493
+          ],
+          [
+            10.3150765,
+            46.797032
+          ],
+          [
+            10.3153888,
+            46.7971245
+          ],
+          [
+            10.3163729,
+            46.7972868
+          ],
+          [
+            10.320274,
+            46.7990519
+          ],
+          [
+            10.3206529,
+            46.7994996
+          ],
+          [
+            10.3209361,
+            46.7997537
+          ],
+          [
+            10.3212092,
+            46.7999694
+          ],
+          [
+            10.3212943,
+            46.8002147
+          ],
+          [
+            10.3211943,
+            46.8004663
+          ],
+          [
+            10.3210553,
+            46.8006914
+          ],
+          [
+            10.3208547,
+            46.8008245
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Latsch da Lischana",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 684678908,
+        "osmUrl": "https://www.openstreetmap.org/way/684678908"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3208547,
+            46.8008245
+          ],
+          [
+            10.3208077,
+            46.8005566
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 684678911,
+        "osmUrl": "https://www.openstreetmap.org/way/684678911"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3280151,
+            46.802504
+          ],
+          [
+            10.3281395,
+            46.8024028
+          ],
+          [
+            10.3283007,
+            46.8022708
+          ],
+          [
+            10.3288258,
+            46.8020618
+          ],
+          [
+            10.3292566,
+            46.8020236
+          ],
+          [
+            10.3308081,
+            46.802016
+          ],
+          [
+            10.3308539,
+            46.8020165
+          ],
+          [
+            10.3313966,
+            46.802031
+          ],
+          [
+            10.3321043,
+            46.8020303
+          ],
+          [
+            10.3323212,
+            46.8020142
+          ],
+          [
+            10.3324134,
+            46.8020397
+          ],
+          [
+            10.3324138,
+            46.802097
+          ],
+          [
+            10.3323669,
+            46.8021542
+          ],
+          [
+            10.3321297,
+            46.8023121
+          ],
+          [
+            10.331798,
+            46.8023722
+          ],
+          [
+            10.3310439,
+            46.8023785
+          ],
+          [
+            10.3307573,
+            46.8023697
+          ],
+          [
+            10.3300642,
+            46.8023362
+          ],
+          [
+            10.3294504,
+            46.8022925
+          ],
+          [
+            10.3287267,
+            46.8023825
+          ],
+          [
+            10.3280151,
+            46.802504
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 684678915,
+        "osmUrl": "https://www.openstreetmap.org/way/684678915"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3284993,
+            46.803652
+          ],
+          [
+            10.3281414,
+            46.8033724
+          ],
+          [
+            10.3279641,
+            46.8029698
+          ],
+          [
+            10.3279537,
+            46.8027484
+          ],
+          [
+            10.3279555,
+            46.8026767
+          ],
+          [
+            10.3279598,
+            46.8026155
+          ],
+          [
+            10.3279699,
+            46.802584
+          ],
+          [
+            10.3280151,
+            46.802504
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 684678916,
+        "osmUrl": "https://www.openstreetmap.org/way/684678916"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3307573,
+            46.8023697
+          ],
+          [
+            10.3308956,
+            46.8022245
+          ],
+          [
+            10.3308081,
+            46.802016
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 691094370,
+        "osmUrl": "https://www.openstreetmap.org/way/691094370"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2448111,
+            46.792269
+          ],
+          [
+            10.2448735,
+            46.7922206
+          ],
+          [
+            10.2449054,
+            46.7921092
+          ],
+          [
+            10.2448306,
+            46.7919985
+          ],
+          [
+            10.2445445,
+            46.7917583
+          ],
+          [
+            10.2436864,
+            46.7911101
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "novice",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 781363890,
+        "osmUrl": "https://www.openstreetmap.org/way/781363890"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2384885,
+            46.7869964
+          ],
+          [
+            10.2384458,
+            46.7870081
+          ],
+          [
+            10.2383635,
+            46.787012
+          ],
+          [
+            10.2382087,
+            46.7870014
+          ],
+          [
+            10.2380944,
+            46.7869929
+          ],
+          [
+            10.2380227,
+            46.7869928
+          ],
+          [
+            10.2379595,
+            46.7869926
+          ],
+          [
+            10.2378636,
+            46.786996
+          ],
+          [
+            10.2377822,
+            46.7870093
+          ],
+          [
+            10.2377017,
+            46.7870358
+          ],
+          [
+            10.2376506,
+            46.787066
+          ],
+          [
+            10.2376253,
+            46.7870907
+          ],
+          [
+            10.2376107,
+            46.7871175
+          ],
+          [
+            10.237612,
+            46.7871679
+          ],
+          [
+            10.237636,
+            46.787202
+          ],
+          [
+            10.2377314,
+            46.7872488
+          ],
+          [
+            10.2378542,
+            46.7872809
+          ],
+          [
+            10.238083,
+            46.7873421
+          ],
+          [
+            10.2384276,
+            46.7874382
+          ],
+          [
+            10.2384596,
+            46.7874456
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": true,
+        "source": "OpenStreetMap",
+        "osmId": 781363891,
+        "osmUrl": "https://www.openstreetmap.org/way/781363891"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2402218,
+            46.7877232
+          ],
+          [
+            10.2402962,
+            46.7876986
+          ],
+          [
+            10.2403665,
+            46.7876712
+          ],
+          [
+            10.2403999,
+            46.7876339
+          ],
+          [
+            10.2404044,
+            46.7875882
+          ],
+          [
+            10.2403575,
+            46.7875546
+          ],
+          [
+            10.2402942,
+            46.7875379
+          ],
+          [
+            10.2401741,
+            46.7875343
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": true,
+        "source": "OpenStreetMap",
+        "osmId": 781363892,
+        "osmUrl": "https://www.openstreetmap.org/way/781363892"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2382779,
+            46.7872503
+          ],
+          [
+            10.2382372,
+            46.7871749
+          ],
+          [
+            10.2382176,
+            46.7871393
+          ],
+          [
+            10.2381874,
+            46.7871005
+          ],
+          [
+            10.2381287,
+            46.787042
+          ],
+          [
+            10.2380726,
+            46.787009
+          ],
+          [
+            10.2380227,
+            46.7869928
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": true,
+        "source": "OpenStreetMap",
+        "osmId": 781363893,
+        "osmUrl": "https://www.openstreetmap.org/way/781363893"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2379219,
+            46.7865406
+          ],
+          [
+            10.2379992,
+            46.7865389
+          ],
+          [
+            10.2380649,
+            46.7865245
+          ],
+          [
+            10.2381314,
+            46.7864868
+          ],
+          [
+            10.2381332,
+            46.7864165
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": true,
+        "source": "OpenStreetMap",
+        "osmId": 781363894,
+        "osmUrl": "https://www.openstreetmap.org/way/781363894"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2327349,
+            46.7858872
+          ],
+          [
+            10.2328371,
+            46.7857934
+          ],
+          [
+            10.2328794,
+            46.7857418
+          ],
+          [
+            10.2329147,
+            46.7856838
+          ],
+          [
+            10.2329134,
+            46.7856338
+          ],
+          [
+            10.232856,
+            46.7855966
+          ],
+          [
+            10.23273,
+            46.7855368
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": true,
+        "source": "OpenStreetMap",
+        "osmId": 781363895,
+        "osmUrl": "https://www.openstreetmap.org/way/781363895"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2360528,
+            46.7865091
+          ],
+          [
+            10.2360768,
+            46.7864749
+          ],
+          [
+            10.2360904,
+            46.7864428
+          ],
+          [
+            10.2360404,
+            46.7863805
+          ],
+          [
+            10.2359489,
+            46.7863016
+          ],
+          [
+            10.2356296,
+            46.7860614
+          ],
+          [
+            10.2354947,
+            46.7859857
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": true,
+        "source": "OpenStreetMap",
+        "osmId": 781363896,
+        "osmUrl": "https://www.openstreetmap.org/way/781363896"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2360904,
+            46.7864428
+          ],
+          [
+            10.2360993,
+            46.7863966
+          ],
+          [
+            10.2360924,
+            46.7863482
+          ],
+          [
+            10.2360558,
+            46.7862901
+          ],
+          [
+            10.2360193,
+            46.7862192
+          ],
+          [
+            10.2360181,
+            46.7861784
+          ],
+          [
+            10.2360542,
+            46.786144
+          ],
+          [
+            10.2361381,
+            46.786088
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": true,
+        "source": "OpenStreetMap",
+        "osmId": 781363897,
+        "osmUrl": "https://www.openstreetmap.org/way/781363897"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2290822,
+            46.7872856
+          ],
+          [
+            10.2288503,
+            46.7873545
+          ],
+          [
+            10.2281704,
+            46.7875896
+          ],
+          [
+            10.2278696,
+            46.7876951
+          ],
+          [
+            10.2277635,
+            46.7877431
+          ],
+          [
+            10.2277035,
+            46.7878007
+          ],
+          [
+            10.2276691,
+            46.7878598
+          ],
+          [
+            10.2276678,
+            46.7879778
+          ],
+          [
+            10.2277044,
+            46.7881024
+          ],
+          [
+            10.2277858,
+            46.7881998
+          ],
+          [
+            10.2279408,
+            46.7882788
+          ],
+          [
+            10.2281051,
+            46.7883515
+          ],
+          [
+            10.2284439,
+            46.7885119
+          ],
+          [
+            10.2292073,
+            46.7888017
+          ],
+          [
+            10.2293968,
+            46.7888729
+          ],
+          [
+            10.229881,
+            46.7891917
+          ],
+          [
+            10.2299886,
+            46.7892943
+          ],
+          [
+            10.2301238,
+            46.7893622
+          ],
+          [
+            10.2302567,
+            46.7893594
+          ],
+          [
+            10.2304176,
+            46.789347
+          ],
+          [
+            10.2306052,
+            46.7894022
+          ],
+          [
+            10.2307621,
+            46.7894379
+          ],
+          [
+            10.2309677,
+            46.7894797
+          ],
+          [
+            10.2310995,
+            46.7895499
+          ],
+          [
+            10.2311592,
+            46.7896029
+          ],
+          [
+            10.2311732,
+            46.7897881
+          ],
+          [
+            10.231186,
+            46.7899646
+          ],
+          [
+            10.2312781,
+            46.7902242
+          ],
+          [
+            10.2314911,
+            46.7904974
+          ],
+          [
+            10.2316513,
+            46.7907665
+          ],
+          [
+            10.2317555,
+            46.7910517
+          ],
+          [
+            10.2319626,
+            46.7913746
+          ],
+          [
+            10.2321044,
+            46.7915154
+          ],
+          [
+            10.2323265,
+            46.7915951
+          ],
+          [
+            10.2325157,
+            46.7916229
+          ],
+          [
+            10.2326816,
+            46.7916795
+          ],
+          [
+            10.2328863,
+            46.7917641
+          ],
+          [
+            10.2330444,
+            46.7918215
+          ],
+          [
+            10.2331392,
+            46.7918425
+          ],
+          [
+            10.2332387,
+            46.7918363
+          ],
+          [
+            10.2333141,
+            46.7918096
+          ],
+          [
+            10.2333563,
+            46.7917758
+          ],
+          [
+            10.2333706,
+            46.7917355
+          ],
+          [
+            10.2332843,
+            46.7916504
+          ],
+          [
+            10.2331234,
+            46.7915669
+          ],
+          [
+            10.2327145,
+            46.7914086
+          ],
+          [
+            10.2323684,
+            46.7912992
+          ],
+          [
+            10.2320596,
+            46.7911163
+          ],
+          [
+            10.2319646,
+            46.7910171
+          ],
+          [
+            10.2319162,
+            46.7909084
+          ],
+          [
+            10.2319042,
+            46.7908017
+          ],
+          [
+            10.2319833,
+            46.790735
+          ],
+          [
+            10.2322112,
+            46.7907598
+          ],
+          [
+            10.2324722,
+            46.7907826
+          ],
+          [
+            10.2327518,
+            46.7907767
+          ],
+          [
+            10.2330907,
+            46.7908151
+          ],
+          [
+            10.2332507,
+            46.7908447
+          ],
+          [
+            10.2333595,
+            46.7908903
+          ],
+          [
+            10.2335237,
+            46.7910327
+          ],
+          [
+            10.2335637,
+            46.7911853
+          ],
+          [
+            10.2336281,
+            46.7913255
+          ],
+          [
+            10.2337,
+            46.7913941
+          ],
+          [
+            10.2337627,
+            46.7914075
+          ],
+          [
+            10.2338302,
+            46.7914114
+          ],
+          [
+            10.2339066,
+            46.7913866
+          ],
+          [
+            10.2339846,
+            46.7913263
+          ],
+          [
+            10.2340702,
+            46.7912306
+          ],
+          [
+            10.2340998,
+            46.7911206
+          ],
+          [
+            10.2340442,
+            46.7910103
+          ],
+          [
+            10.2338578,
+            46.7909024
+          ],
+          [
+            10.2336666,
+            46.7907994
+          ],
+          [
+            10.233313,
+            46.790603
+          ],
+          [
+            10.2329431,
+            46.7904067
+          ],
+          [
+            10.232725,
+            46.7902871
+          ],
+          [
+            10.232623,
+            46.7902065
+          ],
+          [
+            10.2325895,
+            46.7901615
+          ],
+          [
+            10.2325793,
+            46.79011
+          ],
+          [
+            10.2325939,
+            46.7900538
+          ],
+          [
+            10.2326852,
+            46.7900066
+          ],
+          [
+            10.2329245,
+            46.7900181
+          ],
+          [
+            10.2332221,
+            46.790028
+          ],
+          [
+            10.2336131,
+            46.7901083
+          ],
+          [
+            10.2340373,
+            46.790166
+          ],
+          [
+            10.2345875,
+            46.7902142
+          ],
+          [
+            10.2347729,
+            46.7902328
+          ],
+          [
+            10.2349583,
+            46.7902641
+          ],
+          [
+            10.235146,
+            46.7903051
+          ],
+          [
+            10.2352824,
+            46.7903684
+          ],
+          [
+            10.2358304,
+            46.7906184
+          ],
+          [
+            10.2360365,
+            46.7907111
+          ],
+          [
+            10.2362703,
+            46.7907846
+          ],
+          [
+            10.236414,
+            46.7908054
+          ],
+          [
+            10.2365064,
+            46.7907879
+          ],
+          [
+            10.2366772,
+            46.790717
+          ],
+          [
+            10.2368061,
+            46.7906558
+          ],
+          [
+            10.2369607,
+            46.7906528
+          ],
+          [
+            10.2370625,
+            46.7906728
+          ],
+          [
+            10.2371176,
+            46.7907088
+          ],
+          [
+            10.2371116,
+            46.7907975
+          ],
+          [
+            10.2370823,
+            46.7908862
+          ],
+          [
+            10.2370996,
+            46.7909701
+          ],
+          [
+            10.2371403,
+            46.791038
+          ],
+          [
+            10.2373545,
+            46.791176
+          ],
+          [
+            10.2376365,
+            46.7912738
+          ],
+          [
+            10.237921,
+            46.791322
+          ],
+          [
+            10.238408,
+            46.7914715
+          ],
+          [
+            10.2386643,
+            46.7915566
+          ],
+          [
+            10.2387878,
+            46.7915992
+          ],
+          [
+            10.238874,
+            46.7916641
+          ],
+          [
+            10.2390576,
+            46.7917679
+          ],
+          [
+            10.2397359,
+            46.7920538
+          ],
+          [
+            10.2398248,
+            46.7920588
+          ],
+          [
+            10.2398599,
+            46.7920271
+          ],
+          [
+            10.2398486,
+            46.791997
+          ],
+          [
+            10.2398116,
+            46.7919604
+          ],
+          [
+            10.2394525,
+            46.7917628
+          ],
+          [
+            10.239077,
+            46.7915859
+          ],
+          [
+            10.2388976,
+            46.7914987
+          ],
+          [
+            10.2387216,
+            46.7913896
+          ],
+          [
+            10.2385456,
+            46.7912693
+          ],
+          [
+            10.2381704,
+            46.7909955
+          ],
+          [
+            10.2378232,
+            46.7907185
+          ],
+          [
+            10.2376347,
+            46.7905835
+          ],
+          [
+            10.2373164,
+            46.7903562
+          ],
+          [
+            10.2367881,
+            46.7901194
+          ],
+          [
+            10.2364733,
+            46.7900119
+          ],
+          [
+            10.2359122,
+            46.7898878
+          ],
+          [
+            10.235529,
+            46.789805
+          ],
+          [
+            10.2351504,
+            46.7896743
+          ],
+          [
+            10.234912,
+            46.7895705
+          ],
+          [
+            10.2345779,
+            46.7893325
+          ],
+          [
+            10.2344194,
+            46.7892844
+          ],
+          [
+            10.234233,
+            46.7892619
+          ],
+          [
+            10.2337177,
+            46.7891993
+          ],
+          [
+            10.2335171,
+            46.7891753
+          ],
+          [
+            10.2333981,
+            46.7891952
+          ],
+          [
+            10.2332686,
+            46.7892436
+          ],
+          [
+            10.2331385,
+            46.7893364
+          ],
+          [
+            10.2329941,
+            46.7894164
+          ],
+          [
+            10.2328381,
+            46.7894293
+          ],
+          [
+            10.2323668,
+            46.7894154
+          ],
+          [
+            10.232144,
+            46.7894244
+          ],
+          [
+            10.2319258,
+            46.7894526
+          ],
+          [
+            10.2316793,
+            46.7894702
+          ],
+          [
+            10.2312928,
+            46.7894623
+          ],
+          [
+            10.2309677,
+            46.7894797
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 781363899,
+        "osmUrl": "https://www.openstreetmap.org/way/781363899"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2384596,
+            46.7874456
+          ],
+          [
+            10.2384211,
+            46.7874259
+          ],
+          [
+            10.2383838,
+            46.7874021
+          ],
+          [
+            10.2383574,
+            46.7873785
+          ],
+          [
+            10.2383355,
+            46.7873528
+          ],
+          [
+            10.2382949,
+            46.7873039
+          ],
+          [
+            10.2382779,
+            46.7872503
+          ],
+          [
+            10.2382835,
+            46.7872134
+          ],
+          [
+            10.2382982,
+            46.7871889
+          ],
+          [
+            10.2383413,
+            46.7871447
+          ],
+          [
+            10.2383826,
+            46.7870956
+          ],
+          [
+            10.2384295,
+            46.7870449
+          ],
+          [
+            10.2384885,
+            46.7869964
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "novice",
+        "floodlit": true,
+        "source": "OpenStreetMap",
+        "osmId": 781374325,
+        "osmUrl": "https://www.openstreetmap.org/way/781374325"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2384596,
+            46.7874456
+          ],
+          [
+            10.2385511,
+            46.7874695
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": true,
+        "source": "OpenStreetMap",
+        "osmId": 781374326,
+        "osmUrl": "https://www.openstreetmap.org/way/781374326"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2385511,
+            46.7874695
+          ],
+          [
+            10.2387722,
+            46.7875271
+          ],
+          [
+            10.2392633,
+            46.7876171
+          ],
+          [
+            10.2397338,
+            46.7876691
+          ],
+          [
+            10.2400151,
+            46.7876977
+          ],
+          [
+            10.2402218,
+            46.7877232
+          ],
+          [
+            10.2404377,
+            46.7877579
+          ],
+          [
+            10.2406373,
+            46.787823
+          ],
+          [
+            10.2408959,
+            46.7879482
+          ],
+          [
+            10.2411366,
+            46.7880733
+          ],
+          [
+            10.2413914,
+            46.7881952
+          ],
+          [
+            10.2416617,
+            46.788359
+          ],
+          [
+            10.2419251,
+            46.7885356
+          ],
+          [
+            10.2420507,
+            46.7886754
+          ],
+          [
+            10.2421833,
+            46.788852
+          ],
+          [
+            10.2422974,
+            46.789054
+          ],
+          [
+            10.2423419,
+            46.789136
+          ],
+          [
+            10.2423741,
+            46.7892208
+          ],
+          [
+            10.2424113,
+            46.7893393
+          ],
+          [
+            10.2424205,
+            46.7894611
+          ],
+          [
+            10.2424276,
+            46.789616
+          ],
+          [
+            10.242456,
+            46.7896998
+          ],
+          [
+            10.2425165,
+            46.7897743
+          ],
+          [
+            10.2426033,
+            46.7898398
+          ],
+          [
+            10.2427765,
+            46.7899518
+          ],
+          [
+            10.2429139,
+            46.7900839
+          ],
+          [
+            10.2431354,
+            46.7903853
+          ],
+          [
+            10.2435015,
+            46.7908925
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": true,
+        "source": "OpenStreetMap",
+        "osmId": 781374327,
+        "osmUrl": "https://www.openstreetmap.org/way/781374327"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2436864,
+            46.7911101
+          ],
+          [
+            10.2435876,
+            46.7910132
+          ],
+          [
+            10.2435015,
+            46.7908925
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "novice",
+        "floodlit": true,
+        "source": "OpenStreetMap",
+        "osmId": 796296633,
+        "osmUrl": "https://www.openstreetmap.org/way/796296633"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3178548,
+            46.7993958
+          ],
+          [
+            10.3179258,
+            46.7993667
+          ],
+          [
+            10.3182262,
+            46.7993175
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 796303054,
+        "osmUrl": "https://www.openstreetmap.org/way/796303054"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2384885,
+            46.7869964
+          ],
+          [
+            10.2385106,
+            46.7869802
+          ],
+          [
+            10.2385235,
+            46.786962
+          ],
+          [
+            10.2385427,
+            46.7869276
+          ],
+          [
+            10.2385383,
+            46.7868707
+          ],
+          [
+            10.2384423,
+            46.7867466
+          ],
+          [
+            10.238285,
+            46.7866512
+          ],
+          [
+            10.2381942,
+            46.7866115
+          ],
+          [
+            10.2380988,
+            46.7865815
+          ],
+          [
+            10.2379219,
+            46.7865406
+          ],
+          [
+            10.237735,
+            46.7864786
+          ],
+          [
+            10.2375294,
+            46.7863814
+          ],
+          [
+            10.2371438,
+            46.7861582
+          ],
+          [
+            10.2369194,
+            46.7860733
+          ],
+          [
+            10.2367456,
+            46.7860548
+          ],
+          [
+            10.2365718,
+            46.7860587
+          ],
+          [
+            10.2361381,
+            46.786088
+          ],
+          [
+            10.2360308,
+            46.786095
+          ],
+          [
+            10.2358722,
+            46.7860908
+          ],
+          [
+            10.2356835,
+            46.786051
+          ],
+          [
+            10.2354947,
+            46.7859857
+          ],
+          [
+            10.2351278,
+            46.7857418
+          ],
+          [
+            10.2350631,
+            46.7857142
+          ],
+          [
+            10.2349985,
+            46.7857026
+          ],
+          [
+            10.234869,
+            46.7857151
+          ],
+          [
+            10.2347396,
+            46.7857213
+          ],
+          [
+            10.2342128,
+            46.7856636
+          ],
+          [
+            10.2339675,
+            46.7856622
+          ],
+          [
+            10.2338636,
+            46.7856654
+          ],
+          [
+            10.2337457,
+            46.7856782
+          ],
+          [
+            10.2335388,
+            46.7857206
+          ],
+          [
+            10.2332252,
+            46.7858255
+          ],
+          [
+            10.2331061,
+            46.7858537
+          ],
+          [
+            10.2329871,
+            46.7858691
+          ],
+          [
+            10.2327349,
+            46.7858872
+          ],
+          [
+            10.2323689,
+            46.785909
+          ],
+          [
+            10.2319159,
+            46.7859181
+          ],
+          [
+            10.230831,
+            46.785892
+          ],
+          [
+            10.230609,
+            46.7858859
+          ],
+          [
+            10.2304348,
+            46.7858156
+          ],
+          [
+            10.230383,
+            46.785617
+          ],
+          [
+            10.2305209,
+            46.7854978
+          ],
+          [
+            10.2307863,
+            46.7854016
+          ],
+          [
+            10.231151,
+            46.7854156
+          ],
+          [
+            10.2314357,
+            46.7854487
+          ],
+          [
+            10.2320173,
+            46.7854556
+          ],
+          [
+            10.2324063,
+            46.7854882
+          ],
+          [
+            10.23273,
+            46.7855368
+          ],
+          [
+            10.2328842,
+            46.78556
+          ],
+          [
+            10.2330384,
+            46.78558
+          ],
+          [
+            10.2332873,
+            46.7855947
+          ],
+          [
+            10.2335407,
+            46.7855891
+          ],
+          [
+            10.2340835,
+            46.7855708
+          ],
+          [
+            10.2346169,
+            46.7855568
+          ],
+          [
+            10.2349165,
+            46.7855231
+          ],
+          [
+            10.2350376,
+            46.7855197
+          ],
+          [
+            10.2351586,
+            46.7855259
+          ],
+          [
+            10.2353172,
+            46.7855444
+          ],
+          [
+            10.2354757,
+            46.7855821
+          ],
+          [
+            10.2356773,
+            46.7856374
+          ],
+          [
+            10.2359255,
+            46.7857278
+          ],
+          [
+            10.2361933,
+            46.7858
+          ],
+          [
+            10.2363654,
+            46.7858516
+          ],
+          [
+            10.2366496,
+            46.7858792
+          ],
+          [
+            10.2370405,
+            46.7859344
+          ],
+          [
+            10.2377837,
+            46.7860196
+          ],
+          [
+            10.2379044,
+            46.7860759
+          ],
+          [
+            10.2380017,
+            46.7861385
+          ],
+          [
+            10.2380955,
+            46.7862679
+          ],
+          [
+            10.2381332,
+            46.7864165
+          ],
+          [
+            10.2381975,
+            46.7865025
+          ],
+          [
+            10.2382851,
+            46.7865886
+          ],
+          [
+            10.2384674,
+            46.7867382
+          ],
+          [
+            10.238568,
+            46.7868683
+          ],
+          [
+            10.2385427,
+            46.7869276
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "novice",
+        "floodlit": true,
+        "source": "OpenStreetMap",
+        "osmId": 796305632,
+        "osmUrl": "https://www.openstreetmap.org/way/796305632"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2435015,
+            46.7908925
+          ],
+          [
+            10.2434716,
+            46.7907377
+          ],
+          [
+            10.243301,
+            46.7903697
+          ],
+          [
+            10.2429384,
+            46.7897827
+          ],
+          [
+            10.2421962,
+            46.7886932
+          ],
+          [
+            10.2419829,
+            46.7884026
+          ],
+          [
+            10.2419274,
+            46.7881719
+          ],
+          [
+            10.2416651,
+            46.7876914
+          ],
+          [
+            10.2415435,
+            46.7875702
+          ],
+          [
+            10.2413035,
+            46.787459
+          ],
+          [
+            10.241162,
+            46.7874004
+          ],
+          [
+            10.241035,
+            46.7873616
+          ],
+          [
+            10.2408786,
+            46.787372
+          ],
+          [
+            10.240716,
+            46.7874008
+          ],
+          [
+            10.2401741,
+            46.7875343
+          ],
+          [
+            10.2399844,
+            46.7875846
+          ],
+          [
+            10.2396964,
+            46.7876286
+          ],
+          [
+            10.2394863,
+            46.7876225
+          ],
+          [
+            10.239272,
+            46.7876023
+          ],
+          [
+            10.2387545,
+            46.7875146
+          ],
+          [
+            10.2386304,
+            46.787487
+          ],
+          [
+            10.2385511,
+            46.7874695
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "novice",
+        "floodlit": true,
+        "source": "OpenStreetMap",
+        "osmId": 796305633,
+        "osmUrl": "https://www.openstreetmap.org/way/796305633"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3186513,
+            46.8008409
+          ],
+          [
+            10.3183648,
+            46.8005375
+          ],
+          [
+            10.3182244,
+            46.8003615
+          ],
+          [
+            10.3181324,
+            46.800203
+          ],
+          [
+            10.3178043,
+            46.7999749
+          ],
+          [
+            10.3176303,
+            46.7996463
+          ],
+          [
+            10.3178344,
+            46.7994659
+          ],
+          [
+            10.3178548,
+            46.7993958
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Sot Ruinas Dadora",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1136147954,
+        "osmUrl": "https://www.openstreetmap.org/way/1136147954"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3462017,
+            46.808992
+          ],
+          [
+            10.3463646,
+            46.8092684
+          ],
+          [
+            10.3465465,
+            46.8093919
+          ],
+          [
+            10.3467908,
+            46.809494
+          ],
+          [
+            10.3472395,
+            46.809694
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Ischla Dadaint - Ischla Dadoura",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1303638100,
+        "osmUrl": "https://www.openstreetmap.org/way/1303638100"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3472395,
+            46.809694
+          ],
+          [
+            10.3473325,
+            46.8097344
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Ischla Dadaint - Ischla Dadoura",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1303638101,
+        "osmUrl": "https://www.openstreetmap.org/way/1303638101"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3310863,
+            46.8045155
+          ],
+          [
+            10.3310631,
+            46.8046333
+          ],
+          [
+            10.3311858,
+            46.8046301
+          ],
+          [
+            10.3315005,
+            46.8045396
+          ],
+          [
+            10.3322478,
+            46.8043975
+          ],
+          [
+            10.3326686,
+            46.8042915
+          ],
+          [
+            10.333077,
+            46.8040442
+          ],
+          [
+            10.3336841,
+            46.8038255
+          ],
+          [
+            10.3345464,
+            46.8033948
+          ],
+          [
+            10.3353049,
+            46.8030045
+          ],
+          [
+            10.3358715,
+            46.8030092
+          ],
+          [
+            10.3363003,
+            46.8031045
+          ],
+          [
+            10.3367031,
+            46.803536
+          ],
+          [
+            10.3370764,
+            46.8039505
+          ],
+          [
+            10.3373462,
+            46.8041258
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1358438660,
+        "osmUrl": "https://www.openstreetmap.org/way/1358438660"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3373462,
+            46.8041258
+          ],
+          [
+            10.3377009,
+            46.8041166
+          ],
+          [
+            10.3378511,
+            46.8041505
+          ],
+          [
+            10.3383543,
+            46.8042872
+          ],
+          [
+            10.3388509,
+            46.8044081
+          ],
+          [
+            10.3398173,
+            46.8046372
+          ],
+          [
+            10.3403586,
+            46.8046318
+          ],
+          [
+            10.340787,
+            46.8046637
+          ],
+          [
+            10.3413186,
+            46.8047524
+          ],
+          [
+            10.3420001,
+            46.8048936
+          ],
+          [
+            10.3422217,
+            46.8049595
+          ],
+          [
+            10.3426604,
+            46.8051274
+          ],
+          [
+            10.3432626,
+            46.8054322
+          ],
+          [
+            10.3433881,
+            46.8055076
+          ],
+          [
+            10.3434932,
+            46.8055451
+          ],
+          [
+            10.3435575,
+            46.8056274
+          ],
+          [
+            10.3437056,
+            46.8057564
+          ],
+          [
+            10.3439103,
+            46.8059447
+          ],
+          [
+            10.3440425,
+            46.8061129
+          ],
+          [
+            10.3441888,
+            46.8063171
+          ],
+          [
+            10.3443534,
+            46.806583
+          ],
+          [
+            10.3446092,
+            46.807064
+          ],
+          [
+            10.3446924,
+            46.8071676
+          ],
+          [
+            10.3448141,
+            46.8072742
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Centrala OEE/EKW - Ischla Dadoura",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1358438661,
+        "osmUrl": "https://www.openstreetmap.org/way/1358438661"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3284993,
+            46.803652
+          ],
+          [
+            10.3290678,
+            46.8037506
+          ],
+          [
+            10.3294622,
+            46.803819
+          ],
+          [
+            10.3304378,
+            46.8039344
+          ],
+          [
+            10.3306237,
+            46.8039728
+          ],
+          [
+            10.3310544,
+            46.8040618
+          ],
+          [
+            10.3312859,
+            46.8041243
+          ],
+          [
+            10.331414,
+            46.8042572
+          ],
+          [
+            10.3313232,
+            46.8043836
+          ],
+          [
+            10.3310863,
+            46.8045155
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Pradella - Centrala OEE/EKW",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1359176902,
+        "osmUrl": "https://www.openstreetmap.org/way/1359176902"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2802208,
+            46.7787164
+          ],
+          [
+            10.2801324,
+            46.778892
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1359676861,
+        "osmUrl": "https://www.openstreetmap.org/way/1359676861"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2795631,
+            46.7786162
+          ],
+          [
+            10.2802208,
+            46.7787164
+          ],
+          [
+            10.2810939,
+            46.7786295
+          ],
+          [
+            10.2815798,
+            46.7783631
+          ],
+          [
+            10.281583,
+            46.7779797
+          ],
+          [
+            10.2821899,
+            46.7775391
+          ],
+          [
+            10.2826731,
+            46.7773318
+          ],
+          [
+            10.2821373,
+            46.7765498
+          ],
+          [
+            10.2813256,
+            46.7763392
+          ],
+          [
+            10.28036,
+            46.776229
+          ],
+          [
+            10.2791369,
+            46.7759351
+          ],
+          [
+            10.2786044,
+            46.7754527
+          ],
+          [
+            10.2774779,
+            46.7754759
+          ],
+          [
+            10.2771284,
+            46.7754671
+          ],
+          [
+            10.2757623,
+            46.7752469
+          ],
+          [
+            10.2728923,
+            46.7742169
+          ],
+          [
+            10.2727318,
+            46.7744802
+          ],
+          [
+            10.2733132,
+            46.7747712
+          ],
+          [
+            10.2749823,
+            46.7753989
+          ],
+          [
+            10.2750807,
+            46.7759354
+          ],
+          [
+            10.2765293,
+            46.7762625
+          ],
+          [
+            10.2778988,
+            46.7771497
+          ],
+          [
+            10.2785318,
+            46.7777027
+          ],
+          [
+            10.278854,
+            46.7783025
+          ],
+          [
+            10.2795631,
+            46.7786162
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1359676862,
+        "osmUrl": "https://www.openstreetmap.org/way/1359676862"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3111601,
+            46.7987308
+          ],
+          [
+            10.3112383,
+            46.7988172
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Serras-Duasasa",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": true,
+        "source": "OpenStreetMap",
+        "osmId": 1359685267,
+        "osmUrl": "https://www.openstreetmap.org/way/1359685267"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.308965,
+            46.797075
+          ],
+          [
+            10.3091937,
+            46.7973908
+          ],
+          [
+            10.3094402,
+            46.7975182
+          ],
+          [
+            10.3104082,
+            46.7982635
+          ],
+          [
+            10.3108246,
+            46.7985554
+          ],
+          [
+            10.3109918,
+            46.7987276
+          ],
+          [
+            10.3111601,
+            46.7987308
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Serras-Duasasa",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": true,
+        "source": "OpenStreetMap",
+        "osmId": 1359685268,
+        "osmUrl": "https://www.openstreetmap.org/way/1359685268"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2360528,
+            46.7865091
+          ],
+          [
+            10.2359416,
+            46.7865708
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1359869389,
+        "osmUrl": "https://www.openstreetmap.org/way/1359869389"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.2359416,
+            46.7865708
+          ],
+          [
+            10.2358287,
+            46.7865913
+          ],
+          [
+            10.2356574,
+            46.7866012
+          ],
+          [
+            10.2354633,
+            46.7865731
+          ],
+          [
+            10.2348632,
+            46.7864595
+          ],
+          [
+            10.2343109,
+            46.7863431
+          ],
+          [
+            10.233961,
+            46.7863171
+          ],
+          [
+            10.2335941,
+            46.7862988
+          ],
+          [
+            10.2330211,
+            46.7863028
+          ],
+          [
+            10.2326496,
+            46.786291
+          ],
+          [
+            10.2324753,
+            46.7862851
+          ],
+          [
+            10.2323151,
+            46.7862967
+          ],
+          [
+            10.2321198,
+            46.7863262
+          ],
+          [
+            10.2319158,
+            46.7863653
+          ],
+          [
+            10.2317202,
+            46.7864062
+          ],
+          [
+            10.2315099,
+            46.7864894
+          ],
+          [
+            10.2313366,
+            46.7865842
+          ],
+          [
+            10.2311948,
+            46.7866688
+          ],
+          [
+            10.2310558,
+            46.7867165
+          ],
+          [
+            10.230775,
+            46.7867515
+          ],
+          [
+            10.2304927,
+            46.7867515
+          ],
+          [
+            10.2301439,
+            46.7867489
+          ],
+          [
+            10.2299916,
+            46.7867442
+          ],
+          [
+            10.229825,
+            46.7867648
+          ],
+          [
+            10.229619,
+            46.7868297
+          ],
+          [
+            10.2294101,
+            46.7869277
+          ],
+          [
+            10.2292937,
+            46.7870181
+          ],
+          [
+            10.2292256,
+            46.787128
+          ],
+          [
+            10.2291596,
+            46.7872165
+          ],
+          [
+            10.2291138,
+            46.7872579
+          ],
+          [
+            10.2290822,
+            46.7872856
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "scuol",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1359869390,
+        "osmUrl": "https://www.openstreetmap.org/way/1359869390"
+      }
+    }
+  ]
+}

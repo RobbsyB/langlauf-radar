@@ -1,0 +1,7580 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8560365,
+            47.0555808
+          ],
+          [
+            6.8558995,
+            47.0556008
+          ],
+          [
+            6.8558367,
+            47.0556475
+          ],
+          [
+            6.8557527,
+            47.0557488
+          ],
+          [
+            6.8557156,
+            47.0557897
+          ],
+          [
+            6.8556886,
+            47.0558195
+          ],
+          [
+            6.8556255,
+            47.055871
+          ],
+          [
+            6.8555587,
+            47.0559143
+          ],
+          [
+            6.8554687,
+            47.0559585
+          ],
+          [
+            6.8553516,
+            47.0559858
+          ],
+          [
+            6.8550162,
+            47.056018
+          ],
+          [
+            6.8548825,
+            47.0560229
+          ],
+          [
+            6.8547253,
+            47.0560189
+          ],
+          [
+            6.8541467,
+            47.0559479
+          ],
+          [
+            6.8538405,
+            47.0558958
+          ],
+          [
+            6.8533798,
+            47.0557818
+          ],
+          [
+            6.8530218,
+            47.055676
+          ],
+          [
+            6.8528468,
+            47.0556336
+          ],
+          [
+            6.8527382,
+            47.0556171
+          ],
+          [
+            6.8526609,
+            47.0556102
+          ],
+          [
+            6.8525742,
+            47.0556097
+          ],
+          [
+            6.8525088,
+            47.0556168
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 28162411,
+        "osmUrl": "https://www.openstreetmap.org/way/28162411"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8292398,
+            47.0738518
+          ],
+          [
+            6.8295144,
+            47.0736698
+          ],
+          [
+            6.8296125,
+            47.0736136
+          ],
+          [
+            6.8300314,
+            47.0734605
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 35730006,
+        "osmUrl": "https://www.openstreetmap.org/way/35730006"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8729671,
+            47.0779322
+          ],
+          [
+            6.8732306,
+            47.0781309
+          ],
+          [
+            6.8734074,
+            47.0782416
+          ],
+          [
+            6.8735455,
+            47.0783151
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 43009336,
+        "osmUrl": "https://www.openstreetmap.org/way/43009336"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8735455,
+            47.0783151
+          ],
+          [
+            6.8737387,
+            47.0783991
+          ],
+          [
+            6.8742431,
+            47.0786409
+          ],
+          [
+            6.8744212,
+            47.0787403
+          ],
+          [
+            6.8745998,
+            47.0788209
+          ],
+          [
+            6.8748021,
+            47.0788937
+          ],
+          [
+            6.8753097,
+            47.0790191
+          ],
+          [
+            6.8758448,
+            47.0791419
+          ],
+          [
+            6.8762015,
+            47.0792731
+          ],
+          [
+            6.8764926,
+            47.0793736
+          ],
+          [
+            6.877042,
+            47.0794518
+          ],
+          [
+            6.8783045,
+            47.0796395
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 43009594,
+        "osmUrl": "https://www.openstreetmap.org/way/43009594"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8783045,
+            47.0796395
+          ],
+          [
+            6.8784626,
+            47.0796587
+          ],
+          [
+            6.8785985,
+            47.0796875
+          ],
+          [
+            6.8788507,
+            47.079757
+          ],
+          [
+            6.8790659,
+            47.0798189
+          ],
+          [
+            6.8791921,
+            47.0798447
+          ],
+          [
+            6.8793014,
+            47.0798608
+          ],
+          [
+            6.8794693,
+            47.0798721
+          ],
+          [
+            6.8796495,
+            47.0798762
+          ],
+          [
+            6.880285,
+            47.0799125
+          ],
+          [
+            6.8808149,
+            47.0799285
+          ],
+          [
+            6.8818573,
+            47.0800214
+          ],
+          [
+            6.8825215,
+            47.08008
+          ],
+          [
+            6.8829827,
+            47.080094
+          ],
+          [
+            6.8834478,
+            47.0801661
+          ],
+          [
+            6.8836479,
+            47.0801864
+          ],
+          [
+            6.8838778,
+            47.0802205
+          ],
+          [
+            6.8839508,
+            47.0802229
+          ],
+          [
+            6.8840063,
+            47.0802197
+          ],
+          [
+            6.8841071,
+            47.080196
+          ],
+          [
+            6.8841552,
+            47.0801954
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 43010180,
+        "osmUrl": "https://www.openstreetmap.org/way/43010180"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8841552,
+            47.0801954
+          ],
+          [
+            6.8854509,
+            47.0803676
+          ],
+          [
+            6.8871236,
+            47.0805937
+          ],
+          [
+            6.8877749,
+            47.0807087
+          ],
+          [
+            6.8884233,
+            47.0807975
+          ],
+          [
+            6.8890301,
+            47.080845
+          ],
+          [
+            6.889676,
+            47.0809208
+          ],
+          [
+            6.890373,
+            47.0810742
+          ],
+          [
+            6.8912446,
+            47.0812047
+          ],
+          [
+            6.8922793,
+            47.0814183
+          ],
+          [
+            6.8925614,
+            47.0814613
+          ],
+          [
+            6.8931046,
+            47.0814499
+          ],
+          [
+            6.8936647,
+            47.0815588
+          ],
+          [
+            6.8942771,
+            47.0817104
+          ],
+          [
+            6.895176,
+            47.0819171
+          ],
+          [
+            6.8954,
+            47.0819472
+          ],
+          [
+            6.8956888,
+            47.0819252
+          ],
+          [
+            6.8978298,
+            47.0823178
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 43010181,
+        "osmUrl": "https://www.openstreetmap.org/way/43010181"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8206677,
+            47.0407419
+          ],
+          [
+            6.8206984,
+            47.04071
+          ],
+          [
+            6.8207407,
+            47.0406808
+          ],
+          [
+            6.8208102,
+            47.0406516
+          ],
+          [
+            6.820889,
+            47.0406312
+          ],
+          [
+            6.8209649,
+            47.0406192
+          ],
+          [
+            6.8210863,
+            47.0406093
+          ],
+          [
+            6.8212168,
+            47.0405872
+          ],
+          [
+            6.8213739,
+            47.0405561
+          ],
+          [
+            6.8214794,
+            47.0405405
+          ],
+          [
+            6.8215725,
+            47.0405361
+          ],
+          [
+            6.821664,
+            47.0405423
+          ],
+          [
+            6.821788,
+            47.0405609
+          ],
+          [
+            6.8218613,
+            47.0405665
+          ],
+          [
+            6.8219757,
+            47.0405635
+          ],
+          [
+            6.8222112,
+            47.0405411
+          ],
+          [
+            6.8222784,
+            47.0405291
+          ],
+          [
+            6.8223593,
+            47.0405079
+          ],
+          [
+            6.822534,
+            47.040456
+          ],
+          [
+            6.822644,
+            47.0404116
+          ],
+          [
+            6.8227238,
+            47.0403725
+          ],
+          [
+            6.8227896,
+            47.0403321
+          ],
+          [
+            6.8228305,
+            47.040293
+          ],
+          [
+            6.8229758,
+            47.0401377
+          ],
+          [
+            6.8230082,
+            47.0400941
+          ],
+          [
+            6.8230371,
+            47.0400429
+          ],
+          [
+            6.8231652,
+            47.0400053
+          ],
+          [
+            6.8232949,
+            47.0399714
+          ],
+          [
+            6.8233508,
+            47.0399613
+          ],
+          [
+            6.8235059,
+            47.0399601
+          ],
+          [
+            6.8236852,
+            47.0399694
+          ],
+          [
+            6.8237412,
+            47.0399742
+          ],
+          [
+            6.8237916,
+            47.0399863
+          ],
+          [
+            6.8238465,
+            47.0400037
+          ],
+          [
+            6.8239146,
+            47.0400375
+          ],
+          [
+            6.8239944,
+            47.0400881
+          ],
+          [
+            6.8240698,
+            47.0401424
+          ],
+          [
+            6.8243182,
+            47.0403466
+          ],
+          [
+            6.8243634,
+            47.0403788
+          ],
+          [
+            6.8244206,
+            47.0404084
+          ],
+          [
+            6.824468,
+            47.0404255
+          ],
+          [
+            6.8245307,
+            47.0404374
+          ],
+          [
+            6.8246929,
+            47.0404653
+          ],
+          [
+            6.8247938,
+            47.0404861
+          ],
+          [
+            6.8248485,
+            47.0405083
+          ],
+          [
+            6.8248785,
+            47.0405267
+          ],
+          [
+            6.824932,
+            47.0405711
+          ],
+          [
+            6.825026,
+            47.0406639
+          ],
+          [
+            6.8250847,
+            47.0407348
+          ],
+          [
+            6.8252686,
+            47.0409621
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 57118773,
+        "osmUrl": "https://www.openstreetmap.org/way/57118773"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8252686,
+            47.0409621
+          ],
+          [
+            6.8253372,
+            47.0410256
+          ],
+          [
+            6.8253926,
+            47.041056
+          ],
+          [
+            6.8254438,
+            47.0410769
+          ],
+          [
+            6.8255347,
+            47.0410948
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 115466122,
+        "osmUrl": "https://www.openstreetmap.org/way/115466122"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8353258,
+            47.0531599
+          ],
+          [
+            6.8356464,
+            47.0534581
+          ],
+          [
+            6.8360591,
+            47.0537722
+          ],
+          [
+            6.8364724,
+            47.0541197
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 115466129,
+        "osmUrl": "https://www.openstreetmap.org/way/115466129"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.825635,
+            47.0411554
+          ],
+          [
+            6.8257178,
+            47.0412108
+          ],
+          [
+            6.8257742,
+            47.0412632
+          ],
+          [
+            6.8258846,
+            47.0413689
+          ],
+          [
+            6.8261503,
+            47.0416472
+          ],
+          [
+            6.8264509,
+            47.0420095
+          ],
+          [
+            6.8268359,
+            47.042457
+          ],
+          [
+            6.8271487,
+            47.042854
+          ],
+          [
+            6.8273262,
+            47.0430583
+          ],
+          [
+            6.827491,
+            47.0432299
+          ],
+          [
+            6.8276017,
+            47.0434484
+          ],
+          [
+            6.8278142,
+            47.0437629
+          ],
+          [
+            6.8281301,
+            47.0441596
+          ],
+          [
+            6.828248,
+            47.0443568
+          ],
+          [
+            6.8285445,
+            47.0449184
+          ],
+          [
+            6.828874,
+            47.0456242
+          ],
+          [
+            6.8293095,
+            47.0461984
+          ],
+          [
+            6.8296033,
+            47.0465439
+          ],
+          [
+            6.8297901,
+            47.0467653
+          ],
+          [
+            6.8303139,
+            47.0473588
+          ],
+          [
+            6.8306036,
+            47.0475622
+          ],
+          [
+            6.830992,
+            47.0478172
+          ],
+          [
+            6.8313052,
+            47.0480558
+          ],
+          [
+            6.8314354,
+            47.0481615
+          ],
+          [
+            6.8315141,
+            47.0482483
+          ],
+          [
+            6.8316087,
+            47.0483644
+          ],
+          [
+            6.8317075,
+            47.0485123
+          ],
+          [
+            6.8318155,
+            47.0487096
+          ],
+          [
+            6.8321066,
+            47.0492694
+          ],
+          [
+            6.8323306,
+            47.0496129
+          ],
+          [
+            6.8324029,
+            47.0498525
+          ],
+          [
+            6.8325886,
+            47.0501744
+          ],
+          [
+            6.8326895,
+            47.0504762
+          ],
+          [
+            6.8327603,
+            47.050609
+          ],
+          [
+            6.8329451,
+            47.0508232
+          ],
+          [
+            6.8330682,
+            47.0510427
+          ],
+          [
+            6.8332053,
+            47.051223
+          ],
+          [
+            6.8338567,
+            47.0519452
+          ],
+          [
+            6.8340856,
+            47.0522165
+          ],
+          [
+            6.834305,
+            47.0524748
+          ],
+          [
+            6.8344363,
+            47.0525947
+          ],
+          [
+            6.8345617,
+            47.0526836
+          ],
+          [
+            6.8350775,
+            47.0529767
+          ],
+          [
+            6.8353258,
+            47.0531599
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 115466131,
+        "osmUrl": "https://www.openstreetmap.org/way/115466131"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8364724,
+            47.0541197
+          ],
+          [
+            6.8366463,
+            47.0542643
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 115466135,
+        "osmUrl": "https://www.openstreetmap.org/way/115466135"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8256683,
+            47.0307259
+          ],
+          [
+            6.8260386,
+            47.0310074
+          ],
+          [
+            6.826502,
+            47.031519
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 115508245,
+        "osmUrl": "https://www.openstreetmap.org/way/115508245"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8265537,
+            47.0316007
+          ],
+          [
+            6.8266028,
+            47.031821
+          ],
+          [
+            6.8266314,
+            47.032453
+          ],
+          [
+            6.8265883,
+            47.0326102
+          ],
+          [
+            6.8265832,
+            47.0327173
+          ],
+          [
+            6.8266314,
+            47.0328003
+          ],
+          [
+            6.8268748,
+            47.0330335
+          ],
+          [
+            6.8270041,
+            47.0331908
+          ],
+          [
+            6.8272373,
+            47.0333169
+          ],
+          [
+            6.82761,
+            47.0336279
+          ],
+          [
+            6.8279192,
+            47.0339942
+          ],
+          [
+            6.8281271,
+            47.0343622
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 115508257,
+        "osmUrl": "https://www.openstreetmap.org/way/115508257"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8383321,
+            47.0696126
+          ],
+          [
+            6.839116,
+            47.069717
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "novice",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 118544224,
+        "osmUrl": "https://www.openstreetmap.org/way/118544224"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8671954,
+            47.0740876
+          ],
+          [
+            6.8671104,
+            47.0738715
+          ],
+          [
+            6.8668537,
+            47.0734982
+          ],
+          [
+            6.8666295,
+            47.0731977
+          ],
+          [
+            6.8664236,
+            47.0729218
+          ],
+          [
+            6.8659676,
+            47.0721858
+          ],
+          [
+            6.8659345,
+            47.072076
+          ],
+          [
+            6.8656361,
+            47.0717571
+          ],
+          [
+            6.8647065,
+            47.0710696
+          ],
+          [
+            6.8642,
+            47.0707081
+          ],
+          [
+            6.8639329,
+            47.0701647
+          ],
+          [
+            6.8638081,
+            47.0699355
+          ],
+          [
+            6.8633155,
+            47.0689432
+          ],
+          [
+            6.8627632,
+            47.0677479
+          ],
+          [
+            6.8626703,
+            47.0675468
+          ],
+          [
+            6.8625385,
+            47.0671546
+          ],
+          [
+            6.8623685,
+            47.0668451
+          ],
+          [
+            6.8620528,
+            47.0665946
+          ],
+          [
+            6.8612862,
+            47.0663347
+          ],
+          [
+            6.8608491,
+            47.0660441
+          ],
+          [
+            6.8599472,
+            47.0653092
+          ],
+          [
+            6.8597148,
+            47.0650517
+          ],
+          [
+            6.8594026,
+            47.0646264
+          ],
+          [
+            6.8591152,
+            47.0643236
+          ],
+          [
+            6.8588823,
+            47.0640782
+          ],
+          [
+            6.858362,
+            47.0636221
+          ],
+          [
+            6.8579665,
+            47.0632937
+          ],
+          [
+            6.8575399,
+            47.0628683
+          ],
+          [
+            6.8573575,
+            47.0626803
+          ],
+          [
+            6.8573595,
+            47.0623981
+          ],
+          [
+            6.8574251,
+            47.0621196
+          ],
+          [
+            6.8573336,
+            47.061901
+          ],
+          [
+            6.8572967,
+            47.0618131
+          ],
+          [
+            6.8570945,
+            47.0617242
+          ],
+          [
+            6.8566044,
+            47.0615457
+          ],
+          [
+            6.8560211,
+            47.0613172
+          ],
+          [
+            6.8556285,
+            47.0611032
+          ],
+          [
+            6.8551255,
+            47.0608054
+          ],
+          [
+            6.8545636,
+            47.0603825
+          ],
+          [
+            6.8538047,
+            47.0600618
+          ],
+          [
+            6.8524174,
+            47.0596972
+          ],
+          [
+            6.8518718,
+            47.0594916
+          ],
+          [
+            6.8514164,
+            47.0592968
+          ],
+          [
+            6.8508518,
+            47.0590331
+          ],
+          [
+            6.8502801,
+            47.0585812
+          ],
+          [
+            6.8499735,
+            47.0580805
+          ],
+          [
+            6.8495571,
+            47.057299
+          ],
+          [
+            6.8493397,
+            47.0570708
+          ],
+          [
+            6.8489401,
+            47.0567825
+          ],
+          [
+            6.8486765,
+            47.0565792
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 142301244,
+        "osmUrl": "https://www.openstreetmap.org/way/142301244"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8660417,
+            47.0753734
+          ],
+          [
+            6.8661193,
+            47.0754956
+          ],
+          [
+            6.867451,
+            47.0761751
+          ],
+          [
+            6.8681102,
+            47.076349
+          ],
+          [
+            6.8688144,
+            47.0762623
+          ],
+          [
+            6.8697007,
+            47.0762127
+          ],
+          [
+            6.8704039,
+            47.0762555
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 146399450,
+        "osmUrl": "https://www.openstreetmap.org/way/146399450"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8704039,
+            47.0762555
+          ],
+          [
+            6.8705363,
+            47.0763603
+          ],
+          [
+            6.8706755,
+            47.0764628
+          ],
+          [
+            6.8707577,
+            47.0765081
+          ],
+          [
+            6.8708268,
+            47.0765351
+          ],
+          [
+            6.8709424,
+            47.0765666
+          ],
+          [
+            6.8710798,
+            47.0766129
+          ],
+          [
+            6.8712046,
+            47.0766659
+          ],
+          [
+            6.8713668,
+            47.0767518
+          ],
+          [
+            6.8715489,
+            47.0768598
+          ],
+          [
+            6.8718057,
+            47.0770432
+          ],
+          [
+            6.8720366,
+            47.0772468
+          ],
+          [
+            6.8722009,
+            47.0773892
+          ],
+          [
+            6.8724223,
+            47.0775742
+          ],
+          [
+            6.8725887,
+            47.0776884
+          ],
+          [
+            6.8729671,
+            47.0779322
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 146399885,
+        "osmUrl": "https://www.openstreetmap.org/way/146399885"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8978298,
+            47.0823178
+          ],
+          [
+            6.8986968,
+            47.0824745
+          ],
+          [
+            6.8998405,
+            47.0829135
+          ],
+          [
+            6.9004799,
+            47.0831072
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 146400002,
+        "osmUrl": "https://www.openstreetmap.org/way/146400002"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.9004799,
+            47.0831072
+          ],
+          [
+            6.9013732,
+            47.0834254
+          ],
+          [
+            6.9022289,
+            47.0837314
+          ],
+          [
+            6.9027774,
+            47.0840227
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 146400271,
+        "osmUrl": "https://www.openstreetmap.org/way/146400271"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.9235319,
+            47.0953231
+          ],
+          [
+            6.924007,
+            47.0956017
+          ],
+          [
+            6.9244338,
+            47.0957487
+          ],
+          [
+            6.9251896,
+            47.0957907
+          ],
+          [
+            6.9255283,
+            47.0958665
+          ],
+          [
+            6.9258208,
+            47.0960403
+          ],
+          [
+            6.926114,
+            47.0964274
+          ],
+          [
+            6.9266398,
+            47.0972129
+          ],
+          [
+            6.9285514,
+            47.0981756
+          ],
+          [
+            6.9298841,
+            47.0989025
+          ],
+          [
+            6.9305453,
+            47.0992083
+          ],
+          [
+            6.9310106,
+            47.0994733
+          ],
+          [
+            6.9316932,
+            47.0998706
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 146401258,
+        "osmUrl": "https://www.openstreetmap.org/way/146401258"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.9235545,
+            47.0944476
+          ],
+          [
+            6.9233707,
+            47.0949183
+          ],
+          [
+            6.9233699,
+            47.0950472
+          ],
+          [
+            6.9235319,
+            47.0953231
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 146401259,
+        "osmUrl": "https://www.openstreetmap.org/way/146401259"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.9058181,
+            47.0852565
+          ],
+          [
+            6.9061612,
+            47.0854479
+          ],
+          [
+            6.9064482,
+            47.0856104
+          ],
+          [
+            6.9066292,
+            47.0857209
+          ],
+          [
+            6.9074285,
+            47.0863035
+          ],
+          [
+            6.907817,
+            47.0865675
+          ],
+          [
+            6.9088768,
+            47.087349
+          ],
+          [
+            6.9098693,
+            47.0877043
+          ],
+          [
+            6.9102314,
+            47.0878139
+          ],
+          [
+            6.9115698,
+            47.088201
+          ],
+          [
+            6.9134179,
+            47.0888146
+          ],
+          [
+            6.9142467,
+            47.0890666
+          ],
+          [
+            6.9165131,
+            47.0897917
+          ],
+          [
+            6.9170141,
+            47.0899643
+          ],
+          [
+            6.917619,
+            47.0902424
+          ],
+          [
+            6.9201232,
+            47.0911209
+          ],
+          [
+            6.9210089,
+            47.0915812
+          ],
+          [
+            6.9218326,
+            47.0921853
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 146401264,
+        "osmUrl": "https://www.openstreetmap.org/way/146401264"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.9027774,
+            47.0840227
+          ],
+          [
+            6.9030975,
+            47.0841801
+          ],
+          [
+            6.903297,
+            47.0842869
+          ],
+          [
+            6.9034882,
+            47.0844014
+          ],
+          [
+            6.903721,
+            47.0845189
+          ],
+          [
+            6.9038305,
+            47.0845639
+          ],
+          [
+            6.9040344,
+            47.0846388
+          ],
+          [
+            6.9042311,
+            47.0847076
+          ],
+          [
+            6.9044524,
+            47.0847771
+          ],
+          [
+            6.9046227,
+            47.0848312
+          ],
+          [
+            6.9047529,
+            47.0848801
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 197818964,
+        "osmUrl": "https://www.openstreetmap.org/way/197818964"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.9047529,
+            47.0848801
+          ],
+          [
+            6.9049063,
+            47.0849377
+          ],
+          [
+            6.9053093,
+            47.08508
+          ],
+          [
+            6.9054486,
+            47.0851214
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 197818979,
+        "osmUrl": "https://www.openstreetmap.org/way/197818979"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.9054486,
+            47.0851214
+          ],
+          [
+            6.9056421,
+            47.0851961
+          ],
+          [
+            6.9057445,
+            47.0852344
+          ],
+          [
+            6.9058181,
+            47.0852565
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 197818980,
+        "osmUrl": "https://www.openstreetmap.org/way/197818980"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.9291882,
+            47.1069648
+          ],
+          [
+            6.9292322,
+            47.1068731
+          ],
+          [
+            6.9292432,
+            47.1067139
+          ],
+          [
+            6.9292432,
+            47.1066278
+          ],
+          [
+            6.9290754,
+            47.1063601
+          ],
+          [
+            6.9286325,
+            47.1057441
+          ],
+          [
+            6.9284455,
+            47.1054314
+          ],
+          [
+            6.9283134,
+            47.1051992
+          ],
+          [
+            6.9282694,
+            47.1050027
+          ],
+          [
+            6.9282584,
+            47.1047461
+          ],
+          [
+            6.9283519,
+            47.1044222
+          ],
+          [
+            6.928429,
+            47.1042687
+          ],
+          [
+            6.9285417,
+            47.1041376
+          ],
+          [
+            6.9288058,
+            47.1039429
+          ],
+          [
+            6.9290176,
+            47.1038343
+          ],
+          [
+            6.9291937,
+            47.1036583
+          ],
+          [
+            6.9292817,
+            47.1035048
+          ],
+          [
+            6.9294267,
+            47.1032456
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 205518877,
+        "osmUrl": "https://www.openstreetmap.org/way/205518877"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8503212,
+            47.0560271
+          ],
+          [
+            6.8504808,
+            47.0559562
+          ],
+          [
+            6.8513306,
+            47.0558546
+          ],
+          [
+            6.8522672,
+            47.0556372
+          ],
+          [
+            6.8525088,
+            47.0556168
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 205518878,
+        "osmUrl": "https://www.openstreetmap.org/way/205518878"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.9290094,
+            47.1075078
+          ],
+          [
+            6.9289489,
+            47.1074085
+          ],
+          [
+            6.9289544,
+            47.1072981
+          ],
+          [
+            6.9290204,
+            47.1071914
+          ],
+          [
+            6.9290506,
+            47.1071202
+          ],
+          [
+            6.9291882,
+            47.1069648
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 205518879,
+        "osmUrl": "https://www.openstreetmap.org/way/205518879"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8406387,
+            47.0473513
+          ],
+          [
+            6.840953,
+            47.0474806
+          ],
+          [
+            6.8412095,
+            47.0475896
+          ],
+          [
+            6.8414986,
+            47.0477241
+          ],
+          [
+            6.8416493,
+            47.0478028
+          ],
+          [
+            6.8418916,
+            47.0479553
+          ],
+          [
+            6.8423867,
+            47.0482643
+          ],
+          [
+            6.8425854,
+            47.048408
+          ],
+          [
+            6.8431735,
+            47.0488735
+          ],
+          [
+            6.8433202,
+            47.0490107
+          ],
+          [
+            6.8435781,
+            47.0492956
+          ],
+          [
+            6.8437977,
+            47.0495606
+          ],
+          [
+            6.8439598,
+            47.0497759
+          ],
+          [
+            6.8440714,
+            47.0499501
+          ],
+          [
+            6.8443119,
+            47.0504003
+          ],
+          [
+            6.8443603,
+            47.0504725
+          ],
+          [
+            6.8444299,
+            47.0505446
+          ],
+          [
+            6.8446449,
+            47.0507218
+          ],
+          [
+            6.8449643,
+            47.051022
+          ],
+          [
+            6.8451848,
+            47.0512083
+          ],
+          [
+            6.8457905,
+            47.0517069
+          ],
+          [
+            6.8459986,
+            47.0518949
+          ],
+          [
+            6.8465048,
+            47.0523752
+          ],
+          [
+            6.8466143,
+            47.0524664
+          ],
+          [
+            6.8467517,
+            47.0525609
+          ],
+          [
+            6.846995,
+            47.0527092
+          ],
+          [
+            6.8487464,
+            47.0537878
+          ],
+          [
+            6.8496101,
+            47.0542917
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Chemin des Neigeux",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 206709545,
+        "osmUrl": "https://www.openstreetmap.org/way/206709545"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8482197,
+            47.0565406
+          ],
+          [
+            6.8477702,
+            47.0564963
+          ],
+          [
+            6.8474445,
+            47.056483
+          ],
+          [
+            6.8468779,
+            47.056439
+          ],
+          [
+            6.8465378,
+            47.0563758
+          ],
+          [
+            6.8463013,
+            47.0563112
+          ],
+          [
+            6.8461967,
+            47.0562904
+          ],
+          [
+            6.8461009,
+            47.0562904
+          ],
+          [
+            6.8460242,
+            47.0563179
+          ],
+          [
+            6.8459556,
+            47.0563581
+          ],
+          [
+            6.8458665,
+            47.056368
+          ],
+          [
+            6.8457575,
+            47.0563532
+          ],
+          [
+            6.8454812,
+            47.0562671
+          ],
+          [
+            6.8449782,
+            47.0561081
+          ],
+          [
+            6.8438725,
+            47.0558095
+          ],
+          [
+            6.8434678,
+            47.0556959
+          ],
+          [
+            6.8427282,
+            47.0554702
+          ],
+          [
+            6.8423031,
+            47.0553596
+          ],
+          [
+            6.8419117,
+            47.0552811
+          ],
+          [
+            6.8415604,
+            47.0552381
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 206709546,
+        "osmUrl": "https://www.openstreetmap.org/way/206709546"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8195302,
+            47.0324799
+          ],
+          [
+            6.8200505,
+            47.032493
+          ],
+          [
+            6.8204329,
+            47.0325079
+          ],
+          [
+            6.8207634,
+            47.0325599
+          ],
+          [
+            6.8210042,
+            47.0326218
+          ],
+          [
+            6.8211244,
+            47.0326596
+          ],
+          [
+            6.8212378,
+            47.0327013
+          ],
+          [
+            6.8213696,
+            47.0327588
+          ],
+          [
+            6.8215696,
+            47.0328614
+          ],
+          [
+            6.821665,
+            47.0329179
+          ],
+          [
+            6.8217173,
+            47.0329557
+          ],
+          [
+            6.8217455,
+            47.0329836
+          ],
+          [
+            6.8217776,
+            47.0330271
+          ],
+          [
+            6.8218435,
+            47.0331209
+          ],
+          [
+            6.8218798,
+            47.0331635
+          ],
+          [
+            6.8219171,
+            47.0331901
+          ],
+          [
+            6.8219847,
+            47.0332226
+          ],
+          [
+            6.8220665,
+            47.0332466
+          ],
+          [
+            6.8222435,
+            47.0332807
+          ],
+          [
+            6.8224079,
+            47.0333008
+          ],
+          [
+            6.8225204,
+            47.0333077
+          ],
+          [
+            6.8226402,
+            47.0333071
+          ],
+          [
+            6.8228228,
+            47.0332989
+          ],
+          [
+            6.822933,
+            47.033303
+          ],
+          [
+            6.8230076,
+            47.0333133
+          ],
+          [
+            6.8230668,
+            47.0333256
+          ],
+          [
+            6.8231161,
+            47.0333431
+          ],
+          [
+            6.8233845,
+            47.0334608
+          ],
+          [
+            6.8235814,
+            47.0335355
+          ],
+          [
+            6.8236737,
+            47.0335643
+          ],
+          [
+            6.8237745,
+            47.0335827
+          ],
+          [
+            6.823867,
+            47.0335965
+          ],
+          [
+            6.8239598,
+            47.0336159
+          ],
+          [
+            6.8240117,
+            47.0336322
+          ],
+          [
+            6.8240503,
+            47.0336516
+          ],
+          [
+            6.8240893,
+            47.0336826
+          ],
+          [
+            6.8241329,
+            47.0337264
+          ],
+          [
+            6.8242505,
+            47.0338739
+          ],
+          [
+            6.8247547,
+            47.0345482
+          ],
+          [
+            6.8247885,
+            47.0346115
+          ],
+          [
+            6.8248272,
+            47.0347003
+          ],
+          [
+            6.8248932,
+            47.0348615
+          ],
+          [
+            6.8250612,
+            47.0352411
+          ],
+          [
+            6.8250963,
+            47.0353936
+          ],
+          [
+            6.8251184,
+            47.0354604
+          ],
+          [
+            6.8251654,
+            47.0355388
+          ],
+          [
+            6.8252619,
+            47.0356368
+          ],
+          [
+            6.8254253,
+            47.0357764
+          ],
+          [
+            6.8256812,
+            47.0359691
+          ],
+          [
+            6.8257824,
+            47.0360272
+          ],
+          [
+            6.8259134,
+            47.0360829
+          ],
+          [
+            6.8260813,
+            47.0361419
+          ],
+          [
+            6.8261938,
+            47.0361729
+          ],
+          [
+            6.8263896,
+            47.0362097
+          ],
+          [
+            6.8265303,
+            47.0362281
+          ],
+          [
+            6.8268909,
+            47.0362485
+          ],
+          [
+            6.827115,
+            47.0362716
+          ],
+          [
+            6.827219,
+            47.036285
+          ],
+          [
+            6.8273043,
+            47.0363041
+          ],
+          [
+            6.8273866,
+            47.036332
+          ],
+          [
+            6.8279919,
+            47.0366348
+          ],
+          [
+            6.8285426,
+            47.036889
+          ],
+          [
+            6.8290624,
+            47.0371489
+          ],
+          [
+            6.829456,
+            47.037264
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 206709550,
+        "osmUrl": "https://www.openstreetmap.org/way/206709550"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8319473,
+            47.038712
+          ],
+          [
+            6.8319656,
+            47.0386694
+          ],
+          [
+            6.8319579,
+            47.0386118
+          ],
+          [
+            6.8319235,
+            47.0385325
+          ],
+          [
+            6.8317579,
+            47.0382702
+          ],
+          [
+            6.8316317,
+            47.0380066
+          ],
+          [
+            6.831175,
+            47.0371415
+          ],
+          [
+            6.8311406,
+            47.0370631
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 206709561,
+        "osmUrl": "https://www.openstreetmap.org/way/206709561"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8407739,
+            47.055297
+          ],
+          [
+            6.8408636,
+            47.055431
+          ],
+          [
+            6.8409057,
+            47.0555187
+          ],
+          [
+            6.840904,
+            47.0556262
+          ],
+          [
+            6.8408624,
+            47.0557251
+          ],
+          [
+            6.8407743,
+            47.0558174
+          ],
+          [
+            6.8406632,
+            47.0558441
+          ],
+          [
+            6.8405428,
+            47.0558489
+          ],
+          [
+            6.8399037,
+            47.0558489
+          ],
+          [
+            6.8395649,
+            47.0558713
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 206709562,
+        "osmUrl": "https://www.openstreetmap.org/way/206709562"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8344803,
+            47.0420916
+          ],
+          [
+            6.8352384,
+            47.0422489
+          ],
+          [
+            6.835688,
+            47.0423832
+          ],
+          [
+            6.8361694,
+            47.0425899
+          ],
+          [
+            6.8365785,
+            47.0428118
+          ],
+          [
+            6.836902,
+            47.0430946
+          ],
+          [
+            6.8372216,
+            47.0436617
+          ],
+          [
+            6.8374411,
+            47.0442096
+          ],
+          [
+            6.8375106,
+            47.0445529
+          ],
+          [
+            6.8372632,
+            47.044953
+          ],
+          [
+            6.8371887,
+            47.0451527
+          ],
+          [
+            6.8372283,
+            47.0453151
+          ],
+          [
+            6.8376277,
+            47.0456746
+          ],
+          [
+            6.838772,
+            47.0466711
+          ],
+          [
+            6.8393836,
+            47.0469847
+          ],
+          [
+            6.8397035,
+            47.0471195
+          ],
+          [
+            6.8400012,
+            47.0472147
+          ],
+          [
+            6.8403152,
+            47.0472919
+          ],
+          [
+            6.8406387,
+            47.0473513
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Descente des Neigeux",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 206709569,
+        "osmUrl": "https://www.openstreetmap.org/way/206709569"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8206677,
+            47.0407419
+          ],
+          [
+            6.8204743,
+            47.0409434
+          ],
+          [
+            6.8203597,
+            47.0410384
+          ],
+          [
+            6.8202434,
+            47.0411199
+          ],
+          [
+            6.8200956,
+            47.0412036
+          ],
+          [
+            6.8200146,
+            47.0412544
+          ],
+          [
+            6.8198948,
+            47.0413098
+          ],
+          [
+            6.8197727,
+            47.0413914
+          ],
+          [
+            6.819532,
+            47.0416044
+          ],
+          [
+            6.8192118,
+            47.0417244
+          ],
+          [
+            6.8189188,
+            47.0418823
+          ],
+          [
+            6.8185284,
+            47.0420879
+          ],
+          [
+            6.818023,
+            47.0423678
+          ],
+          [
+            6.8154872,
+            47.0437198
+          ],
+          [
+            6.8141868,
+            47.0444262
+          ],
+          [
+            6.8131549,
+            47.0449195
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 206709570,
+        "osmUrl": "https://www.openstreetmap.org/way/206709570"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8366463,
+            47.0542643
+          ],
+          [
+            6.8369742,
+            47.0545867
+          ],
+          [
+            6.8374468,
+            47.0549192
+          ],
+          [
+            6.8379887,
+            47.0551833
+          ],
+          [
+            6.8386456,
+            47.0555115
+          ],
+          [
+            6.8387862,
+            47.0555962
+          ],
+          [
+            6.8392307,
+            47.0557535
+          ],
+          [
+            6.8395649,
+            47.0558713
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 206709577,
+        "osmUrl": "https://www.openstreetmap.org/way/206709577"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8179221,
+            47.0304058
+          ],
+          [
+            6.8179972,
+            47.0305879
+          ],
+          [
+            6.8183006,
+            47.0315348
+          ],
+          [
+            6.8184975,
+            47.0318867
+          ],
+          [
+            6.8186466,
+            47.0321334
+          ],
+          [
+            6.8188275,
+            47.0322967
+          ],
+          [
+            6.8192427,
+            47.0324091
+          ],
+          [
+            6.8195302,
+            47.0324799
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 206709580,
+        "osmUrl": "https://www.openstreetmap.org/way/206709580"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8502325,
+            47.0565183
+          ],
+          [
+            6.8503212,
+            47.0560271
+          ],
+          [
+            6.8503016,
+            47.0556469
+          ],
+          [
+            6.8499153,
+            47.054847
+          ],
+          [
+            6.8496101,
+            47.0542917
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 206709581,
+        "osmUrl": "https://www.openstreetmap.org/way/206709581"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8728836,
+            47.069932
+          ],
+          [
+            6.8724801,
+            47.0694834
+          ],
+          [
+            6.8715433,
+            47.0691707
+          ],
+          [
+            6.8711119,
+            47.0689969
+          ],
+          [
+            6.8705137,
+            47.0688927
+          ],
+          [
+            6.8703467,
+            47.0686431
+          ],
+          [
+            6.8702122,
+            47.0680903
+          ],
+          [
+            6.8701778,
+            47.0678253
+          ],
+          [
+            6.870138,
+            47.0675185
+          ],
+          [
+            6.870189,
+            47.0672311
+          ],
+          [
+            6.8699942,
+            47.066833
+          ],
+          [
+            6.8700081,
+            47.0663055
+          ],
+          [
+            6.8700916,
+            47.0659769
+          ],
+          [
+            6.8696649,
+            47.0652472
+          ],
+          [
+            6.8692429,
+            47.0647922
+          ],
+          [
+            6.8684591,
+            47.06441
+          ],
+          [
+            6.868204,
+            47.0639393
+          ],
+          [
+            6.868051,
+            47.063557
+          ],
+          [
+            6.8671188,
+            47.0628778
+          ],
+          [
+            6.8664973,
+            47.0625997
+          ],
+          [
+            6.8659686,
+            47.0616393
+          ],
+          [
+            6.8654491,
+            47.0612949
+          ],
+          [
+            6.8651523,
+            47.0608905
+          ],
+          [
+            6.8651198,
+            47.0605146
+          ],
+          [
+            6.8651059,
+            47.060186
+          ],
+          [
+            6.8649204,
+            47.0596931
+          ],
+          [
+            6.8646839,
+            47.0592129
+          ],
+          [
+            6.8645587,
+            47.0584198
+          ],
+          [
+            6.8644103,
+            47.0578353
+          ],
+          [
+            6.8640763,
+            47.0574151
+          ],
+          [
+            6.8634178,
+            47.0569822
+          ],
+          [
+            6.8619072,
+            47.0560358
+          ],
+          [
+            6.8607987,
+            47.0556024
+          ],
+          [
+            6.8605495,
+            47.055303
+          ],
+          [
+            6.860556,
+            47.0550438
+          ],
+          [
+            6.8606347,
+            47.0549455
+          ],
+          [
+            6.8612381,
+            47.0550796
+          ],
+          [
+            6.8615989,
+            47.05537
+          ],
+          [
+            6.8621401,
+            47.0558235
+          ],
+          [
+            6.8622548,
+            47.0559196
+          ],
+          [
+            6.8626286,
+            47.0560492
+          ],
+          [
+            6.8631927,
+            47.0560358
+          ],
+          [
+            6.8638092,
+            47.0562861
+          ],
+          [
+            6.8648849,
+            47.057421
+          ],
+          [
+            6.8651013,
+            47.0577249
+          ],
+          [
+            6.8650292,
+            47.0583326
+          ],
+          [
+            6.8648259,
+            47.0591994
+          ],
+          [
+            6.865062,
+            47.0597132
+          ],
+          [
+            6.8655473,
+            47.0602852
+          ],
+          [
+            6.8657113,
+            47.0606873
+          ],
+          [
+            6.8655998,
+            47.0609196
+          ],
+          [
+            6.8657769,
+            47.0612324
+          ],
+          [
+            6.8662032,
+            47.0616568
+          ],
+          [
+            6.8665574,
+            47.0618713
+          ],
+          [
+            6.8668066,
+            47.062403
+          ],
+          [
+            6.8670624,
+            47.0627023
+          ],
+          [
+            6.8680856,
+            47.0633189
+          ],
+          [
+            6.8696926,
+            47.0640427
+          ],
+          [
+            6.8702173,
+            47.0647084
+          ],
+          [
+            6.8705059,
+            47.0656556
+          ],
+          [
+            6.8707945,
+            47.0658477
+          ],
+          [
+            6.8709519,
+            47.0664731
+          ],
+          [
+            6.8711552,
+            47.0671343
+          ],
+          [
+            6.8710503,
+            47.0673711
+          ],
+          [
+            6.8712077,
+            47.0676347
+          ],
+          [
+            6.8714635,
+            47.0678893
+          ],
+          [
+            6.8712798,
+            47.0682825
+          ],
+          [
+            6.871411,
+            47.0685237
+          ],
+          [
+            6.8717521,
+            47.068622
+          ],
+          [
+            6.8725522,
+            47.0684254
+          ],
+          [
+            6.8729589,
+            47.0685729
+          ],
+          [
+            6.8733262,
+            47.0689302
+          ],
+          [
+            6.8735689,
+            47.0694306
+          ],
+          [
+            6.8733459,
+            47.0697835
+          ],
+          [
+            6.8728836,
+            47.069932
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Piste des Loges",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 208623136,
+        "osmUrl": "https://www.openstreetmap.org/way/208623136"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8234647,
+            47.0746578
+          ],
+          [
+            6.8248939,
+            47.074539
+          ],
+          [
+            6.8260447,
+            47.0744261
+          ],
+          [
+            6.8266839,
+            47.07425
+          ],
+          [
+            6.8282748,
+            47.0740214
+          ],
+          [
+            6.8289206,
+            47.0739749
+          ],
+          [
+            6.8290184,
+            47.0739645
+          ],
+          [
+            6.8290835,
+            47.0739542
+          ],
+          [
+            6.82912,
+            47.0739438
+          ],
+          [
+            6.8291467,
+            47.0739293
+          ],
+          [
+            6.8292398,
+            47.0738518
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 233171415,
+        "osmUrl": "https://www.openstreetmap.org/way/233171415"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8131549,
+            47.0449195
+          ],
+          [
+            6.8148252,
+            47.046045
+          ],
+          [
+            6.8156538,
+            47.0466892
+          ],
+          [
+            6.8166218,
+            47.0474208
+          ],
+          [
+            6.8169537,
+            47.0477042
+          ],
+          [
+            6.8174732,
+            47.048199
+          ],
+          [
+            6.8177771,
+            47.0485387
+          ],
+          [
+            6.8180028,
+            47.0488083
+          ],
+          [
+            6.8182492,
+            47.049189
+          ],
+          [
+            6.8183807,
+            47.0494747
+          ],
+          [
+            6.8184153,
+            47.0496236
+          ],
+          [
+            6.8184373,
+            47.0499167
+          ],
+          [
+            6.818425,
+            47.0502021
+          ],
+          [
+            6.8184115,
+            47.0502924
+          ],
+          [
+            6.8183949,
+            47.0503945
+          ],
+          [
+            6.8183936,
+            47.0504417
+          ],
+          [
+            6.8185826,
+            47.050542
+          ],
+          [
+            6.8189814,
+            47.0507667
+          ],
+          [
+            6.819765,
+            47.051136
+          ],
+          [
+            6.820309,
+            47.051489
+          ],
+          [
+            6.822832,
+            47.053251
+          ],
+          [
+            6.823703,
+            47.053839
+          ],
+          [
+            6.824945,
+            47.054782
+          ],
+          [
+            6.82613,
+            47.055711
+          ],
+          [
+            6.827565,
+            47.056777
+          ],
+          [
+            6.82845,
+            47.05756
+          ],
+          [
+            6.8286,
+            47.057707
+          ],
+          [
+            6.82958,
+            47.058816
+          ],
+          [
+            6.830457,
+            47.059881
+          ],
+          [
+            6.83263,
+            47.062543
+          ],
+          [
+            6.833582,
+            47.064203
+          ],
+          [
+            6.833764,
+            47.064422
+          ],
+          [
+            6.835837,
+            47.066467
+          ],
+          [
+            6.836454,
+            47.066935
+          ],
+          [
+            6.837839,
+            47.068066
+          ],
+          [
+            6.839064,
+            47.069157
+          ],
+          [
+            6.839084,
+            47.069202
+          ],
+          [
+            6.839072,
+            47.069245
+          ],
+          [
+            6.83891,
+            47.069344
+          ],
+          [
+            6.838875,
+            47.069411
+          ],
+          [
+            6.839116,
+            47.069717
+          ],
+          [
+            6.839135,
+            47.069903
+          ],
+          [
+            6.839067,
+            47.070065
+          ],
+          [
+            6.839009,
+            47.070125
+          ],
+          [
+            6.83882,
+            47.070261
+          ],
+          [
+            6.83879,
+            47.070309
+          ],
+          [
+            6.838806,
+            47.070358
+          ],
+          [
+            6.838876,
+            47.070407
+          ],
+          [
+            6.838983,
+            47.070414
+          ],
+          [
+            6.839197,
+            47.070281
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "novice",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 254614964,
+        "osmUrl": "https://www.openstreetmap.org/way/254614964"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8053491,
+            47.0409366
+          ],
+          [
+            6.8056103,
+            47.0411023
+          ],
+          [
+            6.8059265,
+            47.0412892
+          ],
+          [
+            6.8063066,
+            47.0415454
+          ],
+          [
+            6.8070563,
+            47.0420068
+          ],
+          [
+            6.8087991,
+            47.0430681
+          ],
+          [
+            6.8102483,
+            47.0436643
+          ],
+          [
+            6.8117128,
+            47.0442874
+          ],
+          [
+            6.8131549,
+            47.0449195
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "novice",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 254614965,
+        "osmUrl": "https://www.openstreetmap.org/way/254614965"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8345592,
+            47.0696327
+          ],
+          [
+            6.8344038,
+            47.0697414
+          ],
+          [
+            6.8344548,
+            47.0698614
+          ],
+          [
+            6.8346885,
+            47.070127
+          ],
+          [
+            6.8348292,
+            47.0702952
+          ],
+          [
+            6.8349145,
+            47.0707577
+          ],
+          [
+            6.8349498,
+            47.0711618
+          ],
+          [
+            6.8344798,
+            47.0718531
+          ],
+          [
+            6.8344675,
+            47.0720525
+          ],
+          [
+            6.8346991,
+            47.0721903
+          ],
+          [
+            6.8350563,
+            47.0725531
+          ],
+          [
+            6.8350814,
+            47.0732999
+          ],
+          [
+            6.8347205,
+            47.0736383
+          ],
+          [
+            6.8340802,
+            47.0736208
+          ],
+          [
+            6.8333432,
+            47.073158
+          ],
+          [
+            6.8326751,
+            47.0730097
+          ],
+          [
+            6.8316161,
+            47.0729798
+          ],
+          [
+            6.8313348,
+            47.0727809
+          ],
+          [
+            6.8309037,
+            47.0723881
+          ],
+          [
+            6.8304452,
+            47.0721323
+          ],
+          [
+            6.8296798,
+            47.0719342
+          ],
+          [
+            6.8289216,
+            47.0717763
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 259903564,
+        "osmUrl": "https://www.openstreetmap.org/way/259903564"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8289216,
+            47.0717763
+          ],
+          [
+            6.8278501,
+            47.0710849
+          ],
+          [
+            6.8273801,
+            47.0705386
+          ],
+          [
+            6.8268287,
+            47.0698174
+          ],
+          [
+            6.8260642,
+            47.0682595
+          ],
+          [
+            6.8254689,
+            47.0674742
+          ],
+          [
+            6.8244914,
+            47.0662449
+          ],
+          [
+            6.823871,
+            47.065865
+          ],
+          [
+            6.8234888,
+            47.0658053
+          ],
+          [
+            6.8227055,
+            47.0656303
+          ],
+          [
+            6.8210198,
+            47.0641193
+          ],
+          [
+            6.8200486,
+            47.0637906
+          ],
+          [
+            6.8186951,
+            47.0635814
+          ],
+          [
+            6.8178178,
+            47.0624674
+          ],
+          [
+            6.8169154,
+            47.0622411
+          ],
+          [
+            6.8162825,
+            47.0614343
+          ],
+          [
+            6.8161384,
+            47.0608623
+          ],
+          [
+            6.8151045,
+            47.0604184
+          ],
+          [
+            6.8142523,
+            47.0596372
+          ],
+          [
+            6.8129113,
+            47.0585486
+          ],
+          [
+            6.8122095,
+            47.058395
+          ],
+          [
+            6.8119018,
+            47.0584234
+          ],
+          [
+            6.8106178,
+            47.0584163
+          ],
+          [
+            6.8095212,
+            47.0581175
+          ],
+          [
+            6.8088821,
+            47.0577845
+          ],
+          [
+            6.8085688,
+            47.0573405
+          ],
+          [
+            6.8085312,
+            47.0568539
+          ],
+          [
+            6.8083557,
+            47.0564526
+          ],
+          [
+            6.8079609,
+            47.0560726
+          ],
+          [
+            6.8067265,
+            47.0550224
+          ],
+          [
+            6.8057615,
+            47.0543265
+          ],
+          [
+            6.8038753,
+            47.053477
+          ],
+          [
+            6.8030392,
+            47.0530171
+          ],
+          [
+            6.8019728,
+            47.0523057
+          ],
+          [
+            6.7997624,
+            47.0512765
+          ],
+          [
+            6.798671,
+            47.0508172
+          ],
+          [
+            6.797874,
+            47.0504818
+          ],
+          [
+            6.7956969,
+            47.0494374
+          ],
+          [
+            6.7947528,
+            47.0488016
+          ],
+          [
+            6.7935753,
+            47.0478858
+          ],
+          [
+            6.7930977,
+            47.0474847
+          ],
+          [
+            6.7928089,
+            47.0472803
+          ],
+          [
+            6.7922424,
+            47.0471062
+          ],
+          [
+            6.7918425,
+            47.0470608
+          ],
+          [
+            6.7914871,
+            47.0468565
+          ],
+          [
+            6.7908762,
+            47.0460163
+          ],
+          [
+            6.7905651,
+            47.0457893
+          ],
+          [
+            6.7902652,
+            47.0457363
+          ],
+          [
+            6.7894544,
+            47.0451686
+          ],
+          [
+            6.7887213,
+            47.0448431
+          ],
+          [
+            6.7884769,
+            47.0445706
+          ],
+          [
+            6.7882992,
+            47.0442452
+          ],
+          [
+            6.787866,
+            47.0439197
+          ],
+          [
+            6.7871773,
+            47.0436472
+          ],
+          [
+            6.7862776,
+            47.043458
+          ],
+          [
+            6.7854,
+            47.0432006
+          ],
+          [
+            6.7847127,
+            47.0429107
+          ],
+          [
+            6.7842308,
+            47.0425667
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 264159496,
+        "osmUrl": "https://www.openstreetmap.org/way/264159496"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8344803,
+            47.0420916
+          ],
+          [
+            6.8344998,
+            47.0420094
+          ],
+          [
+            6.8345361,
+            47.0418567
+          ],
+          [
+            6.8345466,
+            47.041565
+          ],
+          [
+            6.8344853,
+            47.0413639
+          ],
+          [
+            6.8344625,
+            47.0410453
+          ],
+          [
+            6.8342681,
+            47.0407341
+          ],
+          [
+            6.8341961,
+            47.0405282
+          ],
+          [
+            6.8340786,
+            47.0402003
+          ],
+          [
+            6.8340025,
+            47.0400986
+          ],
+          [
+            6.833912,
+            47.0399994
+          ],
+          [
+            6.8337622,
+            47.0398078
+          ],
+          [
+            6.8336052,
+            47.0395451
+          ],
+          [
+            6.8334455,
+            47.0391179
+          ],
+          [
+            6.8333911,
+            47.0390286
+          ],
+          [
+            6.8332718,
+            47.0389261
+          ],
+          [
+            6.8331741,
+            47.0388237
+          ],
+          [
+            6.8330253,
+            47.03856
+          ],
+          [
+            6.8327678,
+            47.0382346
+          ],
+          [
+            6.8325032,
+            47.0380315
+          ],
+          [
+            6.8321108,
+            47.037669
+          ],
+          [
+            6.8311406,
+            47.0370631
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 392494122,
+        "osmUrl": "https://www.openstreetmap.org/way/392494122"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8311406,
+            47.0370631
+          ],
+          [
+            6.8301118,
+            47.036234
+          ],
+          [
+            6.8291462,
+            47.035342
+          ],
+          [
+            6.8284678,
+            47.0346898
+          ],
+          [
+            6.8281271,
+            47.0343622
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 392494878,
+        "osmUrl": "https://www.openstreetmap.org/way/392494878"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8255347,
+            47.0410948
+          ],
+          [
+            6.8255711,
+            47.041121
+          ],
+          [
+            6.825635,
+            47.0411554
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 460801458,
+        "osmUrl": "https://www.openstreetmap.org/way/460801458"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8578667,
+            47.0541685
+          ],
+          [
+            6.8581102,
+            47.0541856
+          ],
+          [
+            6.8581702,
+            47.0541972
+          ],
+          [
+            6.8582312,
+            47.0542169
+          ],
+          [
+            6.8583119,
+            47.0542568
+          ],
+          [
+            6.8584611,
+            47.0543556
+          ],
+          [
+            6.8585732,
+            47.0544441
+          ],
+          [
+            6.8586403,
+            47.0545119
+          ],
+          [
+            6.858761,
+            47.054642
+          ],
+          [
+            6.858855,
+            47.054758
+          ],
+          [
+            6.8588879,
+            47.054787
+          ],
+          [
+            6.8589169,
+            47.0548079
+          ],
+          [
+            6.8589625,
+            47.0548266
+          ],
+          [
+            6.8590121,
+            47.05483
+          ],
+          [
+            6.859049,
+            47.0548261
+          ],
+          [
+            6.8590859,
+            47.0548141
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 544370660,
+        "osmUrl": "https://www.openstreetmap.org/way/544370660"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8486765,
+            47.0565792
+          ],
+          [
+            6.8470539,
+            47.0554177
+          ],
+          [
+            6.8455204,
+            47.054537
+          ],
+          [
+            6.842871,
+            47.0530869
+          ],
+          [
+            6.8410179,
+            47.0519315
+          ],
+          [
+            6.8405362,
+            47.0515162
+          ],
+          [
+            6.8403937,
+            47.0513923
+          ],
+          [
+            6.8401725,
+            47.051111
+          ],
+          [
+            6.8400165,
+            47.0509363
+          ],
+          [
+            6.8397242,
+            47.0506841
+          ],
+          [
+            6.8394794,
+            47.0505216
+          ],
+          [
+            6.8392533,
+            47.0502871
+          ],
+          [
+            6.8390567,
+            47.0499857
+          ],
+          [
+            6.8390911,
+            47.0498718
+          ],
+          [
+            6.8392779,
+            47.049701
+          ],
+          [
+            6.839504,
+            47.0496776
+          ],
+          [
+            6.8397153,
+            47.0497211
+          ],
+          [
+            6.8399316,
+            47.0498886
+          ],
+          [
+            6.8400496,
+            47.0501264
+          ],
+          [
+            6.8402265,
+            47.0502704
+          ],
+          [
+            6.8404281,
+            47.0503541
+          ],
+          [
+            6.8413423,
+            47.0506589
+          ],
+          [
+            6.8420796,
+            47.0510742
+          ],
+          [
+            6.8438344,
+            47.0520454
+          ],
+          [
+            6.8457956,
+            47.0531103
+          ],
+          [
+            6.8469204,
+            47.0537628
+          ],
+          [
+            6.8475061,
+            47.0541318
+          ],
+          [
+            6.8486523,
+            47.0549325
+          ],
+          [
+            6.8498311,
+            47.0557727
+          ],
+          [
+            6.8503212,
+            47.0560271
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Chemin de la Merde",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 671894617,
+        "osmUrl": "https://www.openstreetmap.org/way/671894617"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8502325,
+            47.0565183
+          ],
+          [
+            6.8502243,
+            47.0567639
+          ],
+          [
+            6.850303,
+            47.0570385
+          ],
+          [
+            6.8512664,
+            47.0579091
+          ],
+          [
+            6.8523527,
+            47.0589539
+          ],
+          [
+            6.8529818,
+            47.0593992
+          ],
+          [
+            6.8539944,
+            47.059945
+          ],
+          [
+            6.854674,
+            47.0602726
+          ],
+          [
+            6.8556803,
+            47.0605262
+          ],
+          [
+            6.8561978,
+            47.060675
+          ],
+          [
+            6.8566782,
+            47.0608927
+          ],
+          [
+            6.8569092,
+            47.0610802
+          ],
+          [
+            6.857209,
+            47.0614251
+          ],
+          [
+            6.857354,
+            47.06178
+          ],
+          [
+            6.8573336,
+            47.061901
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 671894618,
+        "osmUrl": "https://www.openstreetmap.org/way/671894618"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8526427,
+            47.0629093
+          ],
+          [
+            6.8512172,
+            47.0616661
+          ],
+          [
+            6.8505979,
+            47.0608491
+          ],
+          [
+            6.8499491,
+            47.0601594
+          ],
+          [
+            6.8495558,
+            47.059483
+          ],
+          [
+            6.8494996,
+            47.0590723
+          ],
+          [
+            6.8496077,
+            47.0584747
+          ],
+          [
+            6.8496332,
+            47.0577898
+          ],
+          [
+            6.8495661,
+            47.0574611
+          ],
+          [
+            6.8495571,
+            47.057299
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Ancienne Station",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 671894619,
+        "osmUrl": "https://www.openstreetmap.org/way/671894619"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8526427,
+            47.0629093
+          ],
+          [
+            6.8536896,
+            47.0638191
+          ],
+          [
+            6.8545942,
+            47.064297
+          ],
+          [
+            6.8552576,
+            47.0645423
+          ],
+          [
+            6.8557688,
+            47.0646729
+          ],
+          [
+            6.8560258,
+            47.0648117
+          ],
+          [
+            6.8561598,
+            47.0649748
+          ],
+          [
+            6.856318,
+            47.0652932
+          ],
+          [
+            6.8562658,
+            47.065843
+          ],
+          [
+            6.855986,
+            47.0664772
+          ],
+          [
+            6.856021,
+            47.0666918
+          ],
+          [
+            6.8561217,
+            47.0668492
+          ],
+          [
+            6.8562545,
+            47.0669994
+          ],
+          [
+            6.8564029,
+            47.0671338
+          ],
+          [
+            6.8566947,
+            47.0674546
+          ],
+          [
+            6.8569771,
+            47.0678904
+          ],
+          [
+            6.8573148,
+            47.0682758
+          ],
+          [
+            6.8581478,
+            47.0690555
+          ],
+          [
+            6.8586934,
+            47.0696648
+          ],
+          [
+            6.8590031,
+            47.0699427
+          ],
+          [
+            6.8593177,
+            47.0702005
+          ],
+          [
+            6.8593767,
+            47.0702775
+          ],
+          [
+            6.8593718,
+            47.0703478
+          ],
+          [
+            6.8592735,
+            47.0703946
+          ],
+          [
+            6.8591309,
+            47.0703913
+          ],
+          [
+            6.859008,
+            47.0703243
+          ],
+          [
+            6.8589245,
+            47.0701636
+          ],
+          [
+            6.8588557,
+            47.0699963
+          ],
+          [
+            6.8586934,
+            47.0696648
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Crêt-Meuron",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 671894620,
+        "osmUrl": "https://www.openstreetmap.org/way/671894620"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8187812,
+            47.0870867
+          ],
+          [
+            6.8169036,
+            47.0856914
+          ],
+          [
+            6.8140605,
+            47.0840331
+          ],
+          [
+            6.8132578,
+            47.0835964
+          ],
+          [
+            6.8111208,
+            47.0821482
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 717175928,
+        "osmUrl": "https://www.openstreetmap.org/way/717175928"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8481178,
+            47.1080412
+          ],
+          [
+            6.8485246,
+            47.1082769
+          ],
+          [
+            6.8490255,
+            47.1086132
+          ],
+          [
+            6.8495869,
+            47.1089656
+          ],
+          [
+            6.8500071,
+            47.1092584
+          ],
+          [
+            6.8504307,
+            47.1095719
+          ],
+          [
+            6.8507803,
+            47.1098396
+          ],
+          [
+            6.8511064,
+            47.1100409
+          ],
+          [
+            6.8513652,
+            47.1102079
+          ],
+          [
+            6.8516644,
+            47.1103704
+          ],
+          [
+            6.8519737,
+            47.1105214
+          ],
+          [
+            6.8522191,
+            47.1105877
+          ],
+          [
+            6.8523637,
+            47.1106403
+          ],
+          [
+            6.8524948,
+            47.1107524
+          ],
+          [
+            6.852651,
+            47.1108428
+          ],
+          [
+            6.8528594,
+            47.1109469
+          ],
+          [
+            6.8530645,
+            47.1110681
+          ],
+          [
+            6.8533469,
+            47.1112066
+          ],
+          [
+            6.853673,
+            47.1113518
+          ],
+          [
+            6.8539486,
+            47.111496
+          ],
+          [
+            6.8544125,
+            47.1117877
+          ],
+          [
+            6.8546949,
+            47.1119867
+          ],
+          [
+            6.8548849,
+            47.1121377
+          ],
+          [
+            6.8551555,
+            47.1123356
+          ],
+          [
+            6.8553908,
+            47.1125049
+          ],
+          [
+            6.855769,
+            47.1127474
+          ],
+          [
+            6.8560497,
+            47.1129442
+          ],
+          [
+            6.8562917,
+            47.113173
+          ],
+          [
+            6.8565355,
+            47.1132999
+          ],
+          [
+            6.8568246,
+            47.1134155
+          ],
+          [
+            6.8572834,
+            47.1135482
+          ],
+          [
+            6.8575961,
+            47.1136214
+          ],
+          [
+            6.8578969,
+            47.1137975
+          ],
+          [
+            6.8580617,
+            47.11396
+          ],
+          [
+            6.8583491,
+            47.114175
+          ],
+          [
+            6.8586332,
+            47.1143558
+          ],
+          [
+            6.8590601,
+            47.1145822
+          ],
+          [
+            6.8592568,
+            47.1146703
+          ],
+          [
+            6.8597492,
+            47.1148694
+          ],
+          [
+            6.860309,
+            47.1150993
+          ],
+          [
+            6.8606451,
+            47.1152434
+          ],
+          [
+            6.8609561,
+            47.1153635
+          ],
+          [
+            6.8616015,
+            47.1156232
+          ],
+          [
+            6.8620957,
+            47.1158062
+          ],
+          [
+            6.8624504,
+            47.1159412
+          ],
+          [
+            6.8626756,
+            47.1160384
+          ],
+          [
+            6.8633866,
+            47.1163724
+          ],
+          [
+            6.8638421,
+            47.1165794
+          ],
+          [
+            6.8641043,
+            47.1167441
+          ],
+          [
+            6.8646069,
+            47.1170564
+          ],
+          [
+            6.8647632,
+            47.1172074
+          ],
+          [
+            6.8648221,
+            47.1173195
+          ],
+          [
+            6.8649246,
+            47.1173904
+          ],
+          [
+            6.8652372,
+            47.1173744
+          ],
+          [
+            6.8653482,
+            47.1172977
+          ],
+          [
+            6.8654204,
+            47.1171022
+          ],
+          [
+            6.865449,
+            47.1169786
+          ],
+          [
+            6.8655431,
+            47.1168025
+          ],
+          [
+            6.8655431,
+            47.1166789
+          ],
+          [
+            6.8653414,
+            47.1165028
+          ],
+          [
+            6.8651565,
+            47.1163541
+          ],
+          [
+            6.8648456,
+            47.1161848
+          ],
+          [
+            6.8646399,
+            47.1160408
+          ],
+          [
+            6.8646119,
+            47.1159046
+          ],
+          [
+            6.8645111,
+            47.1156907
+          ],
+          [
+            6.8644371,
+            47.1155065
+          ],
+          [
+            6.8643682,
+            47.1153601
+          ],
+          [
+            6.864264,
+            47.115129
+          ],
+          [
+            6.8643285,
+            47.1150013
+          ],
+          [
+            6.8645329,
+            47.1148842
+          ],
+          [
+            6.8647884,
+            47.1146943
+          ],
+          [
+            6.8651044,
+            47.114517
+          ],
+          [
+            6.8656238,
+            47.1143226
+          ],
+          [
+            6.8658558,
+            47.1142219
+          ],
+          [
+            6.8663295,
+            47.1140615
+          ],
+          [
+            6.8665159,
+            47.1139981
+          ],
+          [
+            6.8674518,
+            47.1142306
+          ],
+          [
+            6.8686983,
+            47.1146441
+          ],
+          [
+            6.8692306,
+            47.114786
+          ],
+          [
+            6.869856,
+            47.1149128
+          ],
+          [
+            6.8704238,
+            47.1149641
+          ],
+          [
+            6.8706367,
+            47.1149158
+          ],
+          [
+            6.8707787,
+            47.1148132
+          ],
+          [
+            6.8710271,
+            47.1146864
+          ],
+          [
+            6.8712755,
+            47.1145113
+          ],
+          [
+            6.8717767,
+            47.1141823
+          ],
+          [
+            6.8722025,
+            47.1138955
+          ],
+          [
+            6.8724776,
+            47.1137053
+          ],
+          [
+            6.8725433,
+            47.1136082
+          ],
+          [
+            6.8725394,
+            47.1133928
+          ],
+          [
+            6.8725414,
+            47.1132416
+          ],
+          [
+            6.8723972,
+            47.1127459
+          ],
+          [
+            6.8722518,
+            47.1123893
+          ],
+          [
+            6.872048,
+            47.1120234
+          ],
+          [
+            6.8720047,
+            47.1118882
+          ],
+          [
+            6.87202,
+            47.1117876
+          ],
+          [
+            6.8721881,
+            47.1117252
+          ],
+          [
+            6.872583,
+            47.1116368
+          ],
+          [
+            6.8731486,
+            47.1115449
+          ],
+          [
+            6.8736912,
+            47.1114651
+          ],
+          [
+            6.8742823,
+            47.1114079
+          ],
+          [
+            6.8749524,
+            47.1115206
+          ],
+          [
+            6.8756632,
+            47.1116524
+          ],
+          [
+            6.876244,
+            47.1118102
+          ],
+          [
+            6.8769523,
+            47.112039
+          ],
+          [
+            6.8776631,
+            47.1123251
+          ],
+          [
+            6.8783026,
+            47.1126442
+          ],
+          [
+            6.8794465,
+            47.1131158
+          ],
+          [
+            6.8799731,
+            47.113432
+          ],
+          [
+            6.8802567,
+            47.1135908
+          ],
+          [
+            6.8807637,
+            47.1138717
+          ],
+          [
+            6.8812171,
+            47.1141248
+          ],
+          [
+            6.8815433,
+            47.1141734
+          ],
+          [
+            6.8819152,
+            47.1143294
+          ],
+          [
+            6.882463,
+            47.1145323
+          ],
+          [
+            6.8828731,
+            47.1146779
+          ],
+          [
+            6.8831636,
+            47.1149675
+          ],
+          [
+            6.8832884,
+            47.1152137
+          ],
+          [
+            6.8833801,
+            47.1155361
+          ],
+          [
+            6.8835355,
+            47.1159401
+          ],
+          [
+            6.8838158,
+            47.1166839
+          ],
+          [
+            6.8838948,
+            47.1169387
+          ],
+          [
+            6.8839152,
+            47.1171745
+          ],
+          [
+            6.8837776,
+            47.1173323
+          ],
+          [
+            6.8836094,
+            47.1174849
+          ],
+          [
+            6.8832273,
+            47.1179304
+          ],
+          [
+            6.8830591,
+            47.1181281
+          ],
+          [
+            6.8829802,
+            47.1184765
+          ],
+          [
+            6.8829776,
+            47.1186586
+          ],
+          [
+            6.8829598,
+            47.1190798
+          ],
+          [
+            6.8828986,
+            47.119489
+          ],
+          [
+            6.8829012,
+            47.1196485
+          ],
+          [
+            6.8829598,
+            47.1199051
+          ],
+          [
+            6.8830515,
+            47.1203073
+          ],
+          [
+            6.8831636,
+            47.1206938
+          ],
+          [
+            6.8831462,
+            47.1208131
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 907054515,
+        "osmUrl": "https://www.openstreetmap.org/way/907054515"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8300314,
+            47.0734605
+          ],
+          [
+            6.8305721,
+            47.0734086
+          ],
+          [
+            6.8306751,
+            47.0734114
+          ],
+          [
+            6.8308509,
+            47.0734238
+          ],
+          [
+            6.8309404,
+            47.0734187
+          ],
+          [
+            6.8310259,
+            47.0734033
+          ],
+          [
+            6.831085,
+            47.0733804
+          ],
+          [
+            6.831127,
+            47.0733547
+          ],
+          [
+            6.83116,
+            47.0733126
+          ],
+          [
+            6.8311755,
+            47.0732709
+          ],
+          [
+            6.8311829,
+            47.0732196
+          ],
+          [
+            6.8311822,
+            47.0730928
+          ],
+          [
+            6.8311889,
+            47.0730306
+          ],
+          [
+            6.8312029,
+            47.0729804
+          ],
+          [
+            6.8312256,
+            47.0729238
+          ],
+          [
+            6.8312655,
+            47.0728534
+          ],
+          [
+            6.8313348,
+            47.0727809
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 915581471,
+        "osmUrl": "https://www.openstreetmap.org/way/915581471"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8226382,
+            47.0742263
+          ],
+          [
+            6.8234647,
+            47.0746578
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 915581472,
+        "osmUrl": "https://www.openstreetmap.org/way/915581472"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.7976081,
+            47.0688284
+          ],
+          [
+            6.7986032,
+            47.0685324
+          ],
+          [
+            6.7989412,
+            47.06841
+          ],
+          [
+            6.7993999,
+            47.0684173
+          ],
+          [
+            6.7997915,
+            47.0685964
+          ],
+          [
+            6.8011889,
+            47.0686274
+          ],
+          [
+            6.8020016,
+            47.0688138
+          ],
+          [
+            6.8039435,
+            47.0694642
+          ],
+          [
+            6.804893,
+            47.0698953
+          ],
+          [
+            6.8055636,
+            47.0703301
+          ],
+          [
+            6.8058103,
+            47.0707576
+          ],
+          [
+            6.8058431,
+            47.0708754
+          ],
+          [
+            6.8059176,
+            47.0711449
+          ],
+          [
+            6.8064004,
+            47.0714116
+          ],
+          [
+            6.8070012,
+            47.0714481
+          ],
+          [
+            6.8085462,
+            47.0722848
+          ],
+          [
+            6.8091255,
+            47.0726136
+          ],
+          [
+            6.8098658,
+            47.0731032
+          ],
+          [
+            6.8101609,
+            47.0732968
+          ],
+          [
+            6.8105203,
+            47.073348
+          ],
+          [
+            6.8114161,
+            47.0735233
+          ],
+          [
+            6.8120223,
+            47.0736914
+          ],
+          [
+            6.813401,
+            47.0739727
+          ],
+          [
+            6.8152195,
+            47.0740896
+          ],
+          [
+            6.8169951,
+            47.0740129
+          ],
+          [
+            6.8175633,
+            47.0737325
+          ],
+          [
+            6.8178803,
+            47.0731945
+          ],
+          [
+            6.817832,
+            47.0725551
+          ],
+          [
+            6.817612,
+            47.0722446
+          ],
+          [
+            6.817773,
+            47.0719815
+          ],
+          [
+            6.8178856,
+            47.0715248
+          ],
+          [
+            6.8180948,
+            47.0713312
+          ],
+          [
+            6.8184596,
+            47.0712764
+          ],
+          [
+            6.8188298,
+            47.071397
+          ],
+          [
+            6.8192536,
+            47.0716783
+          ],
+          [
+            6.81979,
+            47.0720985
+          ],
+          [
+            6.8200643,
+            47.0722437
+          ],
+          [
+            6.8210077,
+            47.0729717
+          ],
+          [
+            6.8217105,
+            47.073421
+          ],
+          [
+            6.822263,
+            47.0738193
+          ],
+          [
+            6.8226382,
+            47.0742263
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 915581473,
+        "osmUrl": "https://www.openstreetmap.org/way/915581473"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.7938209,
+            47.0722665
+          ],
+          [
+            6.7946309,
+            47.0723853
+          ],
+          [
+            6.7953148,
+            47.0727214
+          ],
+          [
+            6.795769,
+            47.0729233
+          ],
+          [
+            6.7960685,
+            47.073147
+          ],
+          [
+            6.7965621,
+            47.0735179
+          ],
+          [
+            6.7965862,
+            47.0737846
+          ],
+          [
+            6.7963019,
+            47.0739088
+          ],
+          [
+            6.7962348,
+            47.0741682
+          ],
+          [
+            6.7964923,
+            47.0742504
+          ],
+          [
+            6.7971683,
+            47.0742851
+          ],
+          [
+            6.798799,
+            47.0751929
+          ],
+          [
+            6.8004566,
+            47.0760771
+          ],
+          [
+            6.8026909,
+            47.0772315
+          ],
+          [
+            6.8045363,
+            47.0782854
+          ],
+          [
+            6.8055609,
+            47.0790562
+          ],
+          [
+            6.8057996,
+            47.0792718
+          ],
+          [
+            6.8059337,
+            47.0795695
+          ],
+          [
+            6.8061563,
+            47.0796225
+          ],
+          [
+            6.8064001,
+            47.0796464
+          ],
+          [
+            6.8076476,
+            47.0802618
+          ],
+          [
+            6.8093884,
+            47.081007
+          ],
+          [
+            6.8103996,
+            47.0817485
+          ],
+          [
+            6.8107805,
+            47.0820992
+          ],
+          [
+            6.8111208,
+            47.0821482
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 915581474,
+        "osmUrl": "https://www.openstreetmap.org/way/915581474"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8489785,
+            47.056602
+          ],
+          [
+            6.8488486,
+            47.0565955
+          ],
+          [
+            6.8486765,
+            47.0565792
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 956051869,
+        "osmUrl": "https://www.openstreetmap.org/way/956051869"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8486765,
+            47.0565792
+          ],
+          [
+            6.8482197,
+            47.0565406
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 956051870,
+        "osmUrl": "https://www.openstreetmap.org/way/956051870"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8415604,
+            47.0552381
+          ],
+          [
+            6.8411192,
+            47.0552003
+          ],
+          [
+            6.8409128,
+            47.0552387
+          ],
+          [
+            6.8407739,
+            47.055297
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 956051871,
+        "osmUrl": "https://www.openstreetmap.org/way/956051871"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8319473,
+            47.038712
+          ],
+          [
+            6.8319959,
+            47.038772
+          ],
+          [
+            6.8321396,
+            47.0389207
+          ],
+          [
+            6.8322727,
+            47.0392254
+          ],
+          [
+            6.8325494,
+            47.0396861
+          ],
+          [
+            6.8330338,
+            47.0402484
+          ],
+          [
+            6.8333212,
+            47.0406583
+          ],
+          [
+            6.8338695,
+            47.0411987
+          ],
+          [
+            6.8345614,
+            47.041692
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Combe des Neigeux",
+        "grooming": "classic+skating",
+        "difficulty": "advanced",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 984961305,
+        "osmUrl": "https://www.openstreetmap.org/way/984961305"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8406387,
+            47.0473513
+          ],
+          [
+            6.8403276,
+            47.0474176
+          ],
+          [
+            6.8401398,
+            47.0474322
+          ],
+          [
+            6.8399467,
+            47.0474578
+          ],
+          [
+            6.8396838,
+            47.0474542
+          ],
+          [
+            6.8394532,
+            47.0473628
+          ],
+          [
+            6.8391206,
+            47.0471106
+          ],
+          [
+            6.8388363,
+            47.0468876
+          ],
+          [
+            6.8385466,
+            47.0466281
+          ],
+          [
+            6.8378438,
+            47.0460322
+          ],
+          [
+            6.8373235,
+            47.0455644
+          ],
+          [
+            6.8370231,
+            47.0452061
+          ],
+          [
+            6.8369319,
+            47.0449795
+          ],
+          [
+            6.8368392,
+            47.0446654
+          ],
+          [
+            6.8368007,
+            47.0444681
+          ],
+          [
+            6.8367048,
+            47.0441425
+          ],
+          [
+            6.8366422,
+            47.0437893
+          ],
+          [
+            6.8364343,
+            47.0434295
+          ],
+          [
+            6.8360253,
+            47.043053
+          ],
+          [
+            6.8353168,
+            47.0427836
+          ],
+          [
+            6.8347811,
+            47.0426699
+          ],
+          [
+            6.8345823,
+            47.0426582
+          ],
+          [
+            6.8344267,
+            47.0425705
+          ],
+          [
+            6.8343838,
+            47.042406
+          ],
+          [
+            6.8344803,
+            47.0420916
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Montée des Neigeux",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 984961306,
+        "osmUrl": "https://www.openstreetmap.org/way/984961306"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8344803,
+            47.0420916
+          ],
+          [
+            6.8338732,
+            47.0419917
+          ],
+          [
+            6.8334817,
+            47.0419332
+          ],
+          [
+            6.8332742,
+            47.0418926
+          ],
+          [
+            6.8331491,
+            47.0418272
+          ],
+          [
+            6.8329935,
+            47.0417321
+          ],
+          [
+            6.8325281,
+            47.0413606
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 984961307,
+        "osmUrl": "https://www.openstreetmap.org/way/984961307"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8256683,
+            47.0307259
+          ],
+          [
+            6.8251855,
+            47.0304079
+          ],
+          [
+            6.82461,
+            47.0300497
+          ],
+          [
+            6.8241659,
+            47.0298024
+          ],
+          [
+            6.823753,
+            47.0296873
+          ],
+          [
+            6.8232964,
+            47.0295892
+          ],
+          [
+            6.8229774,
+            47.0295125
+          ],
+          [
+            6.8226021,
+            47.0292908
+          ],
+          [
+            6.8224832,
+            47.0290136
+          ],
+          [
+            6.8223894,
+            47.0287407
+          ],
+          [
+            6.8221704,
+            47.0280841
+          ],
+          [
+            6.8220141,
+            47.0276151
+          ],
+          [
+            6.8219015,
+            47.0272953
+          ],
+          [
+            6.8211671,
+            47.0266479
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Plateau du Mont-Racine",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 984971982,
+        "osmUrl": "https://www.openstreetmap.org/way/984971982"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.829456,
+            47.037264
+          ],
+          [
+            6.8296342,
+            47.0373234
+          ],
+          [
+            6.8299435,
+            47.0374406
+          ],
+          [
+            6.830091,
+            47.0375142
+          ],
+          [
+            6.8303088,
+            47.0376636
+          ],
+          [
+            6.8304509,
+            47.0377578
+          ],
+          [
+            6.8306146,
+            47.0379111
+          ],
+          [
+            6.8309447,
+            47.0381254
+          ],
+          [
+            6.83116,
+            47.0382683
+          ],
+          [
+            6.8312888,
+            47.0384074
+          ],
+          [
+            6.8313654,
+            47.0384599
+          ],
+          [
+            6.8315656,
+            47.0385649
+          ],
+          [
+            6.8318309,
+            47.0387362
+          ],
+          [
+            6.8318758,
+            47.0387434
+          ],
+          [
+            6.8319169,
+            47.0387373
+          ],
+          [
+            6.8319473,
+            47.038712
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 984971987,
+        "osmUrl": "https://www.openstreetmap.org/way/984971987"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.857405,
+            47.054941
+          ],
+          [
+            6.8567093,
+            47.0551179
+          ],
+          [
+            6.8559877,
+            47.0553278
+          ],
+          [
+            6.8558995,
+            47.0556008
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 984971988,
+        "osmUrl": "https://www.openstreetmap.org/way/984971988"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8606347,
+            47.0549455
+          ],
+          [
+            6.8600506,
+            47.0548485
+          ],
+          [
+            6.8597694,
+            47.0548018
+          ],
+          [
+            6.8590859,
+            47.0548141
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 984971989,
+        "osmUrl": "https://www.openstreetmap.org/way/984971989"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8578667,
+            47.0541685
+          ],
+          [
+            6.857844,
+            47.054229
+          ],
+          [
+            6.8578077,
+            47.0543236
+          ],
+          [
+            6.8577742,
+            47.0544142
+          ],
+          [
+            6.8577471,
+            47.0544741
+          ],
+          [
+            6.857711,
+            47.054538
+          ],
+          [
+            6.857571,
+            47.054759
+          ],
+          [
+            6.857502,
+            47.054849
+          ],
+          [
+            6.857405,
+            47.054941
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 984971990,
+        "osmUrl": "https://www.openstreetmap.org/way/984971990"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8728201,
+            47.0704207
+          ],
+          [
+            6.8728836,
+            47.069932
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 984971992,
+        "osmUrl": "https://www.openstreetmap.org/way/984971992"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8573336,
+            47.061901
+          ],
+          [
+            6.8578036,
+            47.0622558
+          ],
+          [
+            6.8579978,
+            47.0624142
+          ],
+          [
+            6.8582664,
+            47.0624294
+          ],
+          [
+            6.8584381,
+            47.0623053
+          ],
+          [
+            6.8585186,
+            47.062181
+          ],
+          [
+            6.8585347,
+            47.0619435
+          ],
+          [
+            6.8584327,
+            47.0615671
+          ],
+          [
+            6.8582557,
+            47.0613076
+          ],
+          [
+            6.8577407,
+            47.0610664
+          ],
+          [
+            6.8572955,
+            47.0607631
+          ],
+          [
+            6.8566625,
+            47.0603392
+          ],
+          [
+            6.8563031,
+            47.0601967
+          ],
+          [
+            6.8558471,
+            47.0600725
+          ],
+          [
+            6.8554233,
+            47.0599847
+          ],
+          [
+            6.8552785,
+            47.0599044
+          ],
+          [
+            6.8551819,
+            47.0597509
+          ],
+          [
+            6.8550853,
+            47.059623
+          ],
+          [
+            6.8549298,
+            47.0595681
+          ],
+          [
+            6.8547259,
+            47.0595499
+          ],
+          [
+            6.8545811,
+            47.0595864
+          ],
+          [
+            6.8544738,
+            47.0596558
+          ],
+          [
+            6.8544309,
+            47.0597838
+          ],
+          [
+            6.8544792,
+            47.059919
+          ],
+          [
+            6.8546884,
+            47.0600176
+          ],
+          [
+            6.8549673,
+            47.0600505
+          ],
+          [
+            6.8552945,
+            47.0601017
+          ],
+          [
+            6.855713,
+            47.060193
+          ],
+          [
+            6.8562494,
+            47.0603465
+          ],
+          [
+            6.8566035,
+            47.0604964
+          ],
+          [
+            6.8569361,
+            47.0606718
+          ],
+          [
+            6.8572954,
+            47.0610445
+          ],
+          [
+            6.8573598,
+            47.0612491
+          ],
+          [
+            6.8573652,
+            47.0614283
+          ],
+          [
+            6.8573438,
+            47.0615817
+          ],
+          [
+            6.857354,
+            47.06178
+          ],
+          [
+            6.8573336,
+            47.061901
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Le Stade",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 984971993,
+        "osmUrl": "https://www.openstreetmap.org/way/984971993"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8526427,
+            47.0629093
+          ],
+          [
+            6.8529283,
+            47.0627555
+          ],
+          [
+            6.8534354,
+            47.062402
+          ],
+          [
+            6.8542347,
+            47.0621608
+          ],
+          [
+            6.8554202,
+            47.0619562
+          ],
+          [
+            6.8563,
+            47.0618356
+          ],
+          [
+            6.8568418,
+            47.0617954
+          ],
+          [
+            6.8571368,
+            47.0617918
+          ],
+          [
+            6.8572967,
+            47.0618131
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 985078096,
+        "osmUrl": "https://www.openstreetmap.org/way/985078096"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8627632,
+            47.0677479
+          ],
+          [
+            6.8625898,
+            47.0676739
+          ],
+          [
+            6.8623913,
+            47.0676027
+          ],
+          [
+            6.8621714,
+            47.0675881
+          ],
+          [
+            6.8619702,
+            47.0676173
+          ],
+          [
+            6.8617824,
+            47.0677068
+          ],
+          [
+            6.8616457,
+            47.0678877
+          ],
+          [
+            6.8615759,
+            47.0680101
+          ],
+          [
+            6.861482,
+            47.0681233
+          ],
+          [
+            6.8614525,
+            47.0683389
+          ],
+          [
+            6.8614391,
+            47.0685362
+          ],
+          [
+            6.8614096,
+            47.0686824
+          ],
+          [
+            6.8612701,
+            47.0687957
+          ],
+          [
+            6.8610878,
+            47.0689126
+          ],
+          [
+            6.8609563,
+            47.0690185
+          ],
+          [
+            6.8609215,
+            47.0691117
+          ],
+          [
+            6.8610422,
+            47.0692761
+          ],
+          [
+            6.8611924,
+            47.0694387
+          ],
+          [
+            6.8613131,
+            47.0695045
+          ],
+          [
+            6.8614874,
+            47.0695191
+          ],
+          [
+            6.8616564,
+            47.069468
+          ],
+          [
+            6.8617771,
+            47.0693382
+          ],
+          [
+            6.8619112,
+            47.0690478
+          ],
+          [
+            6.8620426,
+            47.0688413
+          ],
+          [
+            6.8622974,
+            47.0686331
+          ],
+          [
+            6.8625683,
+            47.0684906
+          ],
+          [
+            6.8628339,
+            47.0684467
+          ],
+          [
+            6.8630189,
+            47.068507
+          ],
+          [
+            6.8631182,
+            47.0686111
+          ],
+          [
+            6.8631691,
+            47.0687153
+          ],
+          [
+            6.863145,
+            47.0688742
+          ],
+          [
+            6.8628553,
+            47.0690752
+          ],
+          [
+            6.862402,
+            47.0693583
+          ],
+          [
+            6.8621982,
+            47.0695392
+          ],
+          [
+            6.8621901,
+            47.0697146
+          ],
+          [
+            6.8623108,
+            47.0698827
+          ],
+          [
+            6.8625549,
+            47.0699996
+          ],
+          [
+            6.8629197,
+            47.0700599
+          ],
+          [
+            6.8633462,
+            47.0702791
+          ],
+          [
+            6.8638451,
+            47.0706901
+          ],
+          [
+            6.8641562,
+            47.0708929
+          ],
+          [
+            6.8647007,
+            47.071198
+          ],
+          [
+            6.8650386,
+            47.07143
+          ],
+          [
+            6.8656636,
+            47.0719616
+          ],
+          [
+            6.8658299,
+            47.0722557
+          ],
+          [
+            6.8658674,
+            47.072358
+          ],
+          [
+            6.8658487,
+            47.072453
+          ],
+          [
+            6.8657226,
+            47.0725535
+          ],
+          [
+            6.865382,
+            47.0726923
+          ],
+          [
+            6.8649555,
+            47.0728001
+          ],
+          [
+            6.8647302,
+            47.0728494
+          ],
+          [
+            6.86458,
+            47.0728494
+          ],
+          [
+            6.8645076,
+            47.0728183
+          ],
+          [
+            6.8642984,
+            47.0728056
+          ],
+          [
+            6.8642179,
+            47.072822
+          ],
+          [
+            6.8642018,
+            47.0728768
+          ],
+          [
+            6.8643279,
+            47.0729389
+          ],
+          [
+            6.864749,
+            47.07297
+          ],
+          [
+            6.8649984,
+            47.0730156
+          ],
+          [
+            6.8653176,
+            47.0730869
+          ],
+          [
+            6.8657038,
+            47.0732221
+          ],
+          [
+            6.8659345,
+            47.0733207
+          ],
+          [
+            6.8659694,
+            47.0733737
+          ],
+          [
+            6.8659238,
+            47.0734376
+          ],
+          [
+            6.8657897,
+            47.0734997
+          ],
+          [
+            6.8655644,
+            47.0735838
+          ],
+          [
+            6.8654544,
+            47.073613
+          ],
+          [
+            6.865221,
+            47.0735783
+          ],
+          [
+            6.864993,
+            47.0735509
+          ],
+          [
+            6.8646953,
+            47.0734668
+          ],
+          [
+            6.8643922,
+            47.0734303
+          ],
+          [
+            6.8642045,
+            47.0733499
+          ],
+          [
+            6.8639979,
+            47.07316
+          ],
+          [
+            6.8638853,
+            47.0728896
+          ],
+          [
+            6.8638021,
+            47.0727361
+          ],
+          [
+            6.8637002,
+            47.072674
+          ],
+          [
+            6.8635822,
+            47.0726722
+          ],
+          [
+            6.8634883,
+            47.0727471
+          ],
+          [
+            6.8635151,
+            47.0728951
+          ],
+          [
+            6.86366,
+            47.0731837
+          ],
+          [
+            6.8638317,
+            47.0735363
+          ],
+          [
+            6.8639926,
+            47.0737719
+          ],
+          [
+            6.8640087,
+            47.073876
+          ],
+          [
+            6.8639156,
+            47.0739738
+          ],
+          [
+            6.8637378,
+            47.0740057
+          ],
+          [
+            6.8635473,
+            47.0739528
+          ],
+          [
+            6.8633918,
+            47.0738158
+          ],
+          [
+            6.8634105,
+            47.0736331
+          ],
+          [
+            6.8633623,
+            47.0734066
+          ],
+          [
+            6.8632282,
+            47.0729937
+          ],
+          [
+            6.863145,
+            47.0727252
+          ],
+          [
+            6.8630484,
+            47.0725699
+          ],
+          [
+            6.8629197,
+            47.0724895
+          ],
+          [
+            6.8628392,
+            47.0724
+          ],
+          [
+            6.8627695,
+            47.0722356
+          ],
+          [
+            6.8626998,
+            47.0721114
+          ],
+          [
+            6.8624879,
+            47.0720274
+          ],
+          [
+            6.8622599,
+            47.0719725
+          ],
+          [
+            6.8621311,
+            47.0719086
+          ],
+          [
+            6.8620721,
+            47.0718264
+          ],
+          [
+            6.8620882,
+            47.0717077
+          ],
+          [
+            6.8621231,
+            47.0715506
+          ],
+          [
+            6.8620989,
+            47.0713204
+          ],
+          [
+            6.8621365,
+            47.0711852
+          ],
+          [
+            6.8620641,
+            47.0710171
+          ],
+          [
+            6.861938,
+            47.070924
+          ],
+          [
+            6.861643,
+            47.0708253
+          ],
+          [
+            6.8614579,
+            47.0708162
+          ],
+          [
+            6.8613291,
+            47.0708838
+          ],
+          [
+            6.8612943,
+            47.0709861
+          ],
+          [
+            6.861415,
+            47.0710829
+          ],
+          [
+            6.8615893,
+            47.0711359
+          ],
+          [
+            6.8617073,
+            47.0712181
+          ],
+          [
+            6.8616725,
+            47.0713131
+          ],
+          [
+            6.8615705,
+            47.0714135
+          ],
+          [
+            6.8612862,
+            47.0716675
+          ],
+          [
+            6.8610797,
+            47.0718319
+          ],
+          [
+            6.860664,
+            47.0720127
+          ],
+          [
+            6.8600229,
+            47.0721991
+          ],
+          [
+            6.8597225,
+            47.0723178
+          ],
+          [
+            6.8596072,
+            47.0724457
+          ],
+          [
+            6.8596286,
+            47.0725717
+          ],
+          [
+            6.8597225,
+            47.0726777
+          ],
+          [
+            6.85987,
+            47.0727252
+          ],
+          [
+            6.8600605,
+            47.0727288
+          ],
+          [
+            6.8602187,
+            47.0726466
+          ],
+          [
+            6.8604628,
+            47.0724366
+          ],
+          [
+            6.8609402,
+            47.0721424
+          ],
+          [
+            6.8611924,
+            47.0719799
+          ],
+          [
+            6.8613426,
+            47.0719214
+          ],
+          [
+            6.861474,
+            47.0719707
+          ],
+          [
+            6.8614713,
+            47.0721004
+          ],
+          [
+            6.8613131,
+            47.072274
+          ],
+          [
+            6.8611146,
+            47.0724822
+          ],
+          [
+            6.8610502,
+            47.0726064
+          ],
+          [
+            6.8610502,
+            47.072833
+          ],
+          [
+            6.8610502,
+            47.0730851
+          ],
+          [
+            6.8610153,
+            47.0732513
+          ],
+          [
+            6.8608973,
+            47.0734066
+          ],
+          [
+            6.8605942,
+            47.0735728
+          ],
+          [
+            6.860267,
+            47.0736495
+          ],
+          [
+            6.8599585,
+            47.0736769
+          ],
+          [
+            6.8598298,
+            47.0737774
+          ],
+          [
+            6.8598539,
+            47.0738888
+          ],
+          [
+            6.8600846,
+            47.0739911
+          ],
+          [
+            6.8602563,
+            47.0741007
+          ],
+          [
+            6.8604038,
+            47.074309
+          ],
+          [
+            6.8605138,
+            47.0744423
+          ],
+          [
+            6.8606666,
+            47.0744807
+          ],
+          [
+            6.8609241,
+            47.0744387
+          ],
+          [
+            6.8611843,
+            47.0742889
+          ],
+          [
+            6.8612996,
+            47.0741756
+          ],
+          [
+            6.861525,
+            47.0739381
+          ],
+          [
+            6.861541,
+            47.0737938
+          ],
+          [
+            6.8614364,
+            47.0735801
+          ],
+          [
+            6.8613855,
+            47.0733938
+          ],
+          [
+            6.8613533,
+            47.0730668
+          ],
+          [
+            6.8614043,
+            47.0728439
+          ],
+          [
+            6.8614928,
+            47.0726375
+          ],
+          [
+            6.8614767,
+            47.0724968
+          ],
+          [
+            6.8614794,
+            47.0723799
+          ],
+          [
+            6.8616242,
+            47.072263
+          ],
+          [
+            6.8618146,
+            47.0721863
+          ],
+          [
+            6.8620721,
+            47.0721808
+          ],
+          [
+            6.8623915,
+            47.0722333
+          ],
+          [
+            6.8626327,
+            47.0723288
+          ],
+          [
+            6.8627239,
+            47.0724402
+          ],
+          [
+            6.8627212,
+            47.0725681
+          ],
+          [
+            6.8626515,
+            47.0727033
+          ],
+          [
+            6.8626515,
+            47.0728257
+          ],
+          [
+            6.8627051,
+            47.0730156
+          ],
+          [
+            6.8627239,
+            47.0733901
+          ],
+          [
+            6.8627641,
+            47.0736294
+          ],
+          [
+            6.8628526,
+            47.0739162
+          ],
+          [
+            6.8630028,
+            47.0742103
+          ],
+          [
+            6.863145,
+            47.074351
+          ],
+          [
+            6.8635044,
+            47.0745227
+          ],
+          [
+            6.8638035,
+            47.0745866
+          ],
+          [
+            6.8639363,
+            47.0746023
+          ],
+          [
+            6.864069,
+            47.0745926
+          ],
+          [
+            6.8642058,
+            47.074578
+          ],
+          [
+            6.8643976,
+            47.0745862
+          ],
+          [
+            6.8647007,
+            47.0746629
+          ],
+          [
+            6.8648804,
+            47.0746711
+          ],
+          [
+            6.8652546,
+            47.0745533
+          ],
+          [
+            6.8655483,
+            47.0744327
+          ],
+          [
+            6.8659627,
+            47.0742692
+          ],
+          [
+            6.8663409,
+            47.0741843
+          ],
+          [
+            6.8665874,
+            47.0741559
+          ],
+          [
+            6.8666922,
+            47.0741441
+          ],
+          [
+            6.8667606,
+            47.0740948
+          ],
+          [
+            6.8667767,
+            47.073987
+          ],
+          [
+            6.8667673,
+            47.0738938
+          ],
+          [
+            6.8666721,
+            47.0738025
+          ],
+          [
+            6.8665528,
+            47.0737477
+          ],
+          [
+            6.866475,
+            47.0736673
+          ],
+          [
+            6.866479,
+            47.0735696
+          ],
+          [
+            6.866546,
+            47.0734847
+          ],
+          [
+            6.8666037,
+            47.0734198
+          ],
+          [
+            6.8666292,
+            47.0733486
+          ],
+          [
+            6.8666386,
+            47.0732801
+          ],
+          [
+            6.8666295,
+            47.0731977
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "L'Infernale",
+        "grooming": "classic+skating",
+        "difficulty": "advanced",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 985078097,
+        "osmUrl": "https://www.openstreetmap.org/way/985078097"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8495571,
+            47.057299
+          ],
+          [
+            6.8495858,
+            47.0570197
+          ],
+          [
+            6.8496593,
+            47.0568208
+          ],
+          [
+            6.8498747,
+            47.0567144
+          ],
+          [
+            6.8501394,
+            47.0566383
+          ],
+          [
+            6.8502325,
+            47.0565183
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 998014941,
+        "osmUrl": "https://www.openstreetmap.org/way/998014941"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.8502325,
+            47.0565183
+          ],
+          [
+            6.8501003,
+            47.0565711
+          ],
+          [
+            6.8499831,
+            47.0566058
+          ],
+          [
+            6.8498312,
+            47.0566205
+          ],
+          [
+            6.8495802,
+            47.0566108
+          ],
+          [
+            6.8492757,
+            47.0566056
+          ],
+          [
+            6.8489785,
+            47.056602
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 998014942,
+        "osmUrl": "https://www.openstreetmap.org/way/998014942"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.9316932,
+            47.0998706
+          ],
+          [
+            6.9317321,
+            47.1000085
+          ],
+          [
+            6.9317068,
+            47.1002666
+          ],
+          [
+            6.9316866,
+            47.1003767
+          ],
+          [
+            6.9317523,
+            47.100504
+          ],
+          [
+            6.9317675,
+            47.100621
+          ],
+          [
+            6.9317119,
+            47.1008206
+          ],
+          [
+            6.9316765,
+            47.1010993
+          ],
+          [
+            6.9316815,
+            47.1012954
+          ],
+          [
+            6.9316562,
+            47.1014193
+          ],
+          [
+            6.9314741,
+            47.1016216
+          ],
+          [
+            6.9307427,
+            47.1022017
+          ],
+          [
+            6.9295817,
+            47.1030217
+          ],
+          [
+            6.9294267,
+            47.1032456
+          ],
+          [
+            6.9297247,
+            47.1033189
+          ],
+          [
+            6.9303588,
+            47.1032922
+          ],
+          [
+            6.9310494,
+            47.1032909
+          ],
+          [
+            6.9318537,
+            47.1034077
+          ],
+          [
+            6.9322118,
+            47.1034179
+          ],
+          [
+            6.9326753,
+            47.1033632
+          ],
+          [
+            6.9329606,
+            47.1034225
+          ],
+          [
+            6.9349661,
+            47.1045904
+          ],
+          [
+            6.9363632,
+            47.105794
+          ],
+          [
+            6.93747,
+            47.1064826
+          ],
+          [
+            6.9383366,
+            47.1068437
+          ],
+          [
+            6.9396355,
+            47.1070129
+          ],
+          [
+            6.9404914,
+            47.1072291
+          ],
+          [
+            6.9425332,
+            47.1079731
+          ],
+          [
+            6.9442057,
+            47.1087867
+          ],
+          [
+            6.9457747,
+            47.1097563
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1016856075,
+        "osmUrl": "https://www.openstreetmap.org/way/1016856075"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.9218326,
+            47.0921853
+          ],
+          [
+            6.9226707,
+            47.0932931
+          ],
+          [
+            6.9234713,
+            47.0942346
+          ],
+          [
+            6.9235545,
+            47.0944476
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "vue-des-alpes-tete-de-ran",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1054871138,
+        "osmUrl": "https://www.openstreetmap.org/way/1054871138"
+      }
+    }
+  ]
+}
