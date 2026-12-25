@@ -1218,8 +1218,7 @@
     } catch (error) {
       const lastRun = document.getElementById('last-run');
       if (lastRun) lastRun.textContent = 'Daten konnten nicht geladen werden';
-      console.error('Dashboard-Daten konnten nicht geladen werden:', error);
-      return;
+      throw error;
     }
     const resortMetadataById = new Map(regionCollections.flatMap(({ region, collection }) => (collection.features || [])
       .filter(feature => feature.properties?.featureType === 'resort' && feature.geometry?.type === 'Point')
