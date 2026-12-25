@@ -1,0 +1,60 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            6.9485958,
+            46.467339
+          ],
+          [
+            6.9489874,
+            46.4679672
+          ],
+          [
+            6.9489445,
+            46.4683108
+          ],
+          [
+            6.9479307,
+            46.4674277
+          ],
+          [
+            6.9471534,
+            46.4667735
+          ],
+          [
+            6.9475823,
+            46.466866
+          ],
+          [
+            6.9477536,
+            46.467121
+          ],
+          [
+            6.9483384,
+            46.4673206
+          ],
+          [
+            6.9485958,
+            46.467339
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "caux",
+        "name": "Orgevaux 500m",
+        "grooming": "unknown",
+        "difficulty": "novice",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1429940686,
+        "osmUrl": "https://www.openstreetmap.org/way/1429940686"
+      }
+    }
+  ]
+}

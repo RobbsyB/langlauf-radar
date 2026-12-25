@@ -1,0 +1,1717 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4794195,
+            47.0399841
+          ],
+          [
+            8.4794659,
+            47.0399552
+          ],
+          [
+            8.4798637,
+            47.0399338
+          ],
+          [
+            8.4799362,
+            47.0399431
+          ],
+          [
+            8.4801809,
+            47.0399745
+          ],
+          [
+            8.4822778,
+            47.0397996
+          ],
+          [
+            8.4828856,
+            47.0397822
+          ],
+          [
+            8.4834206,
+            47.0398524
+          ],
+          [
+            8.4839826,
+            47.040019
+          ],
+          [
+            8.4844958,
+            47.0402604
+          ],
+          [
+            8.4848256,
+            47.0405602
+          ],
+          [
+            8.4851433,
+            47.0407183
+          ],
+          [
+            8.4854487,
+            47.0407766
+          ],
+          [
+            8.4856352,
+            47.0408091
+          ],
+          [
+            8.4857471,
+            47.0408179
+          ],
+          [
+            8.4860352,
+            47.040785
+          ],
+          [
+            8.4864261,
+            47.040685
+          ],
+          [
+            8.4868171,
+            47.0404769
+          ],
+          [
+            8.4870126,
+            47.0402854
+          ],
+          [
+            8.4873547,
+            47.039994
+          ],
+          [
+            8.4876846,
+            47.0396526
+          ],
+          [
+            8.4879045,
+            47.0394111
+          ],
+          [
+            8.4882344,
+            47.0392196
+          ],
+          [
+            8.4884787,
+            47.0390115
+          ],
+          [
+            8.4886228,
+            47.03885
+          ],
+          [
+            8.4886989,
+            47.0386815
+          ],
+          [
+            8.4887286,
+            47.0385142
+          ],
+          [
+            8.4887125,
+            47.0383357
+          ],
+          [
+            8.4886243,
+            47.0381175
+          ],
+          [
+            8.4884102,
+            47.0378607
+          ],
+          [
+            8.4866527,
+            47.0365552
+          ],
+          [
+            8.4864248,
+            47.0363215
+          ],
+          [
+            8.4863201,
+            47.0361243
+          ],
+          [
+            8.4862857,
+            47.0359163
+          ],
+          [
+            8.4863404,
+            47.0356416
+          ],
+          [
+            8.4864406,
+            47.0354942
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Scheideggstrasse",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 53276266,
+        "osmUrl": "https://www.openstreetmap.org/way/53276266"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4870193,
+            47.0350883
+          ],
+          [
+            8.4872992,
+            47.0350057
+          ],
+          [
+            8.4875194,
+            47.0349591
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Scheideggstrasse",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 72129142,
+        "osmUrl": "https://www.openstreetmap.org/way/72129142"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.5169027,
+            47.025872
+          ],
+          [
+            8.5159658,
+            47.0253971
+          ],
+          [
+            8.5152467,
+            47.0249874
+          ],
+          [
+            8.5143684,
+            47.0246521
+          ],
+          [
+            8.5136075,
+            47.0244309
+          ],
+          [
+            8.5130145,
+            47.0244004
+          ],
+          [
+            8.5125149,
+            47.0244578
+          ],
+          [
+            8.5122663,
+            47.0244658
+          ],
+          [
+            8.5120519,
+            47.0245902
+          ],
+          [
+            8.5118992,
+            47.0247143
+          ],
+          [
+            8.5118284,
+            47.0247437
+          ],
+          [
+            8.5117723,
+            47.0247208
+          ],
+          [
+            8.511681,
+            47.024593
+          ],
+          [
+            8.5116114,
+            47.0244646
+          ],
+          [
+            8.5114957,
+            47.0244599
+          ],
+          [
+            8.511411,
+            47.0245068
+          ],
+          [
+            8.5113013,
+            47.0245843
+          ],
+          [
+            8.5111763,
+            47.0247015
+          ],
+          [
+            8.5109475,
+            47.0250046
+          ],
+          [
+            8.5107466,
+            47.025139
+          ],
+          [
+            8.5105518,
+            47.0252189
+          ],
+          [
+            8.5103369,
+            47.0252595
+          ],
+          [
+            8.5101041,
+            47.0253067
+          ],
+          [
+            8.5099863,
+            47.0253002
+          ],
+          [
+            8.509875,
+            47.0252175
+          ],
+          [
+            8.5095746,
+            47.0246156
+          ],
+          [
+            8.5093717,
+            47.0245156
+          ],
+          [
+            8.5088951,
+            47.0243625
+          ],
+          [
+            8.5085233,
+            47.024194
+          ],
+          [
+            8.5083602,
+            47.0240835
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 72129161,
+        "osmUrl": "https://www.openstreetmap.org/way/72129161"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4906747,
+            47.0328913
+          ],
+          [
+            8.4906618,
+            47.0327673
+          ],
+          [
+            8.4906615,
+            47.0326289
+          ],
+          [
+            8.4906664,
+            47.0325515
+          ],
+          [
+            8.4906761,
+            47.0324982
+          ],
+          [
+            8.490698,
+            47.0323783
+          ],
+          [
+            8.4907171,
+            47.0323209
+          ],
+          [
+            8.4907487,
+            47.0322466
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Scheideggstrasse",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 156983883,
+        "osmUrl": "https://www.openstreetmap.org/way/156983883"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4924105,
+            47.0314024
+          ],
+          [
+            8.4927073,
+            47.0314229
+          ],
+          [
+            8.493402,
+            47.0315153
+          ],
+          [
+            8.4936725,
+            47.0315886
+          ],
+          [
+            8.4939846,
+            47.0317283
+          ],
+          [
+            8.494586,
+            47.0323569
+          ],
+          [
+            8.4950649,
+            47.0326813
+          ],
+          [
+            8.4955494,
+            47.0329177
+          ],
+          [
+            8.4958052,
+            47.0329859
+          ],
+          [
+            8.4960903,
+            47.0330141
+          ],
+          [
+            8.4963649,
+            47.0330111
+          ],
+          [
+            8.4966243,
+            47.0329606
+          ],
+          [
+            8.4969283,
+            47.0328697
+          ],
+          [
+            8.4974917,
+            47.0326221
+          ],
+          [
+            8.4978179,
+            47.0325463
+          ],
+          [
+            8.4981561,
+            47.0325346
+          ],
+          [
+            8.4985295,
+            47.0325878
+          ],
+          [
+            8.4988705,
+            47.0326979
+          ],
+          [
+            8.4991708,
+            47.0329076
+          ],
+          [
+            8.4994006,
+            47.0331349
+          ],
+          [
+            8.499786,
+            47.0334027
+          ],
+          [
+            8.5000656,
+            47.0334957
+          ],
+          [
+            8.5003902,
+            47.0335391
+          ],
+          [
+            8.5006528,
+            47.0335329
+          ],
+          [
+            8.5009112,
+            47.0334945
+          ],
+          [
+            8.5014412,
+            47.0333171
+          ],
+          [
+            8.5018213,
+            47.0331791
+          ],
+          [
+            8.5020905,
+            47.0331115
+          ],
+          [
+            8.5025447,
+            47.0330797
+          ],
+          [
+            8.5028279,
+            47.0330145
+          ],
+          [
+            8.5029939,
+            47.0329344
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Scheideggstrasse",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 156983884,
+        "osmUrl": "https://www.openstreetmap.org/way/156983884"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4907487,
+            47.0322466
+          ],
+          [
+            8.4907674,
+            47.0322126
+          ],
+          [
+            8.4907936,
+            47.0321672
+          ],
+          [
+            8.490826,
+            47.0321197
+          ],
+          [
+            8.4908654,
+            47.0320611
+          ],
+          [
+            8.4909094,
+            47.0320051
+          ],
+          [
+            8.4909643,
+            47.0319467
+          ],
+          [
+            8.4910126,
+            47.0318981
+          ],
+          [
+            8.4910645,
+            47.0318496
+          ],
+          [
+            8.4911179,
+            47.0318063
+          ],
+          [
+            8.4911835,
+            47.0317565
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 156983885,
+        "osmUrl": "https://www.openstreetmap.org/way/156983885"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4911835,
+            47.0317565
+          ],
+          [
+            8.491249,
+            47.0317159
+          ],
+          [
+            8.4913239,
+            47.0316722
+          ],
+          [
+            8.4914066,
+            47.0316297
+          ],
+          [
+            8.4915112,
+            47.0315849
+          ],
+          [
+            8.4915865,
+            47.0315579
+          ],
+          [
+            8.4916229,
+            47.0315448
+          ],
+          [
+            8.4916525,
+            47.0315352
+          ],
+          [
+            8.4917514,
+            47.0315033
+          ],
+          [
+            8.4918457,
+            47.0314772
+          ],
+          [
+            8.4919539,
+            47.0314511
+          ],
+          [
+            8.4920479,
+            47.0314344
+          ],
+          [
+            8.4922323,
+            47.0314126
+          ],
+          [
+            8.4924105,
+            47.0314024
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Scheideggstrasse",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 156983886,
+        "osmUrl": "https://www.openstreetmap.org/way/156983886"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.5029939,
+            47.0329344
+          ],
+          [
+            8.5032257,
+            47.0328338
+          ],
+          [
+            8.5034644,
+            47.032606
+          ],
+          [
+            8.5036899,
+            47.0322377
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 156983887,
+        "osmUrl": "https://www.openstreetmap.org/way/156983887"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.5036899,
+            47.0322377
+          ],
+          [
+            8.5036894,
+            47.0320797
+          ],
+          [
+            8.5036531,
+            47.0319051
+          ],
+          [
+            8.5030818,
+            47.0306631
+          ],
+          [
+            8.5029804,
+            47.030439
+          ],
+          [
+            8.5029439,
+            47.0302167
+          ],
+          [
+            8.5029646,
+            47.029562
+          ],
+          [
+            8.5028503,
+            47.0291736
+          ],
+          [
+            8.5026017,
+            47.0287308
+          ],
+          [
+            8.5022935,
+            47.0284256
+          ],
+          [
+            8.502146,
+            47.0282794
+          ],
+          [
+            8.5020408,
+            47.0280917
+          ],
+          [
+            8.5019671,
+            47.0278991
+          ],
+          [
+            8.5019659,
+            47.0276595
+          ],
+          [
+            8.5020558,
+            47.027396
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Scheideggstrasse",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 156983888,
+        "osmUrl": "https://www.openstreetmap.org/way/156983888"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4875194,
+            47.0349591
+          ],
+          [
+            8.4879842,
+            47.0349248
+          ],
+          [
+            8.4885915,
+            47.0349492
+          ],
+          [
+            8.4893856,
+            47.0349352
+          ],
+          [
+            8.489744,
+            47.0348686
+          ],
+          [
+            8.4900823,
+            47.0347098
+          ],
+          [
+            8.4903236,
+            47.0345181
+          ],
+          [
+            8.4906617,
+            47.0341043
+          ],
+          [
+            8.4908216,
+            47.033821
+          ],
+          [
+            8.490839,
+            47.0334756
+          ],
+          [
+            8.4907046,
+            47.0329821
+          ],
+          [
+            8.4906747,
+            47.0328913
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Scheideggstrasse",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 166701073,
+        "osmUrl": "https://www.openstreetmap.org/way/166701073"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.5020558,
+            47.027396
+          ],
+          [
+            8.5022042,
+            47.0271107
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Scheideggstrasse",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 362023804,
+        "osmUrl": "https://www.openstreetmap.org/way/362023804"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.5022042,
+            47.0271107
+          ],
+          [
+            8.5025348,
+            47.0266445
+          ],
+          [
+            8.5028831,
+            47.0262233
+          ],
+          [
+            8.5029991,
+            47.0260184
+          ],
+          [
+            8.5030773,
+            47.0258348
+          ],
+          [
+            8.503181,
+            47.0257055
+          ],
+          [
+            8.5033143,
+            47.0256027
+          ],
+          [
+            8.5035351,
+            47.0254795
+          ],
+          [
+            8.5037006,
+            47.0254051
+          ],
+          [
+            8.5038999,
+            47.0253479
+          ],
+          [
+            8.5052957,
+            47.0252171
+          ],
+          [
+            8.5057876,
+            47.0251056
+          ],
+          [
+            8.5062055,
+            47.0249672
+          ],
+          [
+            8.5071831,
+            47.0244762
+          ],
+          [
+            8.5074663,
+            47.0243557
+          ],
+          [
+            8.5078367,
+            47.0242314
+          ],
+          [
+            8.508134,
+            47.0241483
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Scheideggstrasse",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 362023810,
+        "osmUrl": "https://www.openstreetmap.org/way/362023810"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4568441,
+            47.0585529
+          ],
+          [
+            8.4561896,
+            47.0565648
+          ],
+          [
+            8.4568977,
+            47.0550664
+          ],
+          [
+            8.4586894,
+            47.0551906
+          ],
+          [
+            8.4595048,
+            47.0563382
+          ],
+          [
+            8.4598589,
+            47.0584871
+          ],
+          [
+            8.459022,
+            47.0599635
+          ],
+          [
+            8.4595799,
+            47.0616738
+          ],
+          [
+            8.461082,
+            47.0631647
+          ],
+          [
+            8.4624982,
+            47.0650941
+          ],
+          [
+            8.4644508,
+            47.0662195
+          ],
+          [
+            8.4675836,
+            47.0678784
+          ],
+          [
+            8.4686243,
+            47.0689161
+          ],
+          [
+            8.4688711,
+            47.0696395
+          ],
+          [
+            8.4688818,
+            47.0700049
+          ],
+          [
+            8.4687424,
+            47.0703703
+          ],
+          [
+            8.4682327,
+            47.0704507
+          ],
+          [
+            8.4680182,
+            47.0704251
+          ],
+          [
+            8.4677446,
+            47.0703045
+          ],
+          [
+            8.4669185,
+            47.0697272
+          ],
+          [
+            8.4662651,
+            47.0691308
+          ],
+          [
+            8.4652984,
+            47.0681999
+          ],
+          [
+            8.4632063,
+            47.0659272
+          ],
+          [
+            8.4620476,
+            47.0650283
+          ],
+          [
+            8.4611463,
+            47.0637786
+          ],
+          [
+            8.4598696,
+            47.0626677
+          ],
+          [
+            8.4585392,
+            47.0607967
+          ],
+          [
+            8.4568441,
+            47.0585529
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 614302252,
+        "osmUrl": "https://www.openstreetmap.org/way/614302252"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.5083602,
+            47.0240835
+          ],
+          [
+            8.5100645,
+            47.0236187
+          ],
+          [
+            8.5105973,
+            47.0234431
+          ],
+          [
+            8.5109813,
+            47.0232623
+          ],
+          [
+            8.5115098,
+            47.0229511
+          ],
+          [
+            8.5121067,
+            47.0226492
+          ],
+          [
+            8.5124232,
+            47.0225342
+          ],
+          [
+            8.5126388,
+            47.0224945
+          ],
+          [
+            8.5128261,
+            47.0224679
+          ],
+          [
+            8.513065,
+            47.0224574
+          ],
+          [
+            8.513248,
+            47.0224756
+          ],
+          [
+            8.5134737,
+            47.0225125
+          ],
+          [
+            8.5136831,
+            47.0225906
+          ],
+          [
+            8.5138451,
+            47.0226787
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Scheideggstrasse",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 884535292,
+        "osmUrl": "https://www.openstreetmap.org/way/884535292"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.5138451,
+            47.0226787
+          ],
+          [
+            8.5142966,
+            47.0229351
+          ],
+          [
+            8.5147456,
+            47.0231566
+          ],
+          [
+            8.5153317,
+            47.0233758
+          ],
+          [
+            8.5157267,
+            47.0234893
+          ],
+          [
+            8.5161403,
+            47.0235691
+          ],
+          [
+            8.5164536,
+            47.0236232
+          ],
+          [
+            8.5167727,
+            47.0236841
+          ],
+          [
+            8.5169473,
+            47.0237255
+          ],
+          [
+            8.517111,
+            47.0237772
+          ],
+          [
+            8.5173266,
+            47.0239297
+          ],
+          [
+            8.5174258,
+            47.024024
+          ],
+          [
+            8.5178882,
+            47.0244359
+          ],
+          [
+            8.5182311,
+            47.0247637
+          ],
+          [
+            8.5185375,
+            47.0250163
+          ],
+          [
+            8.5188754,
+            47.0252288
+          ],
+          [
+            8.5191918,
+            47.0253529
+          ],
+          [
+            8.5198349,
+            47.0255569
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 904507204,
+        "osmUrl": "https://www.openstreetmap.org/way/904507204"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.5216428,
+            47.0261418
+          ],
+          [
+            8.5217871,
+            47.0262141
+          ],
+          [
+            8.5219879,
+            47.0262787
+          ],
+          [
+            8.5221375,
+            47.0263013
+          ],
+          [
+            8.5225324,
+            47.0263079
+          ],
+          [
+            8.5227061,
+            47.0262999
+          ],
+          [
+            8.522983,
+            47.0263441
+          ],
+          [
+            8.5233607,
+            47.0264394
+          ],
+          [
+            8.523567,
+            47.026513
+          ],
+          [
+            8.5236354,
+            47.0265674
+          ],
+          [
+            8.5236327,
+            47.0266324
+          ],
+          [
+            8.5235714,
+            47.02666
+          ],
+          [
+            8.5234886,
+            47.0266649
+          ],
+          [
+            8.5232564,
+            47.0266222
+          ],
+          [
+            8.5230924,
+            47.0266188
+          ],
+          [
+            8.522866,
+            47.0266539
+          ],
+          [
+            8.5225784,
+            47.0266902
+          ],
+          [
+            8.5223154,
+            47.0267417
+          ],
+          [
+            8.5222626,
+            47.0267666
+          ],
+          [
+            8.5222451,
+            47.0268124
+          ],
+          [
+            8.5222792,
+            47.0268574
+          ],
+          [
+            8.5223671,
+            47.0268806
+          ],
+          [
+            8.5225291,
+            47.0268876
+          ],
+          [
+            8.5228084,
+            47.0268905
+          ],
+          [
+            8.5229672,
+            47.0269378
+          ],
+          [
+            8.5230222,
+            47.0270016
+          ],
+          [
+            8.5230188,
+            47.0270542
+          ],
+          [
+            8.5229063,
+            47.0271702
+          ],
+          [
+            8.5226236,
+            47.0274188
+          ],
+          [
+            8.5225021,
+            47.0274475
+          ],
+          [
+            8.5224118,
+            47.0274366
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 904507205,
+        "osmUrl": "https://www.openstreetmap.org/way/904507205"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.5206964,
+            47.0270081
+          ],
+          [
+            8.5198283,
+            47.0267556
+          ],
+          [
+            8.5194742,
+            47.0266808
+          ],
+          [
+            8.5192936,
+            47.0266596
+          ],
+          [
+            8.519136,
+            47.0266767
+          ],
+          [
+            8.5190431,
+            47.0266656
+          ],
+          [
+            8.5186512,
+            47.0266254
+          ],
+          [
+            8.5181809,
+            47.0265149
+          ],
+          [
+            8.5181102,
+            47.026472
+          ],
+          [
+            8.5177463,
+            47.0263323
+          ],
+          [
+            8.5170221,
+            47.0259371
+          ],
+          [
+            8.5169027,
+            47.025872
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 904507206,
+        "osmUrl": "https://www.openstreetmap.org/way/904507206"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.5198349,
+            47.0255569
+          ],
+          [
+            8.5205847,
+            47.0257961
+          ],
+          [
+            8.5210583,
+            47.0259466
+          ],
+          [
+            8.5213638,
+            47.0260345
+          ],
+          [
+            8.5214348,
+            47.0260549
+          ],
+          [
+            8.5216428,
+            47.0261418
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 904507207,
+        "osmUrl": "https://www.openstreetmap.org/way/904507207"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.5224118,
+            47.0274366
+          ],
+          [
+            8.5222969,
+            47.0273883
+          ],
+          [
+            8.5221521,
+            47.0273691
+          ],
+          [
+            8.5220281,
+            47.0273684
+          ],
+          [
+            8.521902,
+            47.0273392
+          ],
+          [
+            8.5213095,
+            47.0271877
+          ],
+          [
+            8.520759,
+            47.0270263
+          ],
+          [
+            8.5206964,
+            47.0270081
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 981527913,
+        "osmUrl": "https://www.openstreetmap.org/way/981527913"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4793753,
+            47.0400116
+          ],
+          [
+            8.4794195,
+            47.0399841
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Scheideggstrasse",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1176652706,
+        "osmUrl": "https://www.openstreetmap.org/way/1176652706"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4919576,
+            47.0313896
+          ],
+          [
+            8.4921149,
+            47.0313696
+          ],
+          [
+            8.4921914,
+            47.0313695
+          ],
+          [
+            8.4922617,
+            47.0313799
+          ],
+          [
+            8.4924105,
+            47.0314024
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Scheideggstrasse",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1452797216,
+        "osmUrl": "https://www.openstreetmap.org/way/1452797216"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4865545,
+            47.0353697
+          ],
+          [
+            8.4867503,
+            47.0352156
+          ],
+          [
+            8.4870193,
+            47.0350883
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Scheideggstrasse",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1563200242,
+        "osmUrl": "https://www.openstreetmap.org/way/1563200242"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.4864406,
+            47.0354942
+          ],
+          [
+            8.4865545,
+            47.0353697
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Scheideggstrasse",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1563200243,
+        "osmUrl": "https://www.openstreetmap.org/way/1563200243"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            8.5082177,
+            47.0241224
+          ],
+          [
+            8.5083602,
+            47.0240835
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "rigi",
+        "name": "Scheideggstrasse",
+        "grooming": "unknown",
+        "difficulty": "unknown",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1576804646,
+        "osmUrl": "https://www.openstreetmap.org/way/1576804646"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1705 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7644796,
+            46.6221306
+          ],
+          [
+            7.7645977,
+            46.622041
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 64564768,
+        "osmUrl": "https://www.openstreetmap.org/way/64564768"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7643878,
+            46.62217
+          ],
+          [
+            7.7644796,
+            46.6221306
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 64564771,
+        "osmUrl": "https://www.openstreetmap.org/way/64564771"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7600392,
+            46.6234271
+          ],
+          [
+            7.7600047,
+            46.6233674
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 135960223,
+        "osmUrl": "https://www.openstreetmap.org/way/135960223"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7517068,
+            46.626901
+          ],
+          [
+            7.752011,
+            46.6267452
+          ],
+          [
+            7.7520917,
+            46.6267039
+          ],
+          [
+            7.7523265,
+            46.6265193
+          ],
+          [
+            7.7524583,
+            46.6263983
+          ],
+          [
+            7.7527088,
+            46.6262864
+          ],
+          [
+            7.7529873,
+            46.6262574
+          ],
+          [
+            7.7532321,
+            46.6262764
+          ],
+          [
+            7.7534597,
+            46.6261501
+          ],
+          [
+            7.7537087,
+            46.626112
+          ],
+          [
+            7.7540157,
+            46.6261604
+          ],
+          [
+            7.7542417,
+            46.6261044
+          ],
+          [
+            7.7546771,
+            46.6257917
+          ],
+          [
+            7.7548692,
+            46.625592
+          ],
+          [
+            7.7549044,
+            46.6254943
+          ],
+          [
+            7.7549683,
+            46.6254397
+          ],
+          [
+            7.7550818,
+            46.6253913
+          ],
+          [
+            7.7551575,
+            46.6253143
+          ],
+          [
+            7.7552592,
+            46.6252435
+          ],
+          [
+            7.7555222,
+            46.6249843
+          ],
+          [
+            7.7556542,
+            46.6247975
+          ],
+          [
+            7.7557908,
+            46.6245578
+          ],
+          [
+            7.7559849,
+            46.62448
+          ],
+          [
+            7.7564753,
+            46.6243949
+          ],
+          [
+            7.7568671,
+            46.6243206
+          ],
+          [
+            7.7573002,
+            46.6242943
+          ],
+          [
+            7.7577212,
+            46.6242212
+          ],
+          [
+            7.7579283,
+            46.6241112
+          ],
+          [
+            7.7581397,
+            46.6239845
+          ],
+          [
+            7.7584525,
+            46.6235906
+          ],
+          [
+            7.7585831,
+            46.6234855
+          ],
+          [
+            7.7590155,
+            46.6233061
+          ],
+          [
+            7.7593848,
+            46.6231669
+          ],
+          [
+            7.75963,
+            46.6231022
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 150629672,
+        "osmUrl": "https://www.openstreetmap.org/way/150629672"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.74909,
+            46.6284245
+          ],
+          [
+            7.7491904,
+            46.628324
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 150629676,
+        "osmUrl": "https://www.openstreetmap.org/way/150629676"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7600047,
+            46.6233674
+          ],
+          [
+            7.7599033,
+            46.6232555
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 170270261,
+        "osmUrl": "https://www.openstreetmap.org/way/170270261"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7596073,
+            46.6228994
+          ],
+          [
+            7.7595871,
+            46.6227191
+          ],
+          [
+            7.7595153,
+            46.6226463
+          ],
+          [
+            7.7593204,
+            46.6225941
+          ],
+          [
+            7.7590713,
+            46.6226954
+          ],
+          [
+            7.7588338,
+            46.6228651
+          ],
+          [
+            7.7586687,
+            46.6229163
+          ],
+          [
+            7.7584643,
+            46.6229092
+          ],
+          [
+            7.758229,
+            46.6229711
+          ],
+          [
+            7.7577685,
+            46.6231022
+          ],
+          [
+            7.7572435,
+            46.6231849
+          ],
+          [
+            7.7571492,
+            46.6232898
+          ],
+          [
+            7.7569521,
+            46.6233971
+          ],
+          [
+            7.7568787,
+            46.6234796
+          ],
+          [
+            7.7567441,
+            46.6235398
+          ],
+          [
+            7.7564996,
+            46.6235606
+          ],
+          [
+            7.756237,
+            46.6238317
+          ],
+          [
+            7.7560753,
+            46.623936
+          ],
+          [
+            7.7558789,
+            46.6239956
+          ],
+          [
+            7.7555933,
+            46.6240482
+          ],
+          [
+            7.7551882,
+            46.6240049
+          ],
+          [
+            7.7550273,
+            46.6239054
+          ],
+          [
+            7.7548027,
+            46.623837
+          ],
+          [
+            7.7545285,
+            46.6238096
+          ],
+          [
+            7.7542764,
+            46.6238096
+          ],
+          [
+            7.7539122,
+            46.6238296
+          ],
+          [
+            7.7535578,
+            46.6239295
+          ],
+          [
+            7.7532744,
+            46.6239878
+          ],
+          [
+            7.7530063,
+            46.6240785
+          ],
+          [
+            7.7524202,
+            46.6242554
+          ],
+          [
+            7.7519912,
+            46.6245532
+          ],
+          [
+            7.7516436,
+            46.624678
+          ],
+          [
+            7.7514231,
+            46.6246807
+          ],
+          [
+            7.7512726,
+            46.6246983
+          ],
+          [
+            7.7509832,
+            46.6247138
+          ],
+          [
+            7.7507601,
+            46.6247817
+          ],
+          [
+            7.7505112,
+            46.6248907
+          ],
+          [
+            7.7503,
+            46.6249139
+          ],
+          [
+            7.7501659,
+            46.6249102
+          ],
+          [
+            7.7499458,
+            46.6250368
+          ],
+          [
+            7.749825,
+            46.6251538
+          ],
+          [
+            7.7496552,
+            46.6252103
+          ],
+          [
+            7.7495776,
+            46.6252523
+          ],
+          [
+            7.7494463,
+            46.6255488
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 170270284,
+        "osmUrl": "https://www.openstreetmap.org/way/170270284"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7510194,
+            46.6276802
+          ],
+          [
+            7.7510586,
+            46.6276422
+          ],
+          [
+            7.7511775,
+            46.6275747
+          ],
+          [
+            7.7514463,
+            46.6275142
+          ],
+          [
+            7.7517778,
+            46.62749
+          ],
+          [
+            7.7521853,
+            46.6274364
+          ],
+          [
+            7.7525234,
+            46.6273485
+          ],
+          [
+            7.7528591,
+            46.6272626
+          ],
+          [
+            7.7531594,
+            46.6271246
+          ],
+          [
+            7.7536122,
+            46.6267852
+          ],
+          [
+            7.753818,
+            46.6267065
+          ],
+          [
+            7.7538334,
+            46.6267006
+          ],
+          [
+            7.7542217,
+            46.6266002
+          ],
+          [
+            7.7547819,
+            46.6263259
+          ],
+          [
+            7.7551054,
+            46.6261529
+          ],
+          [
+            7.7553278,
+            46.6260313
+          ],
+          [
+            7.7553471,
+            46.6260167
+          ],
+          [
+            7.7554076,
+            46.6259711
+          ],
+          [
+            7.7554844,
+            46.6258661
+          ],
+          [
+            7.7555427,
+            46.6258086
+          ],
+          [
+            7.7556335,
+            46.6257597
+          ],
+          [
+            7.7560517,
+            46.625604
+          ],
+          [
+            7.7561578,
+            46.6255265
+          ],
+          [
+            7.7562429,
+            46.6254294
+          ],
+          [
+            7.7562967,
+            46.6253437
+          ],
+          [
+            7.7564654,
+            46.6249719
+          ],
+          [
+            7.7566078,
+            46.6247776
+          ],
+          [
+            7.7567693,
+            46.6246747
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 170270299,
+        "osmUrl": "https://www.openstreetmap.org/way/170270299"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7600392,
+            46.6234271
+          ],
+          [
+            7.7603792,
+            46.6233688
+          ],
+          [
+            7.7608505,
+            46.6233075
+          ],
+          [
+            7.7610039,
+            46.623295
+          ],
+          [
+            7.7611835,
+            46.6233262
+          ],
+          [
+            7.7616941,
+            46.623493
+          ],
+          [
+            7.7619549,
+            46.6235121
+          ],
+          [
+            7.7623772,
+            46.623479
+          ],
+          [
+            7.762663,
+            46.6234024
+          ],
+          [
+            7.7630222,
+            46.6232238
+          ],
+          [
+            7.7631431,
+            46.6231223
+          ],
+          [
+            7.7632473,
+            46.6229629
+          ],
+          [
+            7.7633823,
+            46.6226245
+          ],
+          [
+            7.7634761,
+            46.6225094
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 170322588,
+        "osmUrl": "https://www.openstreetmap.org/way/170322588"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7634761,
+            46.6225094
+          ],
+          [
+            7.7635049,
+            46.6224789
+          ],
+          [
+            7.7637247,
+            46.6222117
+          ],
+          [
+            7.763839,
+            46.6220987
+          ],
+          [
+            7.7639163,
+            46.6220756
+          ],
+          [
+            7.7639978,
+            46.6220512
+          ],
+          [
+            7.7641157,
+            46.622062
+          ],
+          [
+            7.7642626,
+            46.6221044
+          ],
+          [
+            7.7643878,
+            46.62217
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 670745125,
+        "osmUrl": "https://www.openstreetmap.org/way/670745125"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7489988,
+            46.6285039
+          ],
+          [
+            7.74909,
+            46.6284245
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 670745144,
+        "osmUrl": "https://www.openstreetmap.org/way/670745144"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7488289,
+            46.6290874
+          ],
+          [
+            7.7488899,
+            46.6287849
+          ],
+          [
+            7.7488816,
+            46.6285776
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 670745147,
+        "osmUrl": "https://www.openstreetmap.org/way/670745147"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7625274,
+            46.6211788
+          ],
+          [
+            7.7627099,
+            46.6212506
+          ],
+          [
+            7.762852,
+            46.6213244
+          ],
+          [
+            7.7628574,
+            46.6215085
+          ],
+          [
+            7.7628171,
+            46.621643
+          ],
+          [
+            7.7626106,
+            46.6217959
+          ],
+          [
+            7.7625275,
+            46.6218715
+          ],
+          [
+            7.7624658,
+            46.6220354
+          ],
+          [
+            7.7625275,
+            46.6221717
+          ],
+          [
+            7.7625785,
+            46.622367
+          ],
+          [
+            7.7625221,
+            46.6225328
+          ],
+          [
+            7.7624202,
+            46.6226802
+          ],
+          [
+            7.7622726,
+            46.6228073
+          ],
+          [
+            7.7621118,
+            46.6228791
+          ],
+          [
+            7.7619427,
+            46.6228883
+          ],
+          [
+            7.7617858,
+            46.6227999
+          ],
+          [
+            7.7617255,
+            46.6227197
+          ],
+          [
+            7.7616423,
+            46.6225807
+          ],
+          [
+            7.7614948,
+            46.6224315
+          ],
+          [
+            7.761255,
+            46.6224329
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 670745150,
+        "osmUrl": "https://www.openstreetmap.org/way/670745150"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.761255,
+            46.6224329
+          ],
+          [
+            7.7614693,
+            46.6223688
+          ],
+          [
+            7.7616195,
+            46.6224582
+          ],
+          [
+            7.7618006,
+            46.6225899
+          ],
+          [
+            7.7620367,
+            46.6227188
+          ],
+          [
+            7.7622378,
+            46.6227023
+          ],
+          [
+            7.7623799,
+            46.6226083
+          ],
+          [
+            7.7624899,
+            46.6224241
+          ],
+          [
+            7.762506,
+            46.6222823
+          ],
+          [
+            7.762388,
+            46.6221754
+          ],
+          [
+            7.762211,
+            46.6221202
+          ],
+          [
+            7.7620339,
+            46.6220649
+          ],
+          [
+            7.7619749,
+            46.6219617
+          ],
+          [
+            7.7620661,
+            46.6218493
+          ],
+          [
+            7.7622887,
+            46.6217886
+          ],
+          [
+            7.7623746,
+            46.6216504
+          ],
+          [
+            7.7623075,
+            46.6215178
+          ],
+          [
+            7.7622056,
+            46.6213538
+          ],
+          [
+            7.7622297,
+            46.6212138
+          ],
+          [
+            7.7623665,
+            46.621177
+          ],
+          [
+            7.7625274,
+            46.6211788
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 670745153,
+        "osmUrl": "https://www.openstreetmap.org/way/670745153"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.761255,
+            46.6224329
+          ],
+          [
+            7.7608978,
+            46.6225245
+          ],
+          [
+            7.7605646,
+            46.6226252
+          ],
+          [
+            7.7603173,
+            46.6226955
+          ],
+          [
+            7.7600377,
+            46.622767
+          ],
+          [
+            7.7597909,
+            46.6228333
+          ],
+          [
+            7.7596073,
+            46.6228994
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 670745157,
+        "osmUrl": "https://www.openstreetmap.org/way/670745157"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7503197,
+            46.6284058
+          ],
+          [
+            7.7506238,
+            46.6280333
+          ],
+          [
+            7.7508892,
+            46.6278067
+          ],
+          [
+            7.7510194,
+            46.6276802
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 670758216,
+        "osmUrl": "https://www.openstreetmap.org/way/670758216"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7646189,
+            46.6220228
+          ],
+          [
+            7.7647202,
+            46.6219032
+          ],
+          [
+            7.7647387,
+            46.6218298
+          ],
+          [
+            7.7645772,
+            46.6214328
+          ],
+          [
+            7.7645089,
+            46.6213516
+          ],
+          [
+            7.7644126,
+            46.6212372
+          ],
+          [
+            7.7640881,
+            46.6209625
+          ],
+          [
+            7.7635745,
+            46.6206805
+          ],
+          [
+            7.7632571,
+            46.6205565
+          ],
+          [
+            7.7631252,
+            46.6204341
+          ],
+          [
+            7.7631542,
+            46.6203371
+          ],
+          [
+            7.7632665,
+            46.6202848
+          ],
+          [
+            7.7633891,
+            46.6203357
+          ],
+          [
+            7.7635636,
+            46.6204167
+          ],
+          [
+            7.7638691,
+            46.620477
+          ],
+          [
+            7.7640664,
+            46.6205887
+          ],
+          [
+            7.7642158,
+            46.6206705
+          ],
+          [
+            7.7643116,
+            46.6206929
+          ],
+          [
+            7.764426,
+            46.6206689
+          ],
+          [
+            7.764538,
+            46.6206256
+          ],
+          [
+            7.7647762,
+            46.620547
+          ],
+          [
+            7.7649513,
+            46.6204492
+          ],
+          [
+            7.7651545,
+            46.6202631
+          ],
+          [
+            7.7653972,
+            46.6201096
+          ],
+          [
+            7.765897,
+            46.6199264
+          ],
+          [
+            7.7660906,
+            46.6199029
+          ],
+          [
+            7.7663564,
+            46.6199376
+          ],
+          [
+            7.7666141,
+            46.6199577
+          ],
+          [
+            7.7668318,
+            46.620021
+          ],
+          [
+            7.767242,
+            46.6202503
+          ],
+          [
+            7.7675735,
+            46.6204556
+          ],
+          [
+            7.7679915,
+            46.6206127
+          ],
+          [
+            7.7681536,
+            46.6206695
+          ],
+          [
+            7.7682975,
+            46.6207443
+          ],
+          [
+            7.7683863,
+            46.6207608
+          ],
+          [
+            7.7684671,
+            46.6207442
+          ],
+          [
+            7.768506,
+            46.6206952
+          ],
+          [
+            7.7684982,
+            46.6206373
+          ],
+          [
+            7.7684308,
+            46.6205535
+          ],
+          [
+            7.7680778,
+            46.6203961
+          ],
+          [
+            7.7678965,
+            46.6202555
+          ],
+          [
+            7.767702,
+            46.6199744
+          ],
+          [
+            7.7673541,
+            46.6196312
+          ],
+          [
+            7.7671042,
+            46.6195029
+          ],
+          [
+            7.7667096,
+            46.6192447
+          ],
+          [
+            7.766357,
+            46.6190699
+          ],
+          [
+            7.7660404,
+            46.6188679
+          ],
+          [
+            7.7658923,
+            46.6187828
+          ],
+          [
+            7.7657194,
+            46.6187269
+          ],
+          [
+            7.7654861,
+            46.6187203
+          ],
+          [
+            7.765194,
+            46.6187095
+          ],
+          [
+            7.7650031,
+            46.6186375
+          ],
+          [
+            7.7648317,
+            46.6184557
+          ],
+          [
+            7.7645474,
+            46.6179441
+          ],
+          [
+            7.7643209,
+            46.6174581
+          ],
+          [
+            7.7641248,
+            46.617155
+          ],
+          [
+            7.763938,
+            46.6165519
+          ],
+          [
+            7.7638148,
+            46.6162836
+          ],
+          [
+            7.7637255,
+            46.6161077
+          ],
+          [
+            7.7635247,
+            46.6160018
+          ],
+          [
+            7.7633238,
+            46.6159633
+          ],
+          [
+            7.7631441,
+            46.6160355
+          ],
+          [
+            7.7629652,
+            46.6160949
+          ],
+          [
+            7.7624368,
+            46.616074
+          ],
+          [
+            7.7620241,
+            46.6159586
+          ],
+          [
+            7.7613997,
+            46.6155988
+          ],
+          [
+            7.7609766,
+            46.6152378
+          ],
+          [
+            7.7606983,
+            46.6148683
+          ],
+          [
+            7.7602787,
+            46.6143248
+          ],
+          [
+            7.759913,
+            46.6140875
+          ],
+          [
+            7.7595891,
+            46.6137884
+          ],
+          [
+            7.7593174,
+            46.6136222
+          ],
+          [
+            7.7589489,
+            46.6135301
+          ],
+          [
+            7.7588484,
+            46.6134995
+          ],
+          [
+            7.758613,
+            46.613357
+          ],
+          [
+            7.758471,
+            46.6132211
+          ],
+          [
+            7.7584404,
+            46.6131683
+          ],
+          [
+            7.7584501,
+            46.6131082
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "advanced",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 670758227,
+        "osmUrl": "https://www.openstreetmap.org/way/670758227"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7494463,
+            46.6281066
+          ],
+          [
+            7.7495661,
+            46.6280261
+          ],
+          [
+            7.7497391,
+            46.6279099
+          ],
+          [
+            7.7498949,
+            46.6277699
+          ],
+          [
+            7.7500167,
+            46.6276013
+          ],
+          [
+            7.7500688,
+            46.6273423
+          ],
+          [
+            7.7501513,
+            46.6271417
+          ],
+          [
+            7.7503923,
+            46.6270272
+          ],
+          [
+            7.7506786,
+            46.626983
+          ],
+          [
+            7.7512694,
+            46.6269512
+          ],
+          [
+            7.7516083,
+            46.6269123
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1193481583,
+        "osmUrl": "https://www.openstreetmap.org/way/1193481583"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7516083,
+            46.6269123
+          ],
+          [
+            7.7517068,
+            46.626901
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1193481584,
+        "osmUrl": "https://www.openstreetmap.org/way/1193481584"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7599033,
+            46.6232555
+          ],
+          [
+            7.75963,
+            46.6231022
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1200483085,
+        "osmUrl": "https://www.openstreetmap.org/way/1200483085"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.75963,
+            46.6231022
+          ],
+          [
+            7.7595875,
+            46.623006
+          ],
+          [
+            7.7595922,
+            46.6229807
+          ],
+          [
+            7.7596073,
+            46.6228994
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1200483086,
+        "osmUrl": "https://www.openstreetmap.org/way/1200483086"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7491904,
+            46.628324
+          ],
+          [
+            7.7493642,
+            46.6281902
+          ],
+          [
+            7.7494463,
+            46.6281066
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1200483087,
+        "osmUrl": "https://www.openstreetmap.org/way/1200483087"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7645977,
+            46.622041
+          ],
+          [
+            7.7646189,
+            46.6220228
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "advanced",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1200622489,
+        "osmUrl": "https://www.openstreetmap.org/way/1200622489"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.7567693,
+            46.6246747
+          ],
+          [
+            7.7569445,
+            46.6246252
+          ],
+          [
+            7.7571522,
+            46.62461
+          ],
+          [
+            7.7574201,
+            46.6246169
+          ],
+          [
+            7.7577197,
+            46.6245779
+          ],
+          [
+            7.7580666,
+            46.6244719
+          ],
+          [
+            7.7586196,
+            46.6241963
+          ],
+          [
+            7.758776,
+            46.6240922
+          ],
+          [
+            7.7589813,
+            46.6238869
+          ],
+          [
+            7.7592327,
+            46.6237298
+          ],
+          [
+            7.7595422,
+            46.6235733
+          ],
+          [
+            7.759921,
+            46.6234609
+          ],
+          [
+            7.7600392,
+            46.6234271
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "kiental",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "intermediate",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1441658055,
+        "osmUrl": "https://www.openstreetmap.org/way/1441658055"
+      }
+    }
+  ]
+}

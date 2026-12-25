@@ -1,0 +1,2710 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9559784,
+            46.0945376
+          ],
+          [
+            7.9559435,
+            46.0946251
+          ],
+          [
+            7.9557517,
+            46.0948799
+          ],
+          [
+            7.9554547,
+            46.0955836
+          ],
+          [
+            7.9554502,
+            46.0957399
+          ],
+          [
+            7.9553916,
+            46.0959649
+          ],
+          [
+            7.9553849,
+            46.0964509
+          ],
+          [
+            7.9553419,
+            46.0968487
+          ],
+          [
+            7.9552898,
+            46.0969427
+          ],
+          [
+            7.9552316,
+            46.0970213
+          ],
+          [
+            7.9551436,
+            46.0970998
+          ],
+          [
+            7.9550423,
+            46.0971651
+          ],
+          [
+            7.954893,
+            46.0973687
+          ],
+          [
+            7.954844,
+            46.0974355
+          ],
+          [
+            7.9545562,
+            46.0978016
+          ],
+          [
+            7.954507,
+            46.0978525
+          ],
+          [
+            7.954401,
+            46.0979502
+          ],
+          [
+            7.9542428,
+            46.0980794
+          ],
+          [
+            7.954107,
+            46.0982231
+          ],
+          [
+            7.9540108,
+            46.0982701
+          ],
+          [
+            7.9539008,
+            46.0983054
+          ],
+          [
+            7.9536405,
+            46.0983638
+          ],
+          [
+            7.9535535,
+            46.0983975
+          ],
+          [
+            7.9534945,
+            46.0984365
+          ],
+          [
+            7.9534328,
+            46.0984942
+          ],
+          [
+            7.9531898,
+            46.0988232
+          ],
+          [
+            7.953029,
+            46.098977
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 46948801,
+        "osmUrl": "https://www.openstreetmap.org/way/46948801"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9560186,
+            46.0944893
+          ],
+          [
+            7.9562481,
+            46.0937473
+          ],
+          [
+            7.9563139,
+            46.0934271
+          ],
+          [
+            7.9563367,
+            46.0932959
+          ],
+          [
+            7.9563341,
+            46.0932141
+          ],
+          [
+            7.9563032,
+            46.0930839
+          ],
+          [
+            7.9563703,
+            46.0928421
+          ],
+          [
+            7.9563757,
+            46.0927249
+          ],
+          [
+            7.9563542,
+            46.0922673
+          ],
+          [
+            7.9563515,
+            46.0918134
+          ],
+          [
+            7.9563488,
+            46.0917
+          ],
+          [
+            7.9563622,
+            46.0914228
+          ],
+          [
+            7.9563435,
+            46.0909689
+          ],
+          [
+            7.9562523,
+            46.0906099
+          ],
+          [
+            7.9561718,
+            46.0898956
+          ],
+          [
+            7.9561343,
+            46.0897357
+          ],
+          [
+            7.9560954,
+            46.0894989
+          ],
+          [
+            7.9560592,
+            46.0892241
+          ],
+          [
+            7.9559948,
+            46.0889395
+          ],
+          [
+            7.9559921,
+            46.0888204
+          ],
+          [
+            7.9559948,
+            46.0886232
+          ],
+          [
+            7.9560377,
+            46.0884223
+          ],
+          [
+            7.9561611,
+            46.0880335
+          ],
+          [
+            7.956255,
+            46.0877619
+          ],
+          [
+            7.9564803,
+            46.0873639
+          ],
+          [
+            7.956601,
+            46.0872485
+          ],
+          [
+            7.9568057,
+            46.0870601
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 50855159,
+        "osmUrl": "https://www.openstreetmap.org/way/50855159"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.953029,
+            46.098977
+          ],
+          [
+            7.9528405,
+            46.0991029
+          ],
+          [
+            7.9525631,
+            46.0993885
+          ],
+          [
+            7.9523513,
+            46.0995344
+          ],
+          [
+            7.9522071,
+            46.0996337
+          ],
+          [
+            7.9519773,
+            46.0999601
+          ],
+          [
+            7.9513007,
+            46.100124
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipe Saastal",
+        "grooming": "classic+skating",
+        "difficulty": "advanced",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 71810552,
+        "osmUrl": "https://www.openstreetmap.org/way/71810552"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9438897,
+            46.1059514
+          ],
+          [
+            7.9439467,
+            46.1059571
+          ],
+          [
+            7.9439977,
+            46.1059283
+          ],
+          [
+            7.9442351,
+            46.1058139
+          ],
+          [
+            7.9446508,
+            46.1056438
+          ],
+          [
+            7.9452654,
+            46.1055528
+          ],
+          [
+            7.9457532,
+            46.1055127
+          ],
+          [
+            7.9457875,
+            46.1055336
+          ],
+          [
+            7.9457639,
+            46.1055675
+          ],
+          [
+            7.9455051,
+            46.1056187
+          ],
+          [
+            7.9447985,
+            46.105894
+          ],
+          [
+            7.944574,
+            46.1060335
+          ],
+          [
+            7.9443702,
+            46.1062101
+          ],
+          [
+            7.9442924,
+            46.106305
+          ],
+          [
+            7.9442522,
+            46.1063905
+          ],
+          [
+            7.9441234,
+            46.1067364
+          ],
+          [
+            7.9441208,
+            46.1067959
+          ],
+          [
+            7.9441368,
+            46.1068722
+          ],
+          [
+            7.9441368,
+            46.1069092
+          ],
+          [
+            7.9441368,
+            46.106928
+          ],
+          [
+            7.9440966,
+            46.1070637
+          ],
+          [
+            7.9440859,
+            46.1071009
+          ],
+          [
+            7.9440752,
+            46.1071557
+          ],
+          [
+            7.9440966,
+            46.1072255
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipe Saastal",
+        "grooming": "classic+skating",
+        "difficulty": "advanced",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 71810556,
+        "osmUrl": "https://www.openstreetmap.org/way/71810556"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9404411,
+            46.1124972
+          ],
+          [
+            7.94061,
+            46.1125231
+          ],
+          [
+            7.9410211,
+            46.1127109
+          ],
+          [
+            7.9413691,
+            46.1125901
+          ],
+          [
+            7.9415403,
+            46.1125761
+          ],
+          [
+            7.9418895,
+            46.1127797
+          ],
+          [
+            7.9421094,
+            46.1128076
+          ],
+          [
+            7.9423615,
+            46.1127797
+          ],
+          [
+            7.9425865,
+            46.1125357
+          ],
+          [
+            7.9428488,
+            46.1116821
+          ],
+          [
+            7.9429573,
+            46.1111029
+          ],
+          [
+            7.9428496,
+            46.1108803
+          ],
+          [
+            7.9429744,
+            46.1106174
+          ],
+          [
+            7.9431852,
+            46.1102597
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 127875946,
+        "osmUrl": "https://www.openstreetmap.org/way/127875946"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9431852,
+            46.1102597
+          ],
+          [
+            7.9432227,
+            46.1101277
+          ],
+          [
+            7.9432727,
+            46.1099625
+          ],
+          [
+            7.9433522,
+            46.1096164
+          ],
+          [
+            7.9433778,
+            46.109243
+          ],
+          [
+            7.94366,
+            46.1087673
+          ],
+          [
+            7.9438043,
+            46.108265
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 127875955,
+        "osmUrl": "https://www.openstreetmap.org/way/127875955"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.950975,
+            46.10106
+          ],
+          [
+            7.9509655,
+            46.1011445
+          ],
+          [
+            7.9509065,
+            46.1012877
+          ],
+          [
+            7.9507617,
+            46.1015388
+          ],
+          [
+            7.9506356,
+            46.1016615
+          ],
+          [
+            7.950354,
+            46.1018996
+          ],
+          [
+            7.94986,
+            46.1021437
+          ],
+          [
+            7.9492033,
+            46.1024501
+          ],
+          [
+            7.9489083,
+            46.102543
+          ],
+          [
+            7.9486937,
+            46.1026621
+          ],
+          [
+            7.9481667,
+            46.1030398
+          ],
+          [
+            7.9475523,
+            46.1037454
+          ],
+          [
+            7.9474411,
+            46.1038837
+          ],
+          [
+            7.9467556,
+            46.1043721
+          ],
+          [
+            7.9464023,
+            46.1055884
+          ],
+          [
+            7.9456953,
+            46.1059054
+          ],
+          [
+            7.9449093,
+            46.1060855
+          ],
+          [
+            7.9446411,
+            46.1061767
+          ],
+          [
+            7.944515,
+            46.1062455
+          ],
+          [
+            7.9444212,
+            46.1063347
+          ],
+          [
+            7.9443648,
+            46.1064259
+          ],
+          [
+            7.9443058,
+            46.1065877
+          ],
+          [
+            7.9440966,
+            46.1072255
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 127876997,
+        "osmUrl": "https://www.openstreetmap.org/way/127876997"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9559784,
+            46.0945376
+          ],
+          [
+            7.9560186,
+            46.0944893
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 127877004,
+        "osmUrl": "https://www.openstreetmap.org/way/127877004"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9514076,
+            46.1004596
+          ],
+          [
+            7.9511235,
+            46.1005918
+          ],
+          [
+            7.9509605,
+            46.100875
+          ],
+          [
+            7.950975,
+            46.10106
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 127877005,
+        "osmUrl": "https://www.openstreetmap.org/way/127877005"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.953029,
+            46.098977
+          ],
+          [
+            7.9530275,
+            46.0990654
+          ],
+          [
+            7.9529734,
+            46.0991592
+          ],
+          [
+            7.9525951,
+            46.0995131
+          ],
+          [
+            7.9523141,
+            46.0996543
+          ],
+          [
+            7.9519717,
+            46.1001544
+          ],
+          [
+            7.951509,
+            46.1003831
+          ],
+          [
+            7.9514076,
+            46.1004596
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 127877009,
+        "osmUrl": "https://www.openstreetmap.org/way/127877009"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9589427,
+            46.084719
+          ],
+          [
+            7.9590315,
+            46.0844498
+          ],
+          [
+            7.9591843,
+            46.0839438
+          ],
+          [
+            7.9591253,
+            46.0835066
+          ],
+          [
+            7.9590315,
+            46.0827978
+          ],
+          [
+            7.9587793,
+            46.0822254
+          ],
+          [
+            7.9577528,
+            46.0811012
+          ],
+          [
+            7.9575746,
+            46.0807551
+          ],
+          [
+            7.9566713,
+            46.0800052
+          ],
+          [
+            7.9560311,
+            46.0769577
+          ],
+          [
+            7.9556243,
+            46.0730488
+          ],
+          [
+            7.9556171,
+            46.0694577
+          ],
+          [
+            7.9569766,
+            46.0662821
+          ],
+          [
+            7.9573474,
+            46.06544
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 127877732,
+        "osmUrl": "https://www.openstreetmap.org/way/127877732"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9589427,
+            46.084719
+          ],
+          [
+            7.9588406,
+            46.0848171
+          ],
+          [
+            7.9586475,
+            46.0851185
+          ],
+          [
+            7.9585322,
+            46.085284
+          ],
+          [
+            7.9584222,
+            46.0854161
+          ],
+          [
+            7.9583123,
+            46.0855147
+          ],
+          [
+            7.9580601,
+            46.0857119
+          ],
+          [
+            7.9578643,
+            46.0858812
+          ],
+          [
+            7.9576122,
+            46.0860765
+          ],
+          [
+            7.9574164,
+            46.086203
+          ],
+          [
+            7.9572527,
+            46.0863426
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 127877734,
+        "osmUrl": "https://www.openstreetmap.org/way/127877734"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9316601,
+            46.1336983
+          ],
+          [
+            7.9317265,
+            46.1336084
+          ],
+          [
+            7.9319189,
+            46.1329689
+          ],
+          [
+            7.9319465,
+            46.1328708
+          ],
+          [
+            7.9320927,
+            46.1326654
+          ],
+          [
+            7.9321852,
+            46.1325595
+          ],
+          [
+            7.9322987,
+            46.1324608
+          ],
+          [
+            7.9324065,
+            46.1323727
+          ],
+          [
+            7.9325822,
+            46.1321282
+          ],
+          [
+            7.9329608,
+            46.1317231
+          ],
+          [
+            7.9334469,
+            46.1306941
+          ],
+          [
+            7.9337612,
+            46.1294066
+          ],
+          [
+            7.9340172,
+            46.1286623
+          ],
+          [
+            7.9342975,
+            46.1280261
+          ],
+          [
+            7.9342467,
+            46.1272773
+          ],
+          [
+            7.9342338,
+            46.126909
+          ],
+          [
+            7.9342655,
+            46.1266741
+          ],
+          [
+            7.9343652,
+            46.126236
+          ],
+          [
+            7.934392,
+            46.12621
+          ],
+          [
+            7.9344162,
+            46.1261654
+          ],
+          [
+            7.9344564,
+            46.1259944
+          ],
+          [
+            7.9344832,
+            46.1257118
+          ],
+          [
+            7.9344913,
+            46.125511
+          ],
+          [
+            7.9344671,
+            46.1254367
+          ],
+          [
+            7.9344619,
+            46.1253579
+          ],
+          [
+            7.9344693,
+            46.1249898
+          ],
+          [
+            7.9345766,
+            46.1248114
+          ],
+          [
+            7.9349731,
+            46.1243465
+          ],
+          [
+            7.9350321,
+            46.1242796
+          ],
+          [
+            7.9352887,
+            46.1240515
+          ],
+          [
+            7.9354237,
+            46.1238947
+          ],
+          [
+            7.9355408,
+            46.1237318
+          ],
+          [
+            7.9356356,
+            46.1235527
+          ],
+          [
+            7.9357053,
+            46.1233816
+          ],
+          [
+            7.9357876,
+            46.1231573
+          ],
+          [
+            7.9358037,
+            46.1229789
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 181453982,
+        "osmUrl": "https://www.openstreetmap.org/way/181453982"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9316601,
+            46.1336983
+          ],
+          [
+            7.9316148,
+            46.1337123
+          ],
+          [
+            7.9315477,
+            46.1337625
+          ],
+          [
+            7.9315024,
+            46.1338056
+          ],
+          [
+            7.9313895,
+            46.1339131
+          ],
+          [
+            7.9312876,
+            46.134019
+          ],
+          [
+            7.9312232,
+            46.1341026
+          ],
+          [
+            7.9311615,
+            46.1341919
+          ],
+          [
+            7.9310757,
+            46.1342792
+          ],
+          [
+            7.9309898,
+            46.1343447
+          ],
+          [
+            7.9309241,
+            46.1343828
+          ],
+          [
+            7.9307109,
+            46.1344786
+          ],
+          [
+            7.9305848,
+            46.1345353
+          ],
+          [
+            7.9304641,
+            46.1346115
+          ],
+          [
+            7.9303461,
+            46.1347035
+          ],
+          [
+            7.9302522,
+            46.1347462
+          ],
+          [
+            7.9298995,
+            46.1348484
+          ],
+          [
+            7.9298003,
+            46.1348921
+          ],
+          [
+            7.9296098,
+            46.1349962
+          ],
+          [
+            7.9294167,
+            46.1351096
+          ],
+          [
+            7.929119,
+            46.1353196
+          ],
+          [
+            7.9290868,
+            46.1353884
+          ],
+          [
+            7.9290694,
+            46.1354599
+          ],
+          [
+            7.9290801,
+            46.1355352
+          ],
+          [
+            7.9291203,
+            46.1356309
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Niwiweg",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 181453983,
+        "osmUrl": "https://www.openstreetmap.org/way/181453983"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.926699,
+            46.1470722
+          ],
+          [
+            7.9267402,
+            46.1468925
+          ],
+          [
+            7.9267874,
+            46.1467373
+          ],
+          [
+            7.9268611,
+            46.1466087
+          ],
+          [
+            7.9269642,
+            46.1464902
+          ],
+          [
+            7.9272236,
+            46.1462615
+          ],
+          [
+            7.9273857,
+            46.1461206
+          ],
+          [
+            7.9275625,
+            46.145943
+          ],
+          [
+            7.9276981,
+            46.1457612
+          ],
+          [
+            7.9277777,
+            46.1456122
+          ],
+          [
+            7.927819,
+            46.145459
+          ],
+          [
+            7.9278665,
+            46.1451563
+          ],
+          [
+            7.9278868,
+            46.1450241
+          ],
+          [
+            7.9279162,
+            46.1447668
+          ],
+          [
+            7.9279369,
+            46.1445279
+          ],
+          [
+            7.9280282,
+            46.1441848
+          ],
+          [
+            7.9281019,
+            46.1439602
+          ],
+          [
+            7.928155,
+            46.1436436
+          ],
+          [
+            7.9281726,
+            46.1435334
+          ],
+          [
+            7.9282198,
+            46.1433965
+          ],
+          [
+            7.9283289,
+            46.1432087
+          ],
+          [
+            7.9284821,
+            46.1429983
+          ],
+          [
+            7.928712,
+            46.14269
+          ],
+          [
+            7.9287385,
+            46.1426246
+          ],
+          [
+            7.9287444,
+            46.1425532
+          ],
+          [
+            7.9287326,
+            46.1422856
+          ],
+          [
+            7.9287857,
+            46.1420692
+          ],
+          [
+            7.9288211,
+            46.1419895
+          ],
+          [
+            7.9288918,
+            46.1418997
+          ],
+          [
+            7.9289979,
+            46.1416873
+          ],
+          [
+            7.9290627,
+            46.1415117
+          ],
+          [
+            7.9291324,
+            46.1412268
+          ],
+          [
+            7.9293321,
+            46.1405637
+          ],
+          [
+            7.9293914,
+            46.1403925
+          ],
+          [
+            7.9294448,
+            46.1402103
+          ],
+          [
+            7.9294982,
+            46.1400404
+          ],
+          [
+            7.9295417,
+            46.1399664
+          ],
+          [
+            7.9295865,
+            46.139905
+          ],
+          [
+            7.9298216,
+            46.1397069
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 231132202,
+        "osmUrl": "https://www.openstreetmap.org/way/231132202"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.940403,
+            46.1125056
+          ],
+          [
+            7.9404411,
+            46.1124972
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 234769848,
+        "osmUrl": "https://www.openstreetmap.org/way/234769848"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9402655,
+            46.1125544
+          ],
+          [
+            7.940403,
+            46.1125056
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 234769849,
+        "osmUrl": "https://www.openstreetmap.org/way/234769849"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9378335,
+            46.1157397
+          ],
+          [
+            7.9378657,
+            46.1156932
+          ],
+          [
+            7.9379354,
+            46.1156505
+          ],
+          [
+            7.9387225,
+            46.115361
+          ],
+          [
+            7.9388368,
+            46.1151406
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 238324998,
+        "osmUrl": "https://www.openstreetmap.org/way/238324998"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9568057,
+            46.0870601
+          ],
+          [
+            7.9568468,
+            46.0870222
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 387619273,
+        "osmUrl": "https://www.openstreetmap.org/way/387619273"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9568468,
+            46.0870222
+          ],
+          [
+            7.956904,
+            46.0869695
+          ],
+          [
+            7.9569792,
+            46.086856
+          ],
+          [
+            7.9571401,
+            46.086497
+          ],
+          [
+            7.9572527,
+            46.0863426
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 387619274,
+        "osmUrl": "https://www.openstreetmap.org/way/387619274"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.929871,
+            46.139644
+          ],
+          [
+            7.9298855,
+            46.1395909
+          ],
+          [
+            7.9298555,
+            46.1394488
+          ],
+          [
+            7.9297707,
+            46.1392451
+          ],
+          [
+            7.929759,
+            46.1391302
+          ],
+          [
+            7.9297543,
+            46.1389797
+          ],
+          [
+            7.9297847,
+            46.1388859
+          ],
+          [
+            7.9298944,
+            46.1386286
+          ],
+          [
+            7.9299598,
+            46.1385218
+          ],
+          [
+            7.9300042,
+            46.1384685
+          ],
+          [
+            7.9301349,
+            46.138339
+          ],
+          [
+            7.9302563,
+            46.1381966
+          ],
+          [
+            7.9303474,
+            46.1380915
+          ],
+          [
+            7.9304875,
+            46.1379442
+          ],
+          [
+            7.9305389,
+            46.1378682
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 387621510,
+        "osmUrl": "https://www.openstreetmap.org/way/387621510"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9298216,
+            46.1397069
+          ],
+          [
+            7.929863,
+            46.1396587
+          ],
+          [
+            7.929871,
+            46.139644
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 387621511,
+        "osmUrl": "https://www.openstreetmap.org/way/387621511"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9393694,
+            46.1148126
+          ],
+          [
+            7.9394901,
+            46.1147338
+          ],
+          [
+            7.9395815,
+            46.1146741
+          ],
+          [
+            7.9397291,
+            46.114545
+          ],
+          [
+            7.9399233,
+            46.1142746
+          ],
+          [
+            7.9400848,
+            46.1137621
+          ],
+          [
+            7.9402279,
+            46.1133079
+          ],
+          [
+            7.9402313,
+            46.1129691
+          ],
+          [
+            7.9402397,
+            46.1129134
+          ],
+          [
+            7.9402335,
+            46.1127294
+          ],
+          [
+            7.940217,
+            46.1126489
+          ],
+          [
+            7.9402332,
+            46.1125845
+          ],
+          [
+            7.9402655,
+            46.1125544
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 440494733,
+        "osmUrl": "https://www.openstreetmap.org/way/440494733"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9363688,
+            46.1226642
+          ],
+          [
+            7.9364378,
+            46.1225448
+          ],
+          [
+            7.9367075,
+            46.122612
+          ],
+          [
+            7.936767,
+            46.1224972
+          ],
+          [
+            7.9368216,
+            46.1224675
+          ],
+          [
+            7.9369942,
+            46.1225183
+          ],
+          [
+            7.9368323,
+            46.1226478
+          ],
+          [
+            7.9367475,
+            46.1227243
+          ],
+          [
+            7.9366226,
+            46.1228423
+          ],
+          [
+            7.9365636,
+            46.1229072
+          ],
+          [
+            7.9365395,
+            46.1229337
+          ],
+          [
+            7.9363972,
+            46.1228801
+          ],
+          [
+            7.9363852,
+            46.1228256
+          ],
+          [
+            7.9364613,
+            46.1226877
+          ],
+          [
+            7.9363688,
+            46.1226642
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipe Saastal",
+        "grooming": "classic+skating",
+        "difficulty": "advanced",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 476157777,
+        "osmUrl": "https://www.openstreetmap.org/way/476157777"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9357508,
+            46.1224791
+          ],
+          [
+            7.9357485,
+            46.1223809
+          ],
+          [
+            7.9356982,
+            46.1219564
+          ],
+          [
+            7.9356338,
+            46.1216925
+          ],
+          [
+            7.9355507,
+            46.1211013
+          ],
+          [
+            7.9355319,
+            46.1209655
+          ],
+          [
+            7.9355239,
+            46.1208317
+          ],
+          [
+            7.9355212,
+            46.1206346
+          ],
+          [
+            7.9355292,
+            46.1205324
+          ],
+          [
+            7.935548,
+            46.120432
+          ],
+          [
+            7.935725,
+            46.1200192
+          ],
+          [
+            7.9358001,
+            46.119917
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 762055279,
+        "osmUrl": "https://www.openstreetmap.org/way/762055279"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9381231,
+            46.1162752
+          ],
+          [
+            7.9382886,
+            46.1164166
+          ],
+          [
+            7.938184,
+            46.1165672
+          ],
+          [
+            7.937783,
+            46.1168936
+          ],
+          [
+            7.9370243,
+            46.1183269
+          ],
+          [
+            7.9366994,
+            46.118631
+          ],
+          [
+            7.9365304,
+            46.1188597
+          ],
+          [
+            7.9361657,
+            46.1193636
+          ],
+          [
+            7.9358001,
+            46.119917
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 762055280,
+        "osmUrl": "https://www.openstreetmap.org/way/762055280"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9275356,
+            46.1533968
+          ],
+          [
+            7.9275718,
+            46.1532388
+          ],
+          [
+            7.9274766,
+            46.1530484
+          ],
+          [
+            7.9274444,
+            46.1528514
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 762055281,
+        "osmUrl": "https://www.openstreetmap.org/way/762055281"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9274951,
+            46.1512302
+          ],
+          [
+            7.9275423,
+            46.1513928
+          ],
+          [
+            7.9275732,
+            46.1515935
+          ],
+          [
+            7.9275477,
+            46.151783
+          ],
+          [
+            7.9274686,
+            46.1520339
+          ],
+          [
+            7.927435,
+            46.1522336
+          ],
+          [
+            7.9274189,
+            46.1525495
+          ],
+          [
+            7.9274444,
+            46.1528514
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 762055282,
+        "osmUrl": "https://www.openstreetmap.org/way/762055282"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9274444,
+            46.1528514
+          ],
+          [
+            7.9273814,
+            46.1529936
+          ],
+          [
+            7.9272205,
+            46.1531032
+          ],
+          [
+            7.9271092,
+            46.153171
+          ],
+          [
+            7.9270528,
+            46.1532379
+          ],
+          [
+            7.9270944,
+            46.1533373
+          ],
+          [
+            7.9272205,
+            46.153393
+          ],
+          [
+            7.9273827,
+            46.1534144
+          ],
+          [
+            7.9275356,
+            46.1533968
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 762055283,
+        "osmUrl": "https://www.openstreetmap.org/way/762055283"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9291203,
+            46.1356309
+          ],
+          [
+            7.9294547,
+            46.1356904
+          ],
+          [
+            7.9301763,
+            46.1359283
+          ],
+          [
+            7.9305759,
+            46.1360566
+          ],
+          [
+            7.9306859,
+            46.136157
+          ],
+          [
+            7.9307071,
+            46.1365202
+          ],
+          [
+            7.9306349,
+            46.1367889
+          ],
+          [
+            7.9306188,
+            46.1370825
+          ],
+          [
+            7.9307181,
+            46.1372665
+          ],
+          [
+            7.9307449,
+            46.1374914
+          ],
+          [
+            7.9306939,
+            46.1377331
+          ],
+          [
+            7.9305389,
+            46.1378682
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 762055285,
+        "osmUrl": "https://www.openstreetmap.org/way/762055285"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9357508,
+            46.1224791
+          ],
+          [
+            7.9358037,
+            46.1229789
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 762055286,
+        "osmUrl": "https://www.openstreetmap.org/way/762055286"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9486401,
+            46.1019423
+          ],
+          [
+            7.9485494,
+            46.1019969
+          ],
+          [
+            7.9484434,
+            46.1020415
+          ],
+          [
+            7.948282,
+            46.1021163
+          ],
+          [
+            7.9482324,
+            46.1021422
+          ],
+          [
+            7.9481385,
+            46.102212
+          ],
+          [
+            7.9480366,
+            46.1022641
+          ],
+          [
+            7.947771,
+            46.1024389
+          ],
+          [
+            7.9477013,
+            46.1024928
+          ],
+          [
+            7.9476289,
+            46.1025282
+          ],
+          [
+            7.9475565,
+            46.1025449
+          ],
+          [
+            7.9474197,
+            46.1025486
+          ],
+          [
+            7.9473231,
+            46.1025523
+          ],
+          [
+            7.9472287,
+            46.1025784
+          ],
+          [
+            7.9471273,
+            46.1026416
+          ],
+          [
+            7.9470147,
+            46.1027309
+          ],
+          [
+            7.9469154,
+            46.1028592
+          ],
+          [
+            7.9468564,
+            46.1029764
+          ],
+          [
+            7.9468296,
+            46.1030191
+          ],
+          [
+            7.9467572,
+            46.1030545
+          ],
+          [
+            7.9466338,
+            46.1030935
+          ],
+          [
+            7.946328,
+            46.1032498
+          ],
+          [
+            7.9461019,
+            46.1034038
+          ],
+          [
+            7.9460187,
+            46.1034707
+          ],
+          [
+            7.9459369,
+            46.1035648
+          ],
+          [
+            7.945871,
+            46.1036838
+          ],
+          [
+            7.9459726,
+            46.1038786
+          ],
+          [
+            7.9461046,
+            46.1039598
+          ],
+          [
+            7.9460709,
+            46.1040997
+          ],
+          [
+            7.9455004,
+            46.1045443
+          ],
+          [
+            7.9454871,
+            46.1045651
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipe Saastal",
+        "grooming": "classic+skating",
+        "difficulty": "advanced",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 860840900,
+        "osmUrl": "https://www.openstreetmap.org/way/860840900"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9513007,
+            46.100124
+          ],
+          [
+            7.95116,
+            46.1003332
+          ],
+          [
+            7.950601,
+            46.1008434
+          ],
+          [
+            7.9505418,
+            46.100899
+          ],
+          [
+            7.9505149,
+            46.1009641
+          ],
+          [
+            7.9504989,
+            46.1010757
+          ],
+          [
+            7.9504398,
+            46.1011928
+          ],
+          [
+            7.9503487,
+            46.1012803
+          ],
+          [
+            7.9502936,
+            46.1013168
+          ],
+          [
+            7.950211,
+            46.1013506
+          ],
+          [
+            7.9501915,
+            46.1013568
+          ],
+          [
+            7.950122,
+            46.1013788
+          ],
+          [
+            7.9497559,
+            46.1014644
+          ],
+          [
+            7.949595,
+            46.1015034
+          ],
+          [
+            7.9494582,
+            46.1015146
+          ],
+          [
+            7.9493294,
+            46.1015313
+          ],
+          [
+            7.9491873,
+            46.1015648
+          ],
+          [
+            7.9490316,
+            46.1016448
+          ],
+          [
+            7.9487774,
+            46.1017999
+          ],
+          [
+            7.9486401,
+            46.1019423
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipe Saastal",
+        "grooming": "classic+skating",
+        "difficulty": "advanced",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 860840901,
+        "osmUrl": "https://www.openstreetmap.org/way/860840901"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9381231,
+            46.1162752
+          ],
+          [
+            7.9379729,
+            46.1162101
+          ],
+          [
+            7.9379086,
+            46.1161711
+          ],
+          [
+            7.9378657,
+            46.116119
+          ],
+          [
+            7.9378254,
+            46.1158085
+          ],
+          [
+            7.9378335,
+            46.1157397
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1410532690,
+        "osmUrl": "https://www.openstreetmap.org/way/1410532690"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9440966,
+            46.1072255
+          ],
+          [
+            7.9440886,
+            46.1073073
+          ],
+          [
+            7.9440591,
+            46.1074598
+          ],
+          [
+            7.9440188,
+            46.1076197
+          ],
+          [
+            7.943941,
+            46.1077648
+          ],
+          [
+            7.9439035,
+            46.1078392
+          ],
+          [
+            7.9438767,
+            46.1079061
+          ],
+          [
+            7.9438633,
+            46.1079693
+          ],
+          [
+            7.9438633,
+            46.1080976
+          ],
+          [
+            7.9438499,
+            46.108172
+          ],
+          [
+            7.9438043,
+            46.108265
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1421597210,
+        "osmUrl": "https://www.openstreetmap.org/way/1421597210"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9454871,
+            46.1045651
+          ],
+          [
+            7.9454568,
+            46.1046014
+          ],
+          [
+            7.9453658,
+            46.1046309
+          ],
+          [
+            7.9449888,
+            46.1047072
+          ],
+          [
+            7.9446794,
+            46.1050151
+          ],
+          [
+            7.94434,
+            46.1051891
+          ],
+          [
+            7.9441812,
+            46.1053722
+          ],
+          [
+            7.9439808,
+            46.1056714
+          ],
+          [
+            7.9438676,
+            46.105905
+          ],
+          [
+            7.9438897,
+            46.1059514
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipe Saastal",
+        "grooming": "classic+skating",
+        "difficulty": "advanced",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1421597211,
+        "osmUrl": "https://www.openstreetmap.org/way/1421597211"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9388368,
+            46.1151406
+          ],
+          [
+            7.9390469,
+            46.1149717
+          ],
+          [
+            7.9393694,
+            46.1148126
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1421597216,
+        "osmUrl": "https://www.openstreetmap.org/way/1421597216"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.9274951,
+            46.1512302
+          ],
+          [
+            7.927456,
+            46.151106
+          ],
+          [
+            7.927424,
+            46.1509748
+          ],
+          [
+            7.9273946,
+            46.1507328
+          ],
+          [
+            7.9273786,
+            46.1505646
+          ],
+          [
+            7.9273786,
+            46.1503983
+          ],
+          [
+            7.927388,
+            46.15026
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1447343834,
+        "osmUrl": "https://www.openstreetmap.org/way/1447343834"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            7.927388,
+            46.15026
+          ],
+          [
+            7.9274026,
+            46.1500454
+          ],
+          [
+            7.9273973,
+            46.1498994
+          ],
+          [
+            7.9273706,
+            46.149746
+          ],
+          [
+            7.9272933,
+            46.1495926
+          ],
+          [
+            7.9271679,
+            46.1493616
+          ],
+          [
+            7.9270078,
+            46.148981
+          ],
+          [
+            7.9268985,
+            46.1487223
+          ],
+          [
+            7.9268051,
+            46.1484562
+          ],
+          [
+            7.9266771,
+            46.1482067
+          ],
+          [
+            7.9265398,
+            46.1479543
+          ],
+          [
+            7.9264957,
+            46.1478334
+          ],
+          [
+            7.9264957,
+            46.147778
+          ],
+          [
+            7.9265193,
+            46.1477208
+          ],
+          [
+            7.9265784,
+            46.1475969
+          ],
+          [
+            7.9266291,
+            46.147462
+          ],
+          [
+            7.926699,
+            46.1470722
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "saas-fee",
+        "name": "Loipenabschnitt",
+        "grooming": "classic+skating",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 1447343837,
+        "osmUrl": "https://www.openstreetmap.org/way/1447343837"
+      }
+    }
+  ]
+}

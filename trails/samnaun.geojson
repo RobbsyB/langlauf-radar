@@ -1,0 +1,139 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.3602083,
+            46.9422655
+          ],
+          [
+            10.3603472,
+            46.9422554
+          ],
+          [
+            10.3605776,
+            46.9421537
+          ],
+          [
+            10.3606894,
+            46.9420216
+          ],
+          [
+            10.3607707,
+            46.9417133
+          ],
+          [
+            10.3608452,
+            46.9416455
+          ],
+          [
+            10.3610485,
+            46.9416117
+          ],
+          [
+            10.36135,
+            46.9415642
+          ],
+          [
+            10.3614957,
+            46.9414558
+          ],
+          [
+            10.3615465,
+            46.9413169
+          ],
+          [
+            10.3615465,
+            46.9411441
+          ],
+          [
+            10.3614144,
+            46.9397415
+          ],
+          [
+            10.361367,
+            46.9396534
+          ],
+          [
+            10.3612619,
+            46.9395924
+          ],
+          [
+            10.3611501,
+            46.9395856
+          ],
+          [
+            10.3610248,
+            46.9396331
+          ],
+          [
+            10.3609333,
+            46.9397889
+          ],
+          [
+            10.3608757,
+            46.9400261
+          ],
+          [
+            10.3607605,
+            46.940558
+          ],
+          [
+            10.360005,
+            46.94213
+          ],
+          [
+            10.3600694,
+            46.9422181
+          ],
+          [
+            10.3602083,
+            46.9422655
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "samnaun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 32320163,
+        "osmUrl": "https://www.openstreetmap.org/way/32320163"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.360005,
+            46.94213
+          ],
+          [
+            10.3597712,
+            46.9422379
+          ]
+        ]
+      },
+      "properties": {
+        "featureType": "trail",
+        "resortId": "samnaun",
+        "name": "Loipenabschnitt",
+        "grooming": "unknown",
+        "difficulty": "easy",
+        "floodlit": false,
+        "source": "OpenStreetMap",
+        "osmId": 32320164,
+        "osmUrl": "https://www.openstreetmap.org/way/32320164"
+      }
+    }
+  ]
+}
