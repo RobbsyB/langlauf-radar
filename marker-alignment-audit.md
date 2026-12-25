@@ -1,6 +1,6 @@
 # Marker an Loipenzugängen ausgerichtet
 
-41 Marker wurden verschoben: 38 auf einen OSM-Parkplatz höchstens 190 m von der zugehörigen Loipenlinie entfernt und drei auf einen klar benannten Loipenpunkt. Die OSM-Objekte wurden nur verwendet, wenn der Zielmarker der nächstgelegene Resort-Punkt zum Parkplatz war.
+41 Marker wurden verschoben: 38 auf einen OSM-Parkplatz rund 190 m oder näher an der zugehörigen Loipenlinie und drei auf einen klar benannten Loipenpunkt. Die OSM-Objekte wurden nur verwendet, wenn der Zielmarker der nächstgelegene Resort-Punkt zum Parkplatz war.
 
 | Gebiet | Neue Koordinate [lon, lat] | OSM-Referenz | Verschiebung | Abstand zur Linie |
 | --- | --- | --- | ---: | ---: |
@@ -60,4 +60,4 @@ Diese Marker blieben unverändert, weil die aktuelle Linie nicht eindeutig zum R
 | Lles de Cerdanya | 3,13 km | Linien überschneiden Aransa; kein klar zuordenbarer Parkplatz gefunden. |
 | Aschauerweiher | 3,39 km | Einziger loipennaher Parkplatz ist auf `access=customers` beschränkt. |
 
-Nach den Anpassungen liegen die 41 versetzten Marker höchstens 190 m von ihrer Liniengeometrie entfernt. Die sieben offenen Fälle benötigen eine Klärung der Trail-Zuordnung oder einen belegten Zugangspunkt.
+Nach den Anpassungen liegen die 41 versetzten Marker gerundet maximal 190 m von ihrer Liniengeometrie entfernt. Die sieben offenen Fälle benötigen eine Klärung der Trail-Zuordnung oder einen belegten Zugangspunkt.
