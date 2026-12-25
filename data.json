@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "25.12.2026, 15:01 Uhr",
+  "lastUpdated": "25.12.2026, 15:03 Uhr",
   "changesSummary": "20 Langlaufgebiete erneut geprüft; Statusdaten unverändert.",
   "loipen": [
     {
@@ -307,8 +307,8 @@
       "sourceName": "Chiemsee-Chiemgau",
       "sourceUrl": "https://www.chiemsee-chiemgau.info/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:49:06Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:49 Uhr"
+      "checkedAt": "2026-12-25T10:42:49Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 11:42 Uhr"
     },
     {
       "id": "oberstdorf_nordic_zentrum",
@@ -659,8 +659,8 @@
       "sourceName": "Nauders",
       "sourceUrl": "https://www.nauders.com/en/Your-Nauders/In-Winter/Cross-Country-Skiing",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:14:18Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:14 Uhr"
+      "checkedAt": "2026-12-25T08:35:11Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
     },
     {
       "id": "obertilliach",
@@ -1143,8 +1143,8 @@
       "sourceName": "Goms",
       "sourceUrl": "https://www.goms.ch/wintersportbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:49:01Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:49 Uhr"
+      "checkedAt": "2026-12-25T10:02:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 11:02 Uhr"
     },
     {
       "id": "biathlon-arena-lenzerheide",
@@ -1297,8 +1297,8 @@
       "sourceName": "Andermatt-Urserntal",
       "sourceUrl": "https://www.andermatt-sedrun-disentis.ch/de/pages/langlaufen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T13:42:24Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 14:42 Uhr"
+      "checkedAt": "2026-12-25T10:02:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 11:02 Uhr"
     },
     {
       "id": "centro-nordico-campra",
@@ -1671,8 +1671,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-22T19:17:03Z",
-      "checkedAtDisplay": "Geprüft: 22.12.2026, 20:17 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "braunwald",
@@ -1891,16 +1891,16 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-21T14:50:05Z",
-      "checkedAtDisplay": "Geprüft: 21.12.2026, 15:50 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
-      "checkedAtDisplay": "Geprüft 21.12.2026, 12:24 Uhr",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr",
       "ampel": "green",
       "markerColor": "#16a34a",
       "updatedDisplay": "21.12.2026, 10:13 Uhr",
       "status": "Geöffnet",
-      "checkedAt": "2026-12-21T11:23:52Z",
+      "checkedAt": "2026-12-25T09:50:47Z",
       "freshnessClass": "freshness-current",
       "markerRadius": 9,
       "details": "3,0 von 3,0 km skating geöffnet; der Bericht wurde am 21.12.2026 um 10:13 aktualisiert.",
@@ -3867,8 +3867,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-22T15:06:08Z",
-      "checkedAtDisplay": "Geprüft: 22.12.2026, 16:06 Uhr"
+      "checkedAt": "2026-12-25T09:00:02Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:00 Uhr"
     },
     {
       "id": "wildhaus",
@@ -3933,8 +3933,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-22T15:06:08Z",
-      "checkedAtDisplay": "Geprüft: 22.12.2026, 16:06 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "leysin",
@@ -3999,8 +3999,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-22T17:24:31Z",
-      "checkedAtDisplay": "Geprüft: 22.12.2026, 18:24 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "nendaz",
@@ -4021,8 +4021,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-22T15:24:34Z",
-      "checkedAtDisplay": "Geprüft: 22.12.2026, 16:24 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "charmey",
@@ -4175,8 +4175,8 @@
       "sourceName": "Ballons Vosges",
       "sourceUrl": "https://www.ballons-hautes-vosges.com/bulletin-neige.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:10:20Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:10 Uhr"
+      "checkedAt": "2026-12-25T09:18:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:18 Uhr"
     },
     {
       "id": "aussois",
@@ -4326,7 +4326,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T08:34:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:34 Uhr"
     },
     {
       "id": "neumarkt",
@@ -4346,7 +4348,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T08:34:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:34 Uhr"
     },
     {
       "id": "fahrenberg",
@@ -4952,7 +4956,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "pilatus",
@@ -4972,7 +4978,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "jaun-dorf",
@@ -5014,7 +5022,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "villars-sur-ollon",
@@ -5076,7 +5086,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "kiental",
@@ -5160,7 +5172,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "heimenschwand",
@@ -5376,7 +5390,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "sattel-hochstuckli",
