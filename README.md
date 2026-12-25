@@ -1,5 +1,7 @@
 # Langlauf-Radar
 
+[![CI](https://github.com/RobbsyB/langlauf-radar/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/RobbsyB/langlauf-radar/actions/workflows/tests.yml)
+
 [Visit langlauf-radar.de](https://langlauf-radar.de)
 
 Langlauf-Radar is a browser-based overview of cross-country skiing conditions in Germany and neighboring regions. It combines published trail reports with a searchable, filterable list and an interactive map, plus weather forecasts, webcams, trail geometry, favorites and Nordic event dates. The frontend displays reported status values and their sources; it does not derive or reinterpret trail status.
