@@ -3,6 +3,7 @@ const TAGS = new Set(['classic', 'skating', 'icy', 'soft', 'debris', 'bare_patch
 const MAX_DISTANCE_METERS = 3000;
 const MAX_REPORT_REQUEST_BYTES = 8 * 1024;
 const RATE_LIMIT_MS = 6 * 60 * 60 * 1000;
+const GLOBAL_REPORTER_RATE_LIMIT_COUNT = 10;
 const REPORT_WINDOW_MS = 7 * 24 * 60 * 60 * 1000;
 const REPORT_LIMIT = 20;
 const EARTH_RADIUS_METERS = 6371000;
@@ -85,10 +86,15 @@ export function createTrailReportHandlers(areas) {
         WHERE NOT EXISTS (
           SELECT 1 FROM trail_reports
            WHERE area_id = ? AND created_at > ? AND reporter_hash IN (?, ?, ?, ?)
-        )`
+        )
+         AND (
+           SELECT COUNT(*) FROM trail_reports
+            WHERE created_at > ? AND reporter_hash IN (?, ?, ?, ?)
+         ) < ?`
     ).bind(
       report.id, report.area_id, report.condition, report.comment, JSON.stringify(report.tags), report.is_gps_verified, report.reporter_hash, report.created_at,
-      body.area_id, cutoff, todayHash, previousHash, legacyTodayHash, legacyPreviousHash
+      body.area_id, cutoff, todayHash, previousHash, legacyTodayHash, legacyPreviousHash,
+      cutoff, todayHash, previousHash, legacyTodayHash, legacyPreviousHash, GLOBAL_REPORTER_RATE_LIMIT_COUNT
     ).run();
     if (insertResult.meta?.changes === 0) return json({ error: 'rate_limited', retry_after_seconds: 21600 }, 429);
     return json({ report: {

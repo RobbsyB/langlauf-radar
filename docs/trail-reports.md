@@ -16,7 +16,7 @@ Der gespeicherte Rate-Limit-HMAC besteht aus der IP-Adresse und dem UTC-Tages-Sa
 4. `npx wrangler deploy` ausführen und die angezeigte `workers.dev`-URL kopieren.
 5. Diese URL mit dem Pfad `/api/trail-reports` in `scripts/community-reports-config.js` eintragen und die Website über den vorhandenen GitHub-Pages-Prozess veröffentlichen. Die Domain kann bei STRATO registriert bleiben.
 
-Optionale Zusatzinfos werden als erlaubte Tag-Liste in `tags_json` gespeichert. Pro Gebiet und HMAC-Schlüssel gilt weiterhin höchstens eine Meldung je sechs Stunden.
+Optionale Zusatzinfos werden als erlaubte Tag-Liste in `tags_json` gespeichert. Pro Gebiet gilt für denselben Rate-Limit-HMAC höchstens eine Meldung je sechs Stunden; insgesamt sind höchstens 10 Meldungen je Rate-Limit-HMAC innerhalb von sechs Stunden möglich.
 
 ## Lokale GUI-Vorschau
 

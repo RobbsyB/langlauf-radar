@@ -53,8 +53,13 @@ function createDb({ results = [], prior = null } = {}) {
           call.ran = true;
           if (!call.sql.includes('WHERE NOT EXISTS')) return { success: true, meta: { changes: 1 } };
           const values = call.values;
-          const blocked = prior || insertedReports.some(report => report.areaId === values[8]
-            && report.createdAt > values[9] && values.slice(10).includes(report.reporterHash));
+          const areaBlocked = prior || insertedReports.some(report => report.areaId === values[8]
+            && report.createdAt > values[9] && values.slice(10, 14).includes(report.reporterHash));
+          const hasGlobalLimit = call.sql.includes('SELECT COUNT(*) FROM trail_reports');
+          const globalBlocked = hasGlobalLimit && insertedReports.filter(report =>
+            report.createdAt > values[14] && values.slice(15, 19).includes(report.reporterHash)
+          ).length >= values[19];
+          const blocked = areaBlocked || globalBlocked;
           if (blocked) return { success: true, meta: { changes: 0 } };
           insertedReports.push({ areaId: values[1], reporterHash: values[6], createdAt: values[7] });
           return { success: true, meta: { changes: 1 } };
@@ -318,11 +323,13 @@ test('POST rate-limit identity does not change when User-Agent changes', async (
 test('privacy documentation describes the stored IP-only HMAC and legacy compatibility check', () => {
   const expectedDescription = 'Der gespeicherte Rate-Limit-HMAC besteht aus der IP-Adresse und dem UTC-Tages-Salt. Die rohe IP-Adresse wird von diesem Code nicht gespeichert. Zur Kompatibilität prüft der Server zusätzlich alte HMACs aus IP-Adresse, User-Agent und UTC-Tages-Salt, um vorhandene Einträge während des sechsstündigen Rate-Limit-Fensters zu erkennen.';
   const expectedRetentionDescription = 'Ein täglicher Bereinigungslauf löscht Meldungen einschließlich Kommentare, Zusatz-Tags und Rate-Limit-HMACs, sobald ihr Erstellungszeitpunkt mehr als 30 Tage zurückliegt.';
+  const expectedRateLimitDescription = 'Pro Gebiet gilt für denselben Rate-Limit-HMAC höchstens eine Meldung je sechs Stunden; insgesamt sind höchstens 10 Meldungen je Rate-Limit-HMAC innerhalb von sechs Stunden möglich.';
 
   for (const relativePath of ['datenschutz.html', 'docs/trail-reports.md']) {
     const document = fs.readFileSync(path.join(root, relativePath), 'utf8');
     assert.ok(document.includes(expectedDescription), `${relativePath} must describe the current rate-limit identity`);
     assert.ok(document.includes(expectedRetentionDescription), `${relativePath} must describe the enforced report retention`);
+    assert.ok(document.includes(expectedRateLimitDescription), `${relativePath} must describe both report limits`);
   }
 });
 
@@ -334,6 +341,50 @@ test('POST blocks a repeat report after User-Agent rotation', async () => {
   const second = await onRequestPost({ request: makePost(validBody(), { userAgent: 'browser-two' }), env });
   assert.equal(first.status, 201);
   assert.equal(second.status, 429);
+});
+
+test('POST caps total reports per reporter across areas within the six-hour window', async () => {
+  const { onRequestPost } = await loadHandlers();
+  const db = createDb();
+  const env = { DB: db, REPORT_HASH_SECRET: 'test-secret' };
+  const areaIds = Object.keys(areas).slice(0, 11);
+  const responses = [];
+
+  for (const areaId of areaIds) {
+    responses.push(await onRequestPost({
+      request: makePost({ ...validBody(), area_id: areaId }),
+      env
+    }));
+  }
+
+  assert.deepEqual(responses.map(response => response.status), [...Array(10).fill(201), 429]);
+  assert.equal(db.insertedReports.length, 10);
+  assert.equal((await json(responses.at(-1))).error, 'rate_limited');
+  assert.match(db.calls[0].sql, /SELECT COUNT\(\*\) FROM trail_reports[\s\S]+reporter_hash IN \(\?, \?, \?, \?\)/);
+  assert.deepEqual(db.calls[0].values.slice(10, 14), db.calls[0].values.slice(15, 19));
+  assert.equal(db.calls[0].values[19], 10);
+
+  const otherReporter = await onRequestPost({
+    request: makePost({ ...validBody(), area_id: areaIds[10] }, { ip: '203.0.113.99' }),
+    env
+  });
+  assert.equal(otherReporter.status, 201);
+  assert.equal(db.insertedReports.length, 11);
+});
+
+test('POST atomically caps simultaneous reports from one reporter across areas', async () => {
+  const { onRequestPost } = await loadHandlers();
+  const db = createDb();
+  const env = { DB: db, REPORT_HASH_SECRET: 'test-secret' };
+  const areaIds = Object.keys(areas).slice(0, 12);
+  const responses = await Promise.all(areaIds.map(areaId => onRequestPost({
+    request: makePost({ ...validBody(), area_id: areaId }),
+    env
+  })));
+
+  assert.equal(responses.filter(response => response.status === 201).length, 10);
+  assert.equal(responses.filter(response => response.status === 429).length, 2);
+  assert.equal(db.insertedReports.length, 10);
 });
 
 test('POST atomically rate limits concurrent reports from the same reporter', async () => {
