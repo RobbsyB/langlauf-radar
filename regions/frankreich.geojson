@@ -62,18 +62,24 @@
     {
       "type": "Feature",
       "properties": {
-        "defaultUrl": "https://www.france-montagnes.com/sit/areches-beaufort-statanmsm01730002/",
+        "defaultUrl": "https://areches-beaufort.digisnow.app/forecast/winter/true/fr",
         "name": "Arêches-Beaufort",
         "sources": [
           {
-            "label": "Offizieller Loipenbericht",
+            "url": "https://areches-beaufort.digisnow.app/forecast/winter/true/fr",
             "tier": 1,
-            "url": "https://www.areches-beaufort.com/a-faire/toutes-les-glisses/ski-de-fond/"
+            "label": "Arêches-Beaufort DigiSnow",
+            "requiresBrowser": true
           },
           {
-            "label": "France Montagnes",
+            "url": "https://www.areches-beaufort.com/a-faire/toutes-les-glisses/ski-de-fond/",
             "tier": 2,
-            "url": "https://www.france-montagnes.com/sit/areches-beaufort-statanmsm01730002/"
+            "label": "Arêches-Beaufort"
+          },
+          {
+            "url": "https://www.france-montagnes.com/sit/areches-beaufort-statanmsm01730002/",
+            "tier": 2,
+            "label": "France Montagnes"
           }
         ],
         "featureType": "resort",
