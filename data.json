@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "25.12.2026, 11:04 Uhr",
-  "changesSummary": "5 Langlaufgebiete anhand aktueller Quellen geprüft und aktualisiert.",
+  "lastUpdated": "25.12.2026, 11:17 Uhr",
+  "changesSummary": "7 Langlaufgebiete anhand aktueller Quellen geprüft und aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -1111,7 +1111,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Gesamtnetz Maloja–Zernez: 192,2 von 254,5 km klassisch und 184,8 von 259,1 km skating in Betrieb; 80/105 klassische und 81/107 skating Loipen offen.",
+      "details": "Seenregion: 77,7/100,1 km skating und 69,5/99,9 km klassisch in Betrieb; 30/42 skating- und 29/41 classic-Loipen offen. St. Moritz/Celerina/Pontresina/Samedan/Bever: 43/48 skating und 42/47 classic-Loipen offen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1121,8 +1121,8 @@
       "sourceName": "Engadin",
       "sourceUrl": "https://www.engadin.ch/de/berichte/schneesportberichte?tab=trails",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:33:00Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:33 Uhr"
+      "checkedAt": "2026-12-25T10:02:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 11:02 Uhr"
     },
     {
       "id": "davos-klosters",
@@ -1133,18 +1133,18 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Davos: 79,4 km klassisch und 56,6 km skating offen; Klosters: je 23,6 von 28,5 km klassisch und skating in Betrieb.",
+      "details": "Davos: 40 von 56,6 km skating und 42,8 von 79,4 km klassisch offen; Klosters: je 23,6 von 28,5 km offen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "Davos",
+      "sourceName": "Davos Livebericht",
       "sourceUrl": "https://www.davos.ch/entdecken/berge-in-davos-klosters/wintersportbericht/anlagen-und-pistenbericht?tab=crossCountry",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:33:00Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:33 Uhr"
+      "checkedAt": "2026-12-25T10:02:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 11:02 Uhr"
     },
     {
       "id": "nordisches-zentrum-goms",
@@ -1793,7 +1793,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "9 von 27,5 km klassisch und 9 von 32,5 km skating in Betrieb; Zustand gut.",
+      "details": "Klassisch: 9,0 von 27,5 km gut; Skating: 9,0 von 32,5 km gut.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1803,8 +1803,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:33:00Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:33 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "savognin",
@@ -1815,7 +1815,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "10,8 von 52,5 km klassisch geöffnet; skating ohne aktuelle Meldung.",
+      "details": "Klassisch: 10,8 von 52,5 km gut; für Skating liegt keine Meldung vor.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1825,8 +1825,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:33:00Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:33 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "vue-des-alpes-tete-de-ran",
@@ -1837,7 +1837,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Je 25 von 48,5 km klassisch und skating fahrbar-gut.",
+      "details": "Klassisch: 17,0 von 48,5 km gut-fahrbar; Skating: 17,0 von 48,5 km gut-fahrbar.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1847,8 +1847,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:33:00Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:33 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "elm",
@@ -1859,7 +1859,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "13,0 von 18,3 km klassisch fahrbar; 13,0 von 18,3 km skating fahrbar-gut.",
+      "details": "Klassisch: 13,0 von 18,3 km fahrbar; Skating: 13,0 von 18,3 km fahrbar.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1867,10 +1867,10 @@
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
-      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/elm/",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T14:15:08Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 15:15 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "meiringen",
@@ -1925,7 +1925,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "8,0 von 21,0 km sind klassisch und skating als gut gemeldet. Der separate Bericht für Engstligenalp wurde nicht zugerechnet.",
+      "details": "Klassisch: 8,0 von 21,0 km gut; Skating: 8,0 von 21,0 km gut.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1933,10 +1933,10 @@
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
-      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/adelboden/",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T14:20:29Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 15:20 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "nordic-arena-toblach",
