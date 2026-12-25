@@ -14,7 +14,7 @@ function deferred() {
   return { promise, resolve };
 }
 
-function createRuntime(fetchImpl) {
+function createRuntime(fetchImpl, geolocation = null) {
   const feedback = { textContent: '' };
   const submitButton = { disabled: false };
   const delayedCallbacks = [];
@@ -82,7 +82,7 @@ function createRuntime(fetchImpl) {
   vm.runInNewContext(source, {
     document,
     window,
-    navigator: {},
+    navigator: geolocation ? { geolocation } : {},
     fetch: fetchImpl,
     CSS: { escape: value => value },
     console
@@ -141,6 +141,32 @@ test('a late POST response refreshes only its submitted area and cannot close a 
   assert.equal(runtime.dialog.isOpen, true);
   assert.equal(postCount, 2);
   void newerSubmission;
+});
+
+test('closing the dialog while location is pending cancels the unsent report', async () => {
+  let resolveLocation;
+  let postCount = 0;
+  const refreshedAreas = [];
+  const runtime = createRuntime((url, options = {}) => {
+    if (options.method === 'POST') postCount += 1;
+    else refreshedAreas.push(new URL(url).searchParams.get('area_id'));
+    return Promise.resolve({ ok: true, status: 201, async json() { return { report: {} }; } });
+  }, {
+    getCurrentPosition(resolve) { resolveLocation = resolve; }
+  });
+
+  runtime.openArea('first-area');
+  runtime.form.elements.condition.value = 'good';
+  runtime.form.elements.verify_location.checked = true;
+  const submission = runtime.submit();
+  await Promise.resolve();
+
+  runtime.closeDialog();
+  resolveLocation({ coords: { latitude: 46.5, longitude: 6.9 } });
+  await submission;
+
+  assert.equal(postCount, 0);
+  assert.deepEqual(refreshedAreas, []);
 });
 
 test('rate-limit feedback describes a total report limit without claiming an area-specific repeat', async () => {
