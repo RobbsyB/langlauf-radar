@@ -174,7 +174,7 @@
         body: JSON.stringify(reportBody)
       });
       const result = await response.json().catch(() => ({}));
-      if (response.status === 429) throw new Error('Von dieser Verbindung wurde für dieses Gebiet vor Kurzem bereits ein Hinweis abgegeben. Versuch es später erneut.');
+      if (response.status === 429) throw new Error('Von dieser Verbindung wurden innerhalb der letzten sechs Stunden bereits zu viele Hinweise abgegeben. Versuch es später erneut.');
       if (!response.ok) throw new Error('Die Meldung konnte nicht gespeichert werden. Bitte versuche es später erneut.');
       await load(areaId, { refresh: true });
       if (submissionSession !== dialogSession) return;

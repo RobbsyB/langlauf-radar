@@ -143,6 +143,20 @@ test('a late POST response refreshes only its submitted area and cannot close a 
   void newerSubmission;
 });
 
+test('rate-limit feedback describes a total report limit without claiming an area-specific repeat', async () => {
+  const runtime = createRuntime(async (_url, options = {}) => {
+    if (options.method === 'POST') return { ok: false, status: 429, async json() { return { error: 'rate_limited' }; } };
+    return { ok: true, async json() { return { reports: [] }; } };
+  });
+  runtime.openArea('first-area');
+  runtime.form.elements.condition.value = 'good';
+
+  await runtime.submit();
+
+  assert.match(runtime.feedback.textContent, /zu viele Hinweise/);
+  assert.doesNotMatch(runtime.feedback.textContent, /für dieses Gebiet/);
+});
+
 test('a late older community report load cannot replace a newer refresh response', async () => {
   const responses = [deferred(), deferred()];
   let requestCount = 0;
