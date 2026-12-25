@@ -317,10 +317,12 @@ test('POST rate-limit identity does not change when User-Agent changes', async (
 
 test('privacy documentation describes the stored IP-only HMAC and legacy compatibility check', () => {
   const expectedDescription = 'Der gespeicherte Rate-Limit-HMAC besteht aus der IP-Adresse und dem UTC-Tages-Salt. Die rohe IP-Adresse wird von diesem Code nicht gespeichert. Zur Kompatibilität prüft der Server zusätzlich alte HMACs aus IP-Adresse, User-Agent und UTC-Tages-Salt, um vorhandene Einträge während des sechsstündigen Rate-Limit-Fensters zu erkennen.';
+  const expectedRetentionDescription = 'Ein täglicher Bereinigungslauf löscht Meldungen einschließlich Kommentare, Zusatz-Tags und Rate-Limit-HMACs, sobald ihr Erstellungszeitpunkt mehr als 30 Tage zurückliegt.';
 
   for (const relativePath of ['datenschutz.html', 'docs/trail-reports.md']) {
     const document = fs.readFileSync(path.join(root, relativePath), 'utf8');
     assert.ok(document.includes(expectedDescription), `${relativePath} must describe the current rate-limit identity`);
+    assert.ok(document.includes(expectedRetentionDescription), `${relativePath} must describe the enforced report retention`);
   }
 });
 
@@ -435,4 +437,42 @@ test('POST requires application/json even when the request body contains valid J
 
   assert.equal(response.status, 415);
   assert.equal(db.calls.length, 0);
+});
+
+test('scheduled report cleanup removes rows older than 30 days and keeps recent rate-limit records', async () => {
+  const wranglerConfig = fs.readFileSync(path.join(root, 'wrangler.toml'), 'utf8');
+  assert.match(wranglerConfig, /\[triggers\]\s*crons\s*=\s*\["15 3 \* \* \*"\]/);
+  const worker = await loadWorker();
+  const scheduledTime = Date.parse('2026-12-25T03:00:00.000Z');
+  const rows = [
+    { id: 'expired', created_at: '2026-11-25T02:59:59.999Z', comment: 'old report', reporter_hash: 'old-hash' },
+    { id: 'retention-boundary', created_at: '2026-11-25T03:00:00.000Z', comment: 'boundary report', reporter_hash: 'boundary-hash' },
+    { id: 'recent-rate-limit', created_at: '2026-12-25T02:00:00.000Z', comment: 'recent report', reporter_hash: 'recent-hash' }
+  ];
+  const calls = [];
+  const db = {
+    prepare(sql) {
+      const call = { sql, cutoff: null };
+      calls.push(call);
+      return {
+        bind(cutoff) { call.cutoff = cutoff; return this; },
+        async run() {
+          const retained = rows.filter(row => row.created_at >= call.cutoff);
+          const deletedCount = rows.length - retained.length;
+          rows.splice(0, rows.length, ...retained);
+          return { success: true, meta: { changes: deletedCount } };
+        }
+      };
+    }
+  };
+  const scheduledTasks = [];
+
+  worker.scheduled({ scheduledTime }, { DB: db }, { waitUntil(task) { scheduledTasks.push(task); } });
+  await Promise.all(scheduledTasks);
+
+  assert.equal(calls.length, 1);
+  assert.match(calls[0].sql, /^DELETE FROM trail_reports WHERE created_at < \?$/);
+  assert.equal(calls[0].cutoff, '2026-11-25T03:00:00.000Z');
+  assert.deepEqual(rows.map(row => row.id), ['retention-boundary', 'recent-rate-limit']);
+  assert.deepEqual(rows[1], { id: 'recent-rate-limit', created_at: '2026-12-25T02:00:00.000Z', comment: 'recent report', reporter_hash: 'recent-hash' });
 });
