@@ -315,6 +315,15 @@ test('POST rate-limit identity does not change when User-Agent changes', async (
   assert.equal(firstInsert.values[6], secondInsert.values[6]);
 });
 
+test('privacy documentation describes the stored IP-only HMAC and legacy compatibility check', () => {
+  const expectedDescription = 'Der gespeicherte Rate-Limit-HMAC besteht aus der IP-Adresse und dem UTC-Tages-Salt. Die rohe IP-Adresse wird von diesem Code nicht gespeichert. Zur Kompatibilität prüft der Server zusätzlich alte HMACs aus IP-Adresse, User-Agent und UTC-Tages-Salt, um vorhandene Einträge während des sechsstündigen Rate-Limit-Fensters zu erkennen.';
+
+  for (const relativePath of ['datenschutz.html', 'docs/trail-reports.md']) {
+    const document = fs.readFileSync(path.join(root, relativePath), 'utf8');
+    assert.ok(document.includes(expectedDescription), `${relativePath} must describe the current rate-limit identity`);
+  }
+});
+
 test('POST blocks a repeat report after User-Agent rotation', async () => {
   const { onRequestPost } = await loadHandlers();
   const db = createDb();
