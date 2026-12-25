@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "d57ce6c25d42ef5a9a5464ad",
+      "resortId": "finsterau",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-25T09:05:10.472Z",
+      "detectedAtDisplay": "25.12.2026, 10:05 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet / gespurt → Geöffnet / gespurt.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet / gespurt"
+      },
+      "sourceName": "TourInfra",
+      "sourceUrl": "https://module.tourinfra.com/nationalpark_ferienregion/loipen_uebersicht.php",
+      "sourceTier": 2
+    },
+    {
       "id": "89e2589689ba8adca5a42835",
       "resortId": "schoensee",
       "changeType": "status-changed",

@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "25.12.2026, 09:53 Uhr",
-  "changesSummary": "Österreich und Ostbayern: 13 geprüfte Statusberichte aktualisiert.",
+  "lastUpdated": "25.12.2026, 10:04 Uhr",
+  "changesSummary": "Österreich, Ostbayern, Italien und Frankreich: 15 geprüfte Statusberichte aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -65,8 +65,8 @@
       "sourceName": "SLZ Silberhütte",
       "sourceUrl": "https://www.slz-silberhuette.org/de/loipenstatus/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T13:54:27Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 14:54 Uhr"
+      "checkedAt": "2026-12-25T08:34:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:34 Uhr"
     },
     {
       "id": "bretterschachten",
@@ -87,8 +87,8 @@
       "sourceName": "Bodenmais",
       "sourceUrl": "https://www.bodenmais.de/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T13:54:27Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 14:54 Uhr"
+      "checkedAt": "2026-12-25T08:34:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:34 Uhr"
     },
     {
       "id": "hohenzollern",
@@ -121,7 +121,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "8,5 von 12,1 km gespurt; zuletzt vor rund 21 Stunden präpariert; nasse Spur.",
+      "details": "8,5 km sind gespurt; laut Bílé Stopy vor rund einem Tag präpariert; die Spur ist nass.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -131,30 +131,30 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://bilestopy.com",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T13:54:27Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 14:54 Uhr"
+      "checkedAt": "2026-12-25T08:34:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:34 Uhr"
     },
     {
       "id": "finsterau",
-      "availability": "partial",
+      "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 7,
-      "ampel": "green",
-      "sourceTier": 1,
-      "status": "Teilweise geöffnet / gespurt",
-      "details": "7 von 8 klassischen Loipen (30,7/43,6 km) und 6 von 6 Skating-Loipen (24,8/24,8 km) offen.",
-      "updated": "22.12.2026",
-      "updatedDisplay": "22.12.2026",
-      "updatedCompact": "22.12",
-      "freshnessLabel": "Tier 1 · 22.12.2026",
-      "freshnessClass": "freshness-current",
+      "ampel": "orange",
+      "sourceTier": 2,
+      "status": "Geöffnet / gespurt",
+      "details": "Ski- & Sportzentrum Finsterau meldet 8 von 8 Loipen offen; aktuelle Einträge zeigen präparierte Klassik- und Skatingstrecken.",
+      "updated": "25.12.2026, 07:32 Uhr",
+      "updatedDisplay": "25.12.2026, 07:32 Uhr",
+      "updatedCompact": "25.12., 07:32",
+      "freshnessLabel": "Tier 2 · 25.12.2026, 07:32 Uhr",
+      "freshnessClass": "freshness-older",
       "lastSnowfall": "",
-      "sourceName": "Ferienregion",
-      "sourceUrl": "https://www.ferienregion-nationalpark.de/winter/schneebericht",
+      "sourceName": "TourInfra",
+      "sourceUrl": "https://module.tourinfra.com/nationalpark_ferienregion/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-22T17:52:53Z",
-      "checkedAtDisplay": "Geprüft: 22.12.2026, 18:52 Uhr"
+      "checkedAt": "2026-12-25T08:34:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:34 Uhr"
     },
     {
       "id": "lohberg-scheiben",
@@ -1001,7 +1001,7 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Höhenloipe Schönfeld-Bundschuh: 5 von 8 km Skating gespurt; Schönfeld-Rosanin: 3 von 5,8 km klassisch gespurt.",
+      "details": "Schönfeld-Bundschuh 5/8 km skating; Schönfeld-Rosanin 3/5,8 km klassisch.",
       "updated": "24.12.2026, 08:11 Uhr",
       "updatedDisplay": "24.12.2026, 08:11 Uhr",
       "updatedCompact": "08:11 Uhr",
@@ -1011,8 +1011,8 @@
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:33:49Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:33 Uhr"
+      "checkedAt": "2026-12-25T08:35:11Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
     },
     {
       "id": "obertauern",
@@ -1023,18 +1023,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Der aktuelle Bericht meldet 3 von 5 Loipen geöffnet; Hundsfeldloipe und Weltcuploipe sind jeweils mit 6 von 6 km geöffnet.",
-      "updated": "24.12.2026, 08:30 Uhr",
-      "updatedDisplay": "24.12.2026, 08:30 Uhr",
+      "details": "Obertauern-Tabelle meldet 3 von 5 Loipen offen; Hundsfeldloipe 6/6 km und Weltcuploipe 6/6 km geöffnet.",
+      "updated": "25.12.2026, 08:30 Uhr",
+      "updatedDisplay": "25.12.2026, 08:30 Uhr",
       "updatedCompact": "08:30 Uhr",
-      "freshnessLabel": "Tier 1 · 24.12.2026, 08:30 Uhr",
+      "freshnessLabel": "Tier 1 · 25.12.2026, 08:30 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:33:49Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:33 Uhr"
+      "checkedAt": "2026-12-25T08:35:11Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
     },
     {
       "id": "untertauern",
@@ -1045,18 +1045,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Gnadenalmloipe: 20 von 20 km geöffnet; Taurachloipe mit 12 km ist geschlossen.",
-      "updated": "24.12.2026, 08:30 Uhr",
-      "updatedDisplay": "24.12.2026, 08:30 Uhr",
+      "details": "Untertauern: Gnadenalmloipe 20/20 km geöffnet; Taurachloipe 12 km geschlossen.",
+      "updated": "25.12.2026, 08:30 Uhr",
+      "updatedDisplay": "25.12.2026, 08:30 Uhr",
       "updatedCompact": "08:30 Uhr",
-      "freshnessLabel": "Tier 1 · 24.12.2026, 08:30 Uhr",
+      "freshnessLabel": "Tier 1 · 25.12.2026, 08:30 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:33:49Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:33 Uhr"
+      "checkedAt": "2026-12-25T08:35:11Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
     },
     {
       "id": "wipptal",
@@ -2057,7 +2057,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet / gespurt",
-      "details": "Loipe St. Maria in der Schmelz 2 und 3 km geöffnet; drei Loipen am Biathlonzentrum mit 2, 3 und 4 km geöffnet.",
+      "details": "Biathlonzentrum 2, 3 und 4 km geöffnet; St. Maria in der Schmelz 2 und 3 km geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2067,8 +2067,8 @@
       "sourceName": "nordic³ Loipenbericht",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:36:25Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:36 Uhr"
+      "checkedAt": "2026-12-25T08:59:21Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:59 Uhr"
     },
     {
       "id": "schlinig",
@@ -2089,8 +2089,8 @@
       "sourceName": "nordic³ Loipenbericht",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:36:25Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:36 Uhr"
+      "checkedAt": "2026-12-25T08:59:21Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:59 Uhr"
     },
     {
       "id": "langtaufers",
@@ -2111,8 +2111,8 @@
       "sourceName": "nordic³ Loipenbericht",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:36:25Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:36 Uhr"
+      "checkedAt": "2026-12-25T08:59:21Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:59 Uhr"
     },
     {
       "id": "tauferer-ahrntal",
@@ -3681,7 +3681,7 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle sechs unter Sankt Michael im Lungau gelisteten Murtalloipe-Abschnitte sind im aktuellen Bericht geschlossen.",
+      "details": "Alle sechs unter Sankt Michael im Lungau gelisteten Murtalloipe-Abschnitte geschlossen.",
       "updated": "24.12.2026, 08:11 Uhr",
       "updatedDisplay": "24.12.2026, 08:11 Uhr",
       "updatedCompact": "08:11 Uhr",
@@ -3691,8 +3691,8 @@
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:33:49Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:33 Uhr"
+      "checkedAt": "2026-12-25T08:35:11Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
     },
     {
       "id": "sankt-margarethen-im-lungau",
@@ -3703,7 +3703,7 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Die 6,5-km-Murtalloipe im Abschnitt St. Margarethen–Unternberg–Neggerndorf ist geschlossen.",
+      "details": "Murtalloipe-Abschnitt St. Margarethen–Unternberg–Neggerndorf 6,5 km geschlossen.",
       "updated": "24.12.2026, 08:11 Uhr",
       "updatedDisplay": "24.12.2026, 08:11 Uhr",
       "updatedCompact": "08:11 Uhr",
@@ -3713,8 +3713,8 @@
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:33:49Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:33 Uhr"
+      "checkedAt": "2026-12-25T08:35:11Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
     },
     {
       "id": "unternberg",
@@ -3725,7 +3725,7 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Die 2-km-Murtalloipe im Abschnitt Unternberg ist geschlossen.",
+      "details": "Murtalloipe-Abschnitt Unternberg 2 km geschlossen.",
       "updated": "24.12.2026, 08:11 Uhr",
       "updatedDisplay": "24.12.2026, 08:11 Uhr",
       "updatedCompact": "08:11 Uhr",
@@ -3735,8 +3735,8 @@
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:33:49Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:33 Uhr"
+      "checkedAt": "2026-12-25T08:35:11Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
     },
     {
       "id": "tweng",
@@ -3747,18 +3747,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Die 23-km-Twenger Au & Lantschfeld Loipe ist geschlossen.",
-      "updated": "24.12.2026, 08:30 Uhr",
-      "updatedDisplay": "24.12.2026, 08:30 Uhr",
+      "details": "Twenger Au & Lantschfeld Loipe 23 km geschlossen.",
+      "updated": "25.12.2026, 08:30 Uhr",
+      "updatedDisplay": "25.12.2026, 08:30 Uhr",
       "updatedCompact": "08:30 Uhr",
-      "freshnessLabel": "Tier 1 · 24.12.2026, 08:30 Uhr",
+      "freshnessLabel": "Tier 1 · 25.12.2026, 08:30 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:33:49Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:33 Uhr"
+      "checkedAt": "2026-12-25T08:35:11Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
     },
     {
       "id": "schwedentritt-einsiedeln",
@@ -4187,18 +4187,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Im Sektor Le Mont-Dore–Le Capucin sind 0 von 7 Langlaufloipen geöffnet; der Bericht vom 24.12.2026 markiert alle sieben örtlichen Loipen geschlossen.",
-      "updated": "24.12.2026",
-      "updatedDisplay": "24.12.2026",
-      "updatedCompact": "24.12",
-      "freshnessLabel": "Tier 1 · 24.12.2026",
+      "details": "Im Sektor Le Mont-Dore–Le Capucin sind 0 von 7 Langlaufloipen geöffnet; der offizielle Bericht vom 25.12.2026 markiert die örtlichen Loipen geschlossen.",
+      "updated": "25.12.2026",
+      "updatedDisplay": "25.12.2026",
+      "updatedCompact": "25.12",
+      "freshnessLabel": "Tier 1 · 25.12.2026",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
-      "sourceName": "Loipenbericht Sancy",
-      "sourceUrl": "https://www.sancy.com/pratique/enneigement/ski-de-fond-raquettes-mont-dore-chastreix-tour-d-auvergne/",
+      "sourceName": "Sancy",
+      "sourceUrl": "https://www.sancy.com/pratique/enneigement/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:10:20Z",
-      "checkedAtDisplay": "Geprüft: 24.12.2026, 13:10 Uhr"
+      "checkedAt": "2026-12-25T09:01:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:01 Uhr"
     },
     {
       "id": "lac-blanc",
