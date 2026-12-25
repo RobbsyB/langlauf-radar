@@ -28,6 +28,8 @@ export function createTrailReportHandlers(areas) {
 
   async function onRequestPost({ request, env }) {
     if (!env.DB || !env.REPORT_HASH_SECRET) return json({ error: 'service_unavailable' }, 503);
+    const contentType = request.headers.get('content-type')?.split(';', 1)[0].trim().toLowerCase();
+    if (contentType !== 'application/json') return json({ error: 'unsupported_media_type' }, 415);
     let body;
     try { body = await request.json(); } catch { return json({ error: 'invalid_json' }, 400); }
     const areaId = body?.area_id;

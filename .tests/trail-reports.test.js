@@ -5,6 +5,7 @@ const { spawn } = require('node:child_process');
 const fs = require('node:fs');
 const net = require('node:net');
 const path = require('node:path');
+const vm = require('node:vm');
 const { test } = require('node:test');
 const {
   formatReportTime,
@@ -23,6 +24,16 @@ function loadHandlers() {
       .then(({ createTrailReportHandlers }) => createTrailReportHandlers(areas));
   }
   return handlersPromise;
+}
+
+async function loadWorker() {
+  const { onRequestGet, onRequestPost } = await loadHandlers();
+  const source = fs.readFileSync(path.join(root, 'worker.js'), 'utf8')
+    .replace(/^import \{ onRequestGet, onRequestPost \} from '\.\/functions\/api\/trail-reports\.js';\r?\n/m, '')
+    .replace(/^export default /m, 'globalThis.worker = ');
+  const context = { URL, Response, Headers, onRequestGet, onRequestPost };
+  vm.runInNewContext(source, context, { filename: 'worker.js' });
+  return context.worker;
 }
 
 function createDb({ results = [], prior = null } = {}) {
@@ -368,4 +379,51 @@ test('preview API does not claim presence verification for submitted coordinates
   assert.equal(response.status, 201);
   assert.equal(result.report.is_gps_verified, false);
   assert.equal(result.report.reported_near_area, null);
+});
+
+test('Worker rejects cross-origin simple POSTs before the report handler runs', async () => {
+  const worker = await loadWorker();
+  const db = createDb();
+  const response = await worker.fetch(new Request('https://reports.test/api/trail-reports', {
+    method: 'POST',
+    headers: {
+      origin: 'https://attacker.example',
+      'content-type': 'text/plain',
+      'CF-Connecting-IP': '203.0.113.15'
+    },
+    body: JSON.stringify(validBody())
+  }), { DB: db, REPORT_HASH_SECRET: 'test-secret' });
+
+  assert.equal(response.status, 403);
+  assert.equal(db.calls.length, 0);
+});
+
+test('Worker accepts allowed-origin and no-Origin JSON POSTs', async () => {
+  const worker = await loadWorker();
+  for (const origin of ['https://langlauf-radar.de', 'https://www.langlauf-radar.de', null]) {
+    const db = createDb();
+    const headers = { 'content-type': 'application/json; charset=utf-8', 'CF-Connecting-IP': '203.0.113.15' };
+    if (origin) headers.origin = origin;
+    const response = await worker.fetch(new Request('https://reports.test/api/trail-reports', {
+      method: 'POST', headers, body: JSON.stringify(validBody())
+    }), { DB: db, REPORT_HASH_SECRET: 'test-secret' });
+    assert.equal(response.status, 201);
+    assert.equal(response.headers.get('access-control-allow-origin'), origin);
+    assert.equal(db.insertedReports.length, 1);
+  }
+});
+
+test('POST requires application/json even when the request body contains valid JSON', async () => {
+  const { onRequestPost } = await loadHandlers();
+  const db = createDb();
+  const request = new Request('https://reports.test/api/trail-reports', {
+    method: 'POST',
+    headers: { 'content-type': 'text/plain', 'CF-Connecting-IP': '203.0.113.15' },
+    body: JSON.stringify(validBody())
+  });
+
+  const response = await onRequestPost({ request, env: { DB: db, REPORT_HASH_SECRET: 'test-secret' } });
+
+  assert.equal(response.status, 415);
+  assert.equal(db.calls.length, 0);
 });
