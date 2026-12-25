@@ -439,6 +439,87 @@ test('POST requires application/json even when the request body contains valid J
   assert.equal(db.calls.length, 0);
 });
 
+test('POST rejects a declared oversized body before reading or parsing it', async () => {
+  const { onRequestPost } = await loadHandlers();
+  const db = createDb();
+  let readerCalls = 0;
+  let jsonCalls = 0;
+  const request = {
+    headers: new Headers({
+      'content-type': 'application/json',
+      'content-length': String(8 * 1024 + 1),
+      'CF-Connecting-IP': '203.0.113.15'
+    }),
+    body: {
+      getReader() {
+        readerCalls += 1;
+        throw new Error('oversized declared body should not be read');
+      }
+    },
+    async json() {
+      jsonCalls += 1;
+      return validBody();
+    }
+  };
+
+  const response = await onRequestPost({ request, env: { DB: db, REPORT_HASH_SECRET: 'test-secret' } });
+
+  assert.equal(response.status, 413);
+  assert.equal(readerCalls, 0);
+  assert.equal(jsonCalls, 0);
+  assert.equal(db.calls.length, 0);
+});
+
+test('POST rejects an oversized streamed body without Content-Length before JSON parsing', async () => {
+  const { onRequestPost } = await loadHandlers();
+  const db = createDb();
+  const rawBody = JSON.stringify({ ...validBody(), comment: 'x'.repeat(9000) });
+  const encoder = new TextEncoder();
+  const bytes = encoder.encode(rawBody);
+  const body = new ReadableStream({
+    start(controller) {
+      for (let offset = 0; offset < bytes.length; offset += 1024) {
+        controller.enqueue(bytes.subarray(offset, Math.min(offset + 1024, bytes.length)));
+      }
+      controller.close();
+    }
+  });
+  const request = new Request('https://reports.test/api/trail-reports', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', 'CF-Connecting-IP': '203.0.113.15' },
+    body,
+    duplex: 'half'
+  });
+  let jsonCalls = 0;
+  const originalJson = request.json.bind(request);
+  request.json = async () => {
+    jsonCalls += 1;
+    return originalJson();
+  };
+
+  assert.equal(request.headers.has('content-length'), false);
+  const response = await onRequestPost({ request, env: { DB: db, REPORT_HASH_SECRET: 'test-secret' } });
+
+  assert.equal(response.status, 413);
+  assert.equal(jsonCalls, 0);
+  assert.equal(db.calls.length, 0);
+});
+
+test('POST accepts a streamed body exactly at the 8 KiB limit', async () => {
+  const { onRequestPost } = await loadHandlers();
+  const db = createDb();
+  const rawBody = JSON.stringify(validBody());
+  const paddedBody = rawBody + ' '.repeat(8 * 1024 - Buffer.byteLength(rawBody));
+  const request = makePost(null, { rawBody: paddedBody });
+
+  assert.equal(Buffer.byteLength(paddedBody), 8 * 1024);
+  assert.equal(request.headers.has('content-length'), false);
+  const response = await onRequestPost({ request, env: { DB: db, REPORT_HASH_SECRET: 'test-secret' } });
+
+  assert.equal(response.status, 201);
+  assert.equal(db.insertedReports.length, 1);
+});
+
 test('scheduled report cleanup removes rows older than 30 days and keeps recent rate-limit records', async () => {
   const wranglerConfig = fs.readFileSync(path.join(root, 'wrangler.toml'), 'utf8');
   assert.match(wranglerConfig, /\[triggers\]\s*crons\s*=\s*\["15 3 \* \* \*"\]/);
