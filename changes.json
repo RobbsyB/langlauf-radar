@@ -3,6 +3,101 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "696df33bff69f6f715958db4",
+      "resortId": "beskydy",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-25T09:38:36.640Z",
+      "detectedAtDisplay": "25.12.2026, 10:38 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Bílé Stopy",
+      "sourceUrl": "https://www.bilestopy.com/?lang=cs&as=pustevny",
+      "sourceTier": 1
+    },
+    {
+      "id": "762b1058aaff1d4cb86c1a9d",
+      "resortId": "jizerska-magistrala",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-25T09:38:36.640Z",
+      "detectedAtDisplay": "25.12.2026, 10:38 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Bílé Stopy",
+      "sourceUrl": "https://www.bilestopy.com/?lang=cs&as=area_CETqHzAwQomkVgqlV2Mjg",
+      "sourceTier": 1
+    },
+    {
+      "id": "bb742bf66bb0d130a25ebdaf",
+      "resortId": "jesenicka-magistrala",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-25T09:38:36.640Z",
+      "detectedAtDisplay": "25.12.2026, 10:38 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Bílé Stopy",
+      "sourceUrl": "https://www.bilestopy.com/?lang=cs&as=area_Spl1YUfWT6ntby4NIkJDg",
+      "sourceTier": 1
+    },
+    {
+      "id": "b3601a24935d58e7001add12",
+      "resortId": "krkonosska-magistrala",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-25T09:38:36.640Z",
+      "detectedAtDisplay": "25.12.2026, 10:38 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Bílé Stopy",
+      "sourceUrl": "https://www.bilestopy.com/?lang=cs&as=area_dVApOrKQI6Tv1D5VEFA",
+      "sourceTier": 1
+    },
+    {
+      "id": "1a81b5390527bee97e6a02af",
+      "resortId": "gerardmer",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-25T09:38:36.640Z",
+      "detectedAtDisplay": "25.12.2026, 10:38 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Loipen geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Loipen geöffnet"
+      },
+      "sourceName": "France Montagnes",
+      "sourceUrl": "https://www.france-montagnes.com/sit/gerardmer-statanmsm01880003/",
+      "sourceTier": 2
+    },
+    {
       "id": "4660722b79dbad3356b17e7d",
       "resortId": "tauferer-ahrntal",
       "changeType": "status-changed",
