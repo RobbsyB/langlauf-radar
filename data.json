@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "25.12.2026, 15:03 Uhr",
-  "changesSummary": "20 Langlaufgebiete erneut geprüft; Statusdaten unverändert.",
+  "lastUpdated": "25.12.2026, 15:05 Uhr",
+  "changesSummary": "14 Langlaufgebiete erneut geprüft; Statusdaten unverändert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -1187,8 +1187,8 @@
       "sourceName": "Val Müstair",
       "sourceUrl": "https://www.val-muestair.ch/de/erleben/wintersport/langlaufen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-22T20:58:48Z",
-      "checkedAtDisplay": "Geprüft 22.12.2026, 21:58 Uhr"
+      "checkedAt": "2026-12-25T10:02:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 11:02 Uhr"
     },
     {
       "id": "engstligenalp",
@@ -2045,8 +2045,8 @@
       "sourceName": "xc-ski.de",
       "sourceUrl": "https://www.xc-ski.de/loipen/loipenbericht/loipenbericht-weiterer-anstieg-der-loipenkilometer-im-alpenraum/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-12T21:28:02+01:00",
-      "checkedAtDisplay": "12.12.2026, 21:28 Uhr"
+      "checkedAt": "2026-12-25T09:18:44Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:18 Uhr"
     },
     {
       "id": "biathlonzentrum-martelltal",
@@ -2353,8 +2353,8 @@
       "sourceName": "Sappada",
       "sourceUrl": "https://www.sappadadolomiti.com/attivita/sci-nordico/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-20T12:06:23Z",
-      "checkedAtDisplay": "Geprüft 20.12.2026, 13:06 Uhr"
+      "checkedAt": "2026-12-25T09:11:07Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:11 Uhr"
     },
     {
       "id": "arena-paruzzi-tarvisio",
@@ -3079,8 +3079,8 @@
       "sourceName": "Tot Nòrdic Neu",
       "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:09:36Z",
-      "checkedAtDisplay": "Geprüft: 24.12.2026, 13:09 Uhr"
+      "checkedAt": "2026-12-25T09:33:26Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:33 Uhr"
     },
     {
       "id": "tuixent-la-vansa",
@@ -3101,8 +3101,8 @@
       "sourceName": "Tot Nòrdic Neu",
       "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:09:36Z",
-      "checkedAtDisplay": "Geprüft: 24.12.2026, 13:09 Uhr"
+      "checkedAt": "2026-12-25T09:33:26Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:33 Uhr"
     },
     {
       "id": "tavascan",
@@ -3123,8 +3123,8 @@
       "sourceName": "Tot Nòrdic Neu",
       "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:09:36Z",
-      "checkedAtDisplay": "Geprüft: 24.12.2026, 13:09 Uhr"
+      "checkedAt": "2026-12-25T09:33:26Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:33 Uhr"
     },
     {
       "id": "llanos-del-hospital",
@@ -3889,8 +3889,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T13:46:00Z",
-      "checkedAtDisplay": "Geprüft: 19.12.2026, 14:46 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "schangnau-bumbach",
@@ -3911,8 +3911,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T13:12:00Z",
-      "checkedAtDisplay": "Geprüft: 19.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "saignelegier",
@@ -4850,7 +4850,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T08:35:11Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
     },
     {
       "id": "mauterndorf",
@@ -5044,7 +5046,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "ibergeregg",
@@ -5130,7 +5134,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "cari",
@@ -5216,7 +5222,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "goldingen-atmaennig",
@@ -5412,7 +5420,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "nove-mesto-na-morave",
@@ -5574,7 +5584,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:33:26Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:33 Uhr"
     },
     {
       "id": "larra-belagua",
