@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "89e2589689ba8adca5a42835",
+      "resortId": "schoensee",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-25T08:53:29.356Z",
+      "detectedAtDisplay": "25.12.2026, 09:53 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geschlossen.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "WSV Schönsee",
+      "sourceUrl": "https://wsvschoensee.de/nordic-sport-zentrum/",
+      "sourceTier": 1
+    },
+    {
       "id": "030e01c7e1259856e54f7baf",
       "resortId": "bregenzerwald",
       "changeType": "status-changed",
