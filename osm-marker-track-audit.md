@@ -1,5 +1,7 @@
 # OSM Loipen: Marker-Abgleich
 
+> Dieser Bericht zeigt den Stand vor der Markeranpassung. Belegte OSM-Parkplätze und eindeutige Loipenpunkte wurden danach als Marker gesetzt. Die neuen Koordinaten und offenen Fälle stehen in [marker-alignment-audit.md](marker-alignment-audit.md).
+
 Die Marker sind `Point`-Features in `regions/*.geojson`; Trail-Geometrien liegen in `trails/<id>.geojson`. Für jeden Marker wurde der kürzeste Abstand zu einem Liniensegment seiner gleichnamigen Trail-Datei berechnet. Die Tabelle zeigt Prüf-Kandidaten mit mehr als 1 km Abstand. Resort-Pins können ein größeres Gebiet repräsentieren, daher ist der Abstand allein kein Beweis für einen falschen Marker.
 
 ## Prüf-Kandidaten (> 1 km)
