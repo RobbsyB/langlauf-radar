@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "fc6b71571b527399b74556b4",
+      "resortId": "schoenau-am-koenigssee",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-25T16:42:26.553Z",
+      "detectedAtDisplay": "25.12.2026, 17:42 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Schönau a. Königssee",
+      "sourceUrl": "https://sdds4.intermaps.com/basic_report/reportdesign_v1.aspx?font=bayern&region_id=5445",
+      "sourceTier": 1
+    },
+    {
       "id": "e43433807e57f07da1ba59a4",
       "resortId": "lenzkirch_schluchsee",
       "changeType": "status-changed",
@@ -1406,44 +1425,6 @@
       },
       "sourceName": "Alpes Vaudoises",
       "sourceUrl": "https://www.alpesvaudoises.ch/de/G2599/col-des-mosses/skilanglaufloipe-im-espace-nordique-des-alpes-vaudoises",
-      "sourceTier": 1
-    },
-    {
-      "id": "debc1215d6c37723f918b84d",
-      "resortId": "bernau_schwarzwald",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-22T16:39:57.000Z",
-      "detectedAtDisplay": "22.12.2026, 17:39 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Loipenzentrum",
-      "sourceUrl": "https://www.loipenzentrum.de/schneebericht/",
-      "sourceTier": 1
-    },
-    {
-      "id": "7138cd5f3e1ba32ee40c216e",
-      "resortId": "altenmarkt-zauchensee",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-22T16:39:57.000Z",
-      "detectedAtDisplay": "22.12.2026, 17:39 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Altenmarkt-Zauchensee",
-      "sourceUrl": "https://www.altenmarkt-zauchensee.at/de/aktivitaeten/langlaufloipen.html",
       "sourceTier": 1
     }
   ]
