@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "25.12.2026, 11:45 Uhr",
-  "changesSummary": "12 Langlaufgebiete anhand aktueller Quellen geprüft und aktualisiert.",
+  "lastUpdated": "25.12.2026, 12:05 Uhr",
+  "changesSummary": "5 Langlaufgebiete anhand aktueller Quellen geprüft und aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -342,17 +342,17 @@
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
       "details": "Nordic Zentrum: 5,6 km Loipe im Ried für FT/KT präpariert und witterungsbedingt befahrbar; weitere Oberstdorf-Loipen geschlossen.",
-      "updated": "24.12.2026, 08:30 Uhr",
-      "updatedDisplay": "24.12.2026, 08:30 Uhr",
-      "updatedCompact": "24.12.2026, 08:30 Uhr",
-      "freshnessLabel": "Tier 1 · 24.12.2026, 08:30 Uhr",
+      "updated": "25.12.2026, 08:30 Uhr",
+      "updatedDisplay": "25.12.2026, 08:30 Uhr",
+      "updatedCompact": "25.12, 08:30",
+      "freshnessLabel": "Tier 1 · 25.12.2026, 08:30 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Oberstdorf Karte",
       "sourceUrl": "https://www.oberstdorf.de/karte/?d=303",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:49:06Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:49 Uhr"
+      "checkedAt": "2026-12-25T10:42:49Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 11:42 Uhr"
     },
     {
       "id": "balderschwang",
@@ -364,17 +364,17 @@
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
       "details": "5 von 7 Loipen offen; Dorfloipe, Wäldle, Vorder-/Hintere Scheuen und Riedbergpassloipe geöffnet.",
-      "updated": "24.12.2026, 13:46 Uhr",
-      "updatedDisplay": "24.12.2026, 13:46 Uhr",
-      "updatedCompact": "24.12.2026, 13:46 Uhr",
-      "freshnessLabel": "Tier 1 · 24.12.2026, 13:46 Uhr",
+      "updated": "25.12.2026, 11:42 Uhr",
+      "updatedDisplay": "25.12.2026, 11:42 Uhr",
+      "updatedCompact": "25.12, 11:42",
+      "freshnessLabel": "Tier 1 · 25.12.2026, 11:42 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Balderschwang",
       "sourceUrl": "https://www.balderschwang.de/langlauf",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:49:06Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:49 Uhr"
+      "checkedAt": "2026-12-25T10:42:49Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 11:42 Uhr"
     },
     {
       "id": "aschauerweiher",
@@ -3398,15 +3398,15 @@
       "details": "Schneebericht: Loipen momentan nicht mehr spur- und fahrbar; Kloo-Ascher Runde nicht befahrbar; insgesamt gespurt 0,0 km.",
       "updated": "24.12.2026, 08:20 Uhr",
       "updatedDisplay": "24.12.2026, 08:20 Uhr",
-      "updatedCompact": "24.12.2026, 08:20 Uhr",
+      "updatedCompact": "24.12, 08:20",
       "freshnessLabel": "Tier 1 · 24.12.2026, 08:20 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Kloo-Ascher Runde",
       "sourceUrl": "https://www.bayrischzell.de/a-kloo-ascher-runde-1",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:49:06Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:49 Uhr"
+      "checkedAt": "2026-12-25T10:42:49Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 11:42 Uhr"
     },
     {
       "id": "hochhaedrich",
@@ -3463,16 +3463,16 @@
       "status": "Geschlossen",
       "details": "Rundkurs Kaltenbrunn (7,9 km) geschlossen; Loipenanschluss Klais/Kaltenbrunn & Gerold (5,4 km) geschlossen.",
       "updated": "23.12.2026",
-      "updatedDisplay": "Update: 23.12.2026",
-      "updatedCompact": "23.12.2026",
+      "updatedDisplay": "23.12.2026",
+      "updatedCompact": "23.12",
       "freshnessLabel": "Tier 1 · 23.12.2026",
-      "freshnessClass": "freshness-current",
+      "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "Alpenwelt",
       "sourceUrl": "https://www.alpenwelt-karwendel.de/loipen-pistenbericht-bayern",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:49:06Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:49 Uhr"
+      "checkedAt": "2026-12-25T10:42:49Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 11:42 Uhr"
     },
     {
       "id": "alpenwelt_karwendel",
@@ -3485,16 +3485,16 @@
       "status": "Geschlossen",
       "details": "Der Loipenbericht vom 23.12.2026 weist die Loipen in Mittenwald, Krün und Wallgau als geschlossen aus.",
       "updated": "23.12.2026",
-      "updatedDisplay": "Update: 23.12.2026",
-      "updatedCompact": "23.12.2026",
+      "updatedDisplay": "23.12.2026",
+      "updatedCompact": "23.12",
       "freshnessLabel": "Tier 1 · 23.12.2026",
-      "freshnessClass": "freshness-current",
+      "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "Alpenwelt",
       "sourceUrl": "https://www.alpenwelt-karwendel.de/loipen-pistenbericht-bayern",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:49:06Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:49 Uhr"
+      "checkedAt": "2026-12-25T10:42:49Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 11:42 Uhr"
     },
     {
       "id": "lenggries_jachenau",
