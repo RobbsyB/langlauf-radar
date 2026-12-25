@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "25.12.2026, 14:58 Uhr",
+  "lastUpdated": "25.12.2026, 15:01 Uhr",
   "changesSummary": "20 Langlaufgebiete erneut geprüft; Statusdaten unverändert.",
   "loipen": [
     {
@@ -1451,8 +1451,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/BernRegion/Gadmen-275",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T13:52:56Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 14:52 Uhr"
+      "checkedAt": "2026-12-25T10:19:55Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 11:19 Uhr"
     },
     {
       "id": "les-paccots",
@@ -1473,8 +1473,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-18T15:46:13.538Z",
-      "checkedAtDisplay": "Geprüft 18.12.2026, 16:46 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "st-cergue",
@@ -2661,8 +2661,8 @@
       "sourceName": "Les 7 Laux",
       "sourceUrl": "https://www.les7laux.com/hiver/ski/infos-pistes/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T13:27:21Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 14:27 Uhr"
+      "checkedAt": "2026-12-25T09:20:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:20 Uhr"
     },
     {
       "id": "chamrousse",
@@ -2749,8 +2749,8 @@
       "sourceName": "La Bresse",
       "sourceUrl": "https://www.labresse.net/fiches/776002481-domaine-nordique-la-bresse-lispach/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T13:49:08Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 14:49 Uhr"
+      "checkedAt": "2026-12-25T09:18:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:18 Uhr"
     },
     {
       "id": "champ-du-feu",
@@ -3035,8 +3035,8 @@
       "sourceName": "Tot Nòrdic Neu",
       "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:09:36Z",
-      "checkedAtDisplay": "Geprüft: 24.12.2026, 13:09 Uhr"
+      "checkedAt": "2026-12-25T09:33:26Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:33 Uhr"
     },
     {
       "id": "aransa",
@@ -3427,8 +3427,8 @@
       "sourceName": "Alpenarena",
       "sourceUrl": "https://www.alpenarena.com/de/langlaufen-bregenzerwald-vorarlberg",
       "webcamUrl": "",
-      "checkedAt": "2026-12-20T11:31:37Z",
-      "checkedAtDisplay": "Geprüft 20.12.2026, 12:31 Uhr"
+      "checkedAt": "2026-12-25T10:42:49Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 11:42 Uhr"
     },
     {
       "id": "nesselwang_pfronten",
@@ -3955,8 +3955,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-22T15:24:34Z",
-      "checkedAtDisplay": "Geprüft: 22.12.2026, 16:24 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "champery",
@@ -4065,8 +4065,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-22T15:24:34Z",
-      "checkedAtDisplay": "Geprüft: 22.12.2026, 16:24 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "la-brevine",
@@ -4087,8 +4087,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-22T15:06:08Z",
-      "checkedAtDisplay": "Geprüft: 22.12.2026, 16:06 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "amden",
@@ -4262,7 +4262,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T08:34:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:34 Uhr"
     },
     {
       "id": "hemau",
@@ -4282,7 +4284,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T08:34:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:34 Uhr"
     },
     {
       "id": "parsberg",
@@ -4862,7 +4866,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T08:35:11Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
     },
     {
       "id": "mettmach",
@@ -4986,7 +4992,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "rothenthurm",
@@ -5046,7 +5054,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "rosswald",
@@ -5086,7 +5096,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "schwarzsee",
@@ -5168,7 +5180,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "zermatt",
@@ -5296,7 +5310,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "caux",
@@ -5338,7 +5354,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "oberiberg",
@@ -5518,7 +5536,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:33:26Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:33 Uhr"
     },
     {
       "id": "viros-vallferrera",
@@ -5558,7 +5578,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-25T09:33:26Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:33 Uhr"
     },
     {
       "id": "puerto-de-la-ragua",
