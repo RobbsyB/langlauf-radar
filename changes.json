@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "030e01c7e1259856e54f7baf",
+      "resortId": "bregenzerwald",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-25T08:46:10.223Z",
+      "detectedAtDisplay": "25.12.2026, 09:46 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Bregenzerwald Loipen",
+      "sourceUrl": "https://www.bregenzerwald.at/berichte/loipenbericht/",
+      "sourceTier": 1
+    },
+    {
       "id": "6ca477d2af35b54ac1351a9c",
       "resortId": "rusel",
       "changeType": "status-changed",
