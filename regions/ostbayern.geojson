@@ -448,8 +448,27 @@
         "featureType": "resort",
         "name": "Loipengebiet Bayerisch Eisenstein (Hohenzollern Skistadion)",
         "sortOrder": 14,
-        "defaultUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
+        "defaultUrl": "https://www.arberland-bayerischer-wald.de/aktiv-im-winter/aktueller-loipenbericht/?ti=sportareal-2",
         "sources": [
+          {
+            "url": "https://www.arberland-bayerischer-wald.de/aktiv-im-winter/aktueller-loipenbericht/?ti=sportareal-2",
+            "tier": 1,
+            "label": "ARBERLAND Loipenbericht",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hohenzollern"
+            ]
+          },
+          {
+            "url": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
+            "tier": 1,
+            "label": "TourInfra Arberland",
+            "requiresBrowser": true,
+            "resortIds": [
+              "hohenzollern"
+            ],
+            "allowsUndatedClosure": true
+          },
           {
             "url": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht",
             "tier": 2,
@@ -459,11 +478,6 @@
             "url": "https://www.bayerischer-wald.org/winter/langlaufen/",
             "tier": 2,
             "label": "Bayerischer Wald"
-          },
-          {
-            "url": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
-            "tier": 2,
-            "label": "TourInfra"
           }
         ],
         "webcams": [
@@ -533,6 +547,17 @@
             "url": "https://www.openstreetmap.org/?mlat=48.9077789&mlon=13.3815091#map=15/48.9077789/13.3815091",
             "tier": 2,
             "label": "OpenStreetMap"
+          },
+          {
+            "url": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
+            "tier": 1,
+            "label": "TourInfra Arberland",
+            "requiresBrowser": true,
+            "resortIds": [
+              "st-oswald-riedlhuette",
+              "lohberg-scheiben"
+            ],
+            "allowsUndatedClosure": true
           }
         ]
       }
@@ -625,6 +650,16 @@
             "url": "https://www.openstreetmap.org/?mlat=49.1593927&mlon=13.1546158#map=15/49.1593927/13.1546158",
             "tier": 2,
             "label": "OpenStreetMap"
+          },
+          {
+            "url": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
+            "tier": 1,
+            "label": "TourInfra Arberland",
+            "requiresBrowser": true,
+            "resortIds": [
+              "st-oswald-riedlhuette",
+              "lohberg-scheiben"
+            ]
           }
         ]
       }

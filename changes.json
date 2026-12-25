@@ -3,6 +3,44 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "c44b52bfb49aa82a62102595",
+      "resortId": "niederthai",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-25T12:22:05.827Z",
+      "detectedAtDisplay": "25.12.2026, 13:22 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Ötztal",
+      "sourceUrl": "https://www.oetztal.com/de/live-infos/loipenstatus",
+      "sourceTier": 1
+    },
+    {
+      "id": "08aa966f94a55e19e691aca9",
+      "resortId": "hohenzollern",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-25T12:22:05.827Z",
+      "detectedAtDisplay": "25.12.2026, 13:22 Uhr",
+      "summary": "Status geändert: Gespurt / offen → Geschlossen.",
+      "previous": {
+        "availability": "open",
+        "status": "Gespurt / offen"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "TourInfra Arberland",
+      "sourceUrl": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
+      "sourceTier": 1
+    },
+    {
       "id": "4e18132a0ed8839969afd606",
       "resortId": "arosa",
       "changeType": "status-changed",
