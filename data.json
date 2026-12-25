@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "25.12.2026, 11:02 Uhr",
-  "changesSummary": "6 Langlaufgebiete anhand aktueller Quellen geprüft und aktualisiert.",
+  "lastUpdated": "25.12.2026, 11:04 Uhr",
+  "changesSummary": "5 Langlaufgebiete anhand aktueller Quellen geprüft und aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -1485,7 +1485,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "9,8 von 35,3 km klassisch und 19,1 von 44,6 km skating fahrbar-gut.",
+      "details": "Klassisch: 9,8 von 35,3 km gut-fahrbar; Skating: 19,1 von 44,6 km gut-fahrbar.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1495,8 +1495,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:33:00Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:33 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "langis",
@@ -1507,7 +1507,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "4,2 von 26 km klassisch und 5,3 von 24 km skating fahrbar-gut.",
+      "details": "Klassisch: 4,2 von 26,0 km gut-fahrbar; Skating: 5,3 von 24,0 km gut-fahrbar.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1517,8 +1517,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:33:00Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:33 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "melchsee-frutt",
@@ -1705,7 +1705,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "27,1 von 51,2 km skating fahrbar; klassisch ist als geschlossen gemeldet.",
+      "details": "Klassisch: geschlossen; Skating: 24,6 von 51,2 km fahrbar.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1715,8 +1715,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:33:00Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:33 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "berguen-bravuogn",
@@ -1749,7 +1749,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Je 13,5 von 31 km klassisch und skating fahrbar-gut.",
+      "details": "Klassisch und Skating: je 6,0 von 32,0 km gut-fahrbar.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1759,8 +1759,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:33:00Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:33 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "soerenberg",
@@ -1771,7 +1771,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "34 km von 42 km klassisch und skating in Betrieb; Zustand gut.",
+      "details": "Klassisch: 34,0 von 42,0 km gut; Skating: 34,0 von 42,0 km gut.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1781,8 +1781,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:33:00Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:33 Uhr"
+      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
       "id": "disentis",
