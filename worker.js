@@ -1,6 +1,7 @@
 import { onRequestGet, onRequestPost } from './functions/api/trail-reports.js';
 
 const allowedOrigins = ['https://langlauf-radar.de', 'https://www.langlauf-radar.de'];
+const REPORT_RETENTION_MS = 30 * 24 * 60 * 60 * 1000;
 
 export default {
   async fetch(request, env) {
@@ -28,5 +29,9 @@ export default {
       headers.set('access-control-allow-origin', origin);
     }
     return new Response(response.body, { status: response.status, statusText: response.statusText, headers });
+  },
+  scheduled(controller, env, ctx) {
+    const cutoff = new Date(controller.scheduledTime - REPORT_RETENTION_MS).toISOString();
+    ctx.waitUntil(env.DB.prepare('DELETE FROM trail_reports WHERE created_at < ?').bind(cutoff).run());
   }
 };
