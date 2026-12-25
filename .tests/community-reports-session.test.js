@@ -54,9 +54,10 @@ function createRuntime(fetchImpl) {
     addEventListener(type, handler) { if (type === 'submit') submitHandler = handler; }
   };
   const reportList = {
+    children: [],
     childElementCount: 0,
-    replaceChildren() { this.childElementCount = 0; },
-    append() { this.childElementCount += 1; }
+    replaceChildren(...children) { this.children = children; this.childElementCount = children.length; },
+    append(...children) { this.children.push(...children); this.childElementCount = this.children.length; }
   };
   const document = {
     getElementById(id) {
@@ -66,11 +67,16 @@ function createRuntime(fetchImpl) {
     },
     addEventListener(type, handler) { if (type === 'click') clickHandler = handler; },
     querySelector() { return { querySelector: () => reportList }; },
-    createElement() { return { className: '', textContent: '', childElementCount: 0 }; }
+    createElement() {
+      return {
+        className: '', textContent: '', children: [], childElementCount: 0,
+        append(...children) { this.children.push(...children); this.childElementCount = this.children.length; }
+      };
+    }
   };
   const window = {
     COMMUNITY_REPORTS_API_URL: 'https://reports.test/api/trail-reports',
-    communityReportLogic: { formatReportTime: () => '', isGpsVerified: () => false },
+    communityReportLogic: { formatReportTime: () => '', reportedNearbyLocationLabel: () => '', isGpsVerified: () => false },
     setTimeout(callback) { delayedCallbacks.push(callback); }
   };
   vm.runInNewContext(source, {
@@ -88,6 +94,8 @@ function createRuntime(fetchImpl) {
     feedback,
     submitButton,
     delayedCallbacks,
+    reportList,
+    reports: window.communityTrailReports,
     openArea(areaId) {
       clickHandler({ target: { closest: () => ({ dataset: { trailReportArea: areaId } }) } });
     },
@@ -133,4 +141,29 @@ test('a late POST response refreshes only its submitted area and cannot close a 
   assert.equal(runtime.dialog.isOpen, true);
   assert.equal(postCount, 2);
   void newerSubmission;
+});
+
+test('a late older community report load cannot replace a newer refresh response', async () => {
+  const responses = [deferred(), deferred()];
+  let requestCount = 0;
+  const runtime = createRuntime(() => responses[requestCount++].promise);
+  assert.equal(typeof runtime.reports?.load, 'function');
+
+  const initialLoad = runtime.reports.load('first-area');
+  const refreshedLoad = runtime.reports.load('first-area', { refresh: true });
+
+  responses[1].resolve({
+    ok: true,
+    async json() { return { reports: [{ condition: 'closed', created_at: '2026-12-24T12:00:00Z' }] }; }
+  });
+  await refreshedLoad;
+
+  responses[0].resolve({
+    ok: true,
+    async json() { return { reports: [{ condition: 'good', created_at: '2026-12-24T11:00:00Z' }] }; }
+  });
+  await initialLoad;
+
+  assert.equal(requestCount, 2);
+  assert.equal(runtime.reportList.children[0].children[0].children[1].textContent, 'Nicht fahrbar / Geschlossen');
 });

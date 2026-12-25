@@ -24,6 +24,7 @@
   let activeAreaId = null;
   let dialogSession = 0;
   const loadedAreas = new Set();
+  const activeLoadsByArea = new Map();
 
   document.addEventListener('click', event => {
     const trigger = event.target.closest('[data-trail-report-area]');
@@ -51,6 +52,8 @@
     const section = document.querySelector(`[data-community-reports="${CSS.escape(areaId)}"]`);
     const list = section?.querySelector('.community-report-list');
     if (!list || (loadedAreas.has(areaId) && !refresh)) return;
+    const loadToken = {};
+    activeLoadsByArea.set(areaId, loadToken);
     list.replaceChildren();
     const loading = document.createElement('li');
     loading.className = 'community-report-empty';
@@ -61,6 +64,7 @@
       const response = await fetch(`${apiUrl}?area_id=${encodeURIComponent(areaId)}`, { headers: { accept: 'application/json' } });
       if (!response.ok) throw new Error('Laden nicht möglich');
       const { reports } = await response.json();
+      if (activeLoadsByArea.get(areaId) !== loadToken) return;
       list.replaceChildren();
       if (!Array.isArray(reports) || reports.length === 0) {
         const empty = document.createElement('li');
@@ -109,6 +113,7 @@
       }
       loadedAreas.add(areaId);
     } catch (error) {
+      if (activeLoadsByArea.get(areaId) !== loadToken) return;
       list.replaceChildren();
       const failed = document.createElement('li');
       failed.className = 'community-report-empty';
