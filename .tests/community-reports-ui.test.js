@@ -111,10 +111,9 @@ test('submission keeps its original area and form values while geolocation is pe
   await Promise.resolve();
   assert.equal(runtime.submitButton.disabled, true);
 
-  runtime.closeDialog();
-  runtime.openArea('second-area');
   runtime.form.elements.condition.value = 'closed';
-  runtime.form.elements.comment.value = 'Second area report';
+  runtime.form.elements.comment.value = 'Changed while pending';
+  runtime.tags[0].checked = false;
   runtime.tags[1].checked = true;
   geolocationResult.resolve({ coords: { latitude: 46.5, longitude: 7.1 } });
 

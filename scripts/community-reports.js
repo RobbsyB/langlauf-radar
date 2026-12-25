@@ -156,7 +156,8 @@
       locationCheckFailed = true;
     }
 
-    if (submissionSession === dialogSession) feedback.textContent = 'Meldung wird gesendet …';
+    if (submissionSession !== dialogSession) return;
+    feedback.textContent = 'Meldung wird gesendet …';
     try {
       const reportBody = {
         area_id: areaId,
