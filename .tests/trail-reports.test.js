@@ -317,10 +317,12 @@ test('POST rate-limit identity does not change when User-Agent changes', async (
 
 test('privacy documentation describes the stored IP-only HMAC and legacy compatibility check', () => {
   const expectedDescription = 'Der gespeicherte Rate-Limit-HMAC besteht aus der IP-Adresse und dem UTC-Tages-Salt. Die rohe IP-Adresse wird von diesem Code nicht gespeichert. Zur Kompatibilität prüft der Server zusätzlich alte HMACs aus IP-Adresse, User-Agent und UTC-Tages-Salt, um vorhandene Einträge während des sechsstündigen Rate-Limit-Fensters zu erkennen.';
+  const expectedRetentionDescription = 'Ein täglicher Bereinigungslauf löscht Meldungen einschließlich Kommentare, Zusatz-Tags und Rate-Limit-HMACs, sobald ihr Erstellungszeitpunkt mehr als 30 Tage zurückliegt.';
 
   for (const relativePath of ['datenschutz.html', 'docs/trail-reports.md']) {
     const document = fs.readFileSync(path.join(root, relativePath), 'utf8');
     assert.ok(document.includes(expectedDescription), `${relativePath} must describe the current rate-limit identity`);
+    assert.ok(document.includes(expectedRetentionDescription), `${relativePath} must describe the enforced report retention`);
   }
 });
 
