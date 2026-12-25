@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "4e18132a0ed8839969afd606",
+      "resortId": "arosa",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-25T10:45:30.043Z",
+      "detectedAtDisplay": "25.12.2026, 11:45 Uhr",
+      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Arosa",
+      "sourceUrl": "https://arosalenzerheide.swiss/de/Arosa/Winter/Langlaufen",
+      "sourceTier": 1
+    },
+    {
       "id": "696df33bff69f6f715958db4",
       "resortId": "beskydy",
       "changeType": "status-changed",
