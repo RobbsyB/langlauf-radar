@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "25.12.2026, 10:04 Uhr",
-  "changesSummary": "Österreich, Ostbayern, Italien und Frankreich: 15 geprüfte Statusberichte aktualisiert.",
+  "lastUpdated": "25.12.2026, 10:21 Uhr",
+  "changesSummary": "16 Langlaufgebiete anhand aktueller Quellen geprüft und aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -2023,8 +2023,8 @@
       "sourceName": "Val Gardena",
       "sourceUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:36:25Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:36 Uhr"
+      "checkedAt": "2026-12-25T09:14:55Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:14 Uhr"
     },
     {
       "id": "val-di-fiemme-lago-di-tesero",
@@ -2116,14 +2116,14 @@
     },
     {
       "id": "tauferer-ahrntal",
-      "availability": "open",
+      "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 97,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Geöffnet",
-      "details": "Alle 4 Loipen geöffnet: Mühlwald–Lappach 14,7 km, Rein in Taufers 16 km, Weißenbach 10 km und Sonnenloipe Kasern 10 km.",
+      "status": "Teilweise geöffnet",
+      "details": "Mühlwald–Lappach 14,7 km und Weißenbach 10 km geöffnet; Rein in Taufers 16 km und Kasern 10 km geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2133,8 +2133,8 @@
       "sourceName": "Ahrntal",
       "sourceUrl": "https://www.ahrntal.com/de/urlaub/winterurlaub-im-ahrntal/langlaufen.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:42:26Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:42 Uhr"
+      "checkedAt": "2026-12-25T09:03:02Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:03 Uhr"
     },
     {
       "id": "ridnauntal",
@@ -2155,8 +2155,8 @@
       "sourceName": "Ratschings",
       "sourceUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:42:26Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:42 Uhr"
+      "checkedAt": "2026-12-25T09:08:31Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:08 Uhr"
     },
     {
       "id": "ratschings-jaufental",
@@ -2177,8 +2177,8 @@
       "sourceName": "Ratschings",
       "sourceUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:42:26Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:42 Uhr"
+      "checkedAt": "2026-12-25T09:08:31Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:08 Uhr"
     },
     {
       "id": "alta-badia-armentarola",
@@ -2221,8 +2221,8 @@
       "sourceName": "Val Gardena",
       "sourceUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:36:25Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:36 Uhr"
+      "checkedAt": "2026-12-25T09:14:55Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:14 Uhr"
     },
     {
       "id": "plaetzwiese-prags",
@@ -2265,8 +2265,8 @@
       "sourceName": "San Martino",
       "sourceUrl": "https://www.sanmartino.com/it/cosa-fare/skiarea/sci-nordico",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:42:26Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:42 Uhr"
+      "checkedAt": "2026-12-25T09:15:56Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:15 Uhr"
     },
     {
       "id": "livigno",
@@ -2287,8 +2287,8 @@
       "sourceName": "Livigno",
       "sourceUrl": "https://www.livigno.eu/sci-fondo",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:36:25Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:36 Uhr"
+      "checkedAt": "2026-12-25T09:09:39Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:09 Uhr"
     },
     {
       "id": "santa-caterina-valfurva",
@@ -2299,7 +2299,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Santa Caterina Valfurva als offen markiert; 6 km touristische Loipe und 4 km Wettkampfloipe genannt; Snowfarm-Ankündigung bestätigt Saisonöffnung ab 31.10.2026.",
+      "details": "Santa Caterina Valfurva als offen markiert; 6 km touristische Loipe und 4 km Wettkampfloipe genannt.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2309,8 +2309,8 @@
       "sourceName": "Bormio",
       "sourceUrl": "https://www.bormio.eu/it/cosa-fare/ski/sci-fondo",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:42:26Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:42 Uhr"
+      "checkedAt": "2026-12-25T09:10:22Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:10 Uhr"
     },
     {
       "id": "cogne",
@@ -2331,8 +2331,8 @@
       "sourceName": "Cogne",
       "sourceUrl": "https://www.visitcogne.it/outdoor/sci-nordico-nella-valle-di-cogne/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:42:26Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:42 Uhr"
+      "checkedAt": "2026-12-25T09:11:07Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:11 Uhr"
     },
     {
       "id": "sappada",
@@ -2362,21 +2362,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 108,
-      "ampel": "green",
+      "ampel": "orange",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Info Arena Paruzzi (Tarvisio): 2,5 von 10 km präpariert; Bericht vom 23.12.2026.",
+      "details": "Info Arena Paruzzi (Tarvisio): 2,5 von 10 km präpariert.",
       "updated": "23.12.2026",
       "updatedDisplay": "23.12.2026",
       "updatedCompact": "23.12.",
       "freshnessLabel": "Tier 1 · 23.12.2026",
-      "freshnessClass": "freshness-current",
+      "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "Turismo FVG Infoneve",
       "sourceUrl": "https://www.turismofvg.it/montagna/infoneve?hub=tarvisio&day=today&type=2",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:42:26Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:42 Uhr"
+      "checkedAt": "2026-12-25T09:13:45Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:13 Uhr"
     },
     {
       "id": "beskydy",
@@ -2519,18 +2519,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Super-Besse–Madalet: 2 grüne und 2 von 3 blauen Loipen geöffnet; Landrode, La Biche und La Geneste sowie Besse–Pertuyzat und Plaine des Moutons geschlossen.",
-      "updated": "24.12.2026",
-      "updatedDisplay": "24.12.2026",
-      "updatedCompact": "24.12",
-      "freshnessLabel": "Tier 1 · 24.12.2026",
+      "details": "Super-Besse–Madalet: 2 grüne und 2 von 3 blauen Loipen geöffnet; Landrode, La Biche und La Geneste sowie Besse–Pertuyzat und Plaine des Moutons geschlossen. Bericht vom 25.12.2026.",
+      "updated": "25.12.2026",
+      "updatedDisplay": "25.12.2026",
+      "updatedCompact": "25.12",
+      "freshnessLabel": "Tier 1 · 25.12.2026",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Sancy",
       "sourceUrl": "https://www.sancy.com/pratique/enneigement/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:10:20Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:10 Uhr"
+      "checkedAt": "2026-12-25T09:10:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:10 Uhr"
     },
     {
       "id": "areches-beaufort",
@@ -2585,18 +2585,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "La Vattay: 8 von 15 Langlaufrouten offen. Offizieller Bericht zuletzt aktualisiert am 24.12.2026 um 13:07 Uhr.",
-      "updated": "24.12.2026, 13:07 Uhr",
-      "updatedDisplay": "24.12.2026, 13:07 Uhr",
-      "updatedCompact": "24.12, 13:07",
-      "freshnessLabel": "Tier 1 · 24.12.2026, 13:07 Uhr",
+      "details": "La Vattay: 8 von 15 Langlaufrouten offen. Offizieller Bericht zuletzt aktualisiert am 25.12.2026 um 10:08 Uhr.",
+      "updated": "25.12.2026, 10:08 Uhr",
+      "updatedDisplay": "25.12.2026, 10:08 Uhr",
+      "updatedCompact": "25.12., 10:08",
+      "freshnessLabel": "Tier 1 · 25.12.2026, 10:08 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Monts Jura",
       "sourceUrl": "https://www.paysdegex-montsjura.com/station-monts-jura/se-preparer/bulletin-neige-ouvertures-des-pistes/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:10:20Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:10 Uhr"
+      "checkedAt": "2026-12-25T09:12:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:12 Uhr"
     },
     {
       "id": "montgenevre",
@@ -2673,18 +2673,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "18 von 19 nordischen Routen sind geöffnet; 1 Route ist geschlossen. Offizieller Bericht vom 24.12.2026, 12:36 Uhr.",
-      "updated": "24.12.2026, 12:36 Uhr",
-      "updatedDisplay": "24.12.2026, 12:36 Uhr",
-      "updatedCompact": "24.12, 12:36",
-      "freshnessLabel": "Tier 1 · 24.12.2026, 12:36 Uhr",
+      "details": "18 von 19 nordischen Routen sind geöffnet; eine Route ist geschlossen. Offizieller Bericht vom 25.12.2026, 09:55 Uhr.",
+      "updated": "25.12.2026, 09:55 Uhr",
+      "updatedDisplay": "25.12.2026, 09:55 Uhr",
+      "updatedCompact": "25.12., 09:55",
+      "freshnessLabel": "Tier 1 · 25.12.2026, 09:55 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Chamrousse",
       "sourceUrl": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:10:20Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:10 Uhr"
+      "checkedAt": "2026-12-25T09:01:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:01 Uhr"
     },
     {
       "id": "isola-2000",
@@ -2695,18 +2695,18 @@
       "ampel": "orange",
       "sourceTier": 2,
       "status": "Loipen geöffnet",
-      "details": "Loipenbericht meldet 4 km präparierte Loipe(n).",
-      "updated": "18.12.2026",
-      "updatedDisplay": "18.12.2026",
-      "updatedCompact": "18.12",
-      "freshnessLabel": "Tier 2 · 18.12.2026",
+      "details": "France Montagnes meldet am 23.12.2026 4 km Langlaufpisten.",
+      "updated": "23.12.2026",
+      "updatedDisplay": "23.12.2026",
+      "updatedCompact": "23.12",
+      "freshnessLabel": "Tier 2 · 23.12.2026",
       "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "France Montagnes",
       "sourceUrl": "https://www.france-montagnes.com/sit/isola-2000-statanmsm01060010/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-22T18:30:24Z",
-      "checkedAtDisplay": "Geprüft: 22.12.2026, 19:30 Uhr"
+      "checkedAt": "2026-12-25T09:12:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:12 Uhr"
     },
     {
       "id": "les-saisies",
@@ -2727,8 +2727,8 @@
       "sourceName": "Les Saisies",
       "sourceUrl": "https://www.lessaisies.com/une-fois-sur-place/les-saisies-sous-la-neige/ski-de-fond/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T12:10:20Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 13:10 Uhr"
+      "checkedAt": "2026-12-25T09:01:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:01 Uhr"
     },
     {
       "id": "la-bresse-hohneck",
@@ -2827,18 +2827,18 @@
       "ampel": "orange",
       "sourceTier": 2,
       "status": "Loipen geöffnet",
-      "details": "Loipenbericht meldet 0.61 km präparierte Loipe(n).",
-      "updated": "18.12.2026",
-      "updatedDisplay": "18.12.2026",
-      "updatedCompact": "18.12",
-      "freshnessLabel": "Tier 2 · 18.12.2026",
+      "details": "France Montagnes meldet am 24.12.2026 0,61 km Langlaufpisten.",
+      "updated": "24.12.2026",
+      "updatedDisplay": "24.12.2026",
+      "updatedCompact": "24.12",
+      "freshnessLabel": "Tier 2 · 24.12.2026",
       "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "France Montagnes",
       "sourceUrl": "https://www.france-montagnes.com/sit/font-romeu-statanmsm01660011/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-19T13:49:08Z",
-      "checkedAtDisplay": "Geprüft 19.12.2026, 14:49 Uhr"
+      "checkedAt": "2026-12-25T09:12:00Z",
+      "checkedAtDisplay": "Geprüft 25.12.2026, 10:12 Uhr"
     },
     {
       "id": "le-devoluy",
