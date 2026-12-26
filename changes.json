@@ -3,6 +3,44 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "2c39b4cd3ab9d28c33678a5c",
+      "resortId": "villard-de-lans-correncon",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-26T11:39:05.529Z",
+      "detectedAtDisplay": "26.12.2026, 12:39 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Villard",
+      "sourceUrl": "https://www.villarddelans-correnconenvercors.com/live/info-pistes/",
+      "sourceTier": 1
+    },
+    {
+      "id": "e0fd23a4e5a1d2999723b06a",
+      "resortId": "llanos-del-hospital",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-26T11:39:05.529Z",
+      "detectedAtDisplay": "26.12.2026, 12:39 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Llanos Hospital",
+      "sourceUrl": "https://www.llanosdelhospital.com/espacionordico/",
+      "sourceTier": 1
+    },
+    {
       "id": "fc6b71571b527399b74556b4",
       "resortId": "schoenau-am-koenigssee",
       "changeType": "status-changed",
@@ -932,216 +970,6 @@
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "sourceTier": 1
-    },
-    {
-      "id": "45725eb7207972f389fcda2e",
-      "resortId": "thomatal",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T11:22:41.000Z",
-      "detectedAtDisplay": "23.12.2026, 12:22 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Lungau Loipen",
-      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "sourceTier": 1
-    },
-    {
-      "id": "f9311720fc221023a771c8c7",
-      "resortId": "stoos",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T11:22:41.000Z",
-      "detectedAtDisplay": "23.12.2026, 12:22 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Schweiz Tourismus",
-      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/stoos/",
-      "sourceTier": 1
-    },
-    {
-      "id": "2e34e8950f6f2b6af0d31e97",
-      "resortId": "alta-badia-armentarola",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T11:10:29.000Z",
-      "detectedAtDisplay": "23.12.2026, 12:10 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Alta Badia",
-      "sourceUrl": "https://www.altabadia.org/it/piste-da-fondo/centro-fondo-alta-badia",
-      "sourceTier": 1
-    },
-    {
-      "id": "12edeacde1cf33b697ebba5b",
-      "resortId": "cogne",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T11:10:29.000Z",
-      "detectedAtDisplay": "23.12.2026, 12:10 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Cogne",
-      "sourceUrl": "https://www.visitcogne.it/outdoor/sci-nordico-nella-valle-di-cogne/",
-      "sourceTier": 1
-    },
-    {
-      "id": "fcbc4bc63db32e2dd6319618",
-      "resortId": "jizerska-magistrala",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T11:10:29.000Z",
-      "detectedAtDisplay": "23.12.2026, 12:10 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Jizerská o.p.s.",
-      "sourceUrl": "https://www.jizerskaops.cz/zimni-info/aktualni-uprava-stop/v-podvecer-jsme-upravili-trate-jizerske-magistraly-855cs.html",
-      "sourceTier": 1
-    },
-    {
-      "id": "7acd7f82b3f43da519d49636",
-      "resortId": "krkonosska-magistrala",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T11:10:29.000Z",
-      "detectedAtDisplay": "23.12.2026, 12:10 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Bílé Stopy",
-      "sourceUrl": "https://www.bilestopy.com/?lang=cs&as=krkonose",
-      "sourceTier": 1
-    },
-    {
-      "id": "bc0ea18ad7cb24ca2e9531d3",
-      "resortId": "besse-super-besse",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T10:56:33.000Z",
-      "detectedAtDisplay": "23.12.2026, 11:56 Uhr",
-      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
-      "previous": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Sancy",
-      "sourceUrl": "https://www.sancy.com/pratique/enneigement/",
-      "sourceTier": 1
-    },
-    {
-      "id": "fd3f594f50f2c2e09d435fce",
-      "resortId": "serre-chevalier-briancon",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T10:56:33.000Z",
-      "detectedAtDisplay": "23.12.2026, 11:56 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Serre Chevalier",
-      "sourceUrl": "https://www.serre-chevalier.com",
-      "sourceTier": 1
-    },
-    {
-      "id": "7e3b769227c7e5419066f4dd",
-      "resortId": "les-7-laux",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T10:56:33.000Z",
-      "detectedAtDisplay": "23.12.2026, 11:56 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Les 7 Laux",
-      "sourceUrl": "https://www.les7laux.com/hiver/ski/infos-pistes/",
-      "sourceTier": 1
-    },
-    {
-      "id": "82b512976b48ee42a05d5aa6",
-      "resortId": "oberhof",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T10:27:35.000Z",
-      "detectedAtDisplay": "23.12.2026, 11:27 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Thüringer Wald",
-      "sourceUrl": "https://www.thueringer-wald.com/langlauf-aktuell",
-      "sourceTier": 1
-    },
-    {
-      "id": "0873d4bfc74d170623f7a613",
-      "resortId": "arosa",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T10:27:35.000Z",
-      "detectedAtDisplay": "23.12.2026, 11:27 Uhr",
-      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
-      "previous": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Arosa",
-      "sourceUrl": "https://arosalenzerheide.swiss/de/Arosa/Winter/Langlaufen",
-      "sourceTier": 1
     }
   ]
 }
-
