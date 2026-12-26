@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "26.12.2026, 14:19 Uhr",
-  "changesSummary": "20 Gebiete geprüft; 12 Statusberichte aktualisiert, 8 bestehende Datenstände bei unzureichendem Bericht beibehalten.",
+  "lastUpdated": "26.12.2026, 14:33 Uhr",
+  "changesSummary": "20 Gebiete geprüft; 6 Statusberichte aktualisiert, 14 bestehende Datenstände bei unzureichendem Bericht beibehalten.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -11,18 +11,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Die 1.000-m-Runde ist klassisch und skating gespurt; Schneehöhe 15 cm. Öffentliche Nachtloipe Montag und Donnerstag bis 20:00 Uhr; während SCMK-Trainingszeiten kein öffentlicher Skilanglauf.",
-      "updated": "25.12.2026, 08:59 Uhr",
-      "updatedDisplay": "25.12.2026, 08:59 Uhr",
-      "updatedCompact": "25.12., 08:59",
-      "freshnessLabel": "Tier 1 · 25.12.2026, 08:59 Uhr",
+      "details": "Die 1.000-m-Runde ist klassisch und skating gespurt; Schneehöhe 15 cm; öffentliche Nachtloipe Montag und Donnerstag bis 20:00 Uhr.",
+      "updated": "26.12.2026, 11:29 Uhr",
+      "updatedDisplay": "26.12.2026, 11:29 Uhr",
+      "updatedCompact": "26.12., 11:29",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 11:29 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "SC Monte Kaolino",
       "sourceUrl": "https://sc-montekaolino.com/loipeninformation/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:34:00Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 09:34 Uhr"
+      "checkedAt": "2026-12-26T10:32:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 11:32 Uhr"
     },
     {
       "id": "arrach",
@@ -1680,21 +1680,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 77,
-      "ampel": "unknown",
+      "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Glacier 3000 / Les Diablerets: 7,0 von 7,0 km klassisch gut; 7,0 von 7,0 km skating gut.",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
+      "details": "Glacier 3000 / Les Diablerets: klassisch 7,0 von 7,0 km gut; Skating 7,0 von 7,0 km gut.",
+      "updated": "26.12.2026, 08:51 Uhr",
+      "updatedDisplay": "26.12.2026, 08:51 Uhr",
+      "updatedCompact": "26.12., 08:51",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 08:51 Uhr",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T13:30:23Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:30 Uhr"
     },
     {
       "id": "san-bernardino",
@@ -1715,8 +1715,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T13:30:23Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 14:30 Uhr"
     },
     {
       "id": "braunwald",
@@ -1724,21 +1724,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 79,
-      "ampel": "unknown",
+      "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Klassisch: 4,5 von 4,5 km gut; Skating: 4,5 von 4,5 km gut.",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
+      "details": "Klassisch: 4,5 von 4,5 km gut; Skating: 4,5 von 4,5 km gut; Grotzenbüel- und Ortstockloipe Hüttenberg offen.",
+      "updated": "26.12.2026, 04:30 Uhr",
+      "updatedDisplay": "26.12.2026, 04:30 Uhr",
+      "updatedCompact": "26.12., 04:30",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 04:30 Uhr",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T13:30:23Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:30 Uhr"
     },
     {
       "id": "scuol",
@@ -3035,8 +3035,8 @@
       "sourceName": "France Montagnes",
       "sourceUrl": "https://www.france-montagnes.com/sit/alpe-du-grand-serre-statanmsm01380002/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:32:00Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:32 Uhr"
+      "checkedAt": "2026-12-26T13:03:02Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 14:03 Uhr"
     },
     {
       "id": "naturland-la-rabassa",
@@ -3223,7 +3223,7 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle 12 im WSV-Widget aufgeführten Routen zeigen für Klassik und Skating „nicht befahrbar“.",
+      "details": "Alle 12 WSV-Routen sind für Klassik und Skating als nicht befahrbar markiert; zuletzt aktualisierter Loipenzustand 12.12.2026, 09:13 Uhr; Schneebericht zuletzt 24.12.2026, 13:00 Uhr.",
       "updated": "12.12.2026, 09:13 Uhr",
       "updatedDisplay": "12.12.2026, 09:13 Uhr",
       "updatedCompact": "12.12., 09:13",
@@ -3233,8 +3233,8 @@
       "sourceName": "WSV Schönsee",
       "sourceUrl": "https://wsvschoensee.de/nordic-sport-zentrum/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:34:00Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 09:34 Uhr"
+      "checkedAt": "2026-12-26T10:34:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 11:34 Uhr"
     },
     {
       "id": "rusel",
@@ -3245,7 +3245,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Der aktuelle TourInfra-Bericht weist 0 von 11 Loipen und 0,0 von 57,7 km als offen aus; alle 11 Loipen geschlossen.",
+      "details": "Alle 11 Loipen sind geschlossen; alle lokalen Routen zeigen 0 gespurt; 0 km klassisch und skating geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -3255,8 +3255,8 @@
       "sourceName": "Ski & Bike",
       "sourceUrl": "https://skiundbike.de",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:34:00Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 09:34 Uhr"
+      "checkedAt": "2026-12-26T10:35:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 11:35 Uhr"
     },
     {
       "id": "hohenzollern",
@@ -4067,8 +4067,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T13:30:23Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 14:30 Uhr"
     },
     {
       "id": "charmey",
@@ -4089,8 +4089,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T13:30:23Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 14:30 Uhr"
     },
     {
       "id": "les-pres-dorvin",
@@ -4101,18 +4101,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Langlauf 0/49 km; Anlagen geschlossen.",
-      "updated": "22.12.2026, 03:00 Uhr",
-      "updatedDisplay": "Update: 22.12.2026, 03:00 Uhr",
-      "updatedCompact": "22.12.2026, 03:00",
-      "freshnessLabel": "Geschlossen",
+      "details": "Langlauf 0,0 von 49,0 km offen; die aufgeführten Centre-Nordique-, Nods- und Place-Centrale-Routen sind geschlossen.",
+      "updated": "26.12.2026, 03:00 Uhr",
+      "updatedDisplay": "26.12.2026, 03:00 Uhr",
+      "updatedCompact": "26.12., 03:00",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 03:00 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T13:30:23Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:30 Uhr"
     },
     {
       "id": "la-brevine",
@@ -4309,8 +4309,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:34:00Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 09:34 Uhr"
+      "checkedAt": "2026-12-26T10:30:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 11:30 Uhr"
     },
     {
       "id": "hemau",
@@ -4331,8 +4331,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:34:00Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 09:34 Uhr"
+      "checkedAt": "2026-12-26T10:31:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 11:31 Uhr"
     },
     {
       "id": "parsberg",
@@ -4353,8 +4353,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:34:00Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 09:34 Uhr"
+      "checkedAt": "2026-12-26T10:36:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 11:36 Uhr"
     },
     {
       "id": "riedenburg",
@@ -4375,8 +4375,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:34:00Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 09:34 Uhr"
+      "checkedAt": "2026-12-26T10:35:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 11:35 Uhr"
     },
     {
       "id": "neumarkt",
@@ -4397,8 +4397,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:34:00Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 09:34 Uhr"
+      "checkedAt": "2026-12-26T10:36:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 11:36 Uhr"
     },
     {
       "id": "fahrenberg",
@@ -4419,8 +4419,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:34:00Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 09:34 Uhr"
+      "checkedAt": "2026-12-26T10:32:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 11:32 Uhr"
     },
     {
       "id": "haidmuehle",
@@ -5163,8 +5163,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T13:30:23Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 14:30 Uhr"
     },
     {
       "id": "schwarzsee",
@@ -5185,8 +5185,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T13:30:23Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 14:30 Uhr"
     },
     {
       "id": "cari",
@@ -5207,8 +5207,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T13:30:23Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 14:30 Uhr"
     },
     {
       "id": "moleson-sur-gruyeres",
@@ -5229,8 +5229,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T13:30:23Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 14:30 Uhr"
     },
     {
       "id": "heimenschwand",
