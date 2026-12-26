@@ -932,44 +932,6 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/elm/",
       "sourceTier": 1
-    },
-    {
-      "id": "6e9f19bcfa67f45cc647fff4",
-      "resortId": "moesern-buchen-scharnitz-reith",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T11:41:55.000Z",
-      "detectedAtDisplay": "23.12.2026, 12:41 Uhr",
-      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
-      "previous": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Seefeld Loipenbericht",
-      "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html",
-      "sourceTier": 1
-    },
-    {
-      "id": "475b2305ee5d5ee5504b6722",
-      "resortId": "hoehenloipe-schoenfeld",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T11:41:55.000Z",
-      "detectedAtDisplay": "23.12.2026, 12:41 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Lungau Loipen",
-      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "sourceTier": 1
     }
   ]
 }
