@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "fe78a573a2ddeeacf1e2bffc",
+      "resortId": "pralognan-la-vanoise",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-26T14:56:07.878Z",
+      "detectedAtDisplay": "26.12.2026, 15:56 Uhr",
+      "summary": "Status geändert: Loipen geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Loipen geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Pralognan",
+      "sourceUrl": "https://www.pralognan.com/activites/activites-hiver/ski-nordique/",
+      "sourceTier": 1
+    },
+    {
       "id": "e6e212a2850f7df119fc43bc",
       "resortId": "tamsweg",
       "changeType": "status-changed",
