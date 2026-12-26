@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "26.12.2026, 12:57 Uhr",
-  "changesSummary": "20 Gebiete geprüft; 18 Statusberichte aktualisiert, 2 bestehende Datenstände bei unzureichendem Bericht beibehalten.",
+  "lastUpdated": "26.12.2026, 13:23 Uhr",
+  "changesSummary": "20 Gebiete geprüft; 14 Statusberichte aktualisiert, 6 bestehende Datenstände bei unzureichendem Bericht beibehalten.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -426,21 +426,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 20,
-      "ampel": "unknown",
+      "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Seefeld: 8 von 10 Loipen geöffnet; B1 nur skating, C2 eingeschränkt; B9/C5 geschlossen. A1, Nachtloipe A1, A3, B3, C1 und C4 geöffnet.",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
+      "details": "8 von 10 Loipen geöffnet; A3 teilweise geöffnet und B1 eingeschränkt; B9 und C5 geschlossen.",
+      "updated": "26.12.2026, 08:24 Uhr",
+      "updatedDisplay": "26.12.2026, 08:24 Uhr",
+      "updatedCompact": "26.12., 08:24",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 08:24 Uhr",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Loipenbericht Seefeld",
       "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:35:11Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
+      "checkedAt": "2026-12-26T10:59:59Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 11:59 Uhr"
     },
     {
       "id": "leutasch",
@@ -448,21 +448,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 21,
-      "ampel": "unknown",
+      "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Leutasch 3 von 20: A2 Snowfarming, A6 Alpenbad und B14 Waldloipe Alpenbad geöffnet; übrige angezeigte Routen geschlossen.",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
+      "details": "6 von 20 Loipen geöffnet; die lokale Tabelle weist offene, teilweise geöffnete und geschlossene Routen aus.",
+      "updated": "26.12.2026, 08:24 Uhr",
+      "updatedDisplay": "26.12.2026, 08:24 Uhr",
+      "updatedCompact": "26.12., 08:24",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 08:24 Uhr",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Loipenbericht Seefeld",
       "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html#leutasch",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:35:11Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
+      "checkedAt": "2026-12-26T10:59:59Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 11:59 Uhr"
     },
     {
       "id": "ramsau-am-dachstein",
@@ -1177,18 +1177,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Klassisch 52/57 km geöffnet; skating 52/57 km geöffnet (14 Loipen offen, 2 geschlossen).",
-      "updated": "25.12.2026, 11:05 Uhr",
-      "updatedDisplay": "25.12.2026, 11:05 Uhr",
-      "updatedCompact": "25.12, 11:05",
-      "freshnessLabel": "Tier 1 · 25.12.2026, 11:05 Uhr",
+      "details": "52/57 km klassisch und skating geöffnet; 13 Loipen offen; Foppa-Lantsch/Lenz-Foppa und Rundloipe auf dem See geschlossen.",
+      "updated": "26.12.2026, 11:32 Uhr",
+      "updatedDisplay": "26.12.2026, 11:32 Uhr",
+      "updatedCompact": "26.12, 11:32",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 11:32 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Lenzerheide",
       "sourceUrl": "https://arosalenzerheide.swiss/de/Lenzerheide/Winter/Langlaufen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T10:19:55Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 11:19 Uhr"
+      "checkedAt": "2026-12-26T10:40:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 11:40 Uhr"
     },
     {
       "id": "val-muestair",
@@ -1419,18 +1419,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Arosa: 16/35 km klassisch und 16/35 km skating geöffnet.",
-      "updated": "25.12.2026, 11:05 Uhr",
-      "updatedDisplay": "25.12.2026, 11:05 Uhr",
-      "updatedCompact": "25.12, 11:05",
-      "freshnessLabel": "Tier 1 · 25.12.2026, 11:05 Uhr",
+      "details": "30/35 km klassisch und skating geöffnet; 8 Loipen offen; Obere Sonnenloipe uf Prätsch und Untere Sonnenloipe uf Prätsch geschlossen.",
+      "updated": "26.12.2026, 11:39 Uhr",
+      "updatedDisplay": "26.12.2026, 11:39 Uhr",
+      "updatedCompact": "26.12, 11:39",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 11:39 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Arosa",
       "sourceUrl": "https://arosalenzerheide.swiss/de/Arosa/Winter/Langlaufen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T10:19:55Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 11:19 Uhr"
+      "checkedAt": "2026-12-26T10:42:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 11:42 Uhr"
     },
     {
       "id": "nordic-surselva-sedrun",
@@ -1495,8 +1495,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T11:11:06Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
     },
     {
       "id": "st-cergue",
@@ -1517,8 +1517,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T11:11:06Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
     },
     {
       "id": "langis",
@@ -2013,7 +2013,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet / gespurt",
-      "details": "Circuit Antholz Niedertal 0,6/0,6 km geöffnet; 1B 1,5/1,5 km, 2B 2,4/2,4 km und 5B 5/5 km geöffnet; weitere Karten sind teils geschlossen, teils 4,7/5,5 km teilweise offen.",
+      "details": "Die gerenderten lokalen Routenkarten zeigen unter anderem Circuit 4 geöffnet, 1B und 2B teilweise geöffnet sowie 3B und 4B geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2023,8 +2023,8 @@
       "sourceName": "Antholzertal",
       "sourceUrl": "https://www.antholzertal.com/en/sports-activities/cross-country-skiing/cross-country-trails",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T11:36:25Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 12:36 Uhr"
+      "checkedAt": "2026-12-26T11:16:24Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 12:16 Uhr"
     },
     {
       "id": "seiser-alm",
@@ -2299,7 +2299,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "26 von 32 km verfügbar; Zone 1 bis 4 sowie beide technischen Ringe offen; Zone Chiesa Pemont geschlossen.",
+      "details": "26 von 32 km verfügbar. Zone 1 Centro/Teola/San Rocco, beide technischen Ringe sowie Zonen 2–4 geöffnet; Zona Chiesa Pemont geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2309,8 +2309,8 @@
       "sourceName": "Livigno",
       "sourceUrl": "https://www.livigno.eu/sci-fondo",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:09:39Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:09 Uhr"
+      "checkedAt": "2026-12-26T11:09:10Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 12:09 Uhr"
     },
     {
       "id": "santa-caterina-valfurva",
@@ -2450,21 +2450,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 112,
-      "ampel": "unknown",
+      "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "36 von 61,1 km in den letzten 7 Tagen präpariert; letzte Präparierung laut Live-Karte vor 14 Minuten.",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
+      "details": "Der Betreiber meldet präparierte Abschnitte ab Bedřichov, Souš, Smědava, Jizerka, Mariánská Hora, Bílá Desná und Josefův Důl. Bei Krásná Máří gibt es aperen Stellen.",
+      "updated": "25.12.2026, 21:19 Uhr",
+      "updatedDisplay": "25.12.2026, 21:19 Uhr",
+      "updatedCompact": "25.12., 21:19",
+      "freshnessLabel": "Tier 1 · 25.12.2026, 21:19 Uhr",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
-      "sourceName": "Bílé Stopy",
-      "sourceUrl": "https://www.bilestopy.com/?lang=cs&as=area_CETqHzAwQomkVgqlV2Mjg",
+      "sourceName": "Jizerská o.p.s.",
+      "sourceUrl": "https://www.jizerskaops.cz/zimni-info/aktualni-uprava-stop/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:19:24Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:19 Uhr"
+      "checkedAt": "2026-12-26T11:26:41Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 12:26 Uhr"
     },
     {
       "id": "jesenicka-magistrala",
@@ -2541,18 +2541,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Super-Besse–Madalet: 2 grüne und 2 von 3 blauen Loipen geöffnet; Landrode, La Biche und La Geneste sowie Besse–Pertuyzat und Plaine des Moutons geschlossen. Bericht vom 25.12.2026.",
-      "updated": "25.12.2026",
-      "updatedDisplay": "25.12.2026",
-      "updatedCompact": "25.12",
-      "freshnessLabel": "Tier 1 · 25.12.2026",
+      "details": "Super-Besse–Madalet: Piste Initiation, Madalet, L’École und Vassivière geöffnet; Landrode, La Biche und La Geneste geschlossen. Bericht vom 26.12.2026.",
+      "updated": "26.12.2026",
+      "updatedDisplay": "26.12.2026",
+      "updatedCompact": "26.12",
+      "freshnessLabel": "Tier 1 · 26.12.2026",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Sancy",
       "sourceUrl": "https://www.sancy.com/pratique/enneigement/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:10:00Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:10 Uhr"
+      "checkedAt": "2026-12-26T11:26:41Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 12:26 Uhr"
     },
     {
       "id": "areches-beaufort",
@@ -2563,18 +2563,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Der offizielle Nordic-Bericht meldet 3 von 4 Loipeneinträgen geöffnet: Méfia Tè des Capstôts, Tour du Cuvy und Boucle des Arolles offen; Nordique de Marcôt geschlossen.",
-      "updated": "25.12.2026, 10:53 Uhr",
-      "updatedDisplay": "25.12.2026, 10:53 Uhr",
-      "updatedCompact": "25.12.10:53",
-      "freshnessLabel": "Tier 1 · 25.12.2026, 10:53 Uhr",
+      "details": "Der offizielle Nordic-Bericht meldet 3 von 4 Loipeneinträgen geöffnet.",
+      "updated": "26.12.2026, 09:50 Uhr",
+      "updatedDisplay": "26.12.2026, 09:50 Uhr",
+      "updatedCompact": "26.12., 09:50",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 09:50 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
-      "sourceName": "Arêches DigiSnow",
+      "sourceName": "DigiSnow",
       "sourceUrl": "https://areches-beaufort.digisnow.app/forecast/winter/true/fr",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T11:53:01Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 12:53 Uhr"
+      "checkedAt": "2026-12-26T11:26:41Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 12:26 Uhr"
     },
     {
       "id": "champagny-en-vanoise",
@@ -2673,7 +2673,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Nordique Pleynet: Voie Blanche offen; in Beldina–Prapoutel sind sechs benannte Loipen offen und La Beldina geschlossen.",
+      "details": "Nordique Pleynet: Voie Blanche geöffnet und präpariert. Domaine nordique de Beldina–Prapoutel: La carabistouille geöffnet und präpariert; La Beldina, Le défi de Beldina, Les écoliers, Myrtillette und Tour du Pré de l’arc geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2683,8 +2683,8 @@
       "sourceName": "Les 7 Laux",
       "sourceUrl": "https://www.les7laux.com/hiver/ski/infos-pistes/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:20:00Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:20 Uhr"
+      "checkedAt": "2026-12-26T11:26:41Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 12:26 Uhr"
     },
     {
       "id": "chamrousse",
@@ -3419,7 +3419,7 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Letzte Aktualisierung: 06.12.2026 10:22:00; Schneehöhe 0 cm; alle zwölf Loipen in der Tabelle sind mit geschlossen markiert.",
+      "details": "Letzte Aktualisierung 06.12.2026, 10:22 Uhr; Schneehöhe 0 cm; alle zwölf Loipen in der Tabelle sind geschlossen.",
       "updated": "06.12.2026, 10:22 Uhr",
       "updatedDisplay": "06.12.2026, 10:22 Uhr",
       "updatedCompact": "06.12., 10:22",
@@ -3429,8 +3429,8 @@
       "sourceName": "Loipenverein FDS",
       "sourceUrl": "https://www.freudenstadt-loipen.de/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:35:00Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:35 Uhr"
+      "checkedAt": "2026-12-26T12:09:40Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 13:09 Uhr"
     },
     {
       "id": "bayrischzell",
@@ -3913,8 +3913,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:00:02Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:00 Uhr"
+      "checkedAt": "2026-12-26T11:11:06Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
     },
     {
       "id": "wildhaus",
@@ -3935,8 +3935,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T11:11:06Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
     },
     {
       "id": "schangnau-bumbach",
@@ -3957,8 +3957,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T11:11:06Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
     },
     {
       "id": "saignelegier",
@@ -3970,17 +3970,17 @@
       "sourceTier": 1,
       "status": "Geschlossen",
       "details": "Klassisch und Skating geschlossen; jeweils 0/49,2 km offen und alle sechs aufgeführten Routen geschlossen.",
-      "updated": "22.12.2026, 03:00 Uhr",
-      "updatedDisplay": "Update: 22.12.2026, 03:00 Uhr",
-      "updatedCompact": "03:00",
-      "freshnessLabel": "Aktuell",
+      "updated": "26.12.2026, 03:00 Uhr",
+      "updatedDisplay": "26.12.2026, 03:00 Uhr",
+      "updatedCompact": "26.12., 03:00",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 03:00 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T11:11:06Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
     },
     {
       "id": "leysin",
@@ -4001,8 +4001,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T11:11:06Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
     },
     {
       "id": "champery",
@@ -4014,17 +4014,17 @@
       "sourceTier": 1,
       "status": "Geschlossen",
       "details": "Klassisch und Skating 0/4,5 km; der lokale Bericht weist beide Stilarten als geschlossen aus.",
-      "updated": "24.12.2026, 14:26 Uhr",
-      "updatedDisplay": "Update: 24.12.2026, 14:26 Uhr",
-      "updatedCompact": "14:26",
-      "freshnessLabel": "Aktuell",
+      "updated": "26.12.2026, 09:28 Uhr",
+      "updatedDisplay": "26.12.2026, 09:28 Uhr",
+      "updatedCompact": "26.12., 09:28",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 09:28 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T11:11:06Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
     },
     {
       "id": "rigi",
@@ -5009,8 +5009,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T11:11:06Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
     },
     {
       "id": "pilatus",
