@@ -1,6 +1,7 @@
+Attempting to perform the InitializeDefaultDrives operation on the 'FileSystem' provider failed.
 {
-  "lastUpdated": "26.12.2026, 15:07 Uhr",
-  "changesSummary": "20 Gebiete geprüft; 14 Statusberichte aktualisiert, 6 bestehende Datenstände bei unzureichendem Bericht beibehalten.",
+  "lastUpdated": "26.12.2026, 15:56 Uhr",
+  "changesSummary": "20 Gebiete geprüft; 5 Statusberichte aktualisiert, 15 bestehende Datenstände bei unzureichendem Bericht beibehalten.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -175,8 +176,8 @@
       "sourceName": "Fichtelgebirge",
       "sourceUrl": "https://www.fichtelgebirge.bayern/natur/wintersport/schneebericht-langlauf",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T09:49:57Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 10:49 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "klingenthal",
@@ -187,18 +188,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Die Kammloipe ist mit Einschränkungen befahrbar; Bericht vom 25.12.2026, 16:11 Uhr nennt nassen Schnee und Harsch.",
+      "details": "Kammloipe Klingenthal & Mühlleithen mit Einschränkungen befahrbar; 10 cm nasser Schnee/Harsch.",
       "updated": "25.12.2026, 16:11 Uhr",
-      "updatedDisplay": "25.12.2026, 16:11 Uhr",
-      "updatedCompact": "25.12., 16:11",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "updatedDisplay": "Update: 25.12.2026, 16:11 Uhr",
+      "updatedCompact": "16:11",
+      "freshnessLabel": "Tier 1 · 25.12.2026, 16:11 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Kammloipe",
       "sourceUrl": "https://kammloipe.com/die-kammloipe/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T09:49:57Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 10:49 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "bozidar",
@@ -219,8 +220,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://bilestopy.com/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T14:24:50.326Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 15:24 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "oberhof",
@@ -1913,8 +1914,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "meiringen",
@@ -1939,12 +1940,12 @@
       "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
     },
     {
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr",
       "ampel": "green",
       "markerColor": "#16a34a",
       "updatedDisplay": "21.12.2026, 10:13 Uhr",
       "status": "Geöffnet",
-      "checkedAt": "2026-12-25T09:50:47Z",
+      "checkedAt": "2026-12-26T14:45:00Z",
       "freshnessClass": "freshness-current",
       "markerRadius": 9,
       "details": "3,0 von 3,0 km skating geöffnet; der Bericht wurde am 21.12.2026 um 10:13 aktualisiert.",
@@ -1966,21 +1967,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 90,
-      "ampel": "unknown",
+      "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
       "details": "Klassisch: 8,0 von 21,0 km gut; Skating: 8,0 von 21,0 km gut.",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
+      "updated": "26.12.2026, 13:42 Uhr",
+      "updatedDisplay": "Update: 26.12.2026, 13:42 Uhr",
+      "updatedCompact": "13:42",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 13:42 Uhr",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "nordic-arena-toblach",
@@ -2947,30 +2948,30 @@
       "sourceName": "Loipenbericht",
       "sourceUrl": "https://www.orcieres.com/activites/hiver/ski/ski-nordique/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T14:24:50.326Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 15:24 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "pralognan-la-vanoise",
-      "availability": "open",
+      "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 135,
-      "ampel": "orange",
-      "sourceTier": 2,
-      "status": "Loipen geöffnet",
-      "details": "France Montagnes meldet am 24.12.2026 12,3 km Langlaufpisten.",
-      "updated": "24.12.2026",
-      "updatedDisplay": "24.12.2026",
-      "updatedCompact": "24.12",
-      "freshnessLabel": "Tier 2 · 24.12.2026",
-      "freshnessClass": "freshness-older",
+      "ampel": "green",
+      "sourceTier": 1,
+      "status": "Teilweise geöffnet",
+      "details": "Centre nordique: vert 1/1, bleu 1/1, rouge 1/2 und noir 1/1 geöffnet.",
+      "updated": "26.12.2026",
+      "updatedDisplay": "Update: 26.12.2026",
+      "updatedCompact": "26.12",
+      "freshnessLabel": "Tier 1 · 26.12.2026",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
-      "sourceName": "France Montagnes",
-      "sourceUrl": "https://www.france-montagnes.com/sit/pralognan-la-vanoise-statanmsm01730038/",
+      "sourceName": "Pralognan",
+      "sourceUrl": "https://www.pralognan.com/activites/activites-hiver/ski-nordique/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:20:00Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:20 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "lans-en-vercors",
@@ -3047,7 +3048,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Vier Loipen geöffnet: Prat de Conangle 2 km, Pista del Bosc 2,6 km, Pleta de les Mules 4,8 km und Roca de Pimes 5,9 km.",
+      "details": "Prat de Conangle 2 km, Pista del Bosc 2,6 km, Pleta de les Mules 4,8 km und Roca de Pimes 5,9 km geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -3057,8 +3058,8 @@
       "sourceName": "Naturland Status",
       "sourceUrl": "https://web.naturland.ad/en/activity-status",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:23:48Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:23 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "lles-de-cerdanya",
@@ -3343,8 +3344,8 @@
       "sourceName": "Notschrei",
       "sourceUrl": "https://www.notschrei-loipe.de/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "hinterzarten_titisee",
@@ -3387,8 +3388,8 @@
       "sourceName": "Loipenzentrum",
       "sourceUrl": "https://www.loipenzentrum.de/schneebericht/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T14:10:16Z",
-      "checkedAtDisplay": "Geprüft 24.12.2026, 14:10 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "lenzkirch_schluchsee",
@@ -4189,18 +4190,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Klassisch 0/35 km und Skating 0/32 km offen; Aeschi / Aeschiried ist geschlossen.",
-      "updated": "23.12.2026, 08:22 Uhr",
-      "updatedDisplay": "Update: 23.12.2026, 08:22 Uhr",
-      "updatedCompact": "08:22",
-      "freshnessLabel": "Tier 1 · heute 08:22 Uhr",
+      "details": "Klassisch: 0,0/35,0 km, Zustand geschlossen; Skating: 0,0/32,0 km, Zustand geschlossen; Aeschiried-Loipe 163 geschlossen.",
+      "updated": "26.12.2026, 08:57 Uhr",
+      "updatedDisplay": "Update: 26.12.2026, 08:57 Uhr",
+      "updatedCompact": "08:57",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 08:57 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "saint-maurice-sur-moselle",
@@ -4505,8 +4506,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "willingen",
@@ -4527,8 +4528,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "rotes_moor",
@@ -4613,8 +4614,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "hoher-meissner",
@@ -5317,8 +5318,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "airolo",
@@ -5361,8 +5362,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "jakobsbad",
@@ -5383,8 +5384,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "caux",
@@ -5427,8 +5428,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "oberiberg",
@@ -5471,8 +5472,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
     },
     {
       "id": "nove-mesto-na-morave",
@@ -5694,3 +5695,4 @@
     }
   ]
 }
+
