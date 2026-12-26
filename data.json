@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "26.12.2026, 16:59 Uhr",
-  "changesSummary": "20 Gebiete geprüft; 2 Statusberichte aktualisiert, 18 bestehende Datenstände bei unzureichendem Bericht beibehalten.",
+  "lastUpdated": "26.12.2026, 17:11 Uhr",
+  "changesSummary": "20 Gebiete erneut geprüft; keine Statusänderung festgestellt, Prüfzeitpunkte aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -241,8 +241,8 @@
       "sourceName": "Thüringer Wald",
       "sourceUrl": "https://www.thueringer-wald.com/langlauf-aktuell",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T09:49:57Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 10:49 Uhr"
+      "checkedAt": "2026-12-26T16:11:44Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 17:11 Uhr"
     },
     {
       "id": "schonach_schoenwald",
@@ -285,8 +285,8 @@
       "sourceName": "Loipenberichte",
       "sourceUrl": "https://www.loipenberichte.de/harz/berichte/llz-sonnenberg-c5fa2598-8982-4675-8344-7eba82e3253e",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-26T15:17:40Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
     },
     {
       "id": "ruhpolding",
@@ -417,8 +417,8 @@
       "sourceName": "Bad Hindelang",
       "sourceUrl": "https://www.badhindelang.de/bergbericht-winter/liste",
       "webcamUrl": "",
-      "checkedAt": "2026-12-24T13:53:22Z",
-      "checkedAtDisplay": "Geprüft: 24.12.2026, 14:53 Uhr"
+      "checkedAt": "2026-12-26T15:59:45Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:59 Uhr"
     },
     {
       "id": "olympiaregion-seefeld",
@@ -703,8 +703,8 @@
       "sourceName": "Osttirol Loipe",
       "sourceUrl": "https://www.osttirol.com/aktiv-outdoor/langlaufen-und-biathlon/alle-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:35:11Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
+      "checkedAt": "2026-12-26T15:59:45Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:59 Uhr"
     },
     {
       "id": "pinzga-loipe-zell-am-see-kaprun",
@@ -1935,8 +1935,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T15:59:45Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:59 Uhr"
     },
     {
       "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr",
@@ -3430,7 +3430,9 @@
       "lastSnowfall": "",
       "sourceName": "Frankenwald",
       "sourceUrl": "https://www.frankenwald-tourismus.de/draussen/winter/skilanglauf",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-26T15:17:40Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
     },
     {
       "id": "freudenstadt",
@@ -4462,7 +4464,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-26T15:59:45Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:59 Uhr"
     },
     {
       "id": "altenau_dammhaus",
@@ -4483,8 +4487,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-26T16:11:44Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 17:11 Uhr"
     },
     {
       "id": "westfeld",
@@ -4591,8 +4595,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-26T15:17:40Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
     },
     {
       "id": "reisenbach",
@@ -4635,8 +4639,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-26T15:17:40Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
     },
     {
       "id": "heubergloipen",
@@ -4657,8 +4661,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-26T15:17:40Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
     },
     {
       "id": "golfplatz-loipe-sonnenbuehl",
@@ -4679,8 +4683,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-26T15:17:40Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
     },
     {
       "id": "taufstein-loipen",
@@ -4701,8 +4705,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-26T15:17:40Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
     },
     {
       "id": "aulemer-kreuz-loipe",
@@ -4723,8 +4727,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-26T15:17:40Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
     },
     {
       "id": "stuebenwasenspur",
@@ -4745,8 +4749,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-26T15:17:40Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
     },
     {
       "id": "albrechtsplatz",
@@ -4767,8 +4771,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-26T15:17:40Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
     },
     {
       "id": "hesseberg-loipe",
@@ -4789,8 +4793,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-26T15:59:45Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:59 Uhr"
     },
     {
       "id": "hohe-poehn-usseln",
@@ -4811,8 +4815,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-26T15:59:45Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:59 Uhr"
     },
     {
       "id": "langlaufgebiet-waller",
@@ -4833,8 +4837,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-26T15:59:45Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:59 Uhr"
     },
     {
       "id": "fuessen_schwangau",
@@ -4943,8 +4947,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:35:00Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:35 Uhr"
+      "checkedAt": "2026-12-26T15:59:45Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:59 Uhr"
     },
     {
       "id": "crans-montana",
