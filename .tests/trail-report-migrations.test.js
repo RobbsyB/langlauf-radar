@@ -47,3 +47,22 @@ test('D1 report migrations preserve existing rows and accept current unverified 
     db.close();
   }
 });
+
+test('global reporter limit uses a reporter-first index for current and legacy hashes', () => {
+  const db = new DatabaseSync(':memory:');
+  try {
+    for (const name of fs.readdirSync(migrationsDir).filter(name => name.endsWith('.sql')).sort()) db.exec(migration(name));
+    const insert = db.prepare(`INSERT INTO trail_reports (id, area_id, condition, reporter_hash, created_at) VALUES (?, ?, 'good', ?, ?)`);
+    for (let i = 0; i < 500; i++) insert.run(`other-${i}`, `area-${i % 10}`, `other-${i}`, '2026-12-26T12:00:00Z');
+    ['current', 'previous', 'legacy-current', 'legacy-previous'].forEach((hash, i) => insert.run(`match-${i}`, `area-${i}`, hash, '2026-12-26T12:00:00Z'));
+    insert.run('old', 'area-1', 'current', '2026-12-20T12:00:00Z');
+    const sql = 'SELECT COUNT(*) AS count FROM trail_reports WHERE created_at > ? AND reporter_hash IN (?, ?, ?, ?)';
+    const params = ['2026-12-25T00:00:00Z', 'current', 'previous', 'legacy-current', 'legacy-previous'];
+    assert.equal(db.prepare(sql).get(...params).count, 4);
+    const plan = db.prepare(`EXPLAIN QUERY PLAN ${sql}`).all(...params).map(row => row.detail).join(' ');
+    assert.match(plan, /SEARCH trail_reports USING COVERING INDEX trail_reports_reporter_created/);
+    assert.ok(db.prepare("SELECT name FROM sqlite_master WHERE type = 'index' AND name = 'trail_reports_rate_limit'").get());
+  } finally {
+    db.close();
+  }
+});
