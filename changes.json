@@ -932,25 +932,6 @@
       "sourceName": "Isny Loipenbericht",
       "sourceUrl": "https://www.isny.de/freizeit-urlaub/wintersport/schneehoehen-loipenbericht.html",
       "sourceTier": 1
-    },
-    {
-      "id": "2409edf23acbb89f2f9084b2",
-      "resortId": "lans-en-vercors",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T12:06:31.000Z",
-      "detectedAtDisplay": "23.12.2026, 13:06 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Loipenbericht",
-      "sourceUrl": "https://www.vercors-experience.com/damage-ouverture-pistes-nordiques-allieres-val-de-lans.html",
-      "sourceTier": 1
     }
   ]
 }
