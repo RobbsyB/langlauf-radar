@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "26.12.2026, 15:56 Uhr",
-  "changesSummary": "20 Gebiete geprüft; 5 Statusberichte aktualisiert, 15 bestehende Datenstände bei unzureichendem Bericht beibehalten.",
+  "lastUpdated": "26.12.2026, 16:59 Uhr",
+  "changesSummary": "20 Gebiete geprüft; 2 Statusberichte aktualisiert, 18 bestehende Datenstände bei unzureichendem Bericht beibehalten.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -671,7 +671,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Biathlonzentrum Obertilliach 4,2 km geöffnet; Höhenloipe Golzentipp geschlossen.",
+      "details": "Biathlonzentrum Wettkampf-/Training (4,2 km), Aufwärmrunde (1,8 km), Kartitscher Sattel Runde (11,8 km), Leitertalrunde (7,6 km) und Schwalenrunde (4,1 km) geöffnet; lokale Dorfrouten teils gesperrt.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -681,8 +681,8 @@
       "sourceName": "Osttirol Loipe",
       "sourceUrl": "https://www.osttirol.com/aktiv-outdoor/langlaufen-und-biathlon/alle-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:35:11Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
+      "checkedAt": "2026-12-26T15:59:45Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:59 Uhr"
     },
     {
       "id": "virgental",
@@ -803,18 +803,18 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Mehrere Loipen in Bad Mitterndorf/Tauplitzalm geöffnet; Kulm Loipe, Verbindung Krungl und Verbindungsloipe V8 geschlossen.",
+      "details": "Mehrere Loipen in Bad Mitterndorf/Tauplitzalm geöffnet; Krungl Loipe M2 (4,9 km) teilweise geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "Ausseerland Loipen",
+      "sourceName": "Ausseerland Loipe",
       "sourceUrl": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Region/Winterfrische/Langlaufen/Loipenbericht-Ausseerland",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:35:11Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
+      "checkedAt": "2026-12-26T15:59:45Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 16:59 Uhr"
     },
     {
       "id": "joglland-st-jakob-im-walde",
