@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "e6e212a2850f7df119fc43bc",
+      "resortId": "tamsweg",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-26T13:19:19.687Z",
+      "detectedAtDisplay": "26.12.2026, 14:19 Uhr",
+      "summary": "Status geändert: Geschlossen → Geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
       "id": "29758e8dd542e8eeac29338c",
       "resortId": "goeriach",
       "changeType": "status-changed",
@@ -855,25 +874,6 @@
       },
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "sourceTier": 1
-    },
-    {
-      "id": "b6bf4bee51988e4195b6484f",
-      "resortId": "bregenzerwald",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T13:11:04.000Z",
-      "detectedAtDisplay": "23.12.2026, 14:11 Uhr",
-      "summary": "Status geändert: Langlaufbetrieb möglich → Teilweise geöffnet.",
-      "previous": {
-        "availability": "open",
-        "status": "Langlaufbetrieb möglich"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Bregenzerwald Loipen",
-      "sourceUrl": "https://www.bregenzerwald.at/berichte/loipenbericht/",
       "sourceTier": 1
     }
   ]
