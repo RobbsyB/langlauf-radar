@@ -143,6 +143,12 @@ test('freshness badge changes at Berlin midnight and preserves the report time',
   assert.equal(formatFreshnessLabel(item, new Date('2026-12-22T23:01:00Z')), 'Tier 1 · 22.12.2026, 23:59 Uhr');
 });
 
+test('freshness badge handles a single-digit report hour across Berlin midnight', () => {
+  const item = { sourceTier: 1, updated: '26.12.2026, 9:05 Uhr', freshnessLabel: 'Tier 1 · heute 9:05 Uhr' };
+  assert.equal(formatFreshnessLabel(item, new Date('2026-12-26T22:59:00Z')), 'Tier 1 · heute 9:05 Uhr');
+  assert.equal(formatFreshnessLabel(item, new Date('2026-12-26T23:01:00Z')), 'Tier 1 · 26.12.2026, 9:05 Uhr');
+});
+
 test('freshness badge preserves the unknown-date label without using checkedAt', () => {
   const item = {
     sourceTier: 1,
