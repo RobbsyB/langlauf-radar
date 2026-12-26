@@ -1,6 +1,6 @@
 {
   "lastUpdated": "26.12.2026, 17:11 Uhr",
-  "changesSummary": "20 Gebiete erneut geprüft; keine Statusänderung festgestellt, Prüfzeitpunkte aktualisiert.",
+  "changesSummary": "1 weiteres Gebiet geprüft; keine Statusänderung festgestellt, Prüfzeitpunkt aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -5453,8 +5453,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T16:11:44Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 17:11 Uhr"
     },
     {
       "id": "sattel-hochstuckli",
