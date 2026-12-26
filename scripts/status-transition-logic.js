@@ -10,7 +10,7 @@ const BERLIN_DATE = new Intl.DateTimeFormat('en', {
 function parseStatusTimestamp(value) {
   if (typeof value !== 'string' || !value.trim()) return null;
 
-  const germanDate = value.trim().match(/^(\d{2})\.(\d{2})\.(\d{4})(?:,\s*(\d{2}):(\d{2})\s*Uhr)?$/);
+  const germanDate = value.trim().match(/^(\d{2})\.(\d{2})\.(\d{4})(?:,\s*(\d{1,2}):(\d{2})\s*Uhr)?$/);
   if (germanDate) {
     const [, dayText, monthText, yearText, hourText = '00', minuteText = '00'] = germanDate;
     const year = Number(yearText);
