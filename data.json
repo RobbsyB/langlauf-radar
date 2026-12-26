@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "26.12.2026, 13:23 Uhr",
-  "changesSummary": "20 Gebiete geprüft; 14 Statusberichte aktualisiert, 6 bestehende Datenstände bei unzureichendem Bericht beibehalten.",
+  "lastUpdated": "26.12.2026, 14:05 Uhr",
+  "changesSummary": "20 Gebiete geprüft; 17 Statusberichte aktualisiert, 3 bestehende Datenstände bei unzureichendem Bericht beibehalten.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -972,25 +972,25 @@
     },
     {
       "id": "goeriach",
-      "availability": "partial",
+      "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 45,
       "ampel": "green",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Winkl-Loipe 4/8 km klassisch und 3/3 km skating gespurt.",
-      "updated": "24.12.2026, 08:11 Uhr",
-      "updatedDisplay": "24.12.2026, 08:11 Uhr",
-      "updatedCompact": "08:11 Uhr",
-      "freshnessLabel": "Tier 1 · 24.12.2026, 08:11 Uhr",
+      "status": "Geöffnet",
+      "details": "Winkl-Loipe: Klassisch 8/8 km, Skating 3/3 km geöffnet.",
+      "updated": "26.12.2026, 13:26 Uhr",
+      "updatedDisplay": "26.12.2026, 13:26 Uhr",
+      "updatedCompact": "26.12., 13:26",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 13:26 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
-      "sourceName": "Lungau Loipen",
+      "sourceName": "Salzburger Lungau",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:35:11Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
+      "checkedAt": "2026-12-26T13:02:00Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:02 Uhr"
     },
     {
       "id": "thomatal",
@@ -1001,18 +1001,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Schönfeld-Bundschuh 5/8 km skating; Schönfeld-Rosanin 3/5,8 km klassisch.",
-      "updated": "24.12.2026, 08:11 Uhr",
-      "updatedDisplay": "24.12.2026, 08:11 Uhr",
-      "updatedCompact": "08:11 Uhr",
-      "freshnessLabel": "Tier 1 · 24.12.2026, 08:11 Uhr",
+      "details": "Schönfeld-Bundschuh und Schönfeld-Rosanin geöffnet; ausgewiesene präparierte Abschnitte 5/8 km Skating sowie 3/5,8 km.",
+      "updated": "26.12.2026, 13:26 Uhr",
+      "updatedDisplay": "26.12.2026, 13:26 Uhr",
+      "updatedCompact": "26.12., 13:26",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 13:26 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
-      "sourceName": "Lungau Loipen",
+      "sourceName": "Salzburger Lungau",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:35:11Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
+      "checkedAt": "2026-12-26T13:02:00Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:02 Uhr"
     },
     {
       "id": "obertauern",
@@ -1067,7 +1067,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Wipptal-Livekarte: Gschnitztalloipe 9,1/30,9 km teilweise geöffnet; Sonnen- und Übungsloipe Gschnitz 2/2 km, Stauden 2,6/2,6 km, Skating Loipe Gschnitz 7,1/7,1 km und Biathlon Gschnitz 2,88/2,88 km geöffnet. Trins-Übungsloipe, Trins-Skatingloipe und Loipe Vals geschlossen.",
+      "details": "Gschnitztalloipe 9,6 von 30,9 km teilweise geöffnet; Trins-Übungsloipe, Trins-Skatingloipe und Loipe Vals geschlossen; Sonnen- und Übungsloipe Gschnitz, Stauden, Biathlon und Bergeralm-Nösslachhütte geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1075,10 +1075,10 @@
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Wipptal Loipenkarte",
-      "sourceUrl": "https://maps.wipptal.at/v2/de/gdi_winter/2d/-1/category/10/47.10434473059122/11.44814935173332/18367/-1/false/-1/-1/-1/eyIxODM2NyI6eyJzdWJDYXQiOnsiaW5kZXhWYWx1ZSI6MTgzNjh9fSwiY2F0RmlsdGVyIjp0cnVlfQ==/",
+      "sourceUrl": "https://maps.wipptal.at/v2/de/gdi_winter/2d/-1/category/10/47.10434473059122/11.44814935173332/18367/-1/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-22T16:02:26Z",
-      "checkedAtDisplay": "Geprüft: 22.12.2026, 17:02 Uhr"
+      "checkedAt": "2026-12-26T13:02:00Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:02 Uhr"
     },
     {
       "id": "wechsel-panoramaloipe",
@@ -1099,8 +1099,8 @@
       "sourceName": "Wechsel Panoramaloipe",
       "sourceUrl": "https://www.loipeninfo.at/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:35:00Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:35 Uhr"
+      "checkedAt": "2026-12-26T13:02:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 14:02 Uhr"
     },
     {
       "id": "engadin-st-moritz",
@@ -1526,21 +1526,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 70,
-      "ampel": "unknown",
+      "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Klassisch: 4,2 von 26,0 km gut-fahrbar; Skating: 5,3 von 24,0 km gut-fahrbar.",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
+      "details": "Klassisch: 4,2 von 26,0 km fahrbar-gut; Skating: 5,3 von 24,0 km gut-fahrbar.",
+      "updated": "26.12.2026, 07:40 Uhr",
+      "updatedDisplay": "26.12.2026, 07:40 Uhr",
+      "updatedCompact": "26.12, 07:40",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 07:40 Uhr",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T12:30:28Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 13:30 Uhr"
     },
     {
       "id": "melchsee-frutt",
@@ -1548,21 +1548,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 71,
-      "ampel": "unknown",
+      "ampel": "green",
       "sourceTier": 1,
-      "status": "Geöffnet",
-      "details": "Klassisch: 15,0 von 15,0 km gut; Skating: 15,0 von 15,0 km gut.",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
+      "status": "Loipen geöffnet",
+      "details": "Klassisch und Skating: jeweils 15,0 von 15,0 km geöffnet.",
+      "updated": "26.12.2026, 06:10 Uhr",
+      "updatedDisplay": "26.12.2026, 06:10 Uhr",
+      "updatedCompact": "26.12, 06:10",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 06:10 Uhr",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T12:30:28Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 13:30 Uhr"
     },
     {
       "id": "hasliberg",
@@ -1649,8 +1649,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T12:56:10Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 13:56 Uhr"
     },
     {
       "id": "les-diablerets",
@@ -1727,7 +1727,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Klassisch: geschlossen; Skating: 24,6 von 51,2 km fahrbar.",
+      "details": "Klassisch: 27,1 von 51,2 km ausgewiesen, jedoch geschlossen; Skating: 27,1 von 51,2 km fahrbar.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1737,8 +1737,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T12:56:10Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 13:56 Uhr"
     },
     {
       "id": "berguen-bravuogn",
@@ -1803,8 +1803,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T12:56:10Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 13:56 Uhr"
     },
     {
       "id": "disentis",
@@ -1859,7 +1859,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Klassisch: 17,0 von 48,5 km gut-fahrbar; Skating: 17,0 von 48,5 km gut-fahrbar.",
+      "details": "Klassisch: 17,0 von 48,5 km fahrbar; Skating: 17,0 von 48,5 km fahrbar.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1869,8 +1869,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T12:56:10Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 13:56 Uhr"
     },
     {
       "id": "elm",
@@ -2189,7 +2189,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Talloipe Ratschingstal 8 km und Höhenloipe Platschjoch 4 km geöffnet; Rundloipe Ridnautal wird dem separaten Gebiet Ridnauntal zugeordnet.",
+      "details": "Talloipe Ratschingstal 8 km und Höhenloipe Platschjoch 4 km geöffnet; Rundloipe Ridnautal separat zugeordnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2199,8 +2199,8 @@
       "sourceName": "Ratschings",
       "sourceUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:08:31Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:08 Uhr"
+      "checkedAt": "2026-12-26T13:02:00Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:02 Uhr"
     },
     {
       "id": "alta-badia-armentarola",
@@ -2221,8 +2221,8 @@
       "sourceName": "Alta Badia",
       "sourceUrl": "https://www.altabadia.org/it/piste-da-fondo/centro-fondo-alta-badia",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:19:10Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:19 Uhr"
+      "checkedAt": "2026-12-26T13:02:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 14:02 Uhr"
     },
     {
       "id": "groeden-wolkenstein",
@@ -2243,8 +2243,8 @@
       "sourceName": "Val Gardena",
       "sourceUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:14:55Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:14 Uhr"
+      "checkedAt": "2026-12-26T13:02:00Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:02 Uhr"
     },
     {
       "id": "plaetzwiese-prags",
@@ -2287,8 +2287,8 @@
       "sourceName": "San Martino",
       "sourceUrl": "https://www.sanmartino.com/it/cosa-fare/skiarea/sci-nordico",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:15:56Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:15 Uhr"
+      "checkedAt": "2026-12-26T13:02:00Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:02 Uhr"
     },
     {
       "id": "livigno",
@@ -2331,8 +2331,8 @@
       "sourceName": "Bormio",
       "sourceUrl": "https://www.bormio.eu/it/cosa-fare/ski/sci-fondo",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:10:22Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:10 Uhr"
+      "checkedAt": "2026-12-26T13:02:00Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:02 Uhr"
     },
     {
       "id": "cogne",
@@ -2343,7 +2343,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Cogne 1,5 km, Lillaz 3,5 km und Valnontey 5 km geöffnet; weitere Cogne-, Lillaz- und Epinel-Routen sowie 40-km-Pista Marcia Gran Paradiso geschlossen.",
+      "details": "Cogne 1,5 km geöffnet; weitere Cogne-, Lillaz- und Epinel-Routen sowie die 40-km-Pista Marcia Gran Paradiso nicht geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2353,8 +2353,8 @@
       "sourceName": "Cogne",
       "sourceUrl": "https://www.visitcogne.it/outdoor/sci-nordico-nella-valle-di-cogne/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:11:07Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:11 Uhr"
+      "checkedAt": "2026-12-26T13:02:00Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:02 Uhr"
     },
     {
       "id": "sappada",
@@ -2375,8 +2375,8 @@
       "sourceName": "Sappada",
       "sourceUrl": "https://www.sappadadolomiti.com/attivita/sci-nordico/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:11:07Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:11 Uhr"
+      "checkedAt": "2026-12-26T13:02:00Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 14:02 Uhr"
     },
     {
       "id": "arena-paruzzi-tarvisio",
@@ -2387,18 +2387,18 @@
       "ampel": "orange",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Info Arena Paruzzi (Tarvisio): 2,5 von 10 km präpariert.",
+      "details": "Arena Paruzzi: 2,5 von 10 km präpariert, Berichtstand 23.12.2026.",
       "updated": "23.12.2026",
       "updatedDisplay": "23.12.2026",
-      "updatedCompact": "23.12.",
+      "updatedCompact": "23.12.2026",
       "freshnessLabel": "Tier 1 · 23.12.2026",
       "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "Turismo FVG Infoneve",
       "sourceUrl": "https://www.turismofvg.it/montagna/infoneve?hub=tarvisio&day=today&type=2",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:13:45Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:13 Uhr"
+      "checkedAt": "2026-12-26T13:02:00Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:02 Uhr"
     },
     {
       "id": "beskydy",
@@ -3793,18 +3793,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Murtalloipe-Abschnitt St. Margarethen–Unternberg–Neggerndorf 6,5 km geschlossen.",
-      "updated": "24.12.2026, 08:11 Uhr",
-      "updatedDisplay": "24.12.2026, 08:11 Uhr",
-      "updatedCompact": "08:11 Uhr",
-      "freshnessLabel": "Tier 1 · 24.12.2026, 08:11 Uhr",
+      "details": "Murtalloipe (St. Margarethen–Unternberg–Neggerndorf), 6,5 km: geschlossen.",
+      "updated": "26.12.2026, 13:26 Uhr",
+      "updatedDisplay": "26.12.2026, 13:26 Uhr",
+      "updatedCompact": "26.12., 13:26",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 13:26 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
-      "sourceName": "Lungau Loipen",
+      "sourceName": "Salzburger Lungau",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:35:11Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 09:35 Uhr"
+      "checkedAt": "2026-12-26T13:02:00Z",
+      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:02 Uhr"
     },
     {
       "id": "unternberg",
@@ -4035,18 +4035,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Klassisch und Skating geschlossen; 0,0/8,3 km offen.",
-      "updated": "22.12.2026, 09:54 Uhr",
-      "updatedDisplay": "Update: 22.12.2026, 09:54 Uhr",
-      "updatedCompact": "09:54",
-      "freshnessLabel": "Aktuell",
+      "details": "Klassisch und Skating ausdrücklich geschlossen; jeweils 0,0 von 8,3 km geöffnet.",
+      "updated": "26.12.2026, 09:26 Uhr",
+      "updatedDisplay": "26.12.2026, 09:26 Uhr",
+      "updatedCompact": "26.12, 09:26",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 09:26 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:50:47Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:50 Uhr"
+      "checkedAt": "2026-12-26T12:30:28Z",
+      "checkedAtDisplay": "Geprüft 26.12.2026, 13:30 Uhr"
     },
     {
       "id": "nendaz",

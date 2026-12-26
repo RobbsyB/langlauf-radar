@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "29758e8dd542e8eeac29338c",
+      "resortId": "goeriach",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-26T13:05:12.045Z",
+      "detectedAtDisplay": "26.12.2026, 14:05 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Salzburger Lungau",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
       "id": "e67c87152cf4881bdafa0fc4",
       "resortId": "finsterau",
       "changeType": "status-changed",
@@ -855,82 +874,6 @@
       },
       "sourceName": "Bregenzerwald Loipen",
       "sourceUrl": "https://www.bregenzerwald.at/berichte/loipenbericht/",
-      "sourceTier": 1
-    },
-    {
-      "id": "ed252dc1476a103b00d2b550",
-      "resortId": "schoensee",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T12:51:41.000Z",
-      "detectedAtDisplay": "23.12.2026, 13:51 Uhr",
-      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
-      "previous": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "WSV Schönsee",
-      "sourceUrl": "https://wsvschoensee.de/nordic-sport-zentrum/",
-      "sourceTier": 1
-    },
-    {
-      "id": "92ff2dc73640b8a3bcf2fbef",
-      "resortId": "zeleznaruda",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T12:51:41.000Z",
-      "detectedAtDisplay": "23.12.2026, 13:51 Uhr",
-      "summary": "Status geändert: Geöffnet / gespurt → Teilweise geöffnet / gespurt.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet / gespurt"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet / gespurt"
-      },
-      "sourceName": "Bílé Stopy",
-      "sourceUrl": "https://bilestopy.com",
-      "sourceTier": 1
-    },
-    {
-      "id": "055eab83f51615766a95c482",
-      "resortId": "bad-hindelang",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T12:51:41.000Z",
-      "detectedAtDisplay": "23.12.2026, 13:51 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Bad Hindelang",
-      "sourceUrl": "https://www.badhindelang.de/bergbericht-winter/liste",
-      "sourceTier": 1
-    },
-    {
-      "id": "93d6f5e119dee97beaef0042",
-      "resortId": "isnyer-skistadion",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T12:51:41.000Z",
-      "detectedAtDisplay": "23.12.2026, 13:51 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet / gespurt → Geschlossen.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet / gespurt"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Isny Loipenbericht",
-      "sourceUrl": "https://www.isny.de/freizeit-urlaub/wintersport/schneehoehen-loipenbericht.html",
       "sourceTier": 1
     }
   ]
