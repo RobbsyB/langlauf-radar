@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "e07eb137f373e7121b2ac8fc",
+      "resortId": "prebersee-hohenloipe",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-26T11:52:02.777Z",
+      "detectedAtDisplay": "26.12.2026, 12:52 Uhr",
+      "summary": "Status geändert: Geschlossen → Geöffnet / gespurt.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet / gespurt"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
       "id": "2c39b4cd3ab9d28c33678a5c",
       "resortId": "villard-de-lans-correncon",
       "changeType": "status-changed",
