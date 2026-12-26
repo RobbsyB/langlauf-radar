@@ -72,6 +72,11 @@ test('allows an old-season status to be cleared and allows normal status changes
   ), []);
 });
 
+test('allows an old-season single-digit-hour report to be cleared', () => {
+  const previous = snapshot(item('old', 'closed', { updated: '26.12.2026, 9:05 Uhr' }));
+  assert.deepEqual(validateStatusTransitions(previous, snapshot(item('old', 'unknown')), new Date('2027-08-01T10:00:00Z')), []);
+});
+
 test('fails closed when a known status has no trustworthy date', () => {
   const previous = snapshot(item('missing-evidence', 'closed'));
   const current = snapshot(item('missing-evidence', 'unknown'));
