@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "e67c87152cf4881bdafa0fc4",
+      "resortId": "finsterau",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-26T11:58:06.865Z",
+      "detectedAtDisplay": "26.12.2026, 12:58 Uhr",
+      "summary": "Status geändert: Geöffnet / gespurt → Teilweise geöffnet / gespurt.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "sourceName": "TourInfra",
+      "sourceUrl": "https://module.tourinfra.com/nationalpark_ferienregion/loipen_uebersicht.php",
+      "sourceTier": 2
+    },
+    {
       "id": "e07eb137f373e7121b2ac8fc",
       "resortId": "prebersee-hohenloipe",
       "changeType": "status-changed",
@@ -931,25 +950,6 @@
       },
       "sourceName": "Loipenbericht",
       "sourceUrl": "https://www.vercors-experience.com/damage-ouverture-pistes-nordiques-allieres-val-de-lans.html",
-      "sourceTier": 1
-    },
-    {
-      "id": "48de767b51deb848efc3621b",
-      "resortId": "elm",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-23T11:54:51.000Z",
-      "detectedAtDisplay": "23.12.2026, 12:54 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Schweiz Tourismus",
-      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/elm/",
       "sourceTier": 1
     }
   ]
