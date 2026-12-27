@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "27.12.2026, 12:34 Uhr",
+  "lastUpdated": "27.12.2026, 12:40 Uhr",
   "changesSummary": "20 Gebiete geprüft; aktuelle Loipenberichte und Prüfzeitpunkte aktualisiert.",
   "loipen": [
     {
@@ -1397,18 +1397,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Bericht: Combe des Amburnex–Le Marchairuz 17/69 km offen. La Jaune, La Verte, La Rouge und La Noire offen; mehrere andere Sektoren geschlossen.",
-      "updated": "26.12.2026, 08:00 Uhr",
-      "updatedDisplay": "26.12.2026, 08:00 Uhr",
-      "updatedCompact": "26.12, 08:00",
-      "freshnessLabel": "Tier 1 · 26.12.2026, 08:00 Uhr",
+      "details": "Combe des Amburnex–Le Marchairuz 17/69 km offen; La Jaune, La Verte und Fond de la combe offen; La Rouge und La Noire geschlossen.",
+      "updated": "27.12.2026, 08:03 Uhr",
+      "updatedDisplay": "27.12.2026, 08:03 Uhr",
+      "updatedCompact": "27.12., 08:03",
+      "freshnessLabel": "Tier 1 · 27.12.2026, 08:03 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Vallée de Joux",
       "sourceUrl": "https://www.myvalleedejoux.ch/info-neige-et-etat-des-pistes/#Bloc-ski-de-fond",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:45:17Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:45 Uhr"
+      "checkedAt": "2026-12-27T11:38:43Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:38 Uhr"
     },
     {
       "id": "espace-nordique-col-des-mosses",
@@ -1485,18 +1485,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Stand 26.12.2026: Trun–Surrein 4 km, Runda Plaun Surrein 3,5 km und Disentis/Fontanivas 1 km offen. Trun Nachtloipe 1,4 km, Cumpadials–Disentis/Raveras 7 km und Nordic Segnas 5 km geschlossen.",
-      "updated": "26.12.2026",
-      "updatedDisplay": "26.12.2026",
-      "updatedCompact": "26.12",
-      "freshnessLabel": "Tier 1 · 26.12.2026",
+      "details": "Trun–Surrein 4 km, Runda Plaun Surrein 3,5 km und Disentis/Fontanivas 1 km offen; Trun Nachtloipe, Cumpadials–Disentis und Nordic Segnas geschlossen.",
+      "updated": "27.12.2026",
+      "updatedDisplay": "27.12.2026",
+      "updatedCompact": "27.12.",
+      "freshnessLabel": "Tier 1 · 27.12.2026",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Nordic Surselva",
       "sourceUrl": "https://www.nordic-surselva.ch",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:45:17Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:45 Uhr"
+      "checkedAt": "2026-12-27T11:38:43Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:38 Uhr"
     },
     {
       "id": "loipe-gadmen",
@@ -2122,19 +2122,19 @@
       "displayOrder": 97,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Geöffnet / gespurt",
-      "details": "Die 2-, 3- und 4-km-Runden im Biathlonzentrum sind geöffnet.",
+      "status": "Geöffnet",
+      "details": "Martell Biathlonzentrum: 2-, 3- und 4-km-Runden geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "nordic³ Loipenbericht",
+      "sourceName": "nordic³",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:33:56Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:33 Uhr"
+      "checkedAt": "2026-12-27T11:35:00Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:35 Uhr"
     },
     {
       "id": "schlinig",
@@ -2144,19 +2144,19 @@
       "displayOrder": 98,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Geöffnet / gespurt",
-      "details": "Monterodes, Almloipe, Nordisches Skizentrum, Fölla, Rasass und Sesvenna sind geöffnet und präpariert.",
+      "status": "Geöffnet",
+      "details": "Schlinig: Monterodes, Almloipe, Nordisches Skizentrum, Fölla, Rasass und Sesvenna geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "nordic³ Loipenbericht",
+      "sourceName": "nordic³",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:33:56Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:33 Uhr"
+      "checkedAt": "2026-12-27T11:35:00Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:35 Uhr"
     },
     {
       "id": "langtaufers",
@@ -2166,19 +2166,19 @@
       "displayOrder": 99,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Geöffnet / gespurt",
-      "details": "Weisskugel Loipe, Höhenloipe, La Venosta Loipe und Karlin Loipe sind geöffnet und präpariert.",
+      "status": "Geöffnet",
+      "details": "Langtaufers: Weisskugel, Höhenloipe, La Venosta und Karlin geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "nordic³ Loipenbericht",
+      "sourceName": "nordic³",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:33:56Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:33 Uhr"
+      "checkedAt": "2026-12-27T11:35:00Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:35 Uhr"
     },
     {
       "id": "tauferer-ahrntal",
@@ -2507,8 +2507,8 @@
       "sourceName": "Jizerská o.p.s.",
       "sourceUrl": "https://www.jizerskaops.cz/zimni-info/aktualni-uprava-stop/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:26:41Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:26 Uhr"
+      "checkedAt": "2026-12-27T11:38:00Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:38 Uhr"
     },
     {
       "id": "jesenicka-magistrala",
@@ -3087,22 +3087,22 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 141,
-      "ampel": "orange",
+      "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "updated": "23.12.2026",
-      "updatedDisplay": "Update: 23.12.2026",
-      "updatedCompact": "23.12.",
-      "freshnessLabel": "Tier 1 · 23.12.2026",
-      "freshnessClass": "freshness-older",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Tot Nòrdic Neu",
       "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:12:43Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:12 Uhr",
+      "checkedAt": "2026-12-27T11:38:00Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:38 Uhr",
       "availability": "open",
-      "details": "Lles: Oberts, 17 km circuits d’esquí amb traça. Bulletinzeitraum 23.–27. Dezember 2026."
+      "details": "17 km Loipen mit klassischer Spur geöffnet."
     },
     {
       "id": "aransa",
@@ -3121,8 +3121,8 @@
       "sourceName": "Tot Nòrdic Neu",
       "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:12:43Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:12 Uhr",
+      "checkedAt": "2026-12-27T11:38:00Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:38 Uhr",
       "availability": "open",
       "details": "Aransa: Oberts la totalitat de circuits de nòrdic per patinador sense traça. Bulletinzeitraum 23.–27. Dezember 2026."
     },
@@ -3131,66 +3131,66 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 143,
-      "ampel": "orange",
+      "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "updated": "23.12.2026",
-      "updatedDisplay": "Update: 23.12.2026",
-      "updatedCompact": "23.12.",
-      "freshnessLabel": "Tier 1 · 23.12.2026",
-      "freshnessClass": "freshness-older",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Tot Nòrdic Neu",
       "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:12:43Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:12 Uhr",
+      "checkedAt": "2026-12-27T11:38:00Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:38 Uhr",
       "availability": "open",
-      "details": "Sant Joan: Oberts, 15 km circuits d’esquí amb traça. Bulletinzeitraum 23.–27. Dezember 2026."
+      "details": "15 km Loipen mit klassischer Spur geöffnet."
     },
     {
       "id": "tuixent-la-vansa",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 144,
-      "ampel": "orange",
+      "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "updated": "23.12.2026",
-      "updatedDisplay": "Update: 23.12.2026",
-      "updatedCompact": "23.12.",
-      "freshnessLabel": "Tier 1 · 23.12.2026",
-      "freshnessClass": "freshness-older",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Tot Nòrdic Neu",
       "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:12:43Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:12 Uhr",
+      "checkedAt": "2026-12-27T11:38:00Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:38 Uhr",
       "availability": "open",
-      "details": "Tuixent-La Vansa: Totalitat de circuits d’esquí amb traça oberts. Bulletinzeitraum 23.–27. Dezember 2026."
+      "details": "Alle Skistrecken mit klassischer Spur geöffnet."
     },
     {
       "id": "tavascan",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 145,
-      "ampel": "orange",
+      "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "updated": "23.12.2026",
-      "updatedDisplay": "Update: 23.12.2026",
-      "updatedCompact": "23.12.",
-      "freshnessLabel": "Tier 1 · 23.12.2026",
-      "freshnessClass": "freshness-older",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Tot Nòrdic Neu",
       "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:12:43Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:12 Uhr",
+      "checkedAt": "2026-12-27T11:38:00Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:38 Uhr",
       "availability": "open",
-      "details": "Tavascan: Circuits d’esquí i itineraris de raquetes oberts. Bulletinzeitraum 23.–27. Dezember 2026."
+      "details": "Skistrecken geöffnet."
     },
     {
       "id": "llanos-del-hospital",
@@ -3607,8 +3607,8 @@
       "sourceName": "Lenggries",
       "sourceUrl": "https://www.lenggries.de/aktiv/winter/langlauf-skaten",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:49:10Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:49 Uhr"
+      "checkedAt": "2026-12-27T11:36:42Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:36 Uhr"
     },
     {
       "id": "isnyer-skistadion",
@@ -3861,18 +3861,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Bericht vom 26.12.2026: kein Schnee in Einsiedeln; alle Loipen geschlossen. Klassisch und skating sind für sämtliche gelisteten Strecken als geschlossen markiert.",
-      "updated": "26.12.2026",
-      "updatedDisplay": "26.12.2026",
-      "updatedCompact": "26.12",
-      "freshnessLabel": "Tier 1 · 26.12.2026",
+      "details": "Kein Schnee in Einsiedeln; alle Loipen geschlossen, klassisch und skating.",
+      "updated": "27.12.2026",
+      "updatedDisplay": "27.12.2026",
+      "updatedCompact": "27.12.",
+      "freshnessLabel": "Tier 1 · 27.12.2026",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schwedentritt",
       "sourceUrl": "https://www.schwedentritt.ch",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:45:17Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:45 Uhr"
+      "checkedAt": "2026-12-27T11:37:36Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:37 Uhr"
     },
     {
       "id": "studen-ybrig",
@@ -4377,8 +4377,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T10:35:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 11:35 Uhr"
+      "checkedAt": "2026-12-27T11:35:58Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:35 Uhr"
     },
     {
       "id": "neumarkt",
@@ -4443,8 +4443,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T10:39:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 11:39 Uhr"
+      "checkedAt": "2026-12-27T11:35:58Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:35 Uhr"
     },
     {
       "id": "torfhaus_oderbrueck",
@@ -4617,8 +4617,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:45:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
+      "checkedAt": "2026-12-27T11:37:00Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:37 Uhr"
     },
     {
       "id": "hoher-meissner",
@@ -4639,8 +4639,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T15:17:40Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
+      "checkedAt": "2026-12-27T11:37:00Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:37 Uhr"
     },
     {
       "id": "heubergloipen",
@@ -4837,8 +4837,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T15:59:45Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 16:59 Uhr"
+      "checkedAt": "2026-12-27T11:36:00Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:36 Uhr"
     },
     {
       "id": "fuessen_schwangau",
@@ -5627,8 +5627,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:12:43Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:12 Uhr"
+      "checkedAt": "2026-12-27T11:38:00Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:38 Uhr"
     },
     {
       "id": "viros-vallferrera",
@@ -5649,8 +5649,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:12:43Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:12 Uhr"
+      "checkedAt": "2026-12-27T11:38:00Z",
+      "checkedAtDisplay": "Geprüft 27.12.2026, 12:38 Uhr"
     },
     {
       "id": "larra-belagua",
