@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "963d46ddd7224e7cbfd3e685",
+      "resortId": "weisspriach",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-28T09:11:35.695Z",
+      "detectedAtDisplay": "28.12.2026, 10:11 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
       "id": "ba7c3d648edaaa7aa487df9d",
       "resortId": "rotbuehl",
       "changeType": "status-changed",
@@ -419,25 +438,6 @@
       "sourceName": "Ahrntal",
       "sourceUrl": "https://www.ahrntal.com/de/urlaub/winterurlaub-im-ahrntal/langlaufen.html",
       "sourceTier": 1
-    },
-    {
-      "id": "d57ce6c25d42ef5a9a5464ad",
-      "resortId": "finsterau",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-25T09:05:10.472Z",
-      "detectedAtDisplay": "25.12.2026, 10:05 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet / gespurt → Geöffnet / gespurt.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet / gespurt"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet / gespurt"
-      },
-      "sourceName": "TourInfra",
-      "sourceUrl": "https://module.tourinfra.com/nationalpark_ferienregion/loipen_uebersicht.php",
-      "sourceTier": 2
     }
   ]
 }
