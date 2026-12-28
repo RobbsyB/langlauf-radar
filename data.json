@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "28.12.2026, 12:01 Uhr",
-  "changesSummary": "20 Loipengebiete anhand aktueller Quellen geprüft; verifizierte Streckenstatus aktualisiert.",
+  "lastUpdated": "28.12.2026, 12:58 Uhr",
+  "changesSummary": "20 Schweizer Loipengebiete anhand des gerenderten Schweiz-Tourismus-Berichts geprüft; 11 Live-Statusmeldungen übernommen.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -1482,21 +1482,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 68,
-      "ampel": "green",
+      "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Klassisch: 10,0 von 16,0 km gut; Skating: 15,0 von 20,0 km offen.",
-      "updated": "26.12.2026, 08:00 Uhr",
-      "updatedDisplay": "26.12.2026, 08:00 Uhr",
-      "updatedCompact": "26.12., 08:00",
-      "freshnessLabel": "Tier 1 · 26.12.2026, 08:00 Uhr",
-      "freshnessClass": "freshness-current",
+      "details": "Klassisch: 5,0 von 16,0 km gut; Skating: 18,0 von 20,0 km gut.",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/BernRegion/Gadmen-275",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:12:09Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "les-paccots",
@@ -1539,8 +1539,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:11:06Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "langis",
@@ -1548,21 +1548,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 71,
-      "ampel": "green",
+      "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Klassisch: 4,2 von 26,0 km fahrbar-gut; Skating: 5,3 von 24,0 km gut-fahrbar.",
-      "updated": "26.12.2026, 07:40 Uhr",
-      "updatedDisplay": "26.12.2026, 07:40 Uhr",
-      "updatedCompact": "26.12, 07:40",
-      "freshnessLabel": "Tier 1 · 26.12.2026, 07:40 Uhr",
-      "freshnessClass": "freshness-current",
+      "details": "Klassisch: 2,2 von 26,0 km fahrbar-gut; Skating: 5,3 von 24,0 km gut-fahrbar.",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T12:30:28Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 13:30 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "melchsee-frutt",
@@ -1570,21 +1570,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 72,
-      "ampel": "green",
+      "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Loipen geöffnet",
-      "details": "Klassisch und Skating: jeweils 15,0 von 15,0 km geöffnet.",
-      "updated": "26.12.2026, 06:10 Uhr",
-      "updatedDisplay": "26.12.2026, 06:10 Uhr",
-      "updatedCompact": "26.12, 06:10",
-      "freshnessLabel": "Tier 1 · 26.12.2026, 06:10 Uhr",
-      "freshnessClass": "freshness-current",
+      "status": "Geöffnet",
+      "details": "Klassisch und Skating: jeweils 15,0 von 15,0 km gut.",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T12:30:28Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 13:30 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "hasliberg",
@@ -1617,7 +1617,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Klassisch: 3,1 von 11,0 km gut-fahrbar; Skating: 3,1 von 11,0 km gut.",
+      "details": "Klassisch und Skating: jeweils 3,1 von 11,0 km gut.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1627,19 +1627,19 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:12:09Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "grindelwald",
-      "availability": "open",
+      "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 75,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Geöffnet",
-      "details": "9 km klassisch und 10 km skating vollständig geöffnet; Zustand gut.",
+      "status": "Teilweise geöffnet",
+      "details": "Klassisch: 1,0 von 9,0 km gut; Skating: 1,0 von 10,0 km gut.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1649,8 +1649,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:12:09Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "laax",
@@ -1724,21 +1724,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 79,
-      "ampel": "green",
+      "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Klassisch: 4,5 von 4,5 km gut; Skating: 4,5 von 4,5 km gut; Grotzenbüel- und Ortstockloipe Hüttenberg offen.",
-      "updated": "26.12.2026, 04:30 Uhr",
-      "updatedDisplay": "26.12.2026, 04:30 Uhr",
-      "updatedCompact": "26.12., 04:30",
-      "freshnessLabel": "Tier 1 · 26.12.2026, 04:30 Uhr",
-      "freshnessClass": "freshness-current",
+      "details": "Klassisch und Skating: jeweils 4,5 von 4,5 km gut.",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:30:23Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:30 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "scuol",
@@ -1768,21 +1768,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 81,
-      "ampel": "green",
+      "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Skating: 4,5 von 21,0 km gut-fahrbar; klassisch 0 von 21,0 km geschlossen. Betreiberhinweis: Loipen in Bergün fürs Skating offen, Filisur geschlossen.",
-      "updated": "26.12.2026, 07:57 Uhr",
-      "updatedDisplay": "26.12.2026, 07:57 Uhr",
-      "updatedCompact": "26.12., 07:57",
-      "freshnessLabel": "Tier 1 · 26.12.2026, 07:57 Uhr",
-      "freshnessClass": "freshness-current",
+      "details": "Klassisch: 0 von 21,0 km, geschlossen; Skating: 4,5 von 21,0 km gut-fahrbar.",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:05:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 15:05 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "engelberg",
@@ -1834,21 +1834,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 84,
-      "ampel": "green",
+      "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Klassisch: 9,0 von 27,5 km gut; Skating: 9,0 von 32,5 km gut. Die einzelnen Routen enthalten offene und geschlossene Abschnitte.",
-      "updated": "26.12.2026, 10:22 Uhr",
-      "updatedDisplay": "26.12.2026, 10:22 Uhr",
-      "updatedCompact": "26.12., 10:22",
-      "freshnessLabel": "Tier 1 · 26.12.2026, 10:22 Uhr",
-      "freshnessClass": "freshness-current",
+      "details": "Klassisch: 9,0 von 27,5 km gut; Skating: 9,0 von 32,5 km gut.",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:05:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 15:05 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "savognin",
@@ -1856,21 +1856,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 85,
-      "ampel": "green",
+      "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Klassisch: 10,8 von 52,5 km gut; Skating: 10,8 von 52,5 km, keine Meldung. Die Detailrouten zeigen offene Teilstrecken und mehrere geschlossene Loipen.",
-      "updated": "26.12.2026, 10:20 Uhr",
-      "updatedDisplay": "26.12.2026, 10:20 Uhr",
-      "updatedCompact": "26.12., 10:20",
-      "freshnessLabel": "Tier 1 · 26.12.2026, 10:20 Uhr",
-      "freshnessClass": "freshness-current",
+      "details": "Klassisch: 10,8 von 52,5 km gut. Skating: 10,8 von 52,5 km, aber ohne Zustandsmeldung.",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:05:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 15:05 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "vue-des-alpes-tete-de-ran",
@@ -1881,7 +1881,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Klassisch: 17,0 von 48,5 km fahrbar; Skating: 17,0 von 48,5 km fahrbar.",
+      "details": "Klassisch und Skating: jeweils 15,0 von 48,5 km fahrbar.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1891,8 +1891,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T12:56:10Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 13:56 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "elm",
@@ -1966,21 +1966,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 90,
-      "ampel": "green",
+      "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Klassisch: 8,0 von 21,0 km gut; Skating: 8,0 von 21,0 km gut.",
-      "updated": "26.12.2026, 13:42 Uhr",
-      "updatedDisplay": "Update: 26.12.2026, 13:42 Uhr",
-      "updatedCompact": "13:42",
-      "freshnessLabel": "Tier 1 · 26.12.2026, 13:42 Uhr",
-      "freshnessClass": "freshness-current",
+      "details": "Klassisch und Skating: jeweils 8,0 von 21,0 km gut.",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:45:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "nordic-arena-toblach",
@@ -3937,8 +3937,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:11:06Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "wildhaus",
@@ -4003,8 +4003,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:11:06Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "leysin",
@@ -4025,8 +4025,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:11:06Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "champery",
@@ -4047,8 +4047,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:11:06Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "rigi",
@@ -4069,8 +4069,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T12:30:28Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 13:30 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "nendaz",
@@ -4113,8 +4113,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:30:23Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 14:30 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "les-pres-dorvin",
@@ -4179,8 +4179,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:05:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 15:05 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "buttes-la-robella",
@@ -4223,8 +4223,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:45:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
+      "checkedAt": "2026-12-28T11:56:01Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
     },
     {
       "id": "saint-maurice-sur-moselle",
