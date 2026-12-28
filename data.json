@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "28.12.2026, 13:20 Uhr",
-  "changesSummary": "20 Gebiete geprüft; fünf aktuelle Berichte eingetragen bzw. bestätigt.",
+  "lastUpdated": "28.12.2026, 13:39 Uhr",
+  "changesSummary": "20 Gebiete geprüft; vier verifizierte Loipenstatus aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -385,18 +385,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Loipengebiet: 1 von 11 Loipen offen; Kunstschneeloipe Ettaler Mühle klassisch und skating 1,2/1,2 km gespurt.",
-      "updated": "25.12.2026, 22:41 Uhr",
-      "updatedDisplay": "25.12.2026, 22:41 Uhr",
-      "updatedCompact": "25.12., 22:41",
-      "freshnessLabel": "Tier 1 · 25.12.2026, 22:41 Uhr",
+      "details": "1 von 11 Loipen offen: Kunstschneeloipe an der Ettaler Mühle klassisch und skating 1,2/1,2 km gespurt; teilweise vereiste Stellen; zehn weitere Strecken zeigen 0 km.",
+      "updated": "26.12.2026, 22:39 Uhr",
+      "updatedDisplay": "26.12.2026, 22:39 Uhr",
+      "updatedCompact": "26.12., 22:39",
+      "freshnessLabel": "Tier 1 · 26.12.2026, 22:39 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "TourInfra Ammergau",
       "sourceUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:44:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:44 Uhr"
+      "checkedAt": "2026-12-28T12:32:25Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:32 Uhr"
     },
     {
       "id": "bad-hindelang",
@@ -417,8 +417,8 @@
       "sourceName": "Bad Hindelang",
       "sourceUrl": "https://www.badhindelang.de/bergbericht-winter/liste",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T15:59:45Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 16:59 Uhr"
+      "checkedAt": "2026-12-28T12:32:25Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:32 Uhr"
     },
     {
       "id": "olympiaregion-seefeld",
@@ -2595,8 +2595,8 @@
       "sourceName": "DigiSnow",
       "sourceUrl": "https://areches-beaufort.digisnow.app/forecast/winter/true/fr",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:26:41Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:26 Uhr"
+      "checkedAt": "2026-12-28T12:32:35Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:32 Uhr"
     },
     {
       "id": "champagny-en-vanoise",
@@ -2617,8 +2617,8 @@
       "sourceName": "France Montagnes",
       "sourceUrl": "https://www.france-montagnes.com/sit/champagny-en-vanoise-statanmsm01730009/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T12:59:30Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 13:59 Uhr"
+      "checkedAt": "2026-12-28T12:32:35Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:32 Uhr"
     },
     {
       "id": "monts-jura",
@@ -2639,8 +2639,8 @@
       "sourceName": "Monts Jura",
       "sourceUrl": "https://www.paysdegex-montsjura.com/station-monts-jura/se-preparer/bulletin-neige-ouvertures-des-pistes/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T12:59:30Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 13:59 Uhr"
+      "checkedAt": "2026-12-28T12:32:35Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:32 Uhr"
     },
     {
       "id": "montgenevre",
@@ -2661,8 +2661,8 @@
       "sourceName": "France Montagnes",
       "sourceUrl": "https://www.france-montagnes.com/sit/montgenevre-statanmsm01050018/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T12:59:30Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 13:59 Uhr"
+      "checkedAt": "2026-12-28T12:32:35Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:32 Uhr"
     },
     {
       "id": "serre-chevalier-briancon",
@@ -2683,8 +2683,8 @@
       "sourceName": "Serre Chevalier",
       "sourceUrl": "https://www.serre-chevalier.com",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T12:59:30Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 13:59 Uhr"
+      "checkedAt": "2026-12-28T12:32:35Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:32 Uhr"
     },
     {
       "id": "les-7-laux",
@@ -2695,7 +2695,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Nordique Pleynet: Voie Blanche geöffnet und präpariert. Domaine nordique de Beldina–Prapoutel: La carabistouille geöffnet und präpariert; La Beldina, Le défi de Beldina, Les écoliers, Myrtillette und Tour du Pré de l’arc geschlossen.",
+      "details": "Nordique Pleynet: Voie Blanche geöffnet und präpariert. Beldina–Prapoutel: La carabistouille geöffnet und präpariert; La Beldina, Le défi de Beldina, Les écoliers, Myrtillette und Tour du Pré de l’arc geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2705,8 +2705,8 @@
       "sourceName": "Les 7 Laux",
       "sourceUrl": "https://www.les7laux.com/hiver/ski/infos-pistes/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:26:41Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:26 Uhr"
+      "checkedAt": "2026-12-28T12:32:35Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:32 Uhr"
     },
     {
       "id": "chamrousse",
@@ -2727,8 +2727,8 @@
       "sourceName": "Chamrousse",
       "sourceUrl": "https://www.chamrousse.com/ouverture-piste-remontee-alpin-nordique.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T12:59:30Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 13:59 Uhr"
+      "checkedAt": "2026-12-28T12:32:35Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:32 Uhr"
     },
     {
       "id": "isola-2000",
@@ -2747,8 +2747,8 @@
       "sourceName": "France Montagnes",
       "sourceUrl": "https://www.france-montagnes.com/sit/isola-2000-statanmsm01060010/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:12:43Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:12 Uhr",
+      "checkedAt": "2026-12-28T12:32:35Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:32 Uhr",
       "availability": "open",
       "details": "Domaine nordique — Km de pistes : 4. Information mise à jour le 25/12/2026 par ANMSM."
     },
@@ -2769,8 +2769,8 @@
       "sourceName": "Les Saisies",
       "sourceUrl": "https://www.lessaisies.com/une-fois-sur-place/les-saisies-sous-la-neige/ski-de-fond/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:12:43Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:12 Uhr",
+      "checkedAt": "2026-12-28T12:32:35Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:32 Uhr",
       "availability": "open",
       "details": "Le domaine nordique est ouvert depuis le 11 novembre 2026; ouverture étendue depuis le 28 novembre; l’entrée du Lachat est ouverte depuis le 19 décembre."
     },
@@ -3619,7 +3619,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle 10 aufgeführten Loipen geschlossen; 0 km gespurt; Kirmesauer Runde, Seerunde, Große/Kleine Rochusrunde, Saulgruber Runde, Buchwaldrunde und Kochelfilzrunde sowie die Verbindungsloipen geschlossen.",
+      "details": "TourInfra meldet alle 10 aufgeführten Loipen als geschlossen; alle Streckenzeilen zeigen 0 km gespurt.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -3629,8 +3629,8 @@
       "sourceName": "TourInfra Ammergau",
       "sourceUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:44:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:44 Uhr"
+      "checkedAt": "2026-12-28T12:32:25Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:32 Uhr"
     },
     {
       "id": "oberammergau-unterammergau-saulgrub",
@@ -3641,7 +3641,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle 11 aufgeführten Loipen geschlossen; 0 km gespurt; Saulgruber Runde, Buchwaldrunde Altenau, Kochelfilzrunde Altenau, Scherenauer Runde und Steckenberg-Runde sowie die Verbindungs- und Oberammergauer Runden geschlossen.",
+      "details": "TourInfra meldet alle 11 aufgeführten Loipen als geschlossen; alle Streckenzeilen zeigen 0 km gespurt.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -3651,8 +3651,8 @@
       "sourceName": "TourInfra Ammergau",
       "sourceUrl": "https://module.tourinfra.com/ammergau/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:44:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:44 Uhr"
+      "checkedAt": "2026-12-28T12:32:25Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:32 Uhr"
     },
     {
       "id": "schoenau-am-koenigssee",
@@ -3959,8 +3959,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:11:06Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
+      "checkedAt": "2026-12-28T12:35:18Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:35 Uhr"
     },
     {
       "id": "schangnau-bumbach",
@@ -4245,8 +4245,8 @@
       "sourceName": "Ballons Vosges",
       "sourceUrl": "https://www.ballons-hautes-vosges.com/bulletin-neige.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T12:59:30Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 13:59 Uhr"
+      "checkedAt": "2026-12-28T12:32:35Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:32 Uhr"
     },
     {
       "id": "aussois",
@@ -4903,8 +4903,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:42:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 14:42 Uhr"
+      "checkedAt": "2026-12-28T12:32:25Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:32 Uhr"
     },
     {
       "id": "mauterndorf",
@@ -4991,8 +4991,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:45:17Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:45 Uhr"
+      "checkedAt": "2026-12-28T12:35:18Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:35 Uhr"
     },
     {
       "id": "reigoldswil-wasserfallen",
@@ -5013,8 +5013,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:11:06Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
+      "checkedAt": "2026-12-28T12:35:18Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:35 Uhr"
     },
     {
       "id": "pilatus",
@@ -5035,8 +5035,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:12:09Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-28T12:35:18Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:35 Uhr"
     },
     {
       "id": "jaun-dorf",
@@ -5057,8 +5057,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:12:09Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-28T12:35:18Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:35 Uhr"
     },
     {
       "id": "rothenthurm",
