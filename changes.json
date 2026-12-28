@@ -3,6 +3,63 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "ba7c3d648edaaa7aa487df9d",
+      "resortId": "rotbuehl",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-28T08:57:43.878Z",
+      "detectedAtDisplay": "28.12.2026, 09:57 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "SC Monte Kaolino",
+      "sourceUrl": "https://sc-montekaolino.com/loipeninformation/",
+      "sourceTier": 1
+    },
+    {
+      "id": "183ea188b967768c525edcc6",
+      "resortId": "niederthai",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-28T08:57:43.878Z",
+      "detectedAtDisplay": "28.12.2026, 09:57 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Ötztal",
+      "sourceUrl": "https://www.oetztal.com/de/live-infos/loipenstatus",
+      "sourceTier": 1
+    },
+    {
+      "id": "171551a5b7c9990e77c1f8e7",
+      "resortId": "realp-andermatt",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-28T08:57:43.878Z",
+      "detectedAtDisplay": "28.12.2026, 09:57 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Andermatt-Urserntal",
+      "sourceUrl": "https://www.andermatt-sedrun-disentis.ch/de/pages/langlaufen",
+      "sourceTier": 1
+    },
+    {
       "id": "a9d47d99c041fc18b9aa495b",
       "resortId": "lessach",
       "changeType": "status-changed",
@@ -381,538 +438,6 @@
       "sourceName": "TourInfra",
       "sourceUrl": "https://module.tourinfra.com/nationalpark_ferienregion/loipen_uebersicht.php",
       "sourceTier": 2
-    },
-    {
-      "id": "89e2589689ba8adca5a42835",
-      "resortId": "schoensee",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-25T08:53:29.356Z",
-      "detectedAtDisplay": "25.12.2026, 09:53 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geschlossen.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "WSV Schönsee",
-      "sourceUrl": "https://wsvschoensee.de/nordic-sport-zentrum/",
-      "sourceTier": 1
-    },
-    {
-      "id": "030e01c7e1259856e54f7baf",
-      "resortId": "bregenzerwald",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-25T08:46:10.223Z",
-      "detectedAtDisplay": "25.12.2026, 09:46 Uhr",
-      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Bregenzerwald Loipen",
-      "sourceUrl": "https://www.bregenzerwald.at/berichte/loipenbericht/",
-      "sourceTier": 1
-    },
-    {
-      "id": "6ca477d2af35b54ac1351a9c",
-      "resortId": "rusel",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T15:23:03.382Z",
-      "detectedAtDisplay": "24.12.2026, 16:23 Uhr",
-      "summary": "Status geändert: Geöffnet → Geschlossen.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Ski & Bike",
-      "sourceUrl": "https://skiundbike.de",
-      "sourceTier": 1
-    },
-    {
-      "id": "2d1ea07dea8779b3fc56d884",
-      "resortId": "rusel",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T14:57:26.949Z",
-      "detectedAtDisplay": "24.12.2026, 15:57 Uhr",
-      "summary": "Status geändert: Geschlossen → Geöffnet.",
-      "previous": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Ski & Bike",
-      "sourceUrl": "https://skiundbike.de",
-      "sourceTier": 1
-    },
-    {
-      "id": "129359b9e15bbb196f486e34",
-      "resortId": "schonach_schoenwald",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T14:17:44.567Z",
-      "detectedAtDisplay": "24.12.2026, 15:17 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Schwarzwald",
-      "sourceUrl": "https://www.schwarzwald-tourismus.info/erleben/winterurlaub/schneebericht",
-      "sourceTier": 1
-    },
-    {
-      "id": "e851b0bb0b5c6436cc8701f0",
-      "resortId": "rotbuehl",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T13:46:45.126Z",
-      "detectedAtDisplay": "24.12.2026, 14:46 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "SC Monte Kaolino",
-      "sourceUrl": "https://sc-montekaolino.com/loipeninformation/",
-      "sourceTier": 1
-    },
-    {
-      "id": "b19df1fc37f69e5f77619013",
-      "resortId": "kaiserwinkl",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T13:46:45.126Z",
-      "detectedAtDisplay": "24.12.2026, 14:46 Uhr",
-      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
-      "previous": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Kaiserwinkl",
-      "sourceUrl": "https://www.kaiserwinkl.com/de/langlaufen-tirol/geoeffnete-loipen.html",
-      "sourceTier": 1
-    },
-    {
-      "id": "4f3ef8d6e655107566fea805",
-      "resortId": "niederthai",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T13:46:45.126Z",
-      "detectedAtDisplay": "24.12.2026, 14:46 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Ötztal",
-      "sourceUrl": "https://www.oetztal.com/de/live-infos/loipenstatus",
-      "sourceTier": 1
-    },
-    {
-      "id": "434f55acf6f2ad2579ecbdc0",
-      "resortId": "centro-nordico-campra",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T13:46:45.126Z",
-      "detectedAtDisplay": "24.12.2026, 14:46 Uhr",
-      "summary": "Status geändert: Geschlossen → Geöffnet.",
-      "previous": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Campra Nordic",
-      "sourceUrl": "https://www.campra.ch",
-      "sourceTier": 1
-    },
-    {
-      "id": "28f5cdaebe8db0f1a843d92b",
-      "resortId": "arosa",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T13:46:45.126Z",
-      "detectedAtDisplay": "24.12.2026, 14:46 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geschlossen.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Arosa",
-      "sourceUrl": "https://arosalenzerheide.swiss/de/Arosa/Winter/Langlaufen",
-      "sourceTier": 1
-    },
-    {
-      "id": "3aa772aabc694dbc5ce3a907",
-      "resortId": "beskydy",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T13:30:10.702Z",
-      "detectedAtDisplay": "24.12.2026, 14:30 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Bílé Stopy",
-      "sourceUrl": "https://www.bilestopy.com/?lang=cs",
-      "sourceTier": 1
-    },
-    {
-      "id": "d4671870ab6e1b1f9ec926d3",
-      "resortId": "jesenicka-magistrala",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T13:30:10.702Z",
-      "detectedAtDisplay": "24.12.2026, 14:30 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Bílé Stopy",
-      "sourceUrl": "https://www.bilestopy.com/?lang=cs",
-      "sourceTier": 1
-    },
-    {
-      "id": "e9e4c70fd0cef9c1e07107cd",
-      "resortId": "les-7-laux",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T13:30:10.702Z",
-      "detectedAtDisplay": "24.12.2026, 14:30 Uhr",
-      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Les 7 Laux",
-      "sourceUrl": "https://www.les7laux.com/hiver/ski/infos-pistes/",
-      "sourceTier": 1
-    },
-    {
-      "id": "32054fdc7d534b1e0369b622",
-      "resortId": "lans-en-vercors",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T13:30:10.702Z",
-      "detectedAtDisplay": "24.12.2026, 14:30 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Nordic Pulse",
-      "sourceUrl": "https://www.vercors-experience.com/damage-ouverture-pistes-nordiques-allieres-val-de-lans.html",
-      "sourceTier": 1
-    },
-    {
-      "id": "b20ff5be0c308ec315fd2e77",
-      "resortId": "naturland-la-rabassa",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T13:30:10.702Z",
-      "detectedAtDisplay": "24.12.2026, 14:30 Uhr",
-      "summary": "Status geändert: Geschlossen → Geöffnet.",
-      "previous": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Naturland Status",
-      "sourceUrl": "https://web.naturland.ad/en/activity-status",
-      "sourceTier": 1
-    },
-    {
-      "id": "807a5d30d467b84e6a272b03",
-      "resortId": "bregenzerwald",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T12:57:49.620Z",
-      "detectedAtDisplay": "24.12.2026, 13:57 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Bregenzerwald Loipen",
-      "sourceUrl": "https://www.bregenzerwald.at/berichte/loipenbericht/",
-      "sourceTier": 1
-    },
-    {
-      "id": "b60bfe68e85b490b706b428b",
-      "resortId": "faistenau",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T12:57:49.620Z",
-      "detectedAtDisplay": "24.12.2026, 13:57 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geschlossen.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Faistenau",
-      "sourceUrl": "https://www.langlaufdorf.at/news.html",
-      "sourceTier": 1
-    },
-    {
-      "id": "71d27e617038d97c14c1c997",
-      "resortId": "st-cergue",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T12:43:46.308Z",
-      "detectedAtDisplay": "24.12.2026, 13:43 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Teilweise geöffnet.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Schweiz Tourismus",
-      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
-      "sourceTier": 1
-    },
-    {
-      "id": "a4139fd55aa0d1926b55643e",
-      "resortId": "melchsee-frutt",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T12:43:46.308Z",
-      "detectedAtDisplay": "24.12.2026, 13:43 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Schweiz Tourismus",
-      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
-      "sourceTier": 1
-    },
-    {
-      "id": "e3da2d7e8de25133463e9f1a",
-      "resortId": "aussois",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T12:28:28.667Z",
-      "detectedAtDisplay": "24.12.2026, 13:28 Uhr",
-      "summary": "Status geändert: Loipen geöffnet → Geschlossen.",
-      "previous": {
-        "availability": "open",
-        "status": "Loipen geöffnet"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Aussois",
-      "sourceUrl": "https://www.aussois.com/",
-      "sourceTier": 1
-    },
-    {
-      "id": "51f0c85578d54a62035c198f",
-      "resortId": "areches-beaufort",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T12:19:47.891Z",
-      "detectedAtDisplay": "24.12.2026, 13:19 Uhr",
-      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
-      "previous": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Arêches-Bft",
-      "sourceUrl": "https://www.areches-beaufort.com/a-faire/toutes-les-glisses/ski-de-fond/",
-      "sourceTier": 1
-    },
-    {
-      "id": "d93799fa78d16b62c44bcf95",
-      "resortId": "lles-de-cerdanya",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T12:19:47.891Z",
-      "detectedAtDisplay": "24.12.2026, 13:19 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Tot Nòrdic Neu",
-      "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
-      "sourceTier": 1
-    },
-    {
-      "id": "3d1f69cfe8dbf13b315d13d3",
-      "resortId": "aransa",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T12:19:47.891Z",
-      "detectedAtDisplay": "24.12.2026, 13:19 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Tot Nòrdic Neu",
-      "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
-      "sourceTier": 1
-    },
-    {
-      "id": "7c34259989201df60abcb82f",
-      "resortId": "sant-joan-de-lerm",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T12:19:47.891Z",
-      "detectedAtDisplay": "24.12.2026, 13:19 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Geöffnet.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Tot Nòrdic Neu",
-      "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
-      "sourceTier": 1
-    },
-    {
-      "id": "c7a74d29136efff5f46bef4a",
-      "resortId": "tauferer-ahrntal",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T12:03:13.497Z",
-      "detectedAtDisplay": "24.12.2026, 13:03 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet / gespurt → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet / gespurt"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Ahrntal",
-      "sourceUrl": "https://www.ahrntal.com/de/urlaub/winterurlaub-im-ahrntal/langlaufen.html",
-      "sourceTier": 1
-    },
-    {
-      "id": "36e81eea21a2dff3e9fd2814",
-      "resortId": "plaetzwiese-prags",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T12:03:13.497Z",
-      "detectedAtDisplay": "24.12.2026, 13:03 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Dolomiti NordicSki",
-      "sourceUrl": "https://www.dolomitinordicski.com/de/loipen?region=6",
-      "sourceTier": 1
-    },
-    {
-      "id": "acba5792161c3047f891dea8",
-      "resortId": "pillerseetal",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T11:43:36.924Z",
-      "detectedAtDisplay": "24.12.2026, 12:43 Uhr",
-      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Pillerseetal Loipen",
-      "sourceUrl": "https://www.kitzbueheler-alpen.com/de/pital/aktuelles/loipen-status.html",
-      "sourceTier": 1
-    },
-    {
-      "id": "047c348e09861e82df530ec6",
-      "resortId": "obertauern",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-24T11:43:36.924Z",
-      "detectedAtDisplay": "24.12.2026, 12:43 Uhr",
-      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Lungau Loipen",
-      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "sourceTier": 1
     }
   ]
 }
