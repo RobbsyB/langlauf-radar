@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "28.12.2026, 13:56 Uhr",
-  "changesSummary": "20 Gebiete geprüft; vier Loipenstatus anhand aktueller Quellen aktualisiert.",
+  "lastUpdated": "28.12.2026, 14:11 Uhr",
+  "changesSummary": "20 Gebiete geprüft; sieben Loipenstatus anhand aktueller Quellen aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -285,8 +285,8 @@
       "sourceName": "Loipenberichte",
       "sourceUrl": "https://www.loipenberichte.de/harz/berichte/llz-sonnenberg-c5fa2598-8982-4675-8344-7eba82e3253e",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T15:17:40Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
+      "checkedAt": "2026-12-28T13:00:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:00 Uhr"
     },
     {
       "id": "ruhpolding",
@@ -2057,7 +2057,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Loipe Ritsch, Übungsloipe Ritsch, Verbindungsloipe Sonne, Saltria–Monte Pana, Compatsch–Ritsch–Compatsch, Ritsch–Saltria, Möser, Saltria, Wolfsbühl, Panorama, Hartl und Joch geöffnet; Loipe Kastelruth geschlossen.",
+      "details": "Loipe Ritsch, Übungsloipe Ritsch, Verbindungsloipe Sonne und Loipe Joch geöffnet; Loipe Kastelruth geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2067,8 +2067,8 @@
       "sourceName": "Val Gardena",
       "sourceUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:34:55Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:34 Uhr"
+      "checkedAt": "2026-12-28T13:03:03Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:03 Uhr"
     },
     {
       "id": "val-di-fiemme-lago-di-tesero",
@@ -2089,8 +2089,8 @@
       "sourceName": "xc-ski.de",
       "sourceUrl": "https://www.xc-ski.de/loipen/loipenbericht/loipenbericht-weiterer-anstieg-der-loipenkilometer-im-alpenraum/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:35:08Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:35 Uhr"
+      "checkedAt": "2026-12-28T13:03:03Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:03 Uhr"
     },
     {
       "id": "biathlonzentrum-martelltal",
@@ -2188,7 +2188,7 @@
       "displayOrder": 100,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Geöffnet / gespurt",
+      "status": "Geöffnet",
       "details": "Die Rundloipe Ridnauntal ist geöffnet (12,0 km).",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
@@ -2199,8 +2199,8 @@
       "sourceName": "Ratschings",
       "sourceUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:35:40Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:35 Uhr"
+      "checkedAt": "2026-12-28T13:03:03Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:03 Uhr"
     },
     {
       "id": "ratschings-jaufental",
@@ -2431,7 +2431,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "11,2 von 55,2 km in den letzten 7 Tagen präpariert; letzte Präparierung laut Live-Karte vor 2 Tagen.",
+      "details": "24,4 von 55,2 km in den letzten 7 Tagen präpariert; Pustevny und V Huti zuletzt vor 12 Minuten präpariert.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2439,10 +2439,10 @@
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Bílé Stopy",
-      "sourceUrl": "https://www.bilestopy.com/?lang=cs&as=pustevny",
+      "sourceUrl": "https://www.bilestopy.com/?lang=cs&as=moravskoslezske-beskydy",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:19:24Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:19 Uhr"
+      "checkedAt": "2026-12-28T13:06:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:06 Uhr"
     },
     {
       "id": "kvilda",
@@ -2453,7 +2453,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "15,8 von 31,6 km in den letzten 7 Tagen präpariert; letzte Präparierung laut Live-Karte vor 1 Tag. Nutzermeldung vor 4 Tagen: „Stopa upravená, sjízdná.“",
+      "details": "14,2 von 31,6 km in den letzten 7 Tagen präpariert; letzte Präparierung laut Live-Karte vor 3 Tagen, nasse Loipe.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2461,32 +2461,32 @@
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Bílé Stopy",
-      "sourceUrl": "https://www.bilestopy.com/?lang=cs",
+      "sourceUrl": "https://www.bilestopy.com/?lang=cs&as=area_fgyWCzQTu5PV0JGMrEQ",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:30:39Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:30 Uhr"
+      "checkedAt": "2026-12-28T13:06:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:06 Uhr"
     },
     {
       "id": "jizerska-magistrala",
-      "availability": "partial",
+      "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 113,
       "ampel": "green",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Der Betreiber meldet präparierte Abschnitte ab Bedřichov, Souš, Smědava, Jizerka, Mariánská Hora, Bílá Desná und Josefův Důl. Bei Krásná Máří gibt es aperen Stellen.",
-      "updated": "25.12.2026, 21:19 Uhr",
-      "updatedDisplay": "25.12.2026, 21:19 Uhr",
-      "updatedCompact": "25.12., 21:19",
-      "freshnessLabel": "Tier 1 · 25.12.2026, 21:19 Uhr",
+      "status": "Geöffnet",
+      "details": "Der Betreiber meldet am 28.12. präparierte Abschnitte ab Bedřichov; die gemeldeten Routen führen über Nová Louka, Hřebínek, Kristiánov, Knajpa, Smědava und weitere Abschnitte.",
+      "updated": "28.12.2026, 12:16 Uhr",
+      "updatedDisplay": "28.12.2026, 12:16 Uhr",
+      "updatedCompact": "28.12., 12:16",
+      "freshnessLabel": "Tier 1 · 28.12.2026, 12:16 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Jizerská o.p.s.",
       "sourceUrl": "https://www.jizerskaops.cz/zimni-info/aktualni-uprava-stop/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-27T11:38:00Z",
-      "checkedAtDisplay": "Geprüft 27.12.2026, 12:38 Uhr"
+      "checkedAt": "2026-12-28T13:06:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:06 Uhr"
     },
     {
       "id": "jesenicka-magistrala",
@@ -2551,8 +2551,8 @@
       "sourceName": "Valberg",
       "sourceUrl": "https://www.valberg.com/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T12:59:30Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 13:59 Uhr"
+      "checkedAt": "2026-12-28T13:00:46Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:00 Uhr"
     },
     {
       "id": "besse-super-besse",
@@ -2793,8 +2793,8 @@
       "sourceName": "La Bresse",
       "sourceUrl": "https://www.labresse.net/fiches/776002481-domaine-nordique-la-bresse-lispach/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:12:43Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:12 Uhr"
+      "checkedAt": "2026-12-28T13:00:46Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:00 Uhr"
     },
     {
       "id": "champ-du-feu",
@@ -2815,8 +2815,8 @@
       "sourceName": "France Montagnes",
       "sourceUrl": "https://www.france-montagnes.com/sit/champ-du-feu-statanmsm2v500956/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:12:43Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:12 Uhr"
+      "checkedAt": "2026-12-28T13:00:46Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:00 Uhr"
     },
     {
       "id": "les-contamines-montjoie",
@@ -2842,25 +2842,25 @@
     },
     {
       "id": "villard-de-lans-correncon",
+      "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 130,
       "ampel": "green",
       "sourceTier": 1,
-      "status": "Geöffnet",
-      "updated": "26.12.2026",
-      "updatedDisplay": "Update: 26.12.2026",
-      "updatedCompact": "26.12.",
-      "freshnessLabel": "Tier 1 · 26.12.2026",
+      "status": "Teilweise geöffnet",
+      "details": "Bulletin neige, lundi 28 décembre 2026: domaine nordique ouvert; 14/24 pistes ouvertes.",
+      "updated": "28.12.2026",
+      "updatedDisplay": "Update: 28.12.2026",
+      "updatedCompact": "28.12.",
+      "freshnessLabel": "Tier 1 · 28.12.2026",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Villard",
       "sourceUrl": "https://www.villarddelans-correnconenvercors.com/live/info-pistes/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:12:43Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:12 Uhr",
-      "availability": "open",
-      "details": "Bulletin neige, samedi 26 décembre 2026: Le domaine de ski nordique est ouvert."
+      "checkedAt": "2026-12-28T13:00:46Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:00 Uhr"
     },
     {
       "id": "font-romeu",
@@ -2879,8 +2879,8 @@
       "sourceName": "France Montagnes",
       "sourceUrl": "https://www.france-montagnes.com/sit/font-romeu-statanmsm01660011/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:12:43Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:12 Uhr",
+      "checkedAt": "2026-12-28T13:00:46Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:00 Uhr",
       "availability": "open",
       "details": "Domaine nordique — Km de pistes : 0.61. Information mise à jour le 25/12/2026 par ANMSM."
     },
@@ -4729,8 +4729,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T15:17:40Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
+      "checkedAt": "2026-12-28T12:59:27Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:59 Uhr"
     },
     {
       "id": "aulemer-kreuz-loipe",
@@ -4751,8 +4751,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T15:17:40Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
+      "checkedAt": "2026-12-28T12:59:27Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:59 Uhr"
     },
     {
       "id": "stuebenwasenspur",
@@ -4773,8 +4773,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T15:17:40Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
+      "checkedAt": "2026-12-28T12:59:27Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:59 Uhr"
     },
     {
       "id": "albrechtsplatz",
@@ -4795,8 +4795,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T15:17:40Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
+      "checkedAt": "2026-12-28T12:59:27Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:59 Uhr"
     },
     {
       "id": "hesseberg-loipe",
@@ -4839,8 +4839,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T15:59:45Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 16:59 Uhr"
+      "checkedAt": "2026-12-28T12:59:27Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:59 Uhr"
     },
     {
       "id": "langlaufgebiet-waller",
@@ -4861,8 +4861,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-27T11:36:00Z",
-      "checkedAtDisplay": "Geprüft 27.12.2026, 12:36 Uhr"
+      "checkedAt": "2026-12-28T12:59:27Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:59 Uhr"
     },
     {
       "id": "fuessen_schwangau",
@@ -5519,8 +5519,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:12:43Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:12 Uhr"
+      "checkedAt": "2026-12-28T13:00:46Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:00 Uhr"
     },
     {
       "id": "peisey-vallandry",
@@ -5541,8 +5541,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:12:43Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:12 Uhr"
+      "checkedAt": "2026-12-28T13:00:46Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:00 Uhr"
     },
     {
       "id": "greolieres-les-neiges",
