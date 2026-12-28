@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "384711c677125506ad546cb7",
+      "resortId": "grindelwald",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-28T11:58:33.481Z",
+      "detectedAtDisplay": "28.12.2026, 12:58 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
       "id": "ccbed3137979ecdc743e24b2",
       "resortId": "bretterschachten",
       "changeType": "status-changed",
