@@ -3,6 +3,44 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "4ac186d15b4025cd0c714172",
+      "resortId": "jizerska-magistrala",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-28T13:11:50.849Z",
+      "detectedAtDisplay": "28.12.2026, 14:11 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Jizerská o.p.s.",
+      "sourceUrl": "https://www.jizerskaops.cz/zimni-info/aktualni-uprava-stop/",
+      "sourceTier": 1
+    },
+    {
+      "id": "c6acfb5aee4d70efe4cb8a78",
+      "resortId": "villard-de-lans-correncon",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-28T13:11:50.849Z",
+      "detectedAtDisplay": "28.12.2026, 14:11 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Villard",
+      "sourceUrl": "https://www.villarddelans-correnconenvercors.com/live/info-pistes/",
+      "sourceTier": 1
+    },
+    {
       "id": "384711c677125506ad546cb7",
       "resortId": "grindelwald",
       "changeType": "status-changed",
