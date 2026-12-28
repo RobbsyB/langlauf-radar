@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "220e7590736742dd33ab90f7",
+      "resortId": "moesern-buchen-scharnitz-reith",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-28T10:28:42.484Z",
+      "detectedAtDisplay": "28.12.2026, 11:28 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geschlossen.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Loipenbericht Seefeld",
+      "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html",
+      "sourceTier": 1
+    },
+    {
       "id": "3f8c6d1dbc15572aa25ac488",
       "resortId": "balderschwang",
       "changeType": "status-changed",
