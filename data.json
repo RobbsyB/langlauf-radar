@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "28.12.2026, 11:28 Uhr",
-  "changesSummary": "20 Loipengebiete anhand aktueller Quellen geprüft; verifizierte Öffnungs- und Teilstatus aktualisiert.",
+  "lastUpdated": "28.12.2026, 12:01 Uhr",
+  "changesSummary": "20 Loipengebiete anhand aktueller Quellen geprüft; verifizierte Streckenstatus aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -43,8 +43,8 @@
       "sourceName": "Bayerischer Wald",
       "sourceUrl": "https://www.bayerischer-wald.de/urlaub/winterurlaub/loipenbericht?ti=sportareal-9",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T08:34:00Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 09:34 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "silberhuette",
@@ -55,7 +55,7 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Die 2-km-Strecke ist klassisch und skating auf 600 m eingeschränkt befahrbar; 11 weitere Strecken sind geschlossen.",
+      "details": "Die 2-km-Strecke ist klassisch und skating eingeschränkt befahrbar (bedingt gut); 11 weitere Strecken sind geschlossen.",
       "updated": "27.12.2026, 10:14 Uhr",
       "updatedDisplay": "27.12.2026, 10:14 Uhr",
       "updatedCompact": "27.12., 10:14",
@@ -65,30 +65,30 @@
       "sourceName": "SLZ Silberhütte",
       "sourceUrl": "https://www.slz-silberhuette.org/de/loipenstatus/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-27T11:31:20Z",
-      "checkedAtDisplay": "Geprüft 27.12.2026, 12:31 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "bretterschachten",
-      "availability": "open",
+      "availability": "partial",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 4,
-      "ampel": "unknown",
-      "sourceTier": 1,
-      "status": "Geöffnet / gespurt",
-      "details": "Die offizielle Bodenmais-Seite meldet, dass die Loipen am Langlaufzentrum Bretterschachten gespurt sind.",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
+      "ampel": "orange",
+      "sourceTier": 2,
+      "status": "Teilweise geöffnet / gespurt",
+      "details": "Aktivzentrum Bodenmais am Bretterschachten: 15 von 17 Loipen offen; zwei sind nicht als offen ausgewiesen.",
+      "updated": "28.12.2026, 08:22 Uhr",
+      "updatedDisplay": "28.12.2026, 08:22 Uhr",
+      "updatedCompact": "28.12., 08:22",
+      "freshnessLabel": "Tier 2 · Bericht 28.12.2026, 08:22 Uhr",
+      "freshnessClass": "freshness-older",
       "lastSnowfall": "",
-      "sourceName": "Bodenmais",
-      "sourceUrl": "https://www.bodenmais.de/schneebericht",
+      "sourceName": "TourInfra",
+      "sourceUrl": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T10:37:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 11:37 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "zeleznaruda",
@@ -99,7 +99,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "5,1 km von 12,1 km wurden innerhalb der letzten 7 Tage präpariert; zuletzt vor 2 Tagen gepflegt; die Spur ist nass.",
+      "details": "Bílé Stopy zeigt 3,8 km von insgesamt 12,1 km innerhalb der letzten sieben Tage präpariert; letzte Pflege vor rund einer Stunde, nasse Spur.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -107,10 +107,10 @@
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Bílé Stopy",
-      "sourceUrl": "https://bilestopy.com",
+      "sourceUrl": "https://bilestopy.com/?as=area_w0PNLQRMSW51Fu5MjghA",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T10:39:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 11:39 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "finsterau",
@@ -121,18 +121,18 @@
       "ampel": "orange",
       "sourceTier": 2,
       "status": "Teilweise geöffnet / gespurt",
-      "details": "Ski- & Sportzentrum Finsterau: 8 von 8 Loipen offen; Bayerwaldloipe Mauth–Finsterau 2/12,9 km klassisch; weitere lokale Routen sind vollständig gespurt.",
-      "updated": "26.12.2026, 09:54 Uhr",
-      "updatedDisplay": "26.12.2026, 09:54 Uhr",
-      "updatedCompact": "26.12., 09:54",
-      "freshnessLabel": "Tier 2 · Bericht 26.12.2026, 09:54 Uhr",
+      "details": "Ski- & Sportzentrum Finsterau: 8 von 8 Einträgen offen. Die Bayerwaldloipe Mauth–Finsterau ist klassisch nur auf 2 von 12,9 km gespurt; mehrere lokale Loipen sind vollständig gespurt.",
+      "updated": "28.12.2026, 11:39 Uhr",
+      "updatedDisplay": "28.12.2026, 11:39 Uhr",
+      "updatedCompact": "28.12., 11:39",
+      "freshnessLabel": "Tier 2 · Bericht 28.12.2026, 11:39 Uhr",
       "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "TourInfra",
       "sourceUrl": "https://module.tourinfra.com/nationalpark_ferienregion/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T10:39:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 11:39 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "lohberg-scheiben",
@@ -143,18 +143,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet / gespurt",
-      "details": "Langlaufzentrum Lohberg-Scheiben: 1 von 4 Loipen offen; Gelb 2,5/2,5 km klassisch und skating; Blau, Grün und Bayerwaldloipe 0 km gespurt.",
-      "updated": "26.12.2026, 10:19 Uhr",
-      "updatedDisplay": "26.12.2026, 10:19 Uhr",
-      "updatedCompact": "26.12., 10:19",
-      "freshnessLabel": "Tier 1 · 26.12.2026, 10:19 Uhr",
+      "details": "Langlaufzentrum Lohberg-Scheiben: 1 von 4 Loipen offen. Der gelbe Rundkurs ist klassisch und skating auf 2,5/2,5 km gespurt; Blau, Grün und Bayerwaldloipe sind nicht gespurt.",
+      "updated": "28.12.2026, 11:21 Uhr",
+      "updatedDisplay": "28.12.2026, 11:21 Uhr",
+      "updatedCompact": "28.12., 11:21",
+      "freshnessLabel": "Tier 1 · 28.12.2026, 11:21 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "TourInfra Arberland",
       "sourceUrl": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T10:38:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 11:38 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "ochsenkopf",
@@ -175,8 +175,8 @@
       "sourceName": "Fichtelgebirge",
       "sourceUrl": "https://www.fichtelgebirge.bayern/natur/wintersport/schneebericht-langlauf",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:45:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "klingenthal",
@@ -184,21 +184,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 9,
-      "ampel": "green",
+      "ampel": "orange",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Kammloipe Klingenthal & Mühlleithen mit Einschränkungen befahrbar; 10 cm nasser Schnee/Harsch.",
+      "details": "Kammloipe Klingenthal & Mühlleithen eingeschränkt befahrbar; laut Bericht können nur Teilstrecken genutzt werden.",
       "updated": "25.12.2026, 16:11 Uhr",
       "updatedDisplay": "Update: 25.12.2026, 16:11 Uhr",
       "updatedCompact": "16:11",
-      "freshnessLabel": "Tier 1 · 25.12.2026, 16:11 Uhr",
-      "freshnessClass": "freshness-current",
+      "freshnessLabel": "Tier 1 · Bericht 25.12.2026, 16:11 Uhr",
+      "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "Kammloipe",
       "sourceUrl": "https://kammloipe.com/die-kammloipe/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:45:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "bozidar",
@@ -219,8 +219,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://bilestopy.com/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:45:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "oberhof",
@@ -241,8 +241,8 @@
       "sourceName": "Thüringer Wald",
       "sourceUrl": "https://www.thueringer-wald.com/langlauf-aktuell",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T16:11:44Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 17:11 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "schonach_schoenwald",
@@ -263,8 +263,8 @@
       "sourceName": "Schwarzwald",
       "sourceUrl": "https://www.schwarzwald-tourismus.info/erleben/winterurlaub/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T09:49:57Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 10:49 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "sonnenberg-harz",
@@ -3233,8 +3233,8 @@
       "sourceName": "WSV Schönsee",
       "sourceUrl": "https://wsvschoensee.de/nordic-sport-zentrum/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T10:34:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 11:34 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "rusel",
@@ -3321,8 +3321,8 @@
       "sourceName": "Steinwald Urlaub",
       "sourceUrl": "https://steinwald-urlaub.de/langlauf",
       "webcamUrl": "",
-      "checkedAt": "2026-12-16T17:33:48Z",
-      "checkedAtDisplay": "Geprüft 16.12.2026, 18:33 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "notschrei",
@@ -3333,18 +3333,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Letzte Aktualisierung: 23.12.2026 - 08:00 Uhr. Schneehöhe: ca. 0-4 cm. Stübenwasenspur, Schauinslandspur und Haldenspur: Sobald ausreichend Schnee fällt für eine Präparation erfahren sie es hier.",
-      "updated": "23.12.2026, 08:00 Uhr",
-      "updatedDisplay": "23.12.2026, 08:00 Uhr",
-      "updatedCompact": "23.12., 08:00",
-      "freshnessLabel": "Tier 1 · 23.12.2026, 08:00 Uhr",
-      "freshnessClass": "freshness-older",
+      "details": "Letzte Aktualisierung 28.12.2026, 08:00 Uhr; Schneehöhe am Notschrei ca. 0–4 cm. Für Stübenwasenspur, Schauinslandspur und Haldenspur wird eine Präparation erst bei ausreichend Schnee angekündigt.",
+      "updated": "28.12.2026, 08:00 Uhr",
+      "updatedDisplay": "28.12.2026, 08:00 Uhr",
+      "updatedCompact": "28.12., 08:00",
+      "freshnessLabel": "Tier 1 · 28.12.2026, 08:00 Uhr",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Notschrei",
       "sourceUrl": "https://www.notschrei-loipe.de/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:45:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "hinterzarten_titisee",
@@ -3365,8 +3365,8 @@
       "sourceName": "Schwarzwald",
       "sourceUrl": "https://www.schwarzwald-tourismus.info/erleben/winterurlaub/schneebericht/detailseite#/skiArea/da4b9e91-f6d2-4892-964c-08268e719954",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "bernau_schwarzwald",
@@ -3377,18 +3377,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Der Loipenbericht führt die gelisteten Loipen und Verbindungsloipen als nicht gespurt; zuletzt aktualisiert 21.12.2026, 11:45.",
-      "updated": "21.12.2026, 11:45 Uhr",
-      "updatedDisplay": "21.12.2026, 11:45 Uhr",
-      "updatedCompact": "21.12.2026, 11:45",
-      "freshnessLabel": "Tier 1 · 21.12.2026, 11:45 Uhr",
-      "freshnessClass": "freshness-older",
+      "details": "Der Loipenbericht führt die gelisteten Loipen und Verbindungsloipen als nicht gespurt; zuletzt aktualisiert 27.12.2026, 17:51 Uhr.",
+      "updated": "27.12.2026, 17:51 Uhr",
+      "updatedDisplay": "27.12.2026, 17:51 Uhr",
+      "updatedCompact": "27.12., 17:51",
+      "freshnessLabel": "Tier 1 · 27.12.2026, 17:51 Uhr",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Loipenzentrum",
       "sourceUrl": "https://www.loipenzentrum.de/schneebericht/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:45:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "lenzkirch_schluchsee",
@@ -3409,8 +3409,8 @@
       "sourceName": "Schwarzwald",
       "sourceUrl": "https://www.schwarzwald-tourismus.info/erleben/winterurlaub/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "goesmes-walberngruen",
@@ -4465,8 +4465,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-27T11:35:58Z",
-      "checkedAtDisplay": "Geprüft 27.12.2026, 12:35 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "torfhaus_oderbrueck",
@@ -4487,8 +4487,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T15:59:45Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 16:59 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "altenau_dammhaus",
@@ -4509,8 +4509,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T16:11:44Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 17:11 Uhr"
+      "checkedAt": "2026-12-28T10:53:47Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
     },
     {
       "id": "westfeld",
