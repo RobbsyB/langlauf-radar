@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "28.12.2026, 12:58 Uhr",
-  "changesSummary": "20 Schweizer Loipengebiete anhand des gerenderten Schweiz-Tourismus-Berichts geprüft; 11 Live-Statusmeldungen übernommen.",
+  "lastUpdated": "28.12.2026, 13:20 Uhr",
+  "changesSummary": "20 Gebiete geprüft; fünf aktuelle Berichte eingetragen bzw. bestätigt.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -1517,8 +1517,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:11:06Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
+      "checkedAt": "2026-12-28T12:20:20Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:20 Uhr"
     },
     {
       "id": "st-cergue",
@@ -1605,8 +1605,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:12:09Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-28T12:09:11Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:09 Uhr"
     },
     {
       "id": "stoos",
@@ -1661,7 +1661,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Klassisch: 22,0 von 69,5 km gut; Skating: 22,0 von 69,5 km gut.",
+      "details": "Klassisch: 24,0 von 69,5 km gut; Skating: 24,0 von 69,5 km gut.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -1671,8 +1671,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T12:56:10Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 13:56 Uhr"
+      "checkedAt": "2026-12-28T12:09:11Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:09 Uhr"
     },
     {
       "id": "les-diablerets",
@@ -1680,21 +1680,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 77,
-      "ampel": "green",
+      "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
       "details": "Glacier 3000 / Les Diablerets: klassisch 7,0 von 7,0 km gut; Skating 7,0 von 7,0 km gut.",
-      "updated": "26.12.2026, 08:51 Uhr",
-      "updatedDisplay": "26.12.2026, 08:51 Uhr",
-      "updatedCompact": "26.12., 08:51",
-      "freshnessLabel": "Tier 1 · 26.12.2026, 08:51 Uhr",
-      "freshnessClass": "freshness-current",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:30:23Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:30 Uhr"
+      "checkedAt": "2026-12-28T12:09:11Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:09 Uhr"
     },
     {
       "id": "san-bernardino",
@@ -1790,21 +1790,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 82,
-      "ampel": "green",
+      "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Klassisch und Skating: jeweils 16,5 von 34,0 km gut-fahrbar; die Einzelrouten umfassen offene und geschlossene Loipen.",
-      "updated": "26.12.2026, 08:53 Uhr",
-      "updatedDisplay": "26.12.2026, 08:53 Uhr",
-      "updatedCompact": "26.12., 08:53",
-      "freshnessLabel": "Tier 1 · 26.12.2026, 08:53 Uhr",
-      "freshnessClass": "freshness-current",
+      "details": "Klassisch und Skating: jeweils 13,5 von 34,0 km gut-fahrbar.",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:05:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 15:05 Uhr"
+      "checkedAt": "2026-12-28T12:09:11Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:09 Uhr"
     },
     {
       "id": "soerenberg",
@@ -1913,8 +1913,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:45:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
+      "checkedAt": "2026-12-28T12:09:11Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 12:09 Uhr"
     },
     {
       "id": "meiringen",
@@ -1939,12 +1939,12 @@
       "checkedAtDisplay": "Geprüft 26.12.2026, 16:59 Uhr"
     },
     {
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 12:09 Uhr",
       "ampel": "green",
       "markerColor": "#16a34a",
       "updatedDisplay": "21.12.2026, 10:13 Uhr",
       "status": "Geöffnet",
-      "checkedAt": "2026-12-26T14:45:00Z",
+      "checkedAt": "2026-12-28T12:09:11Z",
       "freshnessClass": "freshness-current",
       "markerRadius": 9,
       "details": "3,0 von 3,0 km skating geöffnet; der Bericht wurde am 21.12.2026 um 10:13 aktualisiert.",
@@ -2321,7 +2321,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "26 von 32 km verfügbar. Zone 1 Centro/Teola/San Rocco, beide technischen Ringe sowie Zonen 2–4 geöffnet; Zona Chiesa Pemont geschlossen.",
+      "details": "26 von 32 km verfügbar; Zonen 1–4 und beide technischen Herbst-Ringe offen; Kirchenbereich Pemont geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2331,8 +2331,8 @@
       "sourceName": "Livigno",
       "sourceUrl": "https://www.livigno.eu/sci-fondo",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:09:10Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:09 Uhr"
+      "checkedAt": "2026-12-28T12:20:20Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:20 Uhr"
     },
     {
       "id": "santa-caterina-valfurva",
@@ -3981,8 +3981,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T11:11:06Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 12:11 Uhr"
+      "checkedAt": "2026-12-28T12:20:20Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:20 Uhr"
     },
     {
       "id": "saignelegier",
@@ -4091,8 +4091,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:30:23Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 14:30 Uhr"
+      "checkedAt": "2026-12-28T12:20:20Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:20 Uhr"
     },
     {
       "id": "charmey",
@@ -4135,8 +4135,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:30:23Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:30 Uhr"
+      "checkedAt": "2026-12-28T12:20:20Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:20 Uhr"
     },
     {
       "id": "la-brevine",
@@ -4157,8 +4157,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:05:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 15:05 Uhr"
+      "checkedAt": "2026-12-28T12:20:20Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:20 Uhr"
     },
     {
       "id": "amden",
@@ -4201,8 +4201,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:05:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 15:05 Uhr"
+      "checkedAt": "2026-12-28T12:20:20Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:20 Uhr"
     },
     {
       "id": "aeschi-be",
@@ -4815,8 +4815,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T15:59:45Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 16:59 Uhr"
+      "checkedAt": "2026-12-28T12:20:20Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:20 Uhr"
     },
     {
       "id": "hohe-poehn-usseln",
@@ -5079,8 +5079,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:12:09Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-28T12:20:20Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:20 Uhr"
     },
     {
       "id": "villars-sur-ollon",
@@ -5167,8 +5167,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:30:23Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 14:30 Uhr"
+      "checkedAt": "2026-12-28T12:20:20Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:20 Uhr"
     },
     {
       "id": "schwarzsee",
@@ -5255,8 +5255,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:05:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:05 Uhr"
+      "checkedAt": "2026-12-28T12:20:20Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:20 Uhr"
     },
     {
       "id": "zermatt",
@@ -5321,8 +5321,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:45:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
+      "checkedAt": "2026-12-28T12:20:20Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:20 Uhr"
     },
     {
       "id": "airolo",
@@ -5365,8 +5365,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:45:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
+      "checkedAt": "2026-12-28T12:20:20Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:20 Uhr"
     },
     {
       "id": "jakobsbad",
@@ -5431,8 +5431,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:45:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
+      "checkedAt": "2026-12-28T12:09:11Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 12:09 Uhr"
     },
     {
       "id": "oberiberg",
