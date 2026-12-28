@@ -3,6 +3,101 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "3101c30c8050b63f1dd847f0",
+      "resortId": "aussois",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-28T13:33:53.540Z",
+      "detectedAtDisplay": "28.12.2026, 14:33 Uhr",
+      "summary": "Status geändert: Geschlossen → Loipen geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Loipen geöffnet"
+      },
+      "sourceName": "France Montagnes",
+      "sourceUrl": "https://www.france-montagnes.com/sit/aussois-statanmsm01730003/",
+      "sourceTier": 2
+    },
+    {
+      "id": "8b5503220b4378be209df059",
+      "resortId": "puy-saint-vincent",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-28T13:33:53.540Z",
+      "detectedAtDisplay": "28.12.2026, 14:33 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Loipen geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Loipen geöffnet"
+      },
+      "sourceName": "France Montagnes",
+      "sourceUrl": "https://www.france-montagnes.com/sit/puy-saint-vincent-statanmsm01050022/",
+      "sourceTier": 2
+    },
+    {
+      "id": "c22cb36f9ad15b77984c2f94",
+      "resortId": "orcieres-merlette",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-28T13:33:53.540Z",
+      "detectedAtDisplay": "28.12.2026, 14:33 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Loipen geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Loipen geöffnet"
+      },
+      "sourceName": "France Montagnes",
+      "sourceUrl": "https://www.france-montagnes.com/sit/orcieres-merlette-statanmsm01050020/",
+      "sourceTier": 2
+    },
+    {
+      "id": "652bed45671f45cc77536771",
+      "resortId": "llanos-del-hospital",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-28T13:33:53.540Z",
+      "detectedAtDisplay": "28.12.2026, 14:33 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Llanos Hospital",
+      "sourceUrl": "https://www.llanosdelhospital.com/espacionordico/",
+      "sourceTier": 1
+    },
+    {
+      "id": "06a1154c95cd9d6300892646",
+      "resortId": "guils-fontanera",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-28T13:33:53.540Z",
+      "detectedAtDisplay": "28.12.2026, 14:33 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Tot Nòrdic Neu",
+      "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
+      "sourceTier": 1
+    },
+    {
       "id": "4ac186d15b4025cd0c714172",
       "resortId": "jizerska-magistrala",
       "changeType": "status-changed",
