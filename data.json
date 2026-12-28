@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "28.12.2026, 13:39 Uhr",
-  "changesSummary": "20 Gebiete geprüft; vier verifizierte Loipenstatus aktualisiert.",
+  "lastUpdated": "28.12.2026, 13:56 Uhr",
+  "changesSummary": "20 Gebiete geprüft; vier Loipenstatus anhand aktueller Quellen aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -747,8 +747,8 @@
       "sourceName": "Bergfex",
       "sourceUrl": "https://www.bergfex.at/salzburg/langlaufen/saalfelden/loipen/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:15:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:15 Uhr"
+      "checkedAt": "2026-12-28T12:46:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:46 Uhr"
     },
     {
       "id": "sportgastein",
@@ -769,8 +769,8 @@
       "sourceName": "Gastein",
       "sourceUrl": "https://www.gastein.com/ski-berge/langlaufen/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:15:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:15 Uhr"
+      "checkedAt": "2026-12-28T12:53:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:53 Uhr"
     },
     {
       "id": "bregenzerwald",
@@ -781,18 +781,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Au-Schoppernau 2 km klassisch/Skating; Warth-Schröcken 5,8 km klassisch und 11,5 km Skating; Damüls 3 km Skating; übrige Einträge ohne Meldung.",
-      "updated": "26.12.2026, 14:03 Uhr",
-      "updatedDisplay": "26.12.2026, 14:03 Uhr",
-      "updatedCompact": "26.12., 14:03",
-      "freshnessLabel": "Tier 1 · 26.12.2026, 14:03 Uhr",
+      "details": "Au-Schoppernau: 2 km klassisch und 2 km skating, fahrbar; Warth-Schröcken: 5,8 km klassisch und 11,5 km skating, jeweils sehr gut.",
+      "updated": "28.12.2026, 10:29 Uhr",
+      "updatedDisplay": "28.12.2026, 10:29 Uhr",
+      "updatedCompact": "28.12., 10:29",
+      "freshnessLabel": "Tier 1 · 28.12.2026, 10:29 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Bregenzerwald Loipen",
       "sourceUrl": "https://www.bregenzerwald.at/berichte/loipenbericht/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:15:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:15 Uhr"
+      "checkedAt": "2026-12-28T12:53:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:53 Uhr"
     },
     {
       "id": "bad-mitterndorf-tauplitzalm",
@@ -3431,8 +3431,8 @@
       "sourceName": "Frankenwald",
       "sourceUrl": "https://www.frankenwald-tourismus.de/draussen/winter/skilanglauf",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T15:17:40Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
+      "checkedAt": "2026-12-28T12:46:29Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:46 Uhr"
     },
     {
       "id": "freudenstadt",
@@ -3453,8 +3453,8 @@
       "sourceName": "Loipenverein FDS",
       "sourceUrl": "https://www.freudenstadt-loipen.de/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T12:09:40Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 13:09 Uhr"
+      "checkedAt": "2026-12-28T12:46:29Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:46 Uhr"
     },
     {
       "id": "bayrischzell",
@@ -3695,8 +3695,8 @@
       "sourceName": "Altenmarkt-Zauchensee",
       "sourceUrl": "https://www.altenmarkt-zauchensee.at/de/aktivitaeten/langlaufloipen.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:15:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:15 Uhr"
+      "checkedAt": "2026-12-28T12:46:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:46 Uhr"
     },
     {
       "id": "faistenau",
@@ -3707,18 +3707,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Alle ausgewiesenen Faistenau-/Hintersee-Loipen: 0 von 52 km geöffnet; Loipen geschlossen.",
-      "updated": "23.12.2026, 18:15 Uhr",
-      "updatedDisplay": "23.12.2026, 18:15 Uhr",
-      "updatedCompact": "23.12., 18:15",
-      "freshnessLabel": "Tier 1 · 23.12.2026, 18:15 Uhr",
-      "freshnessClass": "freshness-older",
+      "details": "Alle ausgewiesenen Faistenau-/Hintersee-Loipen: 0 von 52 km geöffnet; aktueller News-Bericht meldet keine Loipe; auf Naturschnee oder kalte Temperaturen wird gewartet.",
+      "updated": "28.12.2026, 09:20 Uhr",
+      "updatedDisplay": "28.12.2026, 09:20 Uhr",
+      "updatedCompact": "28.12., 09:20",
+      "freshnessLabel": "Tier 1 · 28.12.2026, 09:20 Uhr",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Faistenau",
       "sourceUrl": "https://www.langlaufdorf.at/news.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:15:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:15 Uhr"
+      "checkedAt": "2026-12-28T12:46:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:46 Uhr"
     },
     {
       "id": "moesern-buchen-scharnitz-reith",
@@ -4531,8 +4531,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:45:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
+      "checkedAt": "2026-12-28T12:46:29Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:46 Uhr"
     },
     {
       "id": "willingen",
@@ -4553,8 +4553,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:45:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
+      "checkedAt": "2026-12-28T12:46:29Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:46 Uhr"
     },
     {
       "id": "rotes_moor",
@@ -4575,8 +4575,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T16:21:31Z",
-      "checkedAtDisplay": "Geprüft: 25.12.2026, 17:21 Uhr"
+      "checkedAt": "2026-12-28T12:46:29Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:46 Uhr"
     },
     {
       "id": "doebraberg",
@@ -4596,7 +4596,9 @@
       "lastSnowfall": "",
       "sourceName": "",
       "sourceUrl": "",
-      "webcamUrl": ""
+      "webcamUrl": "",
+      "checkedAt": "2026-12-28T12:46:29Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:46 Uhr"
     },
     {
       "id": "neuhaus-ahle-hochsolling",
@@ -4617,8 +4619,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T15:17:40Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
+      "checkedAt": "2026-12-28T12:46:29Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:46 Uhr"
     },
     {
       "id": "reisenbach",
@@ -4639,8 +4641,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-27T11:37:00Z",
-      "checkedAtDisplay": "Geprüft 27.12.2026, 12:37 Uhr"
+      "checkedAt": "2026-12-28T12:46:29Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:46 Uhr"
     },
     {
       "id": "hoher-meissner",
@@ -4661,8 +4663,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-27T11:37:00Z",
-      "checkedAtDisplay": "Geprüft 27.12.2026, 12:37 Uhr"
+      "checkedAt": "2026-12-28T12:46:29Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:46 Uhr"
     },
     {
       "id": "heubergloipen",
@@ -4683,8 +4685,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T15:17:40Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
+      "checkedAt": "2026-12-28T12:46:29Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:46 Uhr"
     },
     {
       "id": "golfplatz-loipe-sonnenbuehl",
@@ -4705,8 +4707,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T15:17:40Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 16:17 Uhr"
+      "checkedAt": "2026-12-28T12:46:29Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:46 Uhr"
     },
     {
       "id": "taufstein-loipen",
@@ -5101,8 +5103,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:12:09Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-28T12:43:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:43 Uhr"
     },
     {
       "id": "ibergeregg",
@@ -5123,8 +5125,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:12:09Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-28T12:43:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:43 Uhr"
     },
     {
       "id": "rosswald",
@@ -5145,8 +5147,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:12:09Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 14:12 Uhr"
+      "checkedAt": "2026-12-28T12:43:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:43 Uhr"
     },
     {
       "id": "kiental",
@@ -5189,8 +5191,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:30:23Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 14:30 Uhr"
+      "checkedAt": "2026-12-28T12:43:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 13:43 Uhr"
     },
     {
       "id": "cari",
