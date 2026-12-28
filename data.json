@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "28.12.2026, 14:33 Uhr",
-  "changesSummary": "20 Gebiete geprüft; 12 Loipenstatus anhand aktueller Quellen aktualisiert.",
+  "lastUpdated": "28.12.2026, 15:03 Uhr",
+  "changesSummary": "20 Gebiete geprüft; 9 Loipenstatus anhand aktueller Quellen aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -55,9 +55,9 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Die 2-km-Strecke ist klassisch und skating eingeschränkt befahrbar (bedingt gut); 11 weitere Strecken sind geschlossen.",
+      "details": "Klassik und Skating: jeweils 2 km eingeschränkt (bedingt gut); 11 weitere Strecken geschlossen.",
       "updated": "27.12.2026, 10:14 Uhr",
-      "updatedDisplay": "27.12.2026, 10:14 Uhr",
+      "updatedDisplay": "Update: 27.12.2026, 10:14 Uhr",
       "updatedCompact": "27.12., 10:14",
       "freshnessLabel": "Tier 1 · 27.12.2026, 10:14 Uhr",
       "freshnessClass": "freshness-current",
@@ -65,30 +65,30 @@
       "sourceName": "SLZ Silberhütte",
       "sourceUrl": "https://www.slz-silberhuette.org/de/loipenstatus/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T10:53:47Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
+      "checkedAt": "2026-12-28T13:58:37Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:58 Uhr"
     },
     {
       "id": "bretterschachten",
-      "availability": "partial",
+      "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 4,
-      "ampel": "orange",
-      "sourceTier": 2,
-      "status": "Teilweise geöffnet / gespurt",
-      "details": "Aktivzentrum Bodenmais am Bretterschachten: 15 von 17 Loipen offen; zwei sind nicht als offen ausgewiesen.",
-      "updated": "28.12.2026, 08:22 Uhr",
-      "updatedDisplay": "28.12.2026, 08:22 Uhr",
-      "updatedCompact": "28.12., 08:22",
-      "freshnessLabel": "Tier 2 · Bericht 28.12.2026, 08:22 Uhr",
-      "freshnessClass": "freshness-older",
+      "ampel": "unknown",
+      "sourceTier": 1,
+      "status": "Geöffnet",
+      "details": "Die Loipen am Langlaufzentrum Bretterschachten sind gespurt.",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "TourInfra",
-      "sourceUrl": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
+      "sourceName": "Bodenmais",
+      "sourceUrl": "https://www.bodenmais.de/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T10:53:47Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
+      "checkedAt": "2026-12-28T13:58:37Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:58 Uhr"
     },
     {
       "id": "zeleznaruda",
@@ -1759,8 +1759,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T12:56:10Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 13:56 Uhr"
+      "checkedAt": "2026-12-28T13:40:51Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:40 Uhr"
     },
     {
       "id": "berguen-bravuogn",
@@ -1925,18 +1925,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "1,5 von 1,5 km klassisch und skating als gut gemeldet; Detail bestätigt 1,5 km Skating offen.",
-      "updated": "21.12.2026, 07:24 Uhr",
-      "updatedDisplay": "Update: 21.12.2026, 07:24 Uhr",
-      "updatedCompact": "07:24",
+      "details": "Langlauf Bidmi klassisch: 1,5 von 1,5 km, Zustand gut; Langlauf Bidmi skating: 1,5 von 1,5 km, Zustand gut.",
+      "updated": "28.12.2026, 07:23 Uhr",
+      "updatedDisplay": "Update: 28.12.2026, 07:23 Uhr",
+      "updatedCompact": "07:23",
       "freshnessLabel": "Aktuell",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T15:59:45Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 16:59 Uhr"
+      "checkedAt": "2026-12-28T13:40:51Z",
+      "checkedAtDisplay": "Geprüft: 28.12.2026, 14:40 Uhr"
     },
     {
       "checkedAtDisplay": "Geprüft: 28.12.2026, 12:09 Uhr",
@@ -2211,7 +2211,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Talloipe Ratschingstal 8 km und Höhenloipe Platschjoch 4 km geöffnet; Rundloipe Ridnautal separat zugeordnet.",
+      "details": "Talloipe Ratschingstal (8,0 km), Rundloipe Ridnauntal (12,0 km) und Höhenloipe Platschjoch (14,9 km) als geöffnet angezeigt.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2221,8 +2221,8 @@
       "sourceName": "Ratschings",
       "sourceUrl": "https://www.ratschings.info/de/aktiv-in-der-natur/winter/langlaufen-biathlon.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:02:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:02 Uhr"
+      "checkedAt": "2026-12-28T13:53:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:53 Uhr"
     },
     {
       "id": "alta-badia-armentarola",
@@ -2243,19 +2243,19 @@
       "sourceName": "Alta Badia",
       "sourceUrl": "https://www.altabadia.org/it/piste-da-fondo/centro-fondo-alta-badia",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:02:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 14:02 Uhr"
+      "checkedAt": "2026-12-28T13:53:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:53 Uhr"
     },
     {
       "id": "groeden-wolkenstein",
-      "availability": "partial",
+      "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 103,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Übungsloipe grün 1 km, Rundloipe grün 1,1 km, Rundloipe blau 3 km und Rundloipe Pra da Rì schwarz 10 km geöffnet; Rundloipe rot 5 km geschlossen.",
+      "status": "Geöffnet",
+      "details": "Übungsloipe grün (1 km), Rundloipe grün (1,1 km), blau (3 km), rot (5 km) und Pra da Rì schwarz (10 km) geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2265,8 +2265,8 @@
       "sourceName": "Val Gardena",
       "sourceUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:02:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:02 Uhr"
+      "checkedAt": "2026-12-28T13:53:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:53 Uhr"
     },
     {
       "id": "plaetzwiese-prags",
@@ -2299,7 +2299,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Centro Fondo Passo Rolle: 1,5 von 2 km geöffnet.",
+      "details": "Passo Rolle: 1,5 von 2 km geöffnet; die zugehörige Pista Fondo Passo Rolle ist heute offen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2309,8 +2309,8 @@
       "sourceName": "San Martino",
       "sourceUrl": "https://www.sanmartino.com/it/cosa-fare/skiarea/sci-nordico",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:02:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:02 Uhr"
+      "checkedAt": "2026-12-28T13:53:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:53 Uhr"
     },
     {
       "id": "livigno",
@@ -2343,7 +2343,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Santa Caterina Valfurva als offen markiert; 6 km touristische Loipe und 4 km Wettkampfloipe genannt.",
+      "details": "Santa Caterina: 6 km tourist track and 4 km competition track marked open; Valtellina snowfarming ring reopened 31.10.2026.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2353,8 +2353,8 @@
       "sourceName": "Bormio",
       "sourceUrl": "https://www.bormio.eu/it/cosa-fare/ski/sci-fondo",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:02:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:02 Uhr"
+      "checkedAt": "2026-12-28T13:53:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:53 Uhr"
     },
     {
       "id": "cogne",
@@ -2365,7 +2365,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Cogne 1,5 km geöffnet; weitere Cogne-, Lillaz- und Epinel-Routen sowie die 40-km-Pista Marcia Gran Paradiso nicht geöffnet.",
+      "details": "Cogne-Anello (1,5 km) geöffnet; alle übrigen aufgeführten Anelli, Lillaz-, Epinel-, Valnontey- und Marcia-Gran-Paradiso-Loipen geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2375,8 +2375,8 @@
       "sourceName": "Cogne",
       "sourceUrl": "https://www.visitcogne.it/outdoor/sci-nordico-nella-valle-di-cogne/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:02:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:02 Uhr"
+      "checkedAt": "2026-12-28T13:53:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:53 Uhr"
     },
     {
       "id": "sappada",
@@ -2397,8 +2397,8 @@
       "sourceName": "Sappada",
       "sourceUrl": "https://www.sappadadolomiti.com/attivita/sci-nordico/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:02:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 14:02 Uhr"
+      "checkedAt": "2026-12-28T13:53:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:53 Uhr"
     },
     {
       "id": "arena-paruzzi-tarvisio",
@@ -2409,18 +2409,18 @@
       "ampel": "orange",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Arena Paruzzi: 2,5 von 10 km präpariert, Berichtstand 23.12.2026.",
+      "details": "Info Arena Paruzzi (Tarvisio): 2,5 von 10 km präpariert; Meldung vom 23.12.2026.",
       "updated": "23.12.2026",
-      "updatedDisplay": "23.12.2026",
-      "updatedCompact": "23.12.2026",
+      "updatedDisplay": "Update: 23.12.2026",
+      "updatedCompact": "23.12.",
       "freshnessLabel": "Tier 1 · 23.12.2026",
       "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "Turismo FVG Infoneve",
       "sourceUrl": "https://www.turismofvg.it/montagna/infoneve?hub=tarvisio&day=today&type=2",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:02:00Z",
-      "checkedAtDisplay": "Geprüft: 26.12.2026, 14:02 Uhr"
+      "checkedAt": "2026-12-28T13:53:00Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:53 Uhr"
     },
     {
       "id": "beskydy",
@@ -5235,8 +5235,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:30:23Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 14:30 Uhr"
+      "checkedAt": "2026-12-28T13:40:51Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:40 Uhr"
     },
     {
       "id": "moleson-sur-gruyeres",
@@ -5257,8 +5257,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T13:30:23Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 14:30 Uhr"
+      "checkedAt": "2026-12-28T13:40:51Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:40 Uhr"
     },
     {
       "id": "heimenschwand",
@@ -5301,8 +5301,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:05:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:05 Uhr"
+      "checkedAt": "2026-12-28T13:40:51Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:40 Uhr"
     },
     {
       "id": "goldingen-atmaennig",
@@ -5323,8 +5323,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:05:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:05 Uhr"
+      "checkedAt": "2026-12-28T13:40:51Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:40 Uhr"
     },
     {
       "id": "degersheim",
@@ -5367,8 +5367,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:05:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:05 Uhr"
+      "checkedAt": "2026-12-28T13:40:51Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:40 Uhr"
     },
     {
       "id": "bosco-gurin",
@@ -5411,8 +5411,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:45:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:45 Uhr"
+      "checkedAt": "2026-12-28T13:40:51Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:40 Uhr"
     },
     {
       "id": "caux",
@@ -5433,8 +5433,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T14:05:00Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 15:05 Uhr"
+      "checkedAt": "2026-12-28T13:40:51Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:40 Uhr"
     },
     {
       "id": "kuessnacht-am-rigi",
@@ -5477,8 +5477,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-26T16:11:44Z",
-      "checkedAtDisplay": "Geprüft 26.12.2026, 17:11 Uhr"
+      "checkedAt": "2026-12-28T13:40:51Z",
+      "checkedAtDisplay": "Geprüft 28.12.2026, 14:40 Uhr"
     },
     {
       "id": "sattel-hochstuckli",

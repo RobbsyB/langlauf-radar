@@ -3,6 +3,44 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "6bf16d73e68920a2178bd4a5",
+      "resortId": "bretterschachten",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-28T14:03:28.590Z",
+      "detectedAtDisplay": "28.12.2026, 15:03 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet / gespurt → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Bodenmais",
+      "sourceUrl": "https://www.bodenmais.de/schneebericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "0e5dae99a7379c7a6693989e",
+      "resortId": "groeden-wolkenstein",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-28T14:03:28.590Z",
+      "detectedAtDisplay": "28.12.2026, 15:03 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Val Gardena",
+      "sourceUrl": "https://www.valgardena.it/de/winterurlaub-dolomiten/aktivurlaub-groeden/langlaufen/?view_type=list&name=&opened_from=&opened_until=&tin_codes%5B%5D=700A4023EDBC4952B2250221ACF56220",
+      "sourceTier": 1
+    },
+    {
       "id": "3101c30c8050b63f1dd847f0",
       "resortId": "aussois",
       "changeType": "status-changed",
