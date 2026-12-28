@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "ccbed3137979ecdc743e24b2",
+      "resortId": "bretterschachten",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-28T11:01:54.583Z",
+      "detectedAtDisplay": "28.12.2026, 12:01 Uhr",
+      "summary": "Status geändert: Geöffnet / gespurt → Teilweise geöffnet / gespurt.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet / gespurt"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet / gespurt"
+      },
+      "sourceName": "TourInfra",
+      "sourceUrl": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
+      "sourceTier": 2
+    },
+    {
       "id": "220e7590736742dd33ab90f7",
       "resortId": "moesern-buchen-scharnitz-reith",
       "changeType": "status-changed",
@@ -342,25 +361,6 @@
       },
       "sourceName": "TourInfra Arberland",
       "sourceUrl": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
-      "sourceTier": 1
-    },
-    {
-      "id": "4e18132a0ed8839969afd606",
-      "resortId": "arosa",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-25T10:45:30.043Z",
-      "detectedAtDisplay": "25.12.2026, 11:45 Uhr",
-      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
-      "previous": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Arosa",
-      "sourceUrl": "https://arosalenzerheide.swiss/de/Arosa/Winter/Langlaufen",
       "sourceTier": 1
     }
   ]
