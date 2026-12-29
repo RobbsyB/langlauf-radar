@@ -3,6 +3,82 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "bdc4b533f439a0bda5ec9b6c",
+      "resortId": "bretterschachten",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-29T11:50:21.261Z",
+      "detectedAtDisplay": "29.12.2026, 12:50 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Bodenmais",
+      "sourceUrl": "https://www.bodenmais.de/schneebericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "33dc777685068961bcf5af3c",
+      "resortId": "lessach",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-29T11:50:21.261Z",
+      "detectedAtDisplay": "29.12.2026, 12:50 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "30c26192b820dc1d3c31c756",
+      "resortId": "thomatal",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-29T11:50:21.261Z",
+      "detectedAtDisplay": "29.12.2026, 12:50 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "23743379ebc6a45f52ff6337",
+      "resortId": "obertauern",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-29T11:50:21.261Z",
+      "detectedAtDisplay": "29.12.2026, 12:50 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
       "id": "6bf16d73e68920a2178bd4a5",
       "resortId": "bretterschachten",
       "changeType": "status-changed",
@@ -437,82 +513,6 @@
       },
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "sourceTier": 1
-    },
-    {
-      "id": "2c39b4cd3ab9d28c33678a5c",
-      "resortId": "villard-de-lans-correncon",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-26T11:39:05.529Z",
-      "detectedAtDisplay": "26.12.2026, 12:39 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Villard",
-      "sourceUrl": "https://www.villarddelans-correnconenvercors.com/live/info-pistes/",
-      "sourceTier": 1
-    },
-    {
-      "id": "e0fd23a4e5a1d2999723b06a",
-      "resortId": "llanos-del-hospital",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-26T11:39:05.529Z",
-      "detectedAtDisplay": "26.12.2026, 12:39 Uhr",
-      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Llanos Hospital",
-      "sourceUrl": "https://www.llanosdelhospital.com/espacionordico/",
-      "sourceTier": 1
-    },
-    {
-      "id": "fc6b71571b527399b74556b4",
-      "resortId": "schoenau-am-koenigssee",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-25T16:42:26.553Z",
-      "detectedAtDisplay": "25.12.2026, 17:42 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Schönau a. Königssee",
-      "sourceUrl": "https://sdds4.intermaps.com/basic_report/reportdesign_v1.aspx?font=bayern&region_id=5445",
-      "sourceTier": 1
-    },
-    {
-      "id": "e43433807e57f07da1ba59a4",
-      "resortId": "lenzkirch_schluchsee",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-25T16:32:55.257Z",
-      "detectedAtDisplay": "25.12.2026, 17:32 Uhr",
-      "summary": "Status geändert: Kein Saison-Update → Geschlossen.",
-      "previous": {
-        "availability": "unknown",
-        "status": "Kein Saison-Update"
-      },
-      "current": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "sourceName": "Schwarzwald",
-      "sourceUrl": "https://www.schwarzwald-tourismus.info/erleben/winterurlaub/schneebericht",
       "sourceTier": 1
     }
   ]

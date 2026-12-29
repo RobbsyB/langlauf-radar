@@ -421,6 +421,7 @@ test('a current Tier 1 reportable finding matching the catalog passes validation
   const source = feature.properties.sources.find(item => item.tier === record.sourceTier
     && new URL(item.url).hostname === new URL(record.sourceUrl).hostname);
   assert.ok(source, `No registered source matches ${record.id}`);
+  const accessMode = source.requiresBrowser ? 'visual-browser' : 'http-only';
 
   const temporaryDirectory = fs.mkdtempSync(path.join(os.tmpdir(), 'langlauf-findings-'));
   const findingsPath = path.join(temporaryDirectory, 'valid-reportable.json');
@@ -436,7 +437,7 @@ test('a current Tier 1 reportable finding matching the catalog passes validation
     evidenceDate: record.updated,
     evidenceQuote: 'Teilweise geöffnet und gespurt, aktuelle Loipeninformation.',
     availability: record.availability,
-    accessMode: 'http-only',
+    accessMode,
     record
   };
   fs.writeFileSync(findingsPath, JSON.stringify({
@@ -445,7 +446,7 @@ test('a current Tier 1 reportable finding matching the catalog passes validation
     status: 'ready',
     assignedResortIds: [record.id],
     worker: {
-      webAccess: 'http-only',
+      webAccess: accessMode,
       preflight: {
         status: 'passed', opened: true, relevantContentVisible: true,
         resortId: record.id, sourceUrl: source.url, checkedAt: record.checkedAt
