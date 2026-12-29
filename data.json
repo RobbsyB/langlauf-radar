@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "29.12.2026, 13:38 Uhr",
-  "changesSummary": "Status für 10 Loipengebiete aktualisiert; bei 10 geprüften Gebieten den vorhandenen Saisonstatus beibehalten.",
+  "lastUpdated": "29.12.2026, 13:52 Uhr",
+  "changesSummary": "Status für 17 Loipengebiete aktualisiert; bei 3 geprüften Gebieten den vorhandenen Saisonstatus beibehalten.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -473,7 +473,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Ramsau am Dachstein: 21 von 25 Loipen geöffnet; der Ramsau-Reiter zeigt 21/25.",
+      "details": "Ramsau-Reiter: 21 von 25 Loipen nutzbar; fünf Loipen teilweise geöffnet und vier gesperrt.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -483,8 +483,8 @@
       "sourceName": "Ramsau Loipenbericht",
       "sourceUrl": "https://www.schladming-dachstein.at/de/aktivitaeten/langlaufen/geoeffnete-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T08:38:00Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 09:38 Uhr"
+      "checkedAt": "2026-12-29T12:46:38Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 13:46 Uhr"
     },
     {
       "id": "achensee",
@@ -495,18 +495,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Achensee: Achenkirch A2 2/2 km offen; Pertisau P3 14/14 km und P4 3,5/10 km offen; P3/P4 teilweise eisig; übrige Loipen geschlossen. Ortsbericht 28.12.2026 09:35.",
-      "updated": "28.12.2026, 09:35 Uhr",
-      "updatedDisplay": "28.12.2026, 09:35 Uhr",
-      "updatedCompact": "28.12., 09:35",
-      "freshnessLabel": "Tier 1 · 28.12.2026, 09:35 Uhr",
+      "details": "Achensee: 3 von 24 Loipen geöffnet; Pertisau P3 14/14 km, P4 3,5/10 km und Achenkirch A2 2/2 km; übrige ausgewiesene Routen geschlossen.",
+      "updated": "29.12.2026, 13:32 Uhr",
+      "updatedDisplay": "29.12.2026, 13:32 Uhr",
+      "updatedCompact": "29.12., 13:32",
+      "freshnessLabel": "Tier 1 · 29.12.2026, 13:32 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Achensee",
       "sourceUrl": "https://www.achensee.com/de/live/schneebericht/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T08:38:00Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 09:38 Uhr"
+      "checkedAt": "2026-12-29T12:46:38Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 13:46 Uhr"
     },
     {
       "id": "tannheimer-tal",
@@ -517,7 +517,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Tannheimer Tal: Klassisch 1/20 Loipen (1,3/100,1 km), Skating 1/21 (1,3/105,1 km); übrige gemeldete Loipen geschlossen.",
+      "details": "Tannheimer Tal: Skating 4/21 mit 8,2/105,1 km offen; klassisch 4/20 mit 8,2/100,1 km offen; weitere Loipen geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -527,8 +527,8 @@
       "sourceName": "Tannheimer Loipen",
       "sourceUrl": "https://www.tannheimertal.com/de/erleben/winter/langlaufen/geoeffnete-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T08:38:00Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 09:38 Uhr"
+      "checkedAt": "2026-12-29T12:46:38Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 13:46 Uhr"
     },
     {
       "id": "koasalauf-st-johann-tirol",
@@ -536,32 +536,32 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 25,
-      "ampel": "green",
+      "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "St. Johann: Höhenloipe Gasteig und Kramerhofloipe in Kirchdorf sowie Lärchenhofloipe in Erpfendorf geöffnet; alle anderen Tabellenrouten geschlossen. Seite zuletzt aktualisiert 28.12.2026 09:20:32.",
-      "updated": "28.12.2026, 09:20 Uhr",
-      "updatedDisplay": "28.12.2026, 09:20 Uhr",
-      "updatedCompact": "28.12., 09:20",
-      "freshnessLabel": "Tier 1 · 28.12.2026, 09:20 Uhr",
-      "freshnessClass": "freshness-current",
+      "details": "St. Johann-Region: Höhenloipe Gasteig und Kramerhofloipe in Kirchdorf sowie Lärchenhofloipe in Erpfendorf geöffnet; übrige gelistete Routen gesperrt.",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "St. Johann Loipen",
       "sourceUrl": "https://www.kitzbueheler-alpen.com/de/stjo/aktuelles/loipen-status.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T08:38:00Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 09:38 Uhr"
+      "checkedAt": "2026-12-29T12:46:38Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 13:46 Uhr"
     },
     {
       "id": "pillerseetal",
-      "availability": "partial",
+      "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 26,
       "ampel": "unknown",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "St. Ulrich: alle 6 gelisteten Loipen offen; St. Jakob: 2 offen; Fieberbrunn: 6 offen, 1 gesperrt; Waidring: alle 5 gesperrt; Hochfilzen: 4 offen, 1 ohne Status.",
+      "status": "Geöffnet",
+      "details": "St. Ulrich am Pillersee: alle sechs gelisteten Loipen geöffnet; zusammen 33,2 km.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -571,8 +571,8 @@
       "sourceName": "Pillerseetal Loipen",
       "sourceUrl": "https://www.kitzbueheler-alpen.com/de/pital/aktuelles/loipen-status.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T08:38:00Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 09:38 Uhr"
+      "checkedAt": "2026-12-29T12:46:38Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 13:46 Uhr"
     },
     {
       "id": "kaiserwinkl",
@@ -583,18 +583,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Kaiserwinkl: Beschneite Loipe Kaiserwinkl–Hochau Motorikpark geöffnet; Beschneite Loipe Walchsee und die übrigen benannten Loipen geschlossen; Seite zuletzt aktualisiert 28.12.2026, 09:35 Uhr.",
-      "updated": "28.12.2026, 09:35 Uhr",
-      "updatedDisplay": "28.12.2026, 09:35 Uhr",
-      "updatedCompact": "28.12., 09:35",
-      "freshnessLabel": "Tier 1 · 28.12.2026, 09:35 Uhr",
+      "details": "Kaiserwinkl: Beschneite Loipe Walchsee (2,1 km) geöffnet; die zweite beschneite Loipe und die übrigen gelisteten Loipen geschlossen; Bericht 29.12.2026, 13:39 Uhr.",
+      "updated": "29.12.2026, 13:39 Uhr",
+      "updatedDisplay": "29.12.2026, 13:39 Uhr",
+      "updatedCompact": "29.12., 13:39",
+      "freshnessLabel": "Tier 1 · 29.12.2026, 13:39 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Kaiserwinkl",
       "sourceUrl": "https://www.kaiserwinkl.com/de/langlaufen-tirol/geoeffnete-loipen.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T08:38:00Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 09:38 Uhr"
+      "checkedAt": "2026-12-29T12:46:38Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 13:46 Uhr"
     },
     {
       "id": "niederthai",
@@ -605,7 +605,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Region Umhausen–Niederthai: 14,3 von 14,3 km geöffnet.",
+      "details": "Region Umhausen–Niederthai: sieben gelistete Loipen; 14,3 von 14,3 km geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -615,8 +615,8 @@
       "sourceName": "Ötztal",
       "sourceUrl": "https://www.oetztal.com/de/live-infos/loipenstatus",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T08:38:00Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 09:38 Uhr"
+      "checkedAt": "2026-12-29T12:46:38Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 13:46 Uhr"
     },
     {
       "id": "galtuer-paznaun",
@@ -627,18 +627,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Im Loipenstatus sind die Galtür-Routen Beleuchtete Dorfloipe Galtür und Loipe Galtür-Wirl als geöffnet markiert; die Galtür-Ansicht zeigt den Status aller gelisteten Loipen als geöffnet. Letztes Update 28.12.2026, 09:35 Uhr.",
-      "updated": "28.12.2026, 09:35 Uhr",
-      "updatedDisplay": "28.12.2026, 09:35 Uhr",
-      "updatedCompact": "28.12., 09:35",
-      "freshnessLabel": "Tier 1 · 28.12.2026, 09:35 Uhr",
+      "details": "Paznaun/Galtür: alle 21 gelisteten Langlauf-Routen geöffnet; letztes Update 29.12.2026, 13:45 Uhr.",
+      "updated": "29.12.2026, 13:45 Uhr",
+      "updatedDisplay": "29.12.2026, 13:45 Uhr",
+      "updatedCompact": "29.12., 13:45",
+      "freshnessLabel": "Tier 1 · 29.12.2026, 13:45 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Galtür Loipenstatus",
       "sourceUrl": "https://www.galtuer.com/de/winter/skigebiet-silvapark/geoeffnete-anlagen?type=cross-country",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T08:38:00Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 09:38 Uhr"
+      "checkedAt": "2026-12-29T12:46:38Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 13:46 Uhr"
     },
     {
       "id": "nauders-reschenpass",
@@ -649,7 +649,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Sieben Nauders-Routen geöffnet; Moasloipe und kleine Reschenloipe in Vorbereitung; Reschenloipe zum Reschensee geschlossen.",
+      "details": "Nauders: neun gelistete Routen geöffnet; kleine Reschenloipe in Vorbereitung; Reschenloipe zum Reschensee geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -659,8 +659,8 @@
       "sourceName": "Nauders",
       "sourceUrl": "https://www.nauders.com/en/Your-Nauders/In-Winter/Cross-Country-Skiing",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T10:22:36Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 11:22 Uhr"
+      "checkedAt": "2026-12-29T12:46:38Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 13:46 Uhr"
     },
     {
       "id": "obertilliach",
@@ -668,21 +668,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 31,
-      "ampel": "unknown",
+      "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Biathlonzentrum Wettkampf-/Trainingloipe 4,2 km geöffnet; die Höhenloipe Golzentipp 5 km ist gesperrt.",
-      "updated": "",
-      "updatedDisplay": "Update-Datum unbekannt",
-      "updatedCompact": "–",
-      "freshnessLabel": "Update-Datum unbekannt",
-      "freshnessClass": "freshness-none",
+      "details": "Obertilliach: fünf der zehn konkret zugeordneten Loipen geöffnet; Biathlonzentrum/Wettkampfloipe, Dorfrunde, Fiolrunde, Schwalenrunde und Untertilliach Runde geschlossen; Bericht 29.12.2026, 11:05 Uhr.",
+      "updated": "29.12.2026, 11:05 Uhr",
+      "updatedDisplay": "29.12.2026, 11:05 Uhr",
+      "updatedCompact": "29.12., 11:05",
+      "freshnessLabel": "Tier 1 · 29.12.2026, 11:05 Uhr",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Osttirol",
       "sourceUrl": "https://www.osttirol.com/aktiv-outdoor/langlaufen-und-biathlon/alle-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T14:16:20Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 15:16 Uhr"
+      "checkedAt": "2026-12-29T12:46:38Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 13:46 Uhr"
     },
     {
       "id": "virgental",
@@ -2299,7 +2299,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Passo Rolle: 1,5 von 2 km geöffnet; die zugehörige Pista Fondo Passo Rolle ist heute offen.",
+      "details": "Am Centro Fondo Passo Rolle sind 1,5 von 2 km geöffnet; die übrigen 0,5 km sind nicht als geöffnet gemeldet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2309,8 +2309,8 @@
       "sourceName": "San Martino",
       "sourceUrl": "https://www.sanmartino.com/it/cosa-fare/skiarea/sci-nordico",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T13:53:00Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 14:53 Uhr"
+      "checkedAt": "2026-12-29T12:45:51Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 13:45 Uhr"
     },
     {
       "id": "livigno",
@@ -2365,7 +2365,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Cogne-Anello (1,5 km) geöffnet; alle übrigen aufgeführten Anelli, Lillaz-, Epinel-, Valnontey- und Marcia-Gran-Paradiso-Loipen geschlossen.",
+      "details": "Cogne-Anello (1,5 km) geöffnet; die übrigen 13 gelisteten Routen sind geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2375,8 +2375,8 @@
       "sourceName": "Cogne",
       "sourceUrl": "https://www.visitcogne.it/outdoor/sci-nordico-nella-valle-di-cogne/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T13:53:00Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 14:53 Uhr"
+      "checkedAt": "2026-12-29T12:45:51Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 13:45 Uhr"
     },
     {
       "id": "sappada",
@@ -2406,21 +2406,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 110,
-      "ampel": "orange",
+      "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Info Arena Paruzzi (Tarvisio): 2,5 von 10 km präpariert; Meldung vom 23.12.2026.",
-      "updated": "23.12.2026",
-      "updatedDisplay": "Update: 23.12.2026",
-      "updatedCompact": "23.12.",
-      "freshnessLabel": "Tier 1 · 23.12.2026",
-      "freshnessClass": "freshness-older",
+      "details": "Info Arena Paruzzi (Tarvisio): 2,5 von 10 km präpariert; Meldung vom 29.12.2026.",
+      "updated": "29.12.2026",
+      "updatedDisplay": "Update: 29.12.2026",
+      "updatedCompact": "29.12.",
+      "freshnessLabel": "Tier 1 · 29.12.2026",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Turismo FVG Infoneve",
       "sourceUrl": "https://www.turismofvg.it/montagna/infoneve?hub=tarvisio&day=today&type=2",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T13:53:00Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 14:53 Uhr"
+      "checkedAt": "2026-12-29T12:45:51Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 13:45 Uhr"
     },
     {
       "id": "beskydy",
@@ -2431,7 +2431,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "24,4 von 55,2 km in den letzten 7 Tagen präpariert; Pustevny und V Huti zuletzt vor 12 Minuten präpariert.",
+      "details": "22,6 km wurden innerhalb der letzten 7 Tage präpariert; letzte Präparierung laut Live-Karte vor 14 Stunden; gemeldete Bereiche umfassen Pustevny, Trojanovice und V Huti.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2441,8 +2441,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://www.bilestopy.com/?lang=cs&as=moravskoslezske-beskydy",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T13:06:00Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 14:06 Uhr"
+      "checkedAt": "2026-12-29T12:45:06Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 13:45 Uhr"
     },
     {
       "id": "kvilda",
@@ -2453,7 +2453,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "14,2 von 31,6 km in den letzten 7 Tagen präpariert; letzte Präparierung laut Live-Karte vor 3 Tagen, nasse Loipe.",
+      "details": "17,9 von 31,6 km wurden innerhalb der letzten 7 Tage präpariert; letzte Präparierung laut Live-Karte vor 1 Stunde; die Oberfläche wird als nass angegeben.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2463,8 +2463,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://www.bilestopy.com/?lang=cs&as=area_fgyWCzQTu5PV0JGMrEQ",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T13:06:00Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 14:06 Uhr"
+      "checkedAt": "2026-12-29T12:45:06Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 13:45 Uhr"
     },
     {
       "id": "jizerska-magistrala",
@@ -2497,7 +2497,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "1,9 von 3,4 km in den letzten 7 Tagen präpariert; letzte Präparierung laut Live-Karte vor 1 Stunde.",
+      "details": "1,8 von 3,4 km wurden innerhalb der letzten 7 Tage präpariert; letzte Präparierung laut Live-Karte vor 4 Stunden; Karte weist den Bereich Praděd-Ovčárna aus.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2507,8 +2507,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://www.bilestopy.com/?lang=cs&as=area_Spl1YUfWT6ntby4NIkJDg",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:19:24Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:19 Uhr"
+      "checkedAt": "2026-12-29T12:45:06Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 13:45 Uhr"
     },
     {
       "id": "krkonosska-magistrala",
@@ -2519,7 +2519,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "15,4 von 21,9 km in den letzten 7 Tagen präpariert; letzte Präparierung laut Live-Karte vor 5 Minuten.",
+      "details": "11,1 von 21,9 km wurden innerhalb der letzten 7 Tage präpariert; letzte Präparierung laut Live-Karte vor 14 Minuten; Karte weist den Bereich Strážné-boudy aus.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2529,8 +2529,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://www.bilestopy.com/?lang=cs&as=area_dVApOrKQI6Tv1D5VEFA",
       "webcamUrl": "",
-      "checkedAt": "2026-12-25T09:19:24Z",
-      "checkedAtDisplay": "Geprüft 25.12.2026, 10:19 Uhr"
+      "checkedAt": "2026-12-29T12:45:06Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 13:45 Uhr"
     },
     {
       "id": "valberg",

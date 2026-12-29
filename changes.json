@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "44219726aa6d78b985b0f68d",
+      "resortId": "pillerseetal",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-29T12:52:53.057Z",
+      "detectedAtDisplay": "29.12.2026, 13:52 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Pillerseetal Loipen",
+      "sourceUrl": "https://www.kitzbueheler-alpen.com/de/pital/aktuelles/loipen-status.html",
+      "sourceTier": 1
+    },
+    {
       "id": "25c647f0723d2b6d331d47c9",
       "resortId": "balderschwang",
       "changeType": "status-changed",
