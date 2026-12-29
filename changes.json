@@ -3,6 +3,44 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "82dc2bba37d69bbcf3fffe38",
+      "resortId": "hoehenloipe-schoenfeld",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-29T13:22:57.772Z",
+      "detectedAtDisplay": "29.12.2026, 14:22 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
+      "id": "a0c08a538ab2268ce75ef3cd",
+      "resortId": "peisey-vallandry",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-29T13:22:57.772Z",
+      "detectedAtDisplay": "29.12.2026, 14:22 Uhr",
+      "summary": "Status geändert: Kein Saison-Update → Loipen geöffnet.",
+      "previous": {
+        "availability": "unknown",
+        "status": "Kein Saison-Update"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Loipen geöffnet"
+      },
+      "sourceName": "France Montagnes",
+      "sourceUrl": "https://www.france-montagnes.com/sit/peisey-vallandry-statanmsm01730037/",
+      "sourceTier": 2
+    },
+    {
       "id": "44219726aa6d78b985b0f68d",
       "resortId": "pillerseetal",
       "changeType": "status-changed",
@@ -513,25 +551,6 @@
       },
       "sourceName": "Pralognan",
       "sourceUrl": "https://www.pralognan.com/activites/activites-hiver/ski-nordique/",
-      "sourceTier": 1
-    },
-    {
-      "id": "e6e212a2850f7df119fc43bc",
-      "resortId": "tamsweg",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-26T13:19:19.687Z",
-      "detectedAtDisplay": "26.12.2026, 14:19 Uhr",
-      "summary": "Status geändert: Geschlossen → Geöffnet.",
-      "previous": {
-        "availability": "closed",
-        "status": "Geschlossen"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Lungau Loipen",
-      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "sourceTier": 1
     }
   ]
