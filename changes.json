@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "25c647f0723d2b6d331d47c9",
+      "resortId": "balderschwang",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-29T12:38:39.571Z",
+      "detectedAtDisplay": "29.12.2026, 13:38 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Balderschwang",
+      "sourceUrl": "https://www.balderschwang.de/langlauf",
+      "sourceTier": 1
+    },
+    {
       "id": "ce3c43a4836cbc67fc3ff454",
       "resortId": "gstaad-saanenland",
       "changeType": "status-changed",
