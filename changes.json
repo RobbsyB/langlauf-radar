@@ -533,25 +533,6 @@
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "sourceTier": 1
-    },
-    {
-      "id": "29758e8dd542e8eeac29338c",
-      "resortId": "goeriach",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-26T13:05:12.045Z",
-      "detectedAtDisplay": "26.12.2026, 14:05 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Salzburger Lungau",
-      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "sourceTier": 1
     }
   ]
 }
