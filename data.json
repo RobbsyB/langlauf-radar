@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "29.12.2026, 14:22 Uhr",
-  "changesSummary": "Status für 15 Loipengebiete aktualisiert; bei 5 geprüften Gebieten den vorhandenen Saisonstatus beibehalten.",
+  "lastUpdated": "29.12.2026, 14:32 Uhr",
+  "changesSummary": "Status für 12 Loipengebiete aktualisiert; bei 8 geprüften Gebieten den vorhandenen Saisonstatus beibehalten.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -363,18 +363,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Stadionrunde klein: 0,7/0,7 km; sieben weitere Loipen: 0,0 km; Zustand: gut.",
-      "updated": "26.12.2026, 11:02 Uhr",
-      "updatedDisplay": "26.12.2026, 11:02 Uhr",
-      "updatedCompact": "26.12., 11:02",
-      "freshnessLabel": "Tier 1 · 26.12.2026, 11:02 Uhr",
+      "details": "Stadionrunde klein: 0,7/0,7 km; Aschau große Runde 0,0/2,5 km, Aschau kleine Runde 0,0/1,4 km, Dietfeld große Runde 0,0/2,6 km, Dietfeld kleine Runde 0,0/1,2 km, Reitlehen-Hochgart 0,0/5,0 km, Stadionrunde groß 0,0/0,8 km und Waldrandloipe 0,0/1,2 km; Zustand: gut.",
+      "updated": "29.12.2026, 13:52 Uhr",
+      "updatedDisplay": "29.12.2026, 13:52 Uhr",
+      "updatedCompact": "29.12., 13:52",
+      "freshnessLabel": "Tier 1 · 29.12.2026, 13:52 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Berchtesgaden",
       "sourceUrl": "https://www.berchtesgaden.de/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T09:41:45Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 10:41 Uhr"
+      "checkedAt": "2026-12-29T13:27:32Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 14:27 Uhr"
     },
     {
       "id": "graswangtal-ettal-oberammergau",
@@ -2978,21 +2978,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 136,
-      "ampel": "orange",
-      "sourceTier": 2,
+      "ampel": "green",
+      "sourceTier": 1,
       "status": "Loipen geöffnet",
-      "details": "4 km Langlaufpisten als geöffnet gemeldet; ANMSM-Bericht vom 27.12.2026.",
-      "updated": "27.12.2026",
-      "updatedDisplay": "27.12.2026",
-      "updatedCompact": "27.12.",
-      "freshnessLabel": "Tier 2 · 27.12.2026",
-      "freshnessClass": "freshness-older",
+      "details": "Domaine nordique du Haut Champsaur ist als heute geöffnet bis 16:00 Uhr gemeldet.",
+      "updated": "28.12.2026, 14:00 Uhr",
+      "updatedDisplay": "Update: 28.12.2026, 14:00 Uhr",
+      "updatedCompact": "28.12., 14:00",
+      "freshnessLabel": "Tier 1 · 28.12.2026, 14:00 Uhr",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "",
-      "sourceName": "France Montagnes",
-      "sourceUrl": "https://www.france-montagnes.com/sit/orcieres-merlette-statanmsm01050020/",
+      "sourceName": "Orcières",
+      "sourceUrl": "https://www.orcieres.com/activites/hiver/ski/ski-nordique/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T13:29:12Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 14:29 Uhr"
+      "checkedAt": "2026-12-29T13:27:46Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 14:27 Uhr"
     },
     {
       "id": "pralognan-la-vanoise",
@@ -3004,17 +3004,17 @@
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
       "details": "Centre nordique: vert 1/1, bleu 1/1, rouge 1/2 und noir 1/1 geöffnet.",
-      "updated": "26.12.2026",
-      "updatedDisplay": "Update: 26.12.2026",
-      "updatedCompact": "26.12",
-      "freshnessLabel": "Tier 1 · 26.12.2026",
+      "updated": "29.12.2026",
+      "updatedDisplay": "Update: 29.12.2026",
+      "updatedCompact": "29.12.",
+      "freshnessLabel": "Tier 1 · 29.12.2026",
       "freshnessClass": "freshness-current",
-      "lastSnowfall": "",
+      "lastSnowfall": "20.12.2026",
       "sourceName": "Pralognan",
       "sourceUrl": "https://www.pralognan.com/activites/activites-hiver/ski-nordique/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T13:29:12Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 14:29 Uhr"
+      "checkedAt": "2026-12-29T13:27:46Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 14:27 Uhr"
     },
     {
       "id": "lans-en-vercors",
@@ -3113,7 +3113,7 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Zone d’iniciació amb traça i bones condicions; resta oberta per patinador amb precaució; itineraris de raquetes oberts.",
+      "details": "Zone d’iniciació amb traça i bones condicions; la resta oberta per patinador amb precaució; itineraris de raquetes oberts.",
       "updated": "28.12.2026",
       "updatedDisplay": "Update: 28.12.2026",
       "updatedCompact": "28.12.",
@@ -3123,8 +3123,8 @@
       "sourceName": "Tot Nòrdic Neu",
       "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T13:09:18Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 14:09 Uhr"
+      "checkedAt": "2026-12-29T13:19:55Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 14:19 Uhr"
     },
     {
       "id": "aransa",
@@ -3135,7 +3135,7 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Zona iniciació d’esquí nòrdic oberta; itineraris de raquetes oberts.",
+      "details": "Zona d’iniciació d’esquí nòrdic oberta; itineraris de raquetes oberts.",
       "updated": "28.12.2026",
       "updatedDisplay": "Update: 28.12.2026",
       "updatedCompact": "28.12.",
@@ -3145,8 +3145,8 @@
       "sourceName": "Tot Nòrdic Neu",
       "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T13:09:18Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 14:09 Uhr"
+      "checkedAt": "2026-12-29T13:19:55Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 14:19 Uhr"
     },
     {
       "id": "sant-joan-de-lerm",
@@ -3157,7 +3157,7 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "15 km circuits d’esquí amb traça; itineraris de raquetes oberts.",
+      "details": "15 km de circuits d’esquí amb traça; itineraris de raquetes oberts.",
       "updated": "28.12.2026",
       "updatedDisplay": "Update: 28.12.2026",
       "updatedCompact": "28.12.",
@@ -3167,8 +3167,8 @@
       "sourceName": "Tot Nòrdic Neu",
       "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T13:09:18Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 14:09 Uhr"
+      "checkedAt": "2026-12-29T13:19:55Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 14:19 Uhr"
     },
     {
       "id": "tuixent-la-vansa",
@@ -3179,7 +3179,7 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Totalitat de circuits d’esquí amb traça oberts; parts baixes una mica justet.",
+      "details": "Totalitat dels circuits d’esquí amb traça oberts; parts baixes una mica justes.",
       "updated": "28.12.2026",
       "updatedDisplay": "Update: 28.12.2026",
       "updatedCompact": "28.12.",
@@ -3189,8 +3189,8 @@
       "sourceName": "Tot Nòrdic Neu",
       "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T13:09:18Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 14:09 Uhr"
+      "checkedAt": "2026-12-29T13:19:55Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 14:19 Uhr"
     },
     {
       "id": "tavascan",
@@ -3211,8 +3211,8 @@
       "sourceName": "Tot Nòrdic Neu",
       "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T13:09:18Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 14:09 Uhr"
+      "checkedAt": "2026-12-29T13:19:55Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 14:19 Uhr"
     },
     {
       "id": "llanos-del-hospital",
@@ -3223,18 +3223,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Parte de nieve 28/12/2026: 3 pistas abiertas, 10.5 km esquiables; Plan de Hospital 1.5 km, Plan de Están 8 km, Plan de Besurta 1 km.",
-      "updated": "28.12.2026",
-      "updatedDisplay": "Update: 28.12.2026",
-      "updatedCompact": "28.12.",
-      "freshnessLabel": "Tier 1 · 28.12.2026",
+      "details": "3 Loipen mit 10,5 km geöffnet; Plan de Hospital 1,5 km, Plan de Están 8 km und Plan de Besurta 1 km; Schnee pulvrig-hart.",
+      "updated": "29.12.2026",
+      "updatedDisplay": "Update: 29.12.2026",
+      "updatedCompact": "29.12.",
+      "freshnessLabel": "Tier 1 · 29.12.2026",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Llanos Hospital",
       "sourceUrl": "https://www.llanosdelhospital.com/espacionordico/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T13:09:18Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 14:09 Uhr"
+      "checkedAt": "2026-12-29T13:19:55Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 14:19 Uhr"
     },
     {
       "id": "englmar",
@@ -3641,7 +3641,7 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Langlaufstadion Isny geschlossen; keine weitere Präparierung möglich; letzte Spurung 19.12.2026 um 06:00 Uhr.",
+      "details": "Langlaufstadion Isny geschlossen; Zustand schlecht; keine weitere Präparierung möglich; letzte Spurung 19.12.2026 um 06:00 Uhr.",
       "updated": "23.12.2026",
       "updatedDisplay": "23.12.2026",
       "updatedCompact": "23.12.",
@@ -3651,8 +3651,8 @@
       "sourceName": "Isny Loipenbericht",
       "sourceUrl": "https://www.isny.de/freizeit-urlaub/wintersport/schneehoehen-loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T09:41:45Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 10:41 Uhr"
+      "checkedAt": "2026-12-29T13:27:32Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 14:27 Uhr"
     },
     {
       "id": "saulgrub-bad-kohlgrub-bad-bayersoien",
@@ -4301,18 +4301,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Offizieller Bericht, aktualisiert am 28.12.2026: im Sektor Le Mont-Dore–Le Capucin 0 Loipen geöffnet; alle lokalen Ski-de-fond-Routen sind als geschlossen markiert.",
-      "updated": "28.12.2026",
-      "updatedDisplay": "Update: 28.12.2026",
-      "updatedCompact": "28.12.",
-      "freshnessLabel": "Tier 1 · 28.12.2026",
+      "details": "Sektor Le Mont-Dore–Le Capucin: 0 von 7 Loipen geöffnet; alle lokalen Ski-de-fond-Routen sind explizit geschlossen.",
+      "updated": "29.12.2026",
+      "updatedDisplay": "Update: 29.12.2026",
+      "updatedCompact": "29.12.",
+      "freshnessLabel": "Tier 1 · 29.12.2026",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Sancy",
-      "sourceUrl": "https://www.sancy.com/pratique/enneigement/",
+      "sourceUrl": "https://www.sancy.com/pratique/enneigement/ski-de-fond-raquettes-mont-dore-chastreix-tour-d-auvergne/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T14:16:20Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 15:16 Uhr"
+      "checkedAt": "2026-12-29T13:27:46Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 14:27 Uhr"
     },
     {
       "id": "lac-blanc",
@@ -4355,8 +4355,8 @@
       "sourceName": "Tot Nòrdic Neu",
       "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T13:09:18Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 14:09 Uhr"
+      "checkedAt": "2026-12-29T13:19:55Z",
+      "checkedAtDisplay": "Geprüft 29.12.2026, 14:19 Uhr"
     },
     {
       "id": "lappersdorf",
