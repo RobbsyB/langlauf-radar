@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "5e2d64acbba487d9dc120c87",
+      "resortId": "rigi",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-31T13:32:14.056Z",
+      "detectedAtDisplay": "31.12.2026, 14:32 Uhr",
+      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Schweiz Tourismus",
+      "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
+      "sourceTier": 1
+    },
+    {
       "id": "82dc2bba37d69bbcf3fffe38",
       "resortId": "hoehenloipe-schoenfeld",
       "changeType": "status-changed",
@@ -323,44 +342,6 @@
       },
       "sourceName": "Tot Nòrdic Neu",
       "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
-      "sourceTier": 1
-    },
-    {
-      "id": "4ac186d15b4025cd0c714172",
-      "resortId": "jizerska-magistrala",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-28T13:11:50.849Z",
-      "detectedAtDisplay": "28.12.2026, 14:11 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Jizerská o.p.s.",
-      "sourceUrl": "https://www.jizerskaops.cz/zimni-info/aktualni-uprava-stop/",
-      "sourceTier": 1
-    },
-    {
-      "id": "c6acfb5aee4d70efe4cb8a78",
-      "resortId": "villard-de-lans-correncon",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-28T13:11:50.849Z",
-      "detectedAtDisplay": "28.12.2026, 14:11 Uhr",
-      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Villard",
-      "sourceUrl": "https://www.villarddelans-correnconenvercors.com/live/info-pistes/",
       "sourceTier": 1
     }
   ]
