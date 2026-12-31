@@ -3,6 +3,63 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "c06159823e4852d9572cbed0",
+      "resortId": "pillerseetal",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-31T14:23:40.379Z",
+      "detectedAtDisplay": "31.12.2026, 15:23 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Pillerseetal Loipen",
+      "sourceUrl": "https://www.kitzbueheler-alpen.com/de/pital/aktuelles/loipen-status.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "c4c0ba787a32f92651c38783",
+      "resortId": "biathlon-arena-lenzerheide",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-31T14:23:40.379Z",
+      "detectedAtDisplay": "31.12.2026, 15:23 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geschlossen.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Lenzerheide",
+      "sourceUrl": "https://arosalenzerheide.swiss/de/Lenzerheide/Winter/Langlaufen",
+      "sourceTier": 1
+    },
+    {
+      "id": "8fb988c06c8ad889daf39b76",
+      "resortId": "arosa",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-31T14:23:40.379Z",
+      "detectedAtDisplay": "31.12.2026, 15:23 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geschlossen.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "sourceName": "Arosa",
+      "sourceUrl": "https://arosalenzerheide.swiss/de/Arosa/Winter/Langlaufen",
+      "sourceTier": 1
+    },
+    {
       "id": "5e2d64acbba487d9dc120c87",
       "resortId": "rigi",
       "changeType": "status-changed",
