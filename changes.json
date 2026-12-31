@@ -3,6 +3,63 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "120616106ca068e38dfc0503",
+      "resortId": "sportgastein",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-31T14:36:16.051Z",
+      "detectedAtDisplay": "31.12.2026, 15:36 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Gastein",
+      "sourceUrl": "https://www.gastein.com/ski-berge/langlaufen/",
+      "sourceTier": 1
+    },
+    {
+      "id": "c2c0bea909c5fb767138ccc4",
+      "resortId": "altenmarkt-zauchensee",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-31T14:36:16.051Z",
+      "detectedAtDisplay": "31.12.2026, 15:36 Uhr",
+      "summary": "Status geändert: Geschlossen → Teilweise geöffnet.",
+      "previous": {
+        "availability": "closed",
+        "status": "Geschlossen"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Altenmarkt-Zauchensee",
+      "sourceUrl": "https://www.altenmarkt-zauchensee.at/de/aktivitaeten/langlaufloipen.html",
+      "sourceTier": 1
+    },
+    {
+      "id": "e29032bc5352763ec4cccc87",
+      "resortId": "aransa",
+      "changeType": "status-changed",
+      "detectedAt": "2026-12-31T14:36:16.051Z",
+      "detectedAtDisplay": "31.12.2026, 15:36 Uhr",
+      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
+      "previous": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "current": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "sourceName": "Tot Nòrdic Neu",
+      "sourceUrl": "https://www.totnordic.com/butlleti-de-neu/",
+      "sourceTier": 1
+    },
+    {
       "id": "c06159823e4852d9572cbed0",
       "resortId": "pillerseetal",
       "changeType": "status-changed",
