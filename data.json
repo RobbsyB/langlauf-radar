@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "01.01.2027, 15:28 Uhr",
-  "changesSummary": "20 Langlaufgebiete anhand aktueller Quellen geprüft; 9 Statusberichte übernommen, 11 vorhandene Einträge wegen fehlender oder nicht eindeutiger aktueller Statusmeldung erhalten.",
+  "lastUpdated": "01.01.2027, 15:57 Uhr",
+  "changesSummary": "20 Langlaufgebiete geprüft; 10 aktuelle Statusmeldungen übernommen, 8 bestehende Status mangels eindeutiger neuer Meldung beibehalten und 2 unbekannte Einträge unverändert gelassen.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -649,7 +649,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Neun gelistete Routen geöffnet; die kleine beschneite Reschenloipe ist in Vorbereitung.",
+      "details": "Die Live-Statusliste weist offene Loipen aus; Langlaufroute Schwarzer See und die kleine beschneite Reschenloipe sind in Vorbereitung.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -659,8 +659,8 @@
       "sourceName": "Nauders",
       "sourceUrl": "https://www.nauders.com/en/Your-Nauders/In-Winter/Cross-Country-Skiing",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T14:17:28Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 15:17 Uhr"
+      "checkedAt": "2027-01-01T14:50:55Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:50 Uhr"
     },
     {
       "id": "obertilliach",
@@ -825,7 +825,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Rendered complete paginated report lists open and partially open trails in Bad Mitterndorf and Tauplitzalm, with other local routes closed.",
+      "details": "Der aktuelle Bericht listet geöffnete Loipen in Bad Mitterndorf und auf der Tauplitzalm; weitere Strecken sind teilweise geöffnet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -835,8 +835,8 @@
       "sourceName": "Ausseerland",
       "sourceUrl": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Region/Winterfrische/Langlaufen/Loipenbericht-Ausseerland",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T14:29:38.000Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 15:29 Uhr"
+      "checkedAt": "2027-01-01T14:50:55Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:50 Uhr"
     },
     {
       "id": "joglland-st-jakob-im-walde",
@@ -844,21 +844,21 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 39,
-      "ampel": "orange",
+      "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Bericht vom 29.12.2026, 07:45 Uhr: 27,2 km klassisch und 19,7 km skating gespurt; Sport-Loipe teilweise gespurt, weitere genannte Routen sehr gut.",
-      "updated": "29.12.2026, 07:45 Uhr",
-      "updatedDisplay": "29.12.2026, 07:45 Uhr",
-      "updatedCompact": "29.12.2026, 07:45",
-      "freshnessLabel": "Tier 1 · 29.12.2026, 07:45 Uhr",
-      "freshnessClass": "freshness-older",
+      "details": "Bericht vom 01.01.2027, 08:14 Uhr: 27,2 km klassisch und 19,7 km skating gespurt; die Sport-Loipe ist nur teilweise gespurt.",
+      "updated": "01.01.2027, 08:14 Uhr",
+      "updatedDisplay": "01.01.2027, 08:14 Uhr",
+      "updatedCompact": "01.01.2027, 08:14",
+      "freshnessLabel": "Tier 1 · 01.01.2027, 08:14 Uhr",
+      "freshnessClass": "freshness-current",
       "lastSnowfall": "25.12.2026",
       "sourceName": "Orthofer",
       "sourceUrl": "https://www.orthofer.at/at/natur-bewegen/langlaufen/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T14:29:38.000Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 15:29 Uhr"
+      "checkedAt": "2027-01-01T14:50:55Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:50 Uhr"
     },
     {
       "id": "hoehenloipe-schoenfeld",
@@ -869,18 +869,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Schönfeld-Bundschuh: 8/8 km Skating geöffnet; Schönfeld-Rosanin: 5,8/5,8 km klassisch geöffnet.",
-      "updated": "29.12.2026, 09:20 Uhr",
-      "updatedDisplay": "29.12.2026, 09:20 Uhr",
-      "updatedCompact": "29.12., 09:20",
-      "freshnessLabel": "Tier 1 · 29.12.2026, 09:20 Uhr",
+      "details": "Schönfeld-Bundschuh (Thomatal): 8/8 km Skating geöffnet; Schönfeld-Rosanin: 5,8/5,8 km klassisch geöffnet.",
+      "updated": "31.12.2026, 08:58 Uhr",
+      "updatedDisplay": "31.12.2026, 08:58 Uhr",
+      "updatedCompact": "31.12., 08:58",
+      "freshnessLabel": "Tier 1 · 31.12.2026, 08:58 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-29T13:15:57Z",
-      "checkedAtDisplay": "Geprüft 29.12.2026, 14:15 Uhr"
+      "checkedAt": "2027-01-01T14:50:55Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:50 Uhr"
     },
     {
       "id": "prebersee-hohenloipe",
@@ -1143,8 +1143,8 @@
       "sourceName": "Wechsel Panoramaloipe",
       "sourceUrl": "https://www.loipeninfo.at/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T14:16:20Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 15:16 Uhr"
+      "checkedAt": "2027-01-01T14:50:55Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:50 Uhr"
     },
     {
       "id": "engadin-st-moritz",
@@ -1451,8 +1451,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/BernRegion/Gadmen-275",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T11:56:01Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
+      "checkedAt": "2027-01-01T14:52:12Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:52 Uhr"
     },
     {
       "id": "les-paccots",
@@ -1473,8 +1473,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T12:20:20Z",
-      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:20 Uhr"
+      "checkedAt": "2027-01-01T14:52:12Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:52 Uhr"
     },
     {
       "id": "st-cergue",
@@ -1495,8 +1495,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T11:56:01Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
+      "checkedAt": "2027-01-01T14:52:12Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:52 Uhr"
     },
     {
       "id": "langis",
@@ -2079,7 +2079,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Fünf Loipen ausdrücklich geöffnet; insgesamt 14,753 km.",
+      "details": "Fünf Martelltal-Routen ausdrücklich geöffnet; zusammen rund 14,753 km gelistet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2089,8 +2089,8 @@
       "sourceName": "nordic³",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T12:49:38Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 13:49 Uhr"
+      "checkedAt": "2027-01-01T14:53:02Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:53 Uhr"
     },
     {
       "id": "schlinig",
@@ -2101,7 +2101,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Beide Loipen geöffnet: Monterodes 1,12 km und Nordic Centre 22 km.",
+      "details": "Sechs Schliniger Routen ausdrücklich geöffnet; alle mit Präpariert-Hinweis.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2111,8 +2111,8 @@
       "sourceName": "nordic³",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T12:49:38Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 13:49 Uhr"
+      "checkedAt": "2027-01-01T14:53:02Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:53 Uhr"
     },
     {
       "id": "langtaufers",
@@ -2123,7 +2123,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Alle vier Loipen geöffnet; insgesamt 26,847 km.",
+      "details": "Vier Langtaufers-Routen ausdrücklich geöffnet; alle mit Präpariert-Hinweis.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2133,8 +2133,8 @@
       "sourceName": "nordic³",
       "sourceUrl": "https://www.nordic-drei.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T12:49:38Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 13:49 Uhr"
+      "checkedAt": "2027-01-01T14:53:02Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:53 Uhr"
     },
     {
       "id": "tauferer-ahrntal",
@@ -2145,7 +2145,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Alle vier gelisteten Loipen geöffnet: Mühlwald-Lappach, Rein, Weißenbach und Kasern.",
+      "details": "Vier von vier Loipen als aktuell geöffnet gelistet; zusammen 50,7 km.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -2155,8 +2155,8 @@
       "sourceName": "Ahrntal",
       "sourceUrl": "https://www.ahrntal.com/de/urlaub/winterurlaub-im-ahrntal/langlaufen.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T12:49:38Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 13:49 Uhr"
+      "checkedAt": "2027-01-01T14:53:02Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:53 Uhr"
     },
     {
       "id": "ridnauntal",
@@ -3739,8 +3739,8 @@
       "sourceName": "Loipenbericht Seefeld",
       "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-29T13:04:56Z",
-      "checkedAtDisplay": "Geprüft 29.12.2026, 14:04 Uhr"
+      "checkedAt": "2027-01-01T14:50:55Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:50 Uhr"
     },
     {
       "id": "murtalloipe-zederhaus",
@@ -4003,8 +4003,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T11:56:01Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
+      "checkedAt": "2027-01-01T14:52:12Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:52 Uhr"
     },
     {
       "id": "wildhaus",
@@ -4025,8 +4025,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T12:35:18Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 13:35 Uhr"
+      "checkedAt": "2027-01-01T14:52:12Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:52 Uhr"
     },
     {
       "id": "schangnau-bumbach",
@@ -4047,8 +4047,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T12:20:20Z",
-      "checkedAtDisplay": "Geprüft: 28.12.2026, 13:20 Uhr"
+      "checkedAt": "2027-01-01T14:52:12Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:52 Uhr"
     },
     {
       "id": "saignelegier",
@@ -4059,18 +4059,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Klassisch geschlossen; Skating 0,0 von 49,2 km offen.",
-      "updated": "31.12.2026, 03:00 Uhr",
-      "updatedDisplay": "31.12.2026, 03:00 Uhr",
-      "updatedCompact": "31.12., 03:00",
-      "freshnessLabel": "Tier 1 · 31.12.2026, 03:00 Uhr",
+      "details": "Klassisch geschlossen; Skating geschlossen; 0,0 von 49,2 km offen.",
+      "updated": "01.01.2027, 03:00 Uhr",
+      "updatedDisplay": "01.01.2027, 03:00 Uhr",
+      "updatedCompact": "01.01., 03:00",
+      "freshnessLabel": "Tier 1 · 01.01.2027, 03:00 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T12:49:38Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 13:49 Uhr"
+      "checkedAt": "2027-01-01T14:52:12Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:52 Uhr"
     },
     {
       "id": "leysin",
@@ -4091,8 +4091,8 @@
       "sourceName": "Schweiz Tourismus",
       "sourceUrl": "https://snow.myswitzerland.com/schneebericht/langlauf/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T11:56:01Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 12:56 Uhr"
+      "checkedAt": "2027-01-01T14:52:12Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:52 Uhr"
     },
     {
       "id": "champery",
