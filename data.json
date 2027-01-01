@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "31.12.2026, 15:41 Uhr",
-  "changesSummary": "19 weitere Loipengebiete geprüft; 9 Statusberichte aktualisiert, 10 ohne geeignete Statusmeldung beibehalten.",
+  "lastUpdated": "01.01.2027, 14:21 Uhr",
+  "changesSummary": "20 Langlaufgebiete anhand aktueller Quellen geprüft und Statusdaten aktualisiert.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -297,7 +297,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Drei-Seen-Loipe zwischen Förchensee und Dürrfeldkreuz präpariert und in guten Bedingungen; Sonnen-Loipe bedingt benutzbar; Fritz-Fischer-Loipe geschlossen.",
+      "details": "Drei Seen Loipe zwischen Förchensee und Dürrfeldkreuz präpariert und in guten Bedingungen; Sonnen Loipe bedingt benutzbar; Fritz-Fischer-Loipe geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -307,8 +307,8 @@
       "sourceName": "Chiemsee-Chiemgau",
       "sourceUrl": "https://www.chiemsee-chiemgau.info/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T14:17:16Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 15:17 Uhr"
+      "checkedAt": "2027-01-01T13:14:18Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 14:14 Uhr"
     },
     {
       "id": "oberstdorf_nordic_zentrum",
@@ -320,17 +320,17 @@
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
       "details": "Insgesamt 6,8 km befahrbar; Nordic Zentrum/Ried 5,6 km und Rohrmoos 1,2 km präpariert. Die übrigen gelisteten Oberstdorf-Loipen geschlossen.",
-      "updated": "31.12.2026, 11:30 Uhr",
-      "updatedDisplay": "31.12.2026, 11:30 Uhr",
-      "updatedCompact": "31.12, 11:30",
-      "freshnessLabel": "Tier 1 · 31.12.2026, 11:30 Uhr",
+      "updated": "01.01.2027, 08:30 Uhr",
+      "updatedDisplay": "01.01.2027, 08:30 Uhr",
+      "updatedCompact": "01.01, 08:30",
+      "freshnessLabel": "Tier 1 · 01.01.2027, 08:30 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Oberstdorf Karte",
       "sourceUrl": "https://www.oberstdorf.de/karte/?d=303",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T14:17:16Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 15:17 Uhr"
+      "checkedAt": "2027-01-01T13:14:18Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 14:14 Uhr"
     },
     {
       "id": "balderschwang",
@@ -429,18 +429,18 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Seefeld: Seekirchl 3,10 km, Nachtloipe 3,10 km, Torfstich 1,80 km, Wildmoos See 2,90 km, WM-Loipe Seewald 7,20 km und WM-Loipe Kirchwald 4,00 km geöffnet; Mösern 1,91/5,80 km teilgeöffnet, Wildmoos 5,00 km eingeschränkt; Triendlsäge und Kaserwald geschlossen. Kein separater Aktualisierungszeitpunkt für den Loipenbericht angezeigt.",
+      "details": "Seefeld: Seekirchl 3,10 km, Nachtloipe 3,10 km, Torfstich 1,80 km, Wildmoos See 2,90 km, WM-Loipe Seewald 7,20 km und WM-Loipe Kirchwald 4,00 km geöffnet; Mösern nur Skating, Wildmoos eingeschränkt; Triendlsäge und Kaserwald geschlossen.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "Region Seefeld",
+      "sourceName": "Loipenbericht Seefeld",
       "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-29T12:32:27Z",
-      "checkedAtDisplay": "Geprüft 29.12.2026, 13:32 Uhr"
+      "checkedAt": "2027-01-01T09:54:24Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 10:54 Uhr"
     },
     {
       "id": "leutasch",
@@ -451,18 +451,18 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Leutasch: Snowfarmingloipe 2,80 km, Obern 5,20 km, Alpenbad 5,00 km, Gasse 4,70 km, Weidach 2,48/2,50 km und Waldloipe Alpenbad 2,80 km geöffnet; Unterleutasch 13,90 km sowie Skatingzentrum 1,20 km eingeschränkt; die übrigen 12 Loipen geschlossen. Kein separater Aktualisierungszeitpunkt für den Loipenbericht angezeigt.",
+      "details": "Leutasch: Snowfarmingloipe 2,80 km, Alpenbad 5,00 km, Gasse 4,70 km, Weidach 2,48/2,50 km und Waldloipe Alpenbad 2,80 km geöffnet; weitere Routen eingeschränkt oder geschlossen. 11 von 20 Anlagen operational laut Tabelle.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
       "freshnessLabel": "Update-Datum unbekannt",
       "freshnessClass": "freshness-none",
       "lastSnowfall": "",
-      "sourceName": "Region Seefeld",
+      "sourceName": "Loipenbericht Seefeld",
       "sourceUrl": "https://www.seefeld.com/de/loipenbericht.html#leutasch",
       "webcamUrl": "",
-      "checkedAt": "2026-12-29T12:32:27Z",
-      "checkedAtDisplay": "Geprüft 29.12.2026, 13:32 Uhr"
+      "checkedAt": "2027-01-01T09:54:24Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 10:54 Uhr"
     },
     {
       "id": "ramsau-am-dachstein",
@@ -473,7 +473,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Ramsau-Reiter: 21 von 25 Loipen nutzbar; fünf Loipen teilweise geöffnet und vier gesperrt.",
+      "details": "Ramsau am Dachstein: 22 von 25 Loipen geöffnet oder teilweise geöffnet; die route-by-route Tabelle weist auch gesperrte Abschnitte aus.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -483,8 +483,8 @@
       "sourceName": "Ramsau Loipenbericht",
       "sourceUrl": "https://www.schladming-dachstein.at/de/aktivitaeten/langlaufen/geoeffnete-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-29T12:46:38Z",
-      "checkedAtDisplay": "Geprüft 29.12.2026, 13:46 Uhr"
+      "checkedAt": "2027-01-01T09:54:24Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 10:54 Uhr"
     },
     {
       "id": "achensee",
@@ -495,18 +495,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Achensee: 3 von 24 Loipen geöffnet; Pertisau P3 14/14 km, P4 3,5/10 km und Achenkirch A2 2/2 km; übrige ausgewiesene Routen geschlossen.",
-      "updated": "29.12.2026, 13:32 Uhr",
-      "updatedDisplay": "29.12.2026, 13:32 Uhr",
-      "updatedCompact": "29.12., 13:32",
-      "freshnessLabel": "Tier 1 · 29.12.2026, 13:32 Uhr",
+      "details": "Stand 01.01.2027, 10:46 Uhr: 4 von 24 Loipen geöffnet. Achenkirch A2 2/2 km; Pertisau P6 1,5/1,5 km, P3 14/14 km, P4 6,5/10 km (teilweise eisig); übrige Loipen geschlossen.",
+      "updated": "01.01.2027, 10:46 Uhr",
+      "updatedDisplay": "01.01.2027, 10:46 Uhr",
+      "updatedCompact": "01.01, 10:46",
+      "freshnessLabel": "Tier 1 · 01.01.2027, 10:46 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Achensee",
       "sourceUrl": "https://www.achensee.com/de/live/schneebericht/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-29T12:46:38Z",
-      "checkedAtDisplay": "Geprüft 29.12.2026, 13:46 Uhr"
+      "checkedAt": "2027-01-01T09:54:24Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 10:54 Uhr"
     },
     {
       "id": "tannheimer-tal",
@@ -527,8 +527,8 @@
       "sourceName": "Tannheimer Loipen",
       "sourceUrl": "https://www.tannheimertal.com/de/erleben/winter/langlaufen/geoeffnete-loipen",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T14:17:28Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 15:17 Uhr"
+      "checkedAt": "2027-01-01T09:54:24Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 10:54 Uhr"
     },
     {
       "id": "koasalauf-st-johann-tirol",
@@ -539,7 +539,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Höhenloipe Gasteig, Kramerhofloipe in Kirchdorf und Lärchenhofloipe in Erpfendorf geöffnet; 16 weitere Routen gesperrt.",
+      "details": "Höhenloipe Gasteig und Kramerhofloipe in Kirchdorf geöffnet; Lärchenhofloipe in Erpfendorf teilweise geöffnet; übrige angezeigte Routen gesperrt.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -549,8 +549,8 @@
       "sourceName": "St. Johann Loipen",
       "sourceUrl": "https://www.kitzbueheler-alpen.com/de/stjo/aktuelles/loipen-status.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T14:17:28Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 15:17 Uhr"
+      "checkedAt": "2027-01-01T09:54:24Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 10:54 Uhr"
     },
     {
       "id": "pillerseetal",
@@ -561,7 +561,7 @@
       "ampel": "unknown",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "19 von 25 gelisteten Loipen geöffnet; 6 geschlossen. St. Ulrich: alle sechs angezeigten Loipen offen; Waidring: alle fünf geschlossen.",
+      "details": "St. Ulrich am Pillersee: sechs explizit zugeordnete Loipen geöffnet (L5 2,2 km, L11 3,9 km, L1 5,5 km, L2 8,8 km, L3 9,6 km, L4 3,2 km); weitere Gemeinden separat gelistet.",
       "updated": "",
       "updatedDisplay": "Update-Datum unbekannt",
       "updatedCompact": "–",
@@ -571,8 +571,8 @@
       "sourceName": "Pillerseetal Loipen",
       "sourceUrl": "https://www.kitzbueheler-alpen.com/de/pital/aktuelles/loipen-status.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T14:17:28Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 15:17 Uhr"
+      "checkedAt": "2027-01-01T09:54:24Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 10:54 Uhr"
     },
     {
       "id": "kaiserwinkl",
@@ -583,18 +583,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Beschneite Loipe Walchsee (2,1 km) geöffnet; zweite beschneite Loipe und übrige gelistete Loipen geschlossen.",
-      "updated": "31.12.2026, 15:05 Uhr",
-      "updatedDisplay": "31.12.2026, 15:05 Uhr",
-      "updatedCompact": "31.12, 15:05",
-      "freshnessLabel": "Tier 1 · 31.12.2026, 15:05 Uhr",
+      "details": "Stand 01.01.2027, 10:50 Uhr: Beschneite Loipe Walchsee (2,1 km) geöffnet; zweite beschneite Loipe und übrige gelistete Loipen geschlossen.",
+      "updated": "01.01.2027, 10:50 Uhr",
+      "updatedDisplay": "01.01.2027, 10:50 Uhr",
+      "updatedCompact": "01.01, 10:50",
+      "freshnessLabel": "Tier 1 · 01.01.2027, 10:50 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Kaiserwinkl",
       "sourceUrl": "https://www.kaiserwinkl.com/de/langlaufen-tirol/geoeffnete-loipen.html",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T14:17:28Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 15:17 Uhr"
+      "checkedAt": "2027-01-01T09:54:24Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 10:54 Uhr"
     },
     {
       "id": "niederthai",
@@ -615,8 +615,8 @@
       "sourceName": "Ötztal",
       "sourceUrl": "https://www.oetztal.com/de/live-infos/loipenstatus",
       "webcamUrl": "",
-      "checkedAt": "2026-12-29T12:46:38Z",
-      "checkedAtDisplay": "Geprüft 29.12.2026, 13:46 Uhr"
+      "checkedAt": "2027-01-01T09:54:24Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 10:54 Uhr"
     },
     {
       "id": "galtuer-paznaun",
@@ -627,18 +627,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Alle 21 angezeigten Langlauf-Routen geöffnet.",
-      "updated": "31.12.2026, 15:15 Uhr",
-      "updatedDisplay": "31.12.2026, 15:15 Uhr",
-      "updatedCompact": "31.12, 15:15",
-      "freshnessLabel": "Tier 1 · 31.12.2026, 15:15 Uhr",
+      "details": "Stand 01.01.2027, 10:50 Uhr: alle angezeigten Galtür-Loipen geöffnet. Samnaun-Routen im selben Bericht wurden nicht zur Galtür-Wertung gezählt.",
+      "updated": "01.01.2027, 10:50 Uhr",
+      "updatedDisplay": "01.01.2027, 10:50 Uhr",
+      "updatedCompact": "01.01, 10:50",
+      "freshnessLabel": "Tier 1 · 01.01.2027, 10:50 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Galtür Loipenstatus",
       "sourceUrl": "https://www.galtuer.com/de/winter/skigebiet-silvapark/geoeffnete-anlagen?type=cross-country",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T14:17:28Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 15:17 Uhr"
+      "checkedAt": "2027-01-01T09:54:24Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 10:54 Uhr"
     },
     {
       "id": "nauders-reschenpass",
@@ -928,25 +928,25 @@
     },
     {
       "id": "lessach",
-      "availability": "partial",
+      "availability": "open",
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 43,
       "ampel": "green",
       "sourceTier": 1,
-      "status": "Teilweise geöffnet",
-      "details": "Romantikloipe Lessach: 5 km von 8,7 km gespurt; die Quelle bezeichnet die Loipe als geöffnet.",
-      "updated": "29.12.2026, 09:20 Uhr",
-      "updatedDisplay": "29.12.2026, 09:20 Uhr",
-      "updatedCompact": "29.12., 09:20",
-      "freshnessLabel": "Tier 1 · 29.12.2026, 09:20 Uhr",
+      "status": "Geöffnet",
+      "details": "8,7/8,7 km klassisch geöffnet; 06 – Romantikloipe.",
+      "updated": "31.12.2026, 08:58 Uhr",
+      "updatedDisplay": "31.12.2026, 08:58 Uhr",
+      "updatedCompact": "31.12, 08:58",
+      "freshnessLabel": "Tier 1 · 31.12.2026, 08:58 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-29T13:15:57Z",
-      "checkedAtDisplay": "Geprüft 29.12.2026, 14:15 Uhr"
+      "checkedAt": "2027-01-01T13:21:13Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 14:21 Uhr"
     },
     {
       "id": "sankt-andrae-im-lungau",
@@ -957,18 +957,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Beschneite Taurachloipe St. Andrä: 2,5 km von 6 km gespurt; teilweise befahrbar.",
-      "updated": "29.12.2026, 09:20 Uhr",
-      "updatedDisplay": "29.12.2026, 09:20 Uhr",
-      "updatedCompact": "29.12., 09:20",
-      "freshnessLabel": "Tier 1 · 29.12.2026, 09:20 Uhr",
+      "details": "2,5/6 km klassisch und Skating offen; 07 – Taurachloipe St. Andrä.",
+      "updated": "31.12.2026, 08:58 Uhr",
+      "updatedDisplay": "31.12.2026, 08:58 Uhr",
+      "updatedCompact": "31.12, 08:58",
+      "freshnessLabel": "Tier 1 · 31.12.2026, 08:58 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-29T13:15:57Z",
-      "checkedAtDisplay": "Geprüft 29.12.2026, 14:15 Uhr"
+      "checkedAt": "2027-01-01T13:21:13Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 14:21 Uhr"
     },
     {
       "id": "mariapfarr",
@@ -979,18 +979,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Beschneite Höhenloipe Lignitz: 7/7 km gespurt; alle gemeldeten Kilometer geöffnet.",
-      "updated": "29.12.2026, 09:20 Uhr",
-      "updatedDisplay": "29.12.2026, 09:20 Uhr",
-      "updatedCompact": "29.12., 09:20",
-      "freshnessLabel": "Tier 1 · 29.12.2026, 09:20 Uhr",
+      "details": "7/7 km klassisch und Skating geöffnet; beschneite Höhenloipe Lignitz.",
+      "updated": "31.12.2026, 08:58 Uhr",
+      "updatedDisplay": "31.12.2026, 08:58 Uhr",
+      "updatedCompact": "31.12, 08:58",
+      "freshnessLabel": "Tier 1 · 31.12.2026, 08:58 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-29T13:15:57Z",
-      "checkedAtDisplay": "Geprüft 29.12.2026, 14:15 Uhr"
+      "checkedAt": "2027-01-01T13:21:13Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 14:21 Uhr"
     },
     {
       "id": "tamsweg",
@@ -1002,17 +1002,17 @@
       "sourceTier": 1,
       "status": "Geöffnet",
       "details": "Höhenloipe Preber: 10/10 km klassisch und 5/5 km Skating geöffnet.",
-      "updated": "29.12.2026, 09:20 Uhr",
-      "updatedDisplay": "29.12.2026, 09:20 Uhr",
-      "updatedCompact": "29.12., 09:20",
-      "freshnessLabel": "Tier 1 · 29.12.2026, 09:20 Uhr",
+      "updated": "31.12.2026, 08:58 Uhr",
+      "updatedDisplay": "31.12.2026, 08:58 Uhr",
+      "updatedCompact": "31.12, 08:58",
+      "freshnessLabel": "Tier 1 · 31.12.2026, 08:58 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-29T13:15:57Z",
-      "checkedAtDisplay": "Geprüft 29.12.2026, 14:15 Uhr"
+      "checkedAt": "2027-01-01T13:21:13Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 14:21 Uhr"
     },
     {
       "id": "goeriach",
@@ -1024,17 +1024,17 @@
       "sourceTier": 1,
       "status": "Geöffnet",
       "details": "Winkl-Loipe: 8/8 km klassisch und 3/3 km Skating geöffnet.",
-      "updated": "29.12.2026, 09:20 Uhr",
-      "updatedDisplay": "29.12.2026, 09:20 Uhr",
-      "updatedCompact": "29.12., 09:20",
-      "freshnessLabel": "Tier 1 · 29.12.2026, 09:20 Uhr",
+      "updated": "31.12.2026, 08:58 Uhr",
+      "updatedDisplay": "31.12.2026, 08:58 Uhr",
+      "updatedCompact": "31.12, 08:58",
+      "freshnessLabel": "Tier 1 · 31.12.2026, 08:58 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-29T13:15:57Z",
-      "checkedAtDisplay": "Geprüft 29.12.2026, 14:15 Uhr"
+      "checkedAt": "2027-01-01T13:21:13Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 14:21 Uhr"
     },
     {
       "id": "thomatal",
@@ -1045,18 +1045,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Höhenloipe Schönfeld-Bundschuh: 8/8 km Skating; Schönfeld-Rosanin: 5,8/5,8 km klassisch. Beide geöffnet. Stand: 29.12.2026, 09:20 Uhr.",
-      "updated": "29.12.2026, 09:20 Uhr",
-      "updatedDisplay": "29.12.2026, 09:20 Uhr",
-      "updatedCompact": "29.12., 09:20",
-      "freshnessLabel": "Tier 1 · 29.12.2026, 09:20 Uhr",
+      "details": "Schönfeld-Bundschuh: 8/8 km Skating; Schönfeld-Rosanin: 5,8/5,8 km klassisch; beide geöffnet.",
+      "updated": "31.12.2026, 08:58 Uhr",
+      "updatedDisplay": "31.12.2026, 08:58 Uhr",
+      "updatedCompact": "31.12, 08:58",
+      "freshnessLabel": "Tier 1 · 31.12.2026, 08:58 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-29T11:44:28Z",
-      "checkedAtDisplay": "Geprüft 29.12.2026, 12:44 Uhr"
+      "checkedAt": "2027-01-01T13:21:13Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 14:21 Uhr"
     },
     {
       "id": "obertauern",
@@ -3299,8 +3299,8 @@
       "sourceName": "Ski & Bike",
       "sourceUrl": "https://skiundbike.de",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T13:59:59Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 14:59 Uhr"
+      "checkedAt": "2027-01-01T09:30:44Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 10:30 Uhr"
     },
     {
       "id": "hohenzollern",
@@ -3519,8 +3519,8 @@
       "sourceName": "Gemeinde Bayrischzell",
       "sourceUrl": "https://www.bayrischzell.de/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T14:17:16Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 15:17 Uhr"
+      "checkedAt": "2027-01-01T09:39:01Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 10:39 Uhr"
     },
     {
       "id": "hochhaedrich",
