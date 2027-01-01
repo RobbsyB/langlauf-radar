@@ -3,6 +3,25 @@
   "windowHours": 72,
   "events": [
     {
+      "id": "ddb73b6cc45e049faa51f2b8",
+      "resortId": "lessach",
+      "changeType": "status-changed",
+      "detectedAt": "2027-01-01T13:22:48.147Z",
+      "detectedAtDisplay": "01.01.2027, 14:22 Uhr",
+      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
+      "previous": {
+        "availability": "partial",
+        "status": "Teilweise geöffnet"
+      },
+      "current": {
+        "availability": "open",
+        "status": "Geöffnet"
+      },
+      "sourceName": "Lungau Loipen",
+      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
+      "sourceTier": 1
+    },
+    {
       "id": "120616106ca068e38dfc0503",
       "resortId": "sportgastein",
       "changeType": "status-changed",
@@ -172,158 +191,6 @@
       "sourceName": "France Montagnes",
       "sourceUrl": "https://www.france-montagnes.com/sit/peisey-vallandry-statanmsm01730037/",
       "sourceTier": 2
-    },
-    {
-      "id": "44219726aa6d78b985b0f68d",
-      "resortId": "pillerseetal",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-29T12:52:53.057Z",
-      "detectedAtDisplay": "29.12.2026, 13:52 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Pillerseetal Loipen",
-      "sourceUrl": "https://www.kitzbueheler-alpen.com/de/pital/aktuelles/loipen-status.html",
-      "sourceTier": 1
-    },
-    {
-      "id": "25c647f0723d2b6d331d47c9",
-      "resortId": "balderschwang",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-29T12:38:39.571Z",
-      "detectedAtDisplay": "29.12.2026, 13:38 Uhr",
-      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Balderschwang",
-      "sourceUrl": "https://www.balderschwang.de/langlauf",
-      "sourceTier": 1
-    },
-    {
-      "id": "ce3c43a4836cbc67fc3ff454",
-      "resortId": "gstaad-saanenland",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-29T12:19:28.607Z",
-      "detectedAtDisplay": "29.12.2026, 13:19 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Gstaad",
-      "sourceUrl": "https://www.gstaad.ch/winter/erleben-geniessen/langlauf/loipenbericht",
-      "sourceTier": 1
-    },
-    {
-      "id": "afe61ca451111836039e2b82",
-      "resortId": "tauferer-ahrntal",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-29T12:19:28.607Z",
-      "detectedAtDisplay": "29.12.2026, 13:19 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Ahrntal",
-      "sourceUrl": "https://www.ahrntal.com/de/urlaub/winterurlaub-im-ahrntal/langlaufen.html",
-      "sourceTier": 1
-    },
-    {
-      "id": "bdc4b533f439a0bda5ec9b6c",
-      "resortId": "bretterschachten",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-29T11:50:21.261Z",
-      "detectedAtDisplay": "29.12.2026, 12:50 Uhr",
-      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Bodenmais",
-      "sourceUrl": "https://www.bodenmais.de/schneebericht",
-      "sourceTier": 1
-    },
-    {
-      "id": "33dc777685068961bcf5af3c",
-      "resortId": "lessach",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-29T11:50:21.261Z",
-      "detectedAtDisplay": "29.12.2026, 12:50 Uhr",
-      "summary": "Status geändert: Geöffnet → Teilweise geöffnet.",
-      "previous": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "current": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "sourceName": "Lungau Loipen",
-      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "sourceTier": 1
-    },
-    {
-      "id": "30c26192b820dc1d3c31c756",
-      "resortId": "thomatal",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-29T11:50:21.261Z",
-      "detectedAtDisplay": "29.12.2026, 12:50 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Lungau Loipen",
-      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "sourceTier": 1
-    },
-    {
-      "id": "23743379ebc6a45f52ff6337",
-      "resortId": "obertauern",
-      "changeType": "status-changed",
-      "detectedAt": "2026-12-29T11:50:21.261Z",
-      "detectedAtDisplay": "29.12.2026, 12:50 Uhr",
-      "summary": "Status geändert: Teilweise geöffnet → Geöffnet.",
-      "previous": {
-        "availability": "partial",
-        "status": "Teilweise geöffnet"
-      },
-      "current": {
-        "availability": "open",
-        "status": "Geöffnet"
-      },
-      "sourceName": "Lungau Loipen",
-      "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
-      "sourceTier": 1
     }
   ]
 }
