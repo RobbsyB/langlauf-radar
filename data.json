@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "01.01.2027, 14:52 Uhr",
-  "changesSummary": "20 Langlaufgebiete anhand aktueller Quellen geprüft; 19 Statusberichte übernommen, 1 Gebiet ohne zeitlich belastbare Meldung unverändert.",
+  "lastUpdated": "01.01.2027, 15:28 Uhr",
+  "changesSummary": "20 Langlaufgebiete anhand aktueller Quellen geprüft; 9 Statusberichte übernommen, 11 vorhandene Einträge wegen fehlender oder nicht eindeutiger aktueller Statusmeldung erhalten.",
   "loipen": [
     {
       "id": "rotbuehl",
@@ -96,7 +96,7 @@
       "markerColor": "#16a34a",
       "markerRadius": 9,
       "displayOrder": 5,
-      "ampel": "green",
+      "ampel": "orange",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
       "details": "Bílé Stopy meldet die Železná-Ruda-Spuren vor einem Tag präpariert: 5,8 km, nasse Spur bei 2 °C. Teilweise geöffnet; Gesamtumfang ist nicht angegeben.",
@@ -104,13 +104,13 @@
       "updatedDisplay": "28.12.2026",
       "updatedCompact": "28.12.",
       "freshnessLabel": "Tier 1 · 28.12.2026",
-      "freshnessClass": "freshness-current",
+      "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://bilestopy.com",
       "webcamUrl": "",
-      "checkedAt": "2026-12-29T11:44:28Z",
-      "checkedAtDisplay": "Geprüft 29.12.2026, 12:44 Uhr"
+      "checkedAt": "2027-01-01T14:07:29Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:07 Uhr"
     },
     {
       "id": "finsterau",
@@ -121,18 +121,18 @@
       "ampel": "orange",
       "sourceTier": 2,
       "status": "Teilweise geöffnet / gespurt",
-      "details": "Ski- & Sportzentrum Finsterau: 8 von 8 Einträgen offen. Die Bayerwaldloipe Mauth–Finsterau ist klassisch nur auf 2 von 12,9 km gespurt; mehrere lokale Loipen sind vollständig gespurt.",
-      "updated": "28.12.2026, 11:39 Uhr",
-      "updatedDisplay": "28.12.2026, 11:39 Uhr",
-      "updatedCompact": "28.12., 11:39",
-      "freshnessLabel": "Tier 2 · Bericht 28.12.2026, 11:39 Uhr",
+      "details": "Ski- & Sportzentrum Finsterau: 7 von 8 Einträgen offen. Die Bayerwaldloipe Finsterau–Hammerklause ist auf 5,9/5,9 km klassisch gespurt, mit teilweise schneefreien Stellen; Mauth–Finsterau ist auf 0/12,9 km gespurt. Mehrere lokale Loipen sind vollständig gespurt.",
+      "updated": "01.01.2027, 14:24 Uhr",
+      "updatedDisplay": "01.01.2027, 14:24 Uhr",
+      "updatedCompact": "01.01., 14:24",
+      "freshnessLabel": "Tier 2 · 01.01.2027, 14:24 Uhr",
       "freshnessClass": "freshness-older",
       "lastSnowfall": "",
       "sourceName": "TourInfra",
       "sourceUrl": "https://module.tourinfra.com/nationalpark_ferienregion/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T10:53:47Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
+      "checkedAt": "2027-01-01T14:07:29Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:07 Uhr"
     },
     {
       "id": "lohberg-scheiben",
@@ -143,18 +143,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Langlaufzentrum Lohberg-Scheiben: 1 von 4 Loipen offen; gelber Rundkurs klassisch und skating auf 2,5/2,5 km präpariert.",
-      "updated": "30.12.2026, 08:36 Uhr",
-      "updatedDisplay": "30.12.2026, 08:36 Uhr",
-      "updatedCompact": "30.12., 08:36",
-      "freshnessLabel": "Tier 1 · 30.12.2026, 08:36 Uhr",
+      "details": "Langlaufzentrum Lohberg-Scheiben: 2 von 4 Loipen offen; gelber Rundkurs klassisch und skating auf 2,5/2,5 km sowie grüner Rundkurs klassisch und skating auf 5,1/5,1 km präpariert.",
+      "updated": "01.01.2027, 11:11 Uhr",
+      "updatedDisplay": "01.01.2027, 11:11 Uhr",
+      "updatedCompact": "01.01., 11:11",
+      "freshnessLabel": "Tier 1 · 01.01.2027, 11:11 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "TourInfra Arberland",
       "sourceUrl": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T13:59:59Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 14:59 Uhr"
+      "checkedAt": "2027-01-01T14:07:29Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:07 Uhr"
     },
     {
       "id": "ochsenkopf",
@@ -175,8 +175,8 @@
       "sourceName": "Fichtelgebirge",
       "sourceUrl": "https://www.fichtelgebirge.bayern/natur/wintersport/schneebericht-langlauf",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T10:53:47Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
+      "checkedAt": "2027-01-01T14:07:29Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:07 Uhr"
     },
     {
       "id": "klingenthal",
@@ -197,8 +197,8 @@
       "sourceName": "Kammloipe",
       "sourceUrl": "https://kammloipe.com/die-kammloipe/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T10:53:47Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
+      "checkedAt": "2027-01-01T14:21:53Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:21 Uhr"
     },
     {
       "id": "bozidar",
@@ -219,8 +219,8 @@
       "sourceName": "Bílé Stopy",
       "sourceUrl": "https://bilestopy.com/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T10:53:47Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
+      "checkedAt": "2027-01-01T14:21:53Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:21 Uhr"
     },
     {
       "id": "oberhof",
@@ -241,8 +241,8 @@
       "sourceName": "Thüringer Wald",
       "sourceUrl": "https://www.thueringer-wald.com/langlauf-aktuell",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T10:53:47Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
+      "checkedAt": "2027-01-01T14:21:53Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:21 Uhr"
     },
     {
       "id": "schonach_schoenwald",
@@ -253,18 +253,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Teilweise geöffnet",
-      "details": "Schönwald: 2,4 von 46 km präpariert (26.12.2026, 08:43); Schonach: 0 von 42 km; gemappte Schonach-Loipen nicht präpariert (26.12.2026, 08:44).",
-      "updated": "26.12.2026, 08:43 Uhr",
-      "updatedDisplay": "26.12.2026, 08:43 Uhr",
-      "updatedCompact": "26.12., 08:43",
-      "freshnessLabel": "Tier 1 · aktuell (< 48 h)",
+      "details": "Schönwald: 2,4 von 46 km präpariert (zuletzt aktualisiert 01.01.2027, 09:08 Uhr); Schonach: 0 von 42 km (zuletzt aktualisiert 01.01.2027, 09:17 Uhr).",
+      "updated": "01.01.2027, 09:17 Uhr",
+      "updatedDisplay": "01.01.2027, 09:17 Uhr",
+      "updatedCompact": "01.01., 09:17",
+      "freshnessLabel": "Tier 1 · 01.01.2027, 09:17 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
-      "sourceName": "Schwarzwald",
+      "sourceName": "Schwarzwald Tourismus",
       "sourceUrl": "https://www.schwarzwald-tourismus.info/erleben/winterurlaub/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T10:53:47Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
+      "checkedAt": "2027-01-01T14:21:53Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:21 Uhr"
     },
     {
       "id": "sonnenberg-harz",
@@ -891,18 +891,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Höhenloipe Preber: 10/10 km klassisch geöffnet; zusätzlich 5/5 km Skating geöffnet.",
-      "updated": "29.12.2026, 09:20 Uhr",
-      "updatedDisplay": "29.12.2026, 09:20 Uhr",
-      "updatedCompact": "29.12., 09:20",
-      "freshnessLabel": "Tier 1 · 29.12.2026, 09:20 Uhr",
+      "details": "Höhenloipe Preber: 10/10 km klassisch und 5/5 km skating geöffnet; volle Länge gespurt.",
+      "updated": "31.12.2026, 08:58 Uhr",
+      "updatedDisplay": "31.12.2026, 08:58 Uhr",
+      "updatedCompact": "31.12., 08:58",
+      "freshnessLabel": "Tier 1 · 31.12.2026, 08:58 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-29T13:15:57Z",
-      "checkedAtDisplay": "Geprüft 29.12.2026, 14:15 Uhr"
+      "checkedAt": "2027-01-01T14:17:57Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:17 Uhr"
     },
     {
       "id": "hoehenloipe-lignitz",
@@ -913,18 +913,18 @@
       "ampel": "green",
       "sourceTier": 1,
       "status": "Geöffnet",
-      "details": "Beschneite Höhenloipe Lignitz: 7/7 km klassisch und Skating geöffnet.",
-      "updated": "29.12.2026, 09:20 Uhr",
-      "updatedDisplay": "29.12.2026, 09:20 Uhr",
-      "updatedCompact": "29.12., 09:20",
-      "freshnessLabel": "Tier 1 · 29.12.2026, 09:20 Uhr",
+      "details": "Beschneite Höhenloipe Lignitz: 7/7 km klassisch und Skating geöffnet; volle Länge gespurt.",
+      "updated": "31.12.2026, 08:58 Uhr",
+      "updatedDisplay": "31.12.2026, 08:58 Uhr",
+      "updatedCompact": "31.12., 08:58",
+      "freshnessLabel": "Tier 1 · 31.12.2026, 08:58 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Lungau Loipen",
       "sourceUrl": "https://www.lungau.at/de/winter/abseits-der-piste/langlaufen/loipenbericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-29T13:15:57Z",
-      "checkedAtDisplay": "Geprüft 29.12.2026, 14:15 Uhr"
+      "checkedAt": "2027-01-01T14:17:57Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:17 Uhr"
     },
     {
       "id": "lessach",
@@ -3299,8 +3299,8 @@
       "sourceName": "TourInfra Arberland",
       "sourceUrl": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T13:59:59Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 14:59 Uhr"
+      "checkedAt": "2027-01-01T14:07:29Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:07 Uhr"
     },
     {
       "id": "st-oswald-riedlhuette",
@@ -3308,21 +3308,21 @@
       "markerColor": "#dc2626",
       "markerRadius": 6,
       "displayOrder": 151,
-      "ampel": "red",
+      "ampel": "unknown",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "St. Oswald–Riedlhütte: 0 von 13 Loipen offen; alle 13 lokalen Routen sind geschlossen. Letzte lokale Aktualisierung 31.12.2026, 10:01 Uhr.",
-      "updated": "31.12.2026, 10:01 Uhr",
-      "updatedDisplay": "31.12.2026, 10:01 Uhr",
-      "updatedCompact": "31.12., 10:01",
-      "freshnessLabel": "Tier 1 · 31.12.2026, 10:01 Uhr",
-      "freshnessClass": "freshness-current",
+      "details": "St. Oswald–Riedlhütte: 0 von 13 Loipen offen; alle 13 lokalen Loipen sind geschlossen.",
+      "updated": "",
+      "updatedDisplay": "Update-Datum unbekannt",
+      "updatedCompact": "–",
+      "freshnessLabel": "Update-Datum unbekannt",
+      "freshnessClass": "freshness-none",
       "lastSnowfall": "",
       "sourceName": "TourInfra Arberland",
       "sourceUrl": "https://module.tourinfra.com/arberland/loipen_uebersicht.php",
       "webcamUrl": "",
-      "checkedAt": "2026-12-31T13:59:59Z",
-      "checkedAtDisplay": "Geprüft 31.12.2026, 14:59 Uhr"
+      "checkedAt": "2027-01-01T14:07:29Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:07 Uhr"
     },
     {
       "id": "steinwald",
@@ -3355,18 +3355,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Letzte Aktualisierung 28.12.2026, 08:00 Uhr; Schneehöhe am Notschrei ca. 0–4 cm. Für Stübenwasenspur, Schauinslandspur und Haldenspur wird eine Präparation erst bei ausreichend Schnee angekündigt.",
-      "updated": "28.12.2026, 08:00 Uhr",
-      "updatedDisplay": "28.12.2026, 08:00 Uhr",
-      "updatedCompact": "28.12., 08:00",
-      "freshnessLabel": "Tier 1 · 28.12.2026, 08:00 Uhr",
+      "details": "Stübenwasenspur, Schauinslandspur und Haldenspur melden, dass eine Präparation erst bei ausreichend Schnee erfolgt. Eine erste Grundpräparation wird frühestens für morgen erwogen.",
+      "updated": "01.01.2027, 08:00 Uhr",
+      "updatedDisplay": "01.01.2027, 08:00 Uhr",
+      "updatedCompact": "01.01., 08:00",
+      "freshnessLabel": "Tier 1 · 01.01.2027, 08:00 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
       "sourceName": "Notschrei",
       "sourceUrl": "https://www.notschrei-loipe.de/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T10:53:47Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
+      "checkedAt": "2027-01-01T14:21:53Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:21 Uhr"
     },
     {
       "id": "hinterzarten_titisee",
@@ -3377,18 +3377,18 @@
       "ampel": "red",
       "sourceTier": 1,
       "status": "Geschlossen",
-      "details": "Hinterzarten: 0 cm; 0 von 108 km präpariert. Zuletzt geändert 25.12.2026, 08:48.",
-      "updated": "25.12.2026, 08:48 Uhr",
-      "updatedDisplay": "25.12.2026, 08:48 Uhr",
-      "updatedCompact": "25.12., 08:48",
-      "freshnessLabel": "Tier 1 · 25.12.2026, 08:48 Uhr",
+      "details": "Hinterzarten: alle geprüften Loipen „Nicht präpariert“, 0 von 108 km (zuletzt aktualisiert 01.01.2027, 09:17 Uhr); Titisee-Neustadt: 0 von 71 km, zuletzt aktualisiert 01.01.2027, 09:07 Uhr.",
+      "updated": "01.01.2027, 09:17 Uhr",
+      "updatedDisplay": "01.01.2027, 09:17 Uhr",
+      "updatedCompact": "01.01., 09:17",
+      "freshnessLabel": "Tier 1 · 01.01.2027, 09:17 Uhr",
       "freshnessClass": "freshness-current",
       "lastSnowfall": "",
-      "sourceName": "Schwarzwald",
+      "sourceName": "Schwarzwald Tourismus",
       "sourceUrl": "https://www.schwarzwald-tourismus.info/erleben/winterurlaub/schneebericht/detailseite#/skiArea/da4b9e91-f6d2-4892-964c-08268e719954",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T10:53:47Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
+      "checkedAt": "2027-01-01T14:21:53Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:21 Uhr"
     },
     {
       "id": "bernau_schwarzwald",
@@ -3409,8 +3409,8 @@
       "sourceName": "Loipenzentrum",
       "sourceUrl": "https://www.loipenzentrum.de/schneebericht/",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T10:53:47Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
+      "checkedAt": "2027-01-01T14:22:03Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:22 Uhr"
     },
     {
       "id": "lenzkirch_schluchsee",
@@ -3431,8 +3431,8 @@
       "sourceName": "Schwarzwald",
       "sourceUrl": "https://www.schwarzwald-tourismus.info/erleben/winterurlaub/schneebericht",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T10:53:47Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
+      "checkedAt": "2027-01-01T14:22:03Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:22 Uhr"
     },
     {
       "id": "goesmes-walberngruen",
@@ -4509,8 +4509,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T10:53:47Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
+      "checkedAt": "2027-01-01T14:07:29Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:07 Uhr"
     },
     {
       "id": "torfhaus_oderbrueck",
@@ -4553,8 +4553,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T10:53:47Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 11:53 Uhr"
+      "checkedAt": "2027-01-01T14:22:03Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:22 Uhr"
     },
     {
       "id": "westfeld",
@@ -4575,8 +4575,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T12:46:29Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 13:46 Uhr"
+      "checkedAt": "2027-01-01T14:22:03Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:22 Uhr"
     },
     {
       "id": "willingen",
@@ -4597,8 +4597,8 @@
       "sourceName": "",
       "sourceUrl": "",
       "webcamUrl": "",
-      "checkedAt": "2026-12-28T12:46:29Z",
-      "checkedAtDisplay": "Geprüft 28.12.2026, 13:46 Uhr"
+      "checkedAt": "2027-01-01T14:22:03Z",
+      "checkedAtDisplay": "Geprüft 01.01.2027, 15:22 Uhr"
     },
     {
       "id": "rotes_moor",
